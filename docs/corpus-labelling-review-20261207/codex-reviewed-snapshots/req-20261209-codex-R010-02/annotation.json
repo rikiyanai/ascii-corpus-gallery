@@ -1,0 +1,98 @@
+{
+ "piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:10",
+ "native_size":{"rows":29,"width_px":814,"height_px":538},
+ "inspected":{"agent":"Codex root, manually authored","date":"2026-12-09","media_viewed":["full native PNG","original operator overlay","all29 complete native rows","physical verdict1245 and its original rectangle"],"baseline":"Fresh manual groups and spans; no prior glyph-class partition is reused."},
+ "whole_picture":{
+  "caption":"Sunrise or sunset over water: separated rays approach an unmarked bright opening at a broken horizon, with horizontal water courses and an irregular foreground edge above spaced colon tone.",
+  "subjects":["atmosphere > light > sunrise or sunset","water > sea","water > reflection","lettering > caption"],
+  "subjects_canonical":["atmosphere.light.sun","water.sea","water.reflection","lettering.caption"],
+  "page_heading_or_caption_text":"日の出or日の入り",
+  "view":{"projection":"distant horizon view over water","framing":"Caption row0; large open sky and rays rows1-16; broken horizon row17; water courses rows18-23; foreground edge and tone rows24-28.","notes":"The native caption means sunrise or sunset. Neither the caption nor the still decides which time of day it is."},
+  "medium":"proportional Japanese AA, Saitamaar16px,18px rows",
+  "composition":"Long differently weighted rays narrow toward a central-right paper area. The horizontal horizon stops on either side of that area, and short lower ray-like marks enter the water courses. Horizontal water strokes contrast with an irregular lower edge and a spaced colon field.",
+  "tone":"Most sky is unprinted. Ray words range from long slash strokes to small punctuation sequences. Water bands mix horizontal strokes of several weights with large paper intervals. Spaced colons occupy the lower-right and bottom field; its material remains unresolved.",
+  "negative_space":"The sun/glow is read through surrounding endpoints and a gap in the horizon, without a drawn circular outline. Broad sky wedges separate the rays; lower gaps interrupt the water courses. The operator specifically praises the central negative space's spatial function.",
+  "lod":"One still at one native size is supplied; no measured scale sequence or animation is established."
+ },
+ "objects":[
+  {"oid":"o1","label":"native sunrise/sunset caption","canonical":"lettering.caption","part_of":null,"rows":[0,0],"bbox_px":[8,8,130,26],"uncertain":false,"description":"Literal 日の出or日の入り supplies the sunrise-or-sunset identification. It remains source lettering rather than a physical part of the light rays.","spans":[{"row":0,"col0":0,"col1":9,"text":"日の出or日の入り"}]},
+  {"oid":"o2","label":"sky ray fan and intervening paper","canonical":"atmosphere.light.ray","part_of":null,"rows":[1,16],"bbox_px":[8,26,718,314],"uncertain":false,"description":"Full-row group of long ＼ and ／ / courses, near-vertical | ｜ ! strokes, and more delicate ｀ .、 and :, courses. The strokes approach the bright central-right area but do not all meet at one literal point. Full row spans intentionally include intervening sky paper; this box is a group extent, not a physical light-object outline.","spans":[
+   {"row":1,"col0":0,"col1":75,"text":"　｀　 .、　　　　　　　　　　　　　　　 　 　 ＼　　 　 　 　 　 　 　 　 　 :,　　　　　　　 　 　 　 　　　　　　　　　 　 /"},
+   {"row":2,"col0":0,"col1":70,"text":"　　　　｀　 .、　　　　　　　　　　　　　　　　　＼　　　　　　　　　　　　　:,　　　　　　　 　 　 |　　　 　 　 　 　 　 /"},
+   {"row":3,"col0":0,"col1":72,"text":"　　　　　　　｀　 .、　　　　　　　　 　 　 　 　 　 ＼　　　　　　　 　 　 　 :,　　　 　 　 　 　 ｜　　　　　　　　　 /"},
+   {"row":4,"col0":0,"col1":74,"text":"　　　　　　　　　　｀　 .、　　　　　　　　　　　　　　 ＼　　　 　 　 　 　 　 :, 　 　 　 　 　 　 |　　　 　 　 　 　 /"},
+   {"row":5,"col0":0,"col1":78,"text":"　　　　　　　　　　　　　｀　 .、　 　 　 　 　 　 　 　 　 ＼.　　　 　 　 　 　 :,　 　 　 　 　 　 |　　 　 　 　 　 ./"},
+   {"row":6,"col0":0,"col1":71,"text":"　　　　　　　　　　　　　　 　 ｀　 .、　　　　　　　 　 　 　 ＼.　　 　 　 　 　 :,　　　　　　　　　　 　 　 　 　 /"},
+   {"row":7,"col0":0,"col1":68,"text":"　　　　　　　　　　　　　　　　　　　｀　 .、　　　　　　　 　 　 ＼.　 　 　 　 　 :,　　　　　　　 |　　　　　　　 '"},
+   {"row":8,"col0":0,"col1":69,"text":"　　　　　　　　　　 　 　 　 　 　 　 　 　 ｀　 .、　　　　　　　 　 ＼　　　　　　 :,　　　　　 　 |　　　　　　 /"},
+   {"row":9,"col0":0,"col1":75,"text":"　　　　　　　　　　　　　　　　　　　　　　 　 　 ｀　 .、.　　　　　　　＼　　　　 　:, 　 　 　 　 |　　　　　 ./　　　　　　 ／"},
+   {"row":10,"col0":0,"col1":68,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　 ｀　 .、　　　　 　 ＼　　　　 :,　　　　　｜ 　　　　/　　　　　 ／"},
+   {"row":11,"col0":0,"col1":75,"text":"　　　　　　　　　　　　　　　　　　 　 　 　 　 　 　 　 　 　 ｀　 .、　　　　 ＼　　　 :,　　　 　 |　 　 　 /　 　 　 ／"},
+   {"row":12,"col0":0,"col1":76,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 ｀　 .、　 　 ＼　　 :,　 　 　 !　　　 ,　　 　 ／　　　　,"},
+   {"row":13,"col0":0,"col1":76,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 `　 　 　 ＼　 :,　　　 .!　　 ./　　 ／ 　 　 　 ´"},
+   {"row":14,"col0":0,"col1":67,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 `　　　　.、:,　 　 |　　/　 ／　 ,　　´"},
+   {"row":15,"col0":0,"col1":72,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 　 　 　 　 `: .、 ,　 　 ;　.,　／ ,.　 ´"},
+   {"row":16,"col0":0,"col1":58,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 ｀　　 　 　 ´　´"}
+  ]},
+  {"oid":"o3","label":"broken sea horizon","canonical":"water.sea.horizon","part_of":null,"rows":[17,17],"bbox_px":[8,314,804,332],"uncertain":false,"description":"Four principal groups of ― plus a small .― fragment are interrupted by paper. The central gap aligns with the ray endpoints and bright water opening; the leftward secondary gap is also retained. This is not one continuous traced line.","spans":[{"row":17,"col0":0,"col1":58,"text":"――――――――――――――――――――――　　　――――――　　　　　　　 　 　 　――――――　 .―　―――"}]},
+  {"oid":"o4","label":"water courses with central light/reflection context","canonical":"water.sea","part_of":null,"rows":[18,23],"bbox_px":[8,332,799,440],"uncertain":false,"description":"Mostly horizontal ＿ ￣ ― － = ＝ ≡ 三 courses, separated by paper. Rows18-20 also contain the punctuation and oblique strokes immediately below the central opening. The heavier lower-right bundles and fine separated upper strokes differ in weight; no physical wave speed or lighting computation is inferred.","spans":[
+   {"row":18,"col0":0,"col1":71,"text":"＿　　　_　-　　― =ﾆニ=ー -　－　― =＝＝=≡ー―　= ≡ ≡＝ =　― ==≡　,　　　　　　　 、ニ≡='　－　　　―　　　　＿"},
+   {"row":19,"col0":0,"col1":79,"text":"　＿_ _　- =＝ ＝ ≡ ≡ ー＝＝≡≡ ＝－＝＝≡＝－-　　＿　　￣_ ＿-.,.　´ ,.　 ,　 .,　　,　、`: .、.、＿　　　　＿　　￣　＿"},
+   {"row":20,"col0":0,"col1":76,"text":"　　　　　　＿　　　　　　　　　￣　　　　　＿　　　　　　　　　　　　　－ . ,.　 ´　 ／　 ,′　!　　 :, .＼　.`: .、　￣　　　　－"},
+   {"row":21,"col0":0,"col1":64,"text":"￣　　　　　＿　－　　￣　　　＿　　　　　－　　＿　　　￣　　　－　　　＿　－　　￣　　＿　　　－　　　＿　　　￣　　　　　　＿"},
+   {"row":22,"col0":0,"col1":68,"text":"　－　　＿　　￣　　　　―　　　￣　　　＿　ー　=　≡ 三　三　≡=　≡三 ≡ ＝　= ミ ｰ＝ ≡= ミー　、　＿　― =　＿　－ ￣"},
+   {"row":23,"col0":0,"col1":72,"text":"￣　　=　_　ー　　　￣　　- =　－ =　　－　三 =　ー =　＝ ≡　=　= ミ 、ー　三　≡　､　＿ ー ＿ 二ニ ＝ー　‐　―　　´　￣"}
+  ]},
+  {"oid":"o5","label":"irregular foreground edge and adjacent spaced-colon field","canonical":"uncertain","part_of":null,"rows":[24,28],"bbox_px":[8,440,806,530],"uncertain":true,"description":"A lower irregular course rises toward the right, with ,，'´ and ﾞ ﾟ accents, horizontal returns and local ≡ 三 ミ bundles. Spaced colons begin to its right and occupy the bottom two rows. This grouped surface context is kept without deciding whether the pale field is sand, shallow water or another foreground treatment.","spans":[
+   {"row":24,"col0":0,"col1":90,"text":"ー　=　＿　－　￣　＝ -　,，ー　= ≡ミ 、＿　,　-　_ ＿ ,　＝　三　≡ =　,　－ =　二 =　-,，'´ﾞ ﾟ ﾞ ﾟ ￣´:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":25,"col0":0,"col1":93,"text":",、　＿ ,，､ ＿,，、　,，= '´　三　- = ≡三　ミー =　、 ＿,，-　＝≡＝≡ _三＞= -　'’ ￣:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":26,"col0":0,"col1":107,"text":"　ﾞ ﾟﾞ ﾟﾞﾟ　 　 　 　 ﾞ ﾟ　￣ ﾞ ﾟ ￣ ﾞ ﾟ｀￣　￣￣ ｀ ー=' ´￣｀￣　￣ ﾞ ﾟ ´ ￣:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":27,"col0":0,"col1":114,"text":"　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":28,"col0":0,"col1":113,"text":":　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"}
+  ]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"plan_functions":["continuation","protected_negative_space"],"field_tone":[],"bbox_px":[8,188,708,314],"glyphs":"＼ / ／ / / / | ｜ ! with ｀ .、 and :, courses","operator_rect":null,"operator_links":["L1245:note"],"uncertain":false,"description":"Rows10-16 show the lower fan's differing weights. Long ＼ and ／ courses approach the opening from opposite sides; | and ｜ keep a near-vertical middle direction. The fine left course breaks into ` and ｀, while :, and .、 supply more delicate neighboring continuations. In the final rows the long strokes give way to isolated small marks and paper rather than drawing a closed convergence point. This connects the observed runs and their separations to references/glyphs-materials-tone.md#44-line-and-material-combinations (endpoint continuation, in-box ink and protected shape across adjacent rows), and references/structural-line-selection.md#relationship-map-before-glyphs. L1245 praises the central negative-space effect, not a rule to join every ray. No mathematical ray tracing, artist process or motion is claimed. Full-row spans include the sky context intentionally.","spans":[
+   {"row":10,"col0":0,"col1":68,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　 ｀　 .、　　　　 　 ＼　　　　 :,　　　　　｜ 　　　　/　　　　　 ／"},
+   {"row":11,"col0":0,"col1":75,"text":"　　　　　　　　　　　　　　　　　　 　 　 　 　 　 　 　 　 　 ｀　 .、　　　　 ＼　　　 :,　　　 　 |　 　 　 /　 　 　 ／"},
+   {"row":12,"col0":0,"col1":76,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 ｀　 .、　 　 ＼　　 :,　 　 　 !　　　 ,　　 　 ／　　　　,"},
+   {"row":13,"col0":0,"col1":76,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 `　 　 　 ＼　 :,　　　 .!　　 ./　　 ／ 　 　 　 ´"},
+   {"row":14,"col0":0,"col1":67,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 `　　　　.、:,　 　 |　　/　 ／　 ,　　´"},
+   {"row":15,"col0":0,"col1":72,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 　 　 　 　 `: .、 ,　 　 ;　.,　／ ,.　 ´"},
+   {"row":16,"col0":0,"col1":58,"text":"　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 ｀　　 　 　 ´　´"}
+  ]},
+  {"pid":"p2","depicts":["o2","o3","o4"],"roles":["opening_paper_gap"],"plan_functions":["protected_negative_space","continuation"],"field_tone":["highlight_paper"],"bbox_px":[448,260,647,386],"glyphs":"ray endpoints above; interrupted ― horizon; separated lower / ／ ! :, and ＼ marks","operator_rect":null,"operator_links":["L1245:note","L1245:r1"],"uncertain":false,"description":"This manually selected central context joins three neighboring-row relationships: small ray endpoints above the paper, a broad interruption between the ― groups in row17, and the gap between ==≡ and 、ニ≡= in row18. Below, commas, acute accents, ／, ! and ＼ spread outward among the water courses. Together the stops and surrounding marks locate a bright sunrise/sunset opening without tracing a disc. This is the occurrence praised by the exact original L1245 note and rectangle, and exemplifies references/art-construction.md#21-observation-construction-and-mark-hierarchy (positive and negative shapes together) plus references/annotation-transfer-index.md#current-packaged-record-supplement-2026-10-23 (R#10 negative space). These chosen spans are contextual intervals, not a transcription of every rectangle-overlapped cell; they start below its top and some extend outside its sides. The original rectangle remains x466 y245 w163 h151 and selects a group, not an entire physical sun boundary. No erased-ink test or physical sun radius is asserted.","spans":[
+   {"row":14,"col0":46,"col1":64,"text":".、:,　 　 |　　/　 ／　 ,"},
+   {"row":15,"col0":49,"col1":72,"text":"`: .、 ,　 　 ;　.,　／ ,.　 ´"},
+   {"row":16,"col0":47,"col1":58,"text":"｀　　 　 　 ´　´"},
+   {"row":17,"col0":30,"col1":46,"text":"―　　　　　　　 　 　 　――"},
+   {"row":18,"col0":42,"col1":59,"text":"==≡　,　　　　　　　 、ニ≡="},
+   {"row":19,"col0":40,"col1":66,"text":"-.,.　´ ,.　 ,　 .,　　,　、`: .、"},
+   {"row":20,"col0":40,"col1":62,"text":",.　 ´　 ／　 ,′　!　　 :, .＼"}
+  ]},
+  {"pid":"p3","depicts":["o4"],"roles":[],"plan_functions":["texture","continuation","protected_negative_space"],"field_tone":["water_texture"],"bbox_px":[8,332,791,386],"glyphs":"＿ _ - ― =ﾆニ=ー / =＝＝=≡ー― / ≡ bands beside central paper and oblique marks","operator_rect":null,"operator_links":["L1245:note"],"uncertain":false,"description":"Rows18-20 mix low underscores, mid-height dashes and multi-bar ≡/＝ words in horizontal courses. Their varied heights and weights do not form a single uniform fill. The upper two rows retain long courses on the left while the central-right light passage interrupts them; the next row leaves much more paper and adds oblique lower rays. The observed read is water and bright reflection context, organized as broken horizontal courses around the paper opening. Compare references/glyphs-materials-tone.md#mark-purpose-test (read, organization and owner) and #44-line-and-material-combinations (local sequence and separation). L1245 identifies the sun/water-horizon composition; it does not separately approve every mark or explain a water-shading algorithm. No monotonic perspective-spacing law is inferred from these three rows.","spans":[
+   {"row":18,"col0":0,"col1":71,"text":"＿　　　_　-　　― =ﾆニ=ー -　－　― =＝＝=≡ー―　= ≡ ≡＝ =　― ==≡　,　　　　　　　 、ニ≡='　－　　　―　　　　＿"},
+   {"row":19,"col0":0,"col1":79,"text":"　＿_ _　- =＝ ＝ ≡ ≡ ー＝＝≡≡ ＝－＝＝≡＝－-　　＿　　￣_ ＿-.,.　´ ,.　 ,　 .,　　,　、`: .、.、＿　　　　＿　　￣　＿"},
+   {"row":20,"col0":0,"col1":76,"text":"　　　　　　＿　　　　　　　　　￣　　　　　＿　　　　　　　　　　　　　－ . ,.　 ´　 ／　 ,′　!　　 :, .＼　.`: .、　￣　　　　－"}
+  ]},
+  {"pid":"p4","depicts":["o5"],"roles":[],"plan_functions":["contour","texture_boundary","continuation"],"field_tone":[],"bbox_px":[8,440,803,494],"glyphs":",，'´ / ﾞ ﾟ / ￣ / ー=' ´￣｀￣ beside ≡ 三 ミ and spaced colons","operator_rect":null,"operator_links":[],"uncertain":true,"description":"In rows24-26, short rising punctuation words interrupt longer horizontal returns. The lower row's ｀ ー=' ´￣｀￣ turn and scattered ﾞ ﾟ groups give the edge an irregular low contour, while the right end rises toward the higher row24 transition into spaced colons. Heavier ≡/三/ミ bundles remain above or within this edge context. The exact material boundary is unresolved; the useful observation is how shallow punctuation turns, horizontal returns and adjacent paper/tone cooperate. Compare references/glyphs-materials-tone.md#44-line-and-material-combinations (shallow gradients and in-place joins) and references/art-construction.md#21-observation-construction-and-mark-hierarchy. No sand identity, foam particle anatomy or operator approval of this separate foreground passage is invented.","spans":[
+   {"row":24,"col0":0,"col1":90,"text":"ー　=　＿　－　￣　＝ -　,，ー　= ≡ミ 、＿　,　-　_ ＿ ,　＝　三　≡ =　,　－ =　二 =　-,，'´ﾞ ﾟ ﾞ ﾟ ￣´:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":25,"col0":0,"col1":93,"text":",、　＿ ,，､ ＿,，、　,，= '´　三　- = ≡三　ミー =　、 ＿,，-　＝≡＝≡ _三＞= -　'’ ￣:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":26,"col0":0,"col1":107,"text":"　ﾞ ﾟﾞ ﾟﾞﾟ　 　 　 　 ﾞ ﾟ　￣ ﾞ ﾟ ￣ ﾞ ﾟ｀￣　￣￣ ｀ ー=' ´￣｀￣　￣ ﾞ ﾟ ´ ￣:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"}
+  ]},
+  {"pid":"p5","depicts":["o5"],"roles":[],"plan_functions":["bounded_tone","protected_negative_space"],"field_tone":["stipple_dots"],"bbox_px":[8,494,806,530],"glyphs":"two spaced : courses with a one-fullwidth-space offset","operator_rect":null,"operator_links":[],"uncertain":true,"description":"The last two rows repeat colons separated by fullwidth spaces; row27 starts with a fullwidth space and row28 begins with a colon. This offsets neighboring courses while preserving wide intervals between the marks. The field continues from the right of the irregular upper edge into the bottom two source rows; complete terminal colons and surrounding padding remain visible. It is organized foreground surface tone, but sand versus water remains unresolved. references/glyphs-materials-tone.md#mark-purpose-test requires organization and ownership beyond a generic dot tag: here the owner is this foreground region, the organization is offset spaced courses, and the material reading stays uncertain. The central negative-space praise does not supply a separate blanket approval for these dots. No random scattering, dither algorithm or removal experiment is asserted.","spans":[
+   {"row":27,"col0":0,"col1":114,"text":"　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"},
+   {"row":28,"col0":0,"col1":113,"text":":　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:　:"}
+  ]}
+ ],
+ "operator_links":[
+  {"ref":"L1245:note","event_line":1245,"verbatim":"sun rising/setting over water horizon, good example of how negative space does a spatioal job in skill ","verdict":"yes","kind":"retained","scope":"Whole-entry yes and written note, repeated in its one rectangle label. The statement praises the sun/water-horizon negative-space relationship; it gives no detailed judgment of every surrounding tone field.","covered_objects":["o2","o3","o4"],"covered_passages":["p1","p2","p3"],"interpretation":"The source note identifies sunrise/sunset and explicitly praises the spatial function of the paper opening. It does not prescribe a sun radius or algorithm."},
+  {"ref":"L1245:r1","event_line":1245,"verbatim":"sun rising/setting over water horizon, good example of how negative space does a spatioal job in skill ","verdict":"yes","kind":"retained","rect_px":[466,245,163,151],"rect_rows":[13,21],"covered_objects":["o2","o3","o4"],"covered_passages":["p2"],"scope":"Original rectangle selects central ray ends, bright opening, horizon interruption and upper water context. It is a glyph-group selection, not a whole-object boundary. Native rows remain authoritative over the saved formatted rectangle excerpt.","interpretation":"The selected relationship spans sky and water; the literal label does not identify a separately outlined sun disc."}
+ ],
+ "relations":[
+  {"a":"o2","rel":"above","b":"o3","basis":"Ray fan rows1-16 above horizon row17; the central endpoints stay separate around paper."},
+  {"a":"o3","rel":"above","b":"o4","basis":"Horizon row17 precedes water courses18-23; the bright central gap interrupts both contexts."},
+  {"a":"o4","rel":"above","b":"o5","basis":"Upper water courses precede the irregular foreground passage; no precise physical contact or material identity is asserted."}
+ ],
+ "uncertain":["Sunrise versus sunset is explicitly left alternative in the native caption.","No closed sun contour or physical ray count is asserted.","Foreground colon field material and exact shoreline/foam interpretation remain unresolved.","No temporal, scale-transition, removed-mark or artist-process evidence is supplied."]
+}

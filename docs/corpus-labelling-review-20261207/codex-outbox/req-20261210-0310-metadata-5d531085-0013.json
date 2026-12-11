@@ -1,0 +1,32 @@
+{
+ "request_id":"req-20261210-0310-metadata-5d531085-0013",
+ "piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:13",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/5d531085-0013.json",
+ "annotation_sha256":"d51107f6704c0c801f91313a345084dd84ccacf7380e5e993e694b1d59e5da66",
+ "reviewed_at":"2026-12-10T04:14:13Z",
+ "reviewer":"Codex root, independent of Claude author",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "supersedes_for_integration":"req-20261210-0310-5d531085-0013",
+ "metadata_erratum":"Original acceptance omitted visual_review.native_image_path; unchanged guard correctly held merge. This new immutable matching request/decision supplies that already-reviewed native path. Original0310 and its failed integration attempts remain intact. No semantic, annotation-hash, native-image, producing-call or approval-scope change.",
+ "full_review_decision":"docs/corpus-labelling-review-20261207/codex-outbox/req-20261210-0310-5d531085-0013.json",
+ "scope":"Same exact still annotation of7objects5passages51spans/12extents personally reviewed in full under0310. Nested head/eye construction and internal tail courses accepted with explicit anatomical/branching uncertainty. No certain small gill-cover anatomy or external fork-notch selection, physical light, process, motion, LOD, removal or runtime claim.",
+ "findings":["Full native899x250/original overlay/all13 complete rows/all51spans/7objects5passages/global fields/operator link/empty relations/original page and pinned source authority personally inspected. Fresh exact-d511 all-box and p2/p5 browser views personally opened; the full0310 decision records these observations and their limits.","Actual manual Write45684 and five initial native Edits replay to rejected030a2571. Actual full0193 Read56255/result56256 and image crops precede six successful native Edits56294,56299,56304,56309,56314,56334 with actual results, replaying exactly to d51107f6. All exact text and extent checks pass. Validation and application ACK did not supply visual correctness.","No semantic source changed for this metadata reissue. The independent author's original native root hand-edit receipts remain required by the unchanged guard. No hook receipt fabricated and no failed merge counted as integration."],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/5d531085/0013.png",
+  "native_image_sha256":"612450eb906b9ac22ea2def316f4438d4d12db507d2eda17976eb9bf91b004cf",
+  "full_native_and_original_overlay_personally_viewed":true,
+  "all_complete_rows_and_exact_spans_personally_read":true,
+  "fresh_boxed_screenshot_personally_viewed":true,
+  "original_fresh_boxed_view_sha256":"44398a35e75a3de5c4992c09ac7d5e00d414a677e95a2a710a09489fa0f4a617",
+  "browser_limit":"Actual region picker, all-box display and pinned p2/p5 cards inspected; no physical pointer-hover claim. Native head/tail enlargements are separate crops."
+ },
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0310-metadata-5d531085-0013/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0310-metadata-5d531085-0013/boxed-view.html",
+  "boxed_view_sha256":"967a4cb6a3f24492ca9da53ec8f6d3b90d552170d3c17ef9fcd52922673f7193",
+  "qualification":"Same exact approved annotation, original view/native/overlay/rows/glyphs/regions/source evidence, producing calls/results and actual browser captures are copied byte-for-byte from0310; only request.json records the metadata reissue. Full0310 decision remains immutable."
+ },
+ "next_action":"Read full metadata reissue and full0310 review. Standalone guarded merge exactd51107f6 using this metadata decision, then actual application ACK. Do not change guards, original outbox or source."
+}

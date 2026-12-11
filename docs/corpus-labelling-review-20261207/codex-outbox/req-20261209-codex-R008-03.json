@@ -1,0 +1,65 @@
+{
+  "request_id": "req-20261209-codex-R008-03",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:8",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R008.json",
+  "annotation_sha256": "c425ba339e19a5017db5a10046cdac69c769d8e67b7dbc81402a6757f17548be",
+  "reviewed_at": "2026-12-09T23:40:51Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact submitted03 annotation only: all16 complete source rows, six objects/four passages, every span/global field/relation/operator link, native PNG, original overlay, producing native tool calls/results and fresh hash-bound boxed evidence personally reviewed. This is corpus annotation acceptance, not blanket approval of a source page, each cloud/water glyph, artist-process inference, temporal/LOD transition test, or renderer result.",
+  "resolved": [
+    "p1 extent is now [8,26,422,98], exactly enclosing the explicitly selected rows1-4 spans. All other annotation bytes are unchanged from the fully inspected02 submission; rejected02 bytes and decision remain preserved.",
+    "Cloud spans exclude the ship while retaining the central row7 parenthesis and separate right-hand colon courses. Ship spans retain the full left hull entry even though the operator rectangle cuts it.",
+    "Mast-like/top-mark, sail-like and hull readings agree with the native five-row ship. The uncertain top-mark function, ;; role, precise sail count, bow direction and rigging contacts remain explicitly unresolved.",
+    "Upper cloud turns and neighboring colon/paper courses, compact ship relationships across five rows, and four sea courses have construction explanations tied to applicable skill passages. No invented animation, monotonic water-spacing law, or tested scale correspondence remains.",
+    "Physical verdict line1243 is preserved accurately: yes, empty whole-entry note, rectangle [258,136,97,86], literal label 'distant lod exampel '. p4 is the selected group with neighboring cloud colons and partial hull entry, not a whole-object boundary. Bare whole-entry yes is not expanded into an invented rationale."
+  ],
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "notes": "Reviewer did not edit source annotations, semantic labels/spans, or guard code. Exact candidate03 hash, full retained content and its one-field diff were checked independently. Own02 browser interaction inspected all ten boxes plus p1/p4 details; for03 the reviewer's prior IAB handle was unavailable and Chrome attachment failed. Reviewer instead personally opened the author's actual fresh03 browser p1/p4 captures and independently rendered/opened a deterministic hash-labelled boxed PNG using only submitted spans/extents. No successful03 browser operation by this reviewer is claimed."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0008.png",
+    "native_image_sha256": "b3b45627b1cee66f26ccd7ddd50e9517eb9660e339d8ec90d465c5f63e896b54",
+    "original_overlay_sha256": "3df85da09eead9b4bac031cce9f1282e756b190c90b45b1b2b03612c3af0d0ea",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "observed_context": "The native colon bank surrounds open paper at the small ship; two aligned upright cells, curved sail returns and shallow hull courses retain the compact ship read. The selected operator context reaches into cloud colons and cuts through the left hull entry. The upper ripple course and three gapped lower sea courses remain distinct.",
+    "fresh_browser_capture_source": "Author log1-based line30061/ordinal30060/call_d096706db7b240d780f8556e7ce5b936: actual03 p1 region selection and screenshot; line30071/ordinal30070/call_94f76b478c3d44309a90a5ec39e709a5: actual03 p4 selection and screenshot. Reviewer personally opened both saved PNGs.",
+    "original_fresh_boxed_view_sha256": "1701e5a92f649040b6c0d70708ae1bdbec8e0ac439c9ea40bff8a67f852729ef"
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_image_call": "1-based line29781/ordinal29780/call_95f3e7bbaecd444490543847cbd0416d; full native and overlay view_image calls, complete row/operator read",
+    "native_image_result": "1-based line29786/ordinal29785; successful actual native and overlay input_image blocks",
+    "initial_native_add": "1-based line29829/ordinal29828 literal apply_patch call_32b385cfb47841d08c5411d632094608; completed FileChange at line29830/ordinal29829 contains full exact02 bytes",
+    "revision_native_update": "1-based line29991/ordinal29990/FileChange exec-7578863d-87bc-46c2-910e-60e2555f6991 completed; actual unified diff changes only p1 right extent429 to422 with successful stdout",
+    "replay_exact": true,
+    "replay_check": "Independently called verify_codex_authorship against actual author log and submitted03 bytes; it returned line29991/ordinal29990 in authorized root thread after native image output. Read helper and Codex branch of corpus_guard.py; source hash/snapshot/native-image checks and the separate Claude receipt branch remain present. This narrow code reading is not a general security audit or replacement for personal visual review.",
+    "limits": "No fabricated Claude Write/hook receipt. Scripts observed here read rows/metrics, crop manually supplied coordinates, validate and render existing labels; root authored semantic text/spans through the literal native source add. Failed initial view-render attempt is not counted as a source mutation."
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "all_exact_span_text_matches": true,
+    "all_ten_span_extent_unions_match": true,
+    "qualification": "Hash, text and extent checks are mechanical integrity evidence; acceptance also depends on the personal source/visual/construction review above."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R008-03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R008-03/boxed-view.html",
+    "boxed_view_sha256": "3143d8c1ca580799fb102953bd741a788326b2c3d1d944730014dd91e89dc81e",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R008-03/browser-p1.png",
+    "operator_context_screenshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R008-03/browser-p4.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R008-03/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "regions.json"],
+    "asset_relocation": "Snapshot HTML changes only image/data asset references to co-located native.png/regions.json and Gallery link to canonical browse path. Exact original03 HTML is separately preserved as boxed-view-original.html. Semantic region data and annotation bytes are unchanged."
+  },
+  "next_action": "Integrate only this exact independently approved03 hash through the guarded single-piece path; preserve rejected01/02 history and all concurrent drafts. Canonical merge, live gallery refresh and commit remain author/integrator responsibilities."
+}

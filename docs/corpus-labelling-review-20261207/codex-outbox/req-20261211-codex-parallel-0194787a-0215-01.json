@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261211-codex-parallel-0194787a-0215-01",
+  "piece_id": "aahub-mlt:0194787ad9856a5563330257cee35e94:215",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/0194787a-0215.json",
+  "annotation_sha256": "9c5ee51e51c4118c06c4943fa75981788cce30345dfb8758671d47d7b9d50bd0",
+  "annotation_bytes": 29424,
+  "author": "Codex parallel /root/author_train_185",
+  "author_agent_id": "/root/author_train_185",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Codex independent reviewer /root/author_e168",
+  "reviewed_at": "2026-12-11T03:37:00Z",
+  "time_source": "Actual clock.curr_time returned immediately before this native decision Add.",
+  "independent_review": {
+    "agent_id": "/root/author_e168",
+    "thread_id": "01a2602c-593e-7022-9d91-a8126661a6d4",
+    "author_agent_id": "/root/author_train_185",
+    "different_author": true
+  },
+  "defects": [],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/0194787a/0215.png",
+    "native_image_sha256": "f7f212d3e202d9c9076a7680e77d5616afefb02dc5a80063e0f5b4d71bf8adde",
+    "complete_rows": 18,
+    "objects": 9,
+    "passages": 9,
+    "spans": 82,
+    "extents": 18,
+    "relations": 4,
+    "finding": "Personally inspected full current native, identity overlay, legacy, nearest enlargement, all complete rows and every source field; independent full object and passage boards then browser proof. Roof grille versus broad angular shoulder, mixed straight frame jambs/high-low returns and paper, paired small ring symbols versus lower square fittings, lower structural symbol band, literal two-row AA face, train inscriptions, separate speech frame/lettering and finite track/punctuation contexts are supported. Material, machinery, light emission, named character, speaker, contact, motion and process uncertainties remain explicit. Context extents are not whole-object masks or operator selections.",
+    "fresh_boxed_view_sha256": "713f27eb90cdb4766debf52344ca5d3d3346cd7445444f73eaa24ae299ae83d9",
+    "browser_scope": "Seven actual root payloads and full AX states byte-audited and personally opened/read: p1 75381→75384, p4 75386→75389, p5 75396→75399, p6 75401→75404, p8 75410→75413, p9 75415→75418; separate Close75420→75423 then Show all/fullPage75425→75428. Selected viewports clip top and right cards occlude drawing, especially speech. Closed-all shows complete native/literal hash/all18extents unobscured. AX stale pinned-status text after Close is disclosed; details card is absent. Selection/pinning, not deliberate physical hover or every selector, was demonstrated."
+  },
+  "production_review": "Actual sole native Add15843→completedFileChange15844/ordinal15843→success15846 creates preserved initial29444B with invalid relation keys. Native Update15866→completedFileChange15869/ordinal15868→success15870 changes only four relation key schemas, exact literal replay to final29424B; all other parsed fields unchanged. Five preimage payloads15762→15769, native manual endpoint note15825→15826 and supplied-only measurement, plus two later board payloads15889→15893 inspected and byte-equal. All54 actual bounded author records and70 submitted manifest files verified. Actual unchanged helper matches15869 using this real distinct reviewer identity. No script semantic choice/generation found; clean mechanics alone did not establish acceptance.",
+  "evidence": {
+    "snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-0194787a-0215-01",
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-0194787a-0215-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-0194787a-0215-01/boxed-view.html",
+    "boxed_view_sha256": "713f27eb90cdb4766debf52344ca5d3d3346cd7445444f73eaa24ae299ae83d9",
+    "review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-0194787a-0215-01/REVIEW.md",
+    "review_sha256": "fb898c1338abffccbee61d2d46ccc8ba5976b7f53280f702813751ff548e9859",
+    "production_audit": "independent-production-audit.json",
+    "actual_production": "actual-production-calls-results.json",
+    "actual_browser": "actual-browser-calls-results.json",
+    "actual_browser_close": "actual-browser-close-call-result.json",
+    "browser_byte_audit": "browser-byte-audit.json",
+    "browser_full_AX_equality": "browser-full-ax-equality.json",
+    "current_role_lookup": "current-role-lookup.json"
+  },
+  "approval_scope": "Exact static annotation only; no exact human verdict/note/selection exists and none is invented. Original title/model context and historical agent descriptions do not supply engineering or operator approval. Current closed_ring primary definition is small closed contour with eye/pupil examples; extension wording is narrower. This vocabulary tension is explicitly preserved in REVIEW rather than silently edited or used to infer lamp eyes/whole-circle construction. Parent alone handles separate guarded integration. No source/canonical/guard/skill/staging/commit changes by reviewer."
+}

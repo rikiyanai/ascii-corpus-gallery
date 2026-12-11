@@ -1,0 +1,1159 @@
+{
+  "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:159": {
+    "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:159",
+    "annotation_sha256": "0dcdbecb59ee266418f73f8a7c1d505e8dad9b38341b89a49621851dcbe73a7a",
+    "approval_request": "req-20261210-codex-root-d0b4ab5a-0159-01",
+    "annotation": {
+      "schema": "aa.corpus_labelling.annotation.v1",
+      "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:159",
+      "aliases": [
+        "resK-154",
+        "res154",
+        "Hand / te-ude-03 resK-154",
+        "aa[159]",
+        "sk-hand-middle-ring-web",
+        "contact_junction",
+        "sk-hand-ring-pinky-web",
+        "sk-hand-index-middle-web",
+        "sk-hand-finger-crease-pair",
+        "fold_crease",
+        "sk-hand-diagonal-strip-return",
+        "opening_paper_gap",
+        "sk-hand-thumb-cap",
+        "rim_cap",
+        "sk-hand-pinky-cap",
+        "te-ude-03/resK-154",
+        "H-items"
+      ],
+      "locator": {
+        "collection": "aahub-mlt",
+        "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+        "index": 159,
+        "entry": "aa[159].value",
+        "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+        "page_name": "手・腕03（攻撃・技・負傷・特殊な手）",
+        "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+        "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+        "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+      },
+      "native": {
+        "text_sha256_of_value": "c3ed70a2c0238a6057d0a34a30aeaa09ece6d68fbe9a95a90d6aa8df5c296a1d",
+        "rows": 20,
+        "codepoints": 821,
+        "native_text": "available",
+        "entities": {
+          "numeric_decoded": 0,
+          "named_or_malformed_literal": 0
+        },
+        "decoded_view": "identical_to_raw"
+      },
+      "native_sha256": "c3ed70a2c0238a6057d0a34a30aeaa09ece6d68fbe9a95a90d6aa8df5c296a1d",
+      "media": {
+        "png": "media/d0b4ab5a/0159.png",
+        "png_sha256": "73ca78b98fe6d7de77d01f8473ba0b2e37931ad035d92aa634b4d2acdfbf7108",
+        "txt": "media/d0b4ab5a/0159.txt",
+        "txt_sha256": "c3ed70a2c0238a6057d0a34a30aeaa09ece6d68fbe9a95a90d6aa8df5c296a1d",
+        "rows_txt": "media/d0b4ab5a/0159.rows.txt",
+        "rows_txt_sha256": "13bde33680b71733bcf0a8d8894fa0b60cd8393f033daade7d6acab02519c117",
+        "glyphs": "media/d0b4ab5a/0159.glyphs.json",
+        "glyphs_sha256": "4b7b080e47f36ab87ab1984ebc4a6834e76f7052df863d9cf3fd65540a3cd444"
+      },
+      "render_recipe": {
+        "font": "collections/aahub/Saitamaar.ttf",
+        "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+        "px": 16,
+        "line_px": 18,
+        "pad_px": 8,
+        "advances": "PIL ImageFont.getlength per codepoint, float pen",
+        "y": "PAD + row*LINE + 1, anchor la",
+        "ink": "#111 on white",
+        "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+      },
+      "provenance": {
+        "assertion_status": "visually_inspected_interpretation",
+        "annotator": "Codex root",
+        "reviewer": "Codex independent reviewer /root/author_e168: req-20261210-codex-root-d0b4ab5a-0159-01",
+        "batch": "req-20261210-codex-root-d0b4ab5a-0159-01",
+        "date": "2026-12-10",
+        "sources": [
+          "collections/aahub/te-ude-03/resK-154.render.json#caption",
+          "~/.agents/skills/ascii-art-authoring@296ef10e:references/aahub-reference-index.md#L232",
+          "~/.agents/skills/ascii-art-authoring@296ef10e:references/aahub-reference-index.md#L274",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-middle-ring-web]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-ring-pinky-web]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-index-middle-web]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-finger-crease-pair]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-diagonal-strip-return]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-thumb-cap]",
+          "~/unicode-glyph-morphology-explorer@4c422b06:assets/glyphs/roles/role_lookup.v1.json#entries[sk-hand-pinky-cap]",
+          "~/asciicker-Y9-2@effe5e1f12:docs/agent/2026-10-01-true-ff-shallot-port/reference-art-and-vocabulary.md#L2223",
+          "~/asciicker-Y9-2@effe5e1f12:docs/agent/2026-10-01-true-ff-shallot-port/reference-art-and-vocabulary.md#L1413"
+        ],
+        "crops": "annotators' zoom crops lived in a session scratchpad and are not retained; regenerate from media.png with bbox_px",
+        "authority": "semantic readings are interpretations; operator decisions are quoted verbatim in operator_links and remain the only operator judgments"
+      },
+      "inspected": {
+        "media_viewed": [
+          "complete current native419x376",
+          "complete original archive419x356",
+          "identity original no-rectangle overlay",
+          "all20 complete source rows",
+          "original operator target-selection passage",
+          "current operator o5-pinky correction",
+          "full construction-examples reference"
+        ],
+        "crops": []
+      },
+      "native_size": {
+        "rows": 20,
+        "width_px": 419,
+        "height_px": 376,
+        "occupied_rows": [
+          0,
+          19
+        ],
+        "ink_bbox_px": [
+          88,
+          8,
+          411,
+          368
+        ]
+      },
+      "whole_picture": {
+        "caption": "An open hand with five outlined digit groups and a small rounded object in the palm. Two long central digits continue beyond the top edge. A short bent digit at the far left is identified by the operator as the pinky; the earlier thumb name is withdrawn. The other four groups are named by position pending a separate anatomical reconciliation. The tooth reading of the held object comes from preceding aa158's caption, not text in aa159. The drawing has sparse interior crease marks and broad paper planes.",
+        "view": {
+          "projection": "uncertain",
+          "framing": "hand; two central digit courses continue beyond the depicted top without shown tips",
+          "orientation": "frontal",
+          "notes": "Open hand with palm-like interior visible; anatomical handedness unresolved. The operator specifically corrected o5 to pinky. This does not independently identify every other digit or establish a mirrored anatomical ordering."
+        },
+        "medium": "proportional Japanese AA (Saitamaar); current18px rows and original17px rows are distinct rasters",
+        "composition": "Left upright digit x121-171 rows3-8; centre-left long digit x187-250 rows0-8; centre-right long digit x261-321 rows0-8; rightmost capped digit x344-411 rows6-10; operator-identified pinky x88-136 rows9-13. Palm courses occupy rows8-19 and the held object x232-271 rows13-15.",
+        "tone": "Outline and short interior marks, without a filled tone field. Short ー, ｰ-, -‐ and 一 courses remain separated from the flanks by paper in the selected crease examples.",
+        "negative_space": "Digit and palm interiors stay largely paper. High root/web recesses and the narrow diagonal paper strip beside the left pinky remain distinct. The latter is no longer asserted to be a thumb-index opening.",
+        "lod": "One static20-row source,419px wide in the current raster. No measured scale series or motion is established.",
+        "page_heading_or_caption_text": null,
+        "page_section": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+        "page_callout": null,
+        "subjects": [
+          "open hand with operator-identified pinky",
+          "small held object"
+        ],
+        "subjects_canonical": [
+          "anatomy.hand",
+          "object"
+        ]
+      },
+      "objects": [
+        {
+          "oid": "o1",
+          "label": "left upright digit above the pinky",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            121,
+            62,
+            171,
+            170
+          ],
+          "rows": [
+            3,
+            8
+          ],
+          "spans": [
+            {
+              "row": 3,
+              "col0": 11,
+              "col1": 14,
+              "text": "/⌒ヽ"
+            },
+            {
+              "row": 4,
+              "col0": 11,
+              "col1": 16,
+              "text": "l　　　l"
+            },
+            {
+              "row": 5,
+              "col0": 12,
+              "col1": 17,
+              "text": "|　　　l"
+            },
+            {
+              "row": 6,
+              "col0": 13,
+              "col1": 19,
+              "text": "|　 -‐|"
+            },
+            {
+              "row": 7,
+              "col0": 11,
+              "col1": 17,
+              "text": "| 　 　l"
+            },
+            {
+              "row": 8,
+              "col0": 13,
+              "col1": 20,
+              "text": "l 　　 _!"
+            }
+          ],
+          "size": {
+            "rows": 6,
+            "width_px": 50
+          },
+          "view": "raw",
+          "description": "The /⌒ヽ cap opens into separated l/| flanks. A short -‐ crease sits within them, and the lower right _! moves into the adjacent root/web return. This is the upright digit immediately above and right of the operator-identified left pinky. Its former index name is withdrawn pending anatomical reconciliation; the selected geometry is unchanged.",
+          "uncertain": true
+        },
+        {
+          "oid": "o2",
+          "label": "centre-left long digit with two short crease cues",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            187,
+            8,
+            250,
+            170
+          ],
+          "rows": [
+            0,
+            8
+          ],
+          "spans": [
+            {
+              "row": 0,
+              "col0": 21,
+              "col1": 27,
+              "text": "/　 　 |"
+            },
+            {
+              "row": 1,
+              "col0": 17,
+              "col1": 24,
+              "text": "| 　 　 |"
+            },
+            {
+              "row": 2,
+              "col0": 19,
+              "col1": 23,
+              "text": "｜ー　｜"
+            },
+            {
+              "row": 3,
+              "col0": 17,
+              "col1": 23,
+              "text": "|　 　　|"
+            },
+            {
+              "row": 4,
+              "col0": 20,
+              "col1": 26,
+              "text": "|　 　 ｜"
+            },
+            {
+              "row": 5,
+              "col0": 20,
+              "col1": 27,
+              "text": "| ｰ- 　|"
+            },
+            {
+              "row": 6,
+              "col0": 23,
+              "col1": 29,
+              "text": "|　　　 |"
+            },
+            {
+              "row": 7,
+              "col0": 21,
+              "col1": 27,
+              "text": "|　　　 |"
+            },
+            {
+              "row": 8,
+              "col0": 23,
+              "col1": 29,
+              "text": "|　　　 !"
+            }
+          ],
+          "size": {
+            "rows": 9,
+            "width_px": 63
+          },
+          "view": "raw",
+          "description": "A separated pair of |/｜ flanks continues beyond the upper image edge. Short ー on row2 and ｰ- on row5 articulate its interior, while the last right flank changes to ! above the low web. Its former middle-finger name is retained only in historical evidence, not used to infer all digit identities after the operator correction.",
+          "uncertain": true
+        },
+        {
+          "oid": "o3",
+          "label": "centre-right long digit with short horizontal crease courses",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            261,
+            8,
+            321,
+            170
+          ],
+          "rows": [
+            0,
+            8
+          ],
+          "spans": [
+            {
+              "row": 0,
+              "col0": 30,
+              "col1": 37,
+              "text": ".|　 　　|"
+            },
+            {
+              "row": 1,
+              "col0": 27,
+              "col1": 34,
+              "text": ".|　　 　|"
+            },
+            {
+              "row": 2,
+              "col0": 26,
+              "col1": 33,
+              "text": "l ー-　 l"
+            },
+            {
+              "row": 3,
+              "col0": 26,
+              "col1": 33,
+              "text": "l　 　 　l"
+            },
+            {
+              "row": 4,
+              "col0": 28,
+              "col1": 34,
+              "text": "|　　　　|"
+            },
+            {
+              "row": 5,
+              "col0": 30,
+              "col1": 37,
+              "text": "l　　 -　l"
+            },
+            {
+              "row": 6,
+              "col0": 31,
+              "col1": 39,
+              "text": "| 　　 　 |"
+            },
+            {
+              "row": 7,
+              "col0": 29,
+              "col1": 37,
+              "text": "|　 　 　 l"
+            },
+            {
+              "row": 8,
+              "col0": 32,
+              "col1": 40,
+              "text": "! ‐ 　一 |"
+            }
+          ],
+          "size": {
+            "rows": 9,
+            "width_px": 60
+          },
+          "view": "raw",
+          "description": "Long l/| flanks pass beyond the upper edge; ー- on row2, - on row5 and ‐/一 on row8 remain short interior courses. The low !__,! web is separate context rather than an invented continuous fingertip. The former ring-finger identity is not treated as authoritative after the operator correction; this group is recorded by position.",
+          "uncertain": true
+        },
+        {
+          "oid": "o4",
+          "label": "rightmost capped digit",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            344,
+            116,
+            411,
+            206
+          ],
+          "rows": [
+            6,
+            10
+          ],
+          "spans": [
+            {
+              "row": 6,
+              "col0": 43,
+              "col1": 46,
+              "text": "/⌒ヽ"
+            },
+            {
+              "row": 7,
+              "col0": 40,
+              "col1": 46,
+              "text": "| 　 　ヽ"
+            },
+            {
+              "row": 8,
+              "col0": 43,
+              "col1": 51,
+              "text": "l 　 　 ヽ、"
+            },
+            {
+              "row": 9,
+              "col0": 40,
+              "col1": 46,
+              "text": "〉-‐　　l"
+            },
+            {
+              "row": 10,
+              "col0": 36,
+              "col1": 43,
+              "text": "|　　 　 |"
+            }
+          ],
+          "size": {
+            "rows": 5,
+            "width_px": 67
+          },
+          "view": "raw",
+          "description": "A /⌒ヽ cap turns into a right-leaning ヽ/ヽ、 outer edge; 〉-‐ crosses part of the interior below. The lower sides lead into the palm through separate courses. The old pinky label is withdrawn because the operator identifies o5 as the pinky. This is not automatically renamed thumb from a mirrored ordering; its exact anatomical identity remains unresolved.",
+          "uncertain": true
+        },
+        {
+          "oid": "o5",
+          "label": "pinky — operator-corrected left bent digit",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            88,
+            170,
+            136,
+            260
+          ],
+          "rows": [
+            9,
+            13
+          ],
+          "spans": [
+            {
+              "row": 9,
+              "col0": 9,
+              "col1": 12,
+              "text": "/⌒ヽ"
+            },
+            {
+              "row": 10,
+              "col0": 9,
+              "col1": 15,
+              "text": "l〉 　 ）"
+            },
+            {
+              "row": 11,
+              "col0": 8,
+              "col1": 12,
+              "text": "/　　人"
+            },
+            {
+              "row": 12,
+              "col0": 10,
+              "col1": 11,
+              "text": "l"
+            },
+            {
+              "row": 13,
+              "col0": 8,
+              "col1": 12,
+              "text": "ヽ　　ノ"
+            }
+          ],
+          "size": {
+            "rows": 5,
+            "width_px": 48
+          },
+          "view": "raw",
+          "description": "The operator identifies this left bent digit as the pinky and explicitly corrects the previous thumb label. Its /⌒ヽ cap changes to l〉 opposite ）, then / opposite 人; the lower l and ヽ/ノ return close the bent local shape. The adjacent diagonal paper strip belongs to this pinky/palm context. Whether 〉 is a nail edge or a knuckle cue is unresolved; no thumb joint or thumb-index anatomy is inferred from the glyph names.",
+          "uncertain": false
+        },
+        {
+          "oid": "o6",
+          "label": "small held object",
+          "canonical": "object",
+          "part_of": null,
+          "bbox_px": [
+            232,
+            242,
+            271,
+            296
+          ],
+          "rows": [
+            13,
+            15
+          ],
+          "spans": [
+            {
+              "row": 13,
+              "col0": 23,
+              "col1": 29,
+              "text": ".Y´ `､"
+            },
+            {
+              "row": 14,
+              "col0": 24,
+              "col1": 28,
+              "text": "i　　ﾉ"
+            },
+            {
+              "row": 15,
+              "col0": 23,
+              "col1": 26,
+              "text": "ゝﾍ'"
+            }
+          ],
+          "size": {
+            "rows": 3,
+            "width_px": 39
+          },
+          "view": "raw",
+          "description": "A small .Y´ `､ upper turn, i/ﾉ sides and ゝﾍ' lower return sit inside the open hand. The tooth reading comes from preceding aa158's caption ブン殴られて奥歯が折れた and an agent caption; aa159 has no caption of its own. It remains contextual and uncertain.",
+          "uncertain": true,
+          "alternatives": [
+            "tooth",
+            "pebble or seed"
+          ]
+        },
+        {
+          "oid": "o7",
+          "label": "palm, digit-root recesses, creases and wrist edges",
+          "canonical": "anatomy.hand",
+          "part_of": null,
+          "bbox_px": [
+            101,
+            152,
+            404,
+            368
+          ],
+          "rows": [
+            8,
+            19
+          ],
+          "spans": [
+            {
+              "row": 8,
+              "col0": 29,
+              "col1": 32,
+              "text": "__,"
+            },
+            {
+              "row": 9,
+              "col0": 12,
+              "col1": 36,
+              "text": "l 　‐　＼　　|, 　　 .　. 　　 　　l"
+            },
+            {
+              "row": 10,
+              "col0": 15,
+              "col1": 35,
+              "text": "ヽ、　 　ヽノ 　　　　　　　　 　ヽ、"
+            },
+            {
+              "row": 11,
+              "col0": 13,
+              "col1": 40,
+              "text": "ヽ、　　　　　 　　　　 　　 　 　ヽノ 　 　　|"
+            },
+            {
+              "row": 12,
+              "col0": 16,
+              "col1": 43,
+              "text": "ヽ、＼, 　　　　　　　　　.　／　ノ/　　　　　 l"
+            },
+            {
+              "row": 13,
+              "col0": 13,
+              "col1": 16,
+              "text": "＼,/"
+            },
+            {
+              "row": 13,
+              "col0": 41,
+              "col1": 45,
+              "text": "ヽ 　l"
+            },
+            {
+              "row": 14,
+              "col0": 9,
+              "col1": 15,
+              "text": "＼　　　 /"
+            },
+            {
+              "row": 14,
+              "col0": 44,
+              "col1": 45,
+              "text": "|"
+            },
+            {
+              "row": 15,
+              "col0": 10,
+              "col1": 20,
+              "text": "ヽ、 　 　 　 ／"
+            },
+            {
+              "row": 15,
+              "col0": 27,
+              "col1": 41,
+              "text": "l　　　　　　　　　 　 |"
+            },
+            {
+              "row": 16,
+              "col0": 11,
+              "col1": 38,
+              "text": "ヽ、　　／　　　/　　 　 |　　 　　　　　　　　l"
+            },
+            {
+              "row": 17,
+              "col0": 12,
+              "col1": 36,
+              "text": "ヽ、　　　　　　　　　　l　　　　　　　　　　/"
+            },
+            {
+              "row": 18,
+              "col0": 13,
+              "col1": 39,
+              "text": "ヽ、　 　　　 　 　 　 | 　　　　　　 　　/"
+            },
+            {
+              "row": 19,
+              "col0": 14,
+              "col1": 35,
+              "text": "ヽ　　　　　　　　 　l　　　　　　　　/"
+            }
+          ],
+          "size": {
+            "rows": 12,
+            "width_px": 303
+          },
+          "view": "raw",
+          "description": "Low _!/!__,! courses and neighboring ＼/ヽノ/ヽ、/ノ/ returns articulate the high digit roots. A separate narrow diagonal paper strip descends beside the operator-identified left pinky. Lower ／ and / strokes remain sparse palm cues, while left ヽ、 courses step toward the bottom and the right / edge returns inward. The vertical l/| below the held object stays an interior course, not a boundary inferred from a finger name.",
+          "uncertain": false
+        }
+      ],
+      "passages": [
+        {
+          "pid": "p1",
+          "depicts": [
+            "o5",
+            "o7"
+          ],
+          "roles": [
+            "opening_paper_gap",
+            "return_base",
+            "fold_crease"
+          ],
+          "plan_functions": [
+            "protected_negative_space"
+          ],
+          "field_tone": [],
+          "spans": [
+            {
+              "row": 9,
+              "col0": 12,
+              "col1": 18,
+              "text": "l 　‐　＼"
+            },
+            {
+              "row": 10,
+              "col0": 14,
+              "col1": 17,
+              "text": "）ヽ、"
+            },
+            {
+              "row": 11,
+              "col0": 13,
+              "col1": 15,
+              "text": "ヽ、"
+            },
+            {
+              "row": 12,
+              "col0": 16,
+              "col1": 20,
+              "text": "ヽ、＼,"
+            },
+            {
+              "row": 13,
+              "col0": 13,
+              "col1": 16,
+              "text": "＼,/"
+            }
+          ],
+          "bbox_px": [
+            127,
+            170,
+            185,
+            260
+          ],
+          "size": {
+            "rows": 5,
+            "width_px": 58
+          },
+          "glyphs": "ヽ、 ＼, ,/",
+          "description": "Beside the operator-identified pinky, successive ヽ、/＼ courses make a narrow diagonal paper strip and the lower ＼,/ turns back across its foot. The neighboring ） and 人 contribute the bent digit context rather than establishing thumb anatomy. The earlier thumb-index opening and thumb-return names are withdrawn. The visible lesson is the cooperation of opposed diagonal courses, local returns and protected paper, not a named thumb web or a tested removal result.",
+          "skill_references": [
+            "construction-examples.md — Cooperating joins and caps; worked multi-row hand contribution and protected-paper checks. Its current thumb/palm naming for this source is challenged by the operator's o5-pinky correction, so only the visible neighboring strokes, recess and return are compared.",
+            "glyphs-materials-tone.md — §4.4 items1–3: connection/separation, neighboring turns and protected negative shape."
+          ],
+          "operator_rect": null,
+          "uncertain": false
+        },
+        {
+          "pid": "p2",
+          "depicts": [
+            "o2"
+          ],
+          "roles": [
+            "fold_crease"
+          ],
+          "plan_functions": [],
+          "field_tone": [],
+          "spans": [
+            {
+              "row": 2,
+              "col0": 19,
+              "col1": 23,
+              "text": "｜ー　｜"
+            },
+            {
+              "row": 5,
+              "col0": 20,
+              "col1": 27,
+              "text": "| ｰ- 　|"
+            }
+          ],
+          "bbox_px": [
+            187,
+            44,
+            245,
+            116
+          ],
+          "size": {
+            "rows": 4,
+            "width_px": 58
+          },
+          "glyphs": "ー ｰ-",
+          "description": "The centre-left long digit contains two short ー/ｰ- crease cues. In the native font each is separated from both flanks by paper. They articulate an interior turn without joining the two sides or filling the digit. Its anatomical finger name remains unresolved after the operator correction; the crease observation does not depend on the old middle-finger label.",
+          "skill_references": [
+            "sparse-line-rules.md — source-bound resK-154 short interior-cue observation, not a universal run-length rule.",
+            "construction-examples.md — Sparse interior cues; compare the interior marks with the surrounding paper and flanks."
+          ],
+          "operator_rect": null,
+          "uncertain": false
+        },
+        {
+          "pid": "p3",
+          "depicts": [
+            "o1",
+            "o2",
+            "o3",
+            "o4",
+            "o7"
+          ],
+          "roles": [
+            "contact_junction",
+            "return_base"
+          ],
+          "plan_functions": [
+            "junction"
+          ],
+          "field_tone": [],
+          "spans": [
+            {
+              "row": 8,
+              "col0": 18,
+              "col1": 20,
+              "text": "_!"
+            },
+            {
+              "row": 9,
+              "col0": 17,
+              "col1": 18,
+              "text": "＼"
+            },
+            {
+              "row": 10,
+              "col0": 20,
+              "col1": 22,
+              "text": "ヽノ"
+            },
+            {
+              "row": 8,
+              "col0": 28,
+              "col1": 33,
+              "text": "!__,!"
+            },
+            {
+              "row": 9,
+              "col0": 26,
+              "col1": 29,
+              "text": ".　."
+            },
+            {
+              "row": 9,
+              "col0": 35,
+              "col1": 36,
+              "text": "l"
+            },
+            {
+              "row": 10,
+              "col0": 33,
+              "col1": 35,
+              "text": "ヽ、"
+            },
+            {
+              "row": 11,
+              "col0": 32,
+              "col1": 34,
+              "text": "ヽノ"
+            },
+            {
+              "row": 12,
+              "col0": 34,
+              "col1": 36,
+              "text": "ノ/"
+            }
+          ],
+          "bbox_px": [
+            162,
+            152,
+            356,
+            242
+          ],
+          "size": {
+            "rows": 5,
+            "width_px": 194
+          },
+          "glyphs": "ヽノ __, ノ/",
+          "description": "Three high digit-root contexts use different cooperating returns: the left _! leads through a descending ＼ toward ヽノ; the middle !__,! is a low floor between rising sides; the right l/ヽ、/ヽノ/ノ/ sequence changes direction over neighboring rows. Paper recesses keep the adjacent outlined groups distinct. Previous index-middle, middle-ring and ring-pinky mappings are historical names, not current anatomical conclusions; no newly mirrored mapping is forced.",
+          "skill_references": [
+            "construction-examples.md — worked multi-row hand contribution and protected-paper checks: neighboring returns cooperate and recesses stay open. The historical named-digit assignments are not authority after the current operator correction.",
+            "glyphs-materials-tone.md — §4.4 items1–3: attachment, endpoint turns and negative shape."
+          ],
+          "operator_rect": null,
+          "uncertain": false
+        },
+        {
+          "pid": "p4",
+          "depicts": [
+            "o1",
+            "o4",
+            "o5"
+          ],
+          "roles": [
+            "rim_cap"
+          ],
+          "plan_functions": [],
+          "field_tone": [],
+          "spans": [
+            {
+              "row": 3,
+              "col0": 11,
+              "col1": 14,
+              "text": "/⌒ヽ"
+            },
+            {
+              "row": 6,
+              "col0": 43,
+              "col1": 46,
+              "text": "/⌒ヽ"
+            },
+            {
+              "row": 9,
+              "col0": 9,
+              "col1": 12,
+              "text": "/⌒ヽ"
+            }
+          ],
+          "bbox_px": [
+            95,
+            62,
+            385,
+            188
+          ],
+          "size": {
+            "rows": 7,
+            "width_px": 290
+          },
+          "glyphs": "/⌒ヽ",
+          "description": "The same intact /⌒ヽ cap appears above the left upright digit, the rightmost capped digit and the left bent digit identified by the operator as the pinky. Each cap turns from a rising left stroke over ⌒ into a descending right stroke, then meets different flank/return courses below. Repeated cap spelling does not prove identical digit anatomy. The earlier index/pinky/thumb list and sk-hand-thumb-cap identification are withdrawn as anatomical claims.",
+          "skill_references": [
+            "construction-examples.md — Cooperating joins and caps; worked hand contribution and conditional-variation passages. Compare the cap with neighboring flanks and returns; the cap alone is not the whole hand construction. The source gives one static drawing, not tested pose variants."
+          ],
+          "operator_rect": null,
+          "uncertain": false
+        }
+      ],
+      "operator_links": [
+        {
+          "ref": "src:y9-fl4918-reference-art:L2223:hand-te-ude-03-resK-154",
+          "verbatim": "OK WELL resK-154\nresK-231\nresK-247\nresK-462\nresK-458\nresK-448\nresK-432\nresK-431\nARE JUST SOME FUCKIG EXAMPLES THAT IT SHOULD LOOK LIKE. FOR EVERY SUBJECT: TREE: MOUNTAIN, PIETA/STATUE, BOAT/VEHICLE, FLAMES, GRASS, WATER/OCEAN, OPEN RELATED AAHUB ARCHIVE",
+          "verdict": "selection",
+          "scope": "Original operator whole-hand target-look selection at asciicker-Y9-2@effe5e1f12 reference-art-and-vocabulary.md L2223-2231. No rows, digit names or marked rectangle were supplied.",
+          "covered_objects": [
+            "o1",
+            "o2",
+            "o3",
+            "o4",
+            "o5",
+            "o7"
+          ],
+          "covered_passages": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "interpretation": "Whole-hand target-look selection, not approval of historical agent-assigned digit names or the uncertain held object.",
+          "kind": "retained"
+        }
+      ],
+      "operator_corrections": [
+        {
+          "message_id": "msg_01a2612d-9eaf-7b61-98aa-0639547e74c4",
+          "timestamp": "2026-12-10T18:18:29.423Z",
+          "verbatim": "IS WRONG, ITS THE PINKY",
+          "scope": "Current operator message quotes the o5 thumb card, its exact r9–13 intervals and related p1/p4 descriptions, then identifies that selected group as the pinky. Root session01a23cac-ffdd-7851-bc1d-5fbd63924b81 physical58603/ordinal58602 preserves the full message.",
+          "covered_objects": [
+            "o5"
+          ],
+          "covered_passages": [
+            "p1",
+            "p4"
+          ],
+          "interpretation": "Correct o5 to pinky and withdraw dependent thumb-index/cap claims. Other digit names require reconciliation; no automatic left-right remapping or new glyph selection is implied. This chat correction is recorded separately from original swipe/source-record operator_links."
+        }
+      ],
+      "relations": [
+        {
+          "a": "o6",
+          "rel": "held_in",
+          "b": "o7"
+        }
+      ],
+      "temporal_candidates": [],
+      "vocabulary_gaps": [],
+      "uncertain": [
+        "Anatomical identities of o1–o4 and handedness after the explicit o5-pinky correction",
+        "Whether o5's 〉 is a nail edge or knuckle cue",
+        "Held object identity: tooth is contextual from preceding aa158, not a caption in aa159",
+        "Historical skill/morphology thumb and named-web IDs require anatomical reconciliation; they are not current label authority"
+      ],
+      "review": {
+        "root_hand": {
+          "date": "2026-12-10",
+          "worker": "Codex root",
+          "result": "manual operator-correction candidate awaiting a different independent reviewer",
+          "changes": [
+            "Personally opened full current native, original419x356 archive raster and identity no-rectangle overlay; read all20 complete rows and the complete prior source. Read original pinned operator whole-hand selection and the full current construction-examples reference. Current operator explicitly corrects o5 to pinky.",
+            "Retained all71 manually selected historical spans and11 extents exactly, after direct image/row inspection. Labels and linked construction prose are manually revised through native apply_patch; no script selects or generates semantic groups/spans.",
+            "Corrected o5 and related global/palm/opening/cap claims together. Remaining digit names are positional and explicitly uncertain, not automatically reversed. Historical sk-hand thumb/pinky/web IDs are preserved in the previous source and noted below as disputed anatomical metadata.",
+            "Removed unregistered old plan_functions crease and cap without forcing replacement terms. Existing fold_crease/rim_cap geometry roles remain. No artist-process, tested removal, motion/LOD or runtime claim is supplied."
+          ],
+          "historical_annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/d0b4ab5a-0159.json",
+          "historical_annotation_sha256": "244f0f1e29cd671ec452a02dc54d81256f383b19adb06ca99228c5831291a194",
+          "historical_role_aliases": [
+            "sk-hand-thumb-cap",
+            "sk-hand-pinky-cap",
+            "sk-hand-index-middle-web",
+            "sk-hand-middle-ring-web",
+            "sk-hand-ring-pinky-web",
+            "sk-hand-finger-crease-pair",
+            "sk-hand-diagonal-strip-return"
+          ],
+          "historical_scope": "Original source and accepted0263/0263b snapshots remain unchanged. These legacy alias names preserve provenance; the operator correction supersedes their anatomical naming for current annotations."
+        }
+      }
+    },
+    "operator_corrections": [
+      {
+        "message_id": "msg_01a2612d-9eaf-7b61-98aa-0639547e74c4",
+        "timestamp": "2026-12-10T18:18:29.423Z",
+        "verbatim": "IS WRONG, ITS THE PINKY",
+        "scope": "Current operator message quotes the o5 thumb card, its exact r9–13 intervals and related p1/p4 descriptions, then identifies that selected group as the pinky. Root session01a23cac-ffdd-7851-bc1d-5fbd63924b81 physical58603/ordinal58602 preserves the full message.",
+        "covered_objects": [
+          "o5"
+        ],
+        "covered_passages": [
+          "p1",
+          "p4"
+        ],
+        "interpretation": "Correct o5 to pinky and withdraw dependent thumb-index/cap claims. Other digit names require reconciliation; no automatic left-right remapping or new glyph selection is implied. This chat correction is recorded separately from original swipe/source-record operator_links."
+      }
+    ],
+    "corrections": [
+      {
+        "correction_id": "hand159-o5-pinky-20261210",
+        "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:159",
+        "accepted_annotation_sha256": "0dcdbecb59ee266418f73f8a7c1d505e8dad9b38341b89a49621851dcbe73a7a",
+        "operator_message_id": "msg_01a2612d-9eaf-7b61-98aa-0639547e74c4",
+        "regions": [
+          "o5",
+          "p1",
+          "p4"
+        ],
+        "latest_interpretation": "The operator identifies o5, the short bent digit at the left, as the pinky. p1 describes adjacent diagonal paper and returns; p4 compares repeated caps. Other digit identities and handedness remain unresolved.",
+        "superseded_claims": [
+          "o5 is a thumb",
+          "p1 is a thumb-index or thumb/palm opening",
+          "p1 supplies a thumb return",
+          "p4 establishes index/pinky/thumb identities from repeated caps"
+        ],
+        "historical_aliases_not_current_anatomical_authority": [
+          "sk-hand-thumb-cap",
+          "sk-hand-pinky-cap",
+          "sk-hand-index-middle-web",
+          "sk-hand-middle-ring-web",
+          "sk-hand-ring-pinky-web",
+          "sk-hand-finger-crease-pair",
+          "sk-hand-diagonal-strip-return"
+        ],
+        "historical_annotation": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/d0b4ab5a-0159.json",
+        "historical_annotation_sha256": "244f0f1e29cd671ec452a02dc54d81256f383b19adb06ca99228c5831291a194",
+        "dependency_manifest": "docs/corpus-labelling-review-20261207/correction-propagation-20261210/dependencies.json",
+        "scope": "Preserve historical bytes and aliases as disputed provenance. Do not automatically rename other digits, rewrite historical evidence or infer tested grip/motion/runtime behavior.",
+        "carried_forward": true,
+        "dependency_manifest_available": true,
+        "dependencies": [
+          {
+            "path": "/Users/rikihernandez/.claude/skills/ascii-art-authoring/references/construction-examples.md",
+            "reviewed_sha256": "a6d47d4f12823e8393cfeb9035aa772c1597c9d36dfa1e98148472f2cfad0264",
+            "required_action": "Install exact independently reviewed correction; preserve concurrent hand examples. Codex skill symlink resolves to this same file.",
+            "observed_sha256": "a6d47d4f12823e8393cfeb9035aa772c1597c9d36dfa1e98148472f2cfad0264",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.agents/skills/ascii-art-authoring/references/construction-examples.md",
+            "reviewed_sha256": "6d65c17c10791ebffab32ddd7e7fb4bfe959ff3f2c4fa5c9cdae5307aa6e805a",
+            "required_action": "Install independently reviewed correction based on this separate copy.",
+            "observed_sha256": "6d65c17c10791ebffab32ddd7e7fb4bfe959ff3f2c4fa5c9cdae5307aa6e805a",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.claude/skills/ascii-art-authoring/references/aahub-reference-index.md",
+            "reviewed_sha256": "bc8f47e0b1b8fcfb98fbae662bb2fce5169a5a7e585d142b949c958a5e2707eb",
+            "required_action": "Replace superseded thumb/palm source description with the qualified corrected reference.",
+            "observed_sha256": "bc8f47e0b1b8fcfb98fbae662bb2fce5169a5a7e585d142b949c958a5e2707eb",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.agents/skills/ascii-art-authoring/references/aahub-reference-index.md",
+            "reviewed_sha256": "bc8f47e0b1b8fcfb98fbae662bb2fce5169a5a7e585d142b949c958a5e2707eb",
+            "required_action": "Replace superseded thumb/palm source description with the qualified corrected reference.",
+            "observed_sha256": "bc8f47e0b1b8fcfb98fbae662bb2fce5169a5a7e585d142b949c958a5e2707eb",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.claude/skills/ascii-art-authoring/references/runtime-realization-contract.md",
+            "reviewed_sha256": "d1dc22ddde0f8b23f307daf3903f4a0e5d2e43a442c3ce8be3f909eb0147b9e6",
+            "required_action": "Correct hand example anatomy and preserve the separate unrun motion/contact requirements.",
+            "observed_sha256": "d1dc22ddde0f8b23f307daf3903f4a0e5d2e43a442c3ce8be3f909eb0147b9e6",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.agents/skills/ascii-art-authoring/references/runtime-realization-contract.md",
+            "reviewed_sha256": "b214523e9638f6c77c4d8c6b796faf083c910ec92bb1e04762832a781c7738ac",
+            "required_action": "Correct hand example anatomy and preserve the separate unrun motion/contact requirements.",
+            "observed_sha256": "b214523e9638f6c77c4d8c6b796faf083c910ec92bb1e04762832a781c7738ac",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.claude/skills/ascii-art-authoring/references/structural-line-selection.md",
+            "reviewed_sha256": "46e94462d315e0684c8f974419ed218308d12c3f403f3fd0658e586fe84457bb",
+            "required_action": "Retain compatibility anchor and route it to the corrected hand passage.",
+            "observed_sha256": "46e94462d315e0684c8f974419ed218308d12c3f403f3fd0658e586fe84457bb",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/.agents/skills/ascii-art-authoring/references/structural-line-selection.md",
+            "reviewed_sha256": "46e94462d315e0684c8f974419ed218308d12c3f403f3fd0658e586fe84457bb",
+            "required_action": "Retain compatibility anchor and route it to the corrected hand passage.",
+            "observed_sha256": "46e94462d315e0684c8f974419ed218308d12c3f403f3fd0658e586fe84457bb",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/unicode-glyph-morphology-explorer/assets/glyphs/roles/role_lookup.v1.json",
+            "reviewed_sha256": "cfe5a1b03bd901be5ea128ecae5ac83f848a1ac49e497017f5fe4dd03c346f16",
+            "review_decision": "morphology-review-02/REVIEW.json",
+            "review_decision_sha256": "053bd577f63c293c5bf79b8df7e756180d075f8780822548c5bc8493350b7816",
+            "affected_entries": [
+              "sk-hand-diagonal-strip-return",
+              "sk-hand-thumb-cap",
+              "sk-hand-pinky-cap",
+              "sk-hand-index-middle-web",
+              "sk-hand-middle-ring-web",
+              "sk-hand-ring-pinky-web",
+              "sk-hand-finger-crease-pair"
+            ],
+            "required_action": "Exact independently reviewed correction installed. Preserve stable historical IDs, geometry and inspection logs; their former digit names remain disputed aliases, not current anatomical authority.",
+            "observed_sha256": "cfe5a1b03bd901be5ea128ecae5ac83f848a1ac49e497017f5fe4dd03c346f16",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/unicode-glyph-morphology-explorer/assets/glyphs/roles/groups/skill-examples.v1.json",
+            "reviewed_sha256": "0a65e690d4b25f8db8ec2d5254ab8bad5b62e5df7e132dd17b06b07ff2743934",
+            "review_decision": "morphology-review-02/REVIEW.json",
+            "review_decision_sha256": "053bd577f63c293c5bf79b8df7e756180d075f8780822548c5bc8493350b7816",
+            "affected_entries": [
+              "sk-hand-diagonal-strip-return",
+              "sk-hand-thumb-cap",
+              "sk-hand-pinky-cap",
+              "sk-hand-index-middle-web",
+              "sk-hand-middle-ring-web",
+              "sk-hand-ring-pinky-web",
+              "sk-hand-finger-crease-pair"
+            ],
+            "required_action": "Exact independently reviewed correction installed together with the merged lookup, preventing this source group from regenerating the old prose. Preserve stable IDs, original crop/text bytes and historical logs. Old anatomical names remain disputed aliases.",
+            "observed_sha256": "0a65e690d4b25f8db8ec2d5254ab8bad5b62e5df7e132dd17b06b07ff2743934",
+            "status": "reviewed_current"
+          },
+          {
+            "path": "/Users/rikihernandez/trueff-shallot/assets/glyphs/compiled/aahub-role-lookup-3493185.v1.json",
+            "reviewed_sha256": null,
+            "required_action": "Pinned compiled copy still contains the superseded thumb/palm anatomy. It is referenced by packages/trueff/render/construct/role-bank.ts and compile-main tools. Preserve its bytes while the consuming owner reconciles the dependency; this copy cannot supply current digit identities. No renderer change or runtime acceptance is established here.",
+            "observed_sha256": "a7b19015afa28463f382830ea24efb2bf626939f2daed47ed8d9d6d79782e64d",
+            "status": "needs_correction_or_review"
+          },
+          {
+            "path": "/Users/rikihernandez/trueff-shallot/assets/glyphs/compiled/role-boundaries-3493185.v1.json",
+            "reviewed_sha256": null,
+            "required_action": "Derived boundary artifact carries the historical hand role IDs; current runtime consumption was not established in this bounded scan. Review compatibility at its owner after correcting the source lookup. The historical ID alone is not anatomy; retain native geometry and do not infer a physical joint or split-stroke ownership from boundary metadata. No renderer change is made here.",
+            "observed_sha256": "57011fd6edf44e9c97fbe4e8bd4444cef92715fdf49521a5ead230389e603862",
+            "status": "needs_correction_or_review"
+          },
+          {
+            "path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/d0b4ab5a-0159.json",
+            "historical": true,
+            "reviewed_sha256": "244f0f1e29cd671ec452a02dc54d81256f383b19adb06ca99228c5831291a194",
+            "required_action": "Preserve superseded historical annotation; return current correction alongside it.",
+            "observed_sha256": "244f0f1e29cd671ec452a02dc54d81256f383b19adb06ca99228c5831291a194",
+            "status": "historical_superseded"
+          },
+          {
+            "path": "collections/aahub/te-ude-03/resK-154.render.json",
+            "historical": true,
+            "reviewed_sha256": "0ac59e5fed3568f5d3ad177b004b8f43bc144c34047236eaa93796b98d831900",
+            "required_action": "Preserve original agent caption; its named anatomy/process claims are not current operator authority.",
+            "observed_sha256": "0ac59e5fed3568f5d3ad177b004b8f43bc144c34047236eaa93796b98d831900",
+            "status": "historical_superseded"
+          },
+          {
+            "path": "docs/corpus-labelling-review-20261207/visible-annotations/d0b4ab5a-0159.html",
+            "historical": true,
+            "reviewed_sha256": "f276ea29f3cbbb8778bc3f3da67805873d2da9269ef02e87ba8c1ce1700f1959",
+            "required_action": "Old244f projection is superseded. Use current browse view and query; preserve original projection bytes and hash.",
+            "observed_sha256": "f276ea29f3cbbb8778bc3f3da67805873d2da9269ef02e87ba8c1ce1700f1959",
+            "status": "historical_superseded"
+          }
+        ]
+      }
+    ],
+    "correction_not_carried_forward": false
+  }
+}

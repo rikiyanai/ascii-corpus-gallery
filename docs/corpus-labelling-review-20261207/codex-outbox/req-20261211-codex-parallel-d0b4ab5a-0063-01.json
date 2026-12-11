@@ -1,0 +1,44 @@
+{
+ "request_id":"req-20261211-codex-parallel-d0b4ab5a-0063-01",
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:63",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0063.json",
+ "annotation_sha256":"af583f7533aeca4a074971c454a9937f6171df70f596106171a6cfd3dd1c10a5",
+ "annotation_bytes":27412,
+ "author":"Codex parallel /root/author_hands_004",
+ "reviewer":"Codex independent /root/author_train_185",
+ "reviewed_at":"2026-12-11T11:45:00Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "independent_review":{"agent_id":"/root/author_train_185","thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","author_agent_id":"/root/author_hands_004","scope":"Actual different author. Personal full native/legacy/unmarkedoverlay/all31rows/everyfield/all106spans/tenextents/tenfreshindividualpanels/originalsource/secondidenticaloriginal/operatorabsence/currentapplicablereferences/full actual native Add+Update+handnote+results/25payloads/fresh hash-bound view and actual parentbrowser. Validation and helper eligibility are not semantic acceptance."},
+ "approved":{"piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:63","annotation_sha256":"af583f7533aeca4a074971c454a9937f6171df70f596106171a6cfd3dd1c10a5"},
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0063.png",
+  "native_image_sha256":"26454ba0c65903ee492829dd65a969f9f622db897feb3f56a32b030b0bc5098c",
+  "full_native_legacy_overlay_personally_opened":true,
+  "complete_drawing_rows_personally_read":31,
+  "all_spans_personally_reviewed":106,
+  "all_extents_personally_reviewed":10,
+  "actual_browser":"Parent actual documentation restore91706/navigation91723, p2/p4/p5 loop91728→completed91730→result91731, AX lookup91733, Close91738, Showall/heading91743→91745→91746. Four fullPageJPEG/fullAX pairs independently decoded/bytecompared and personally opened/read. P2/p4 left targets clear; p5 lower-right target largely fixed-card occluded. Separateclosedall whole native/alltenextents unobscured/no card, stale p5pinAXtext only. Context/category/populatedskills/literalhash verified. No controlledphysicalhover/everyselectorclaim."
+ },
+ "findings":[
+  "Four separate hand/fist studies and one contextual bent digit-like part are supportable. Large slanted courses/pale lanes, inner and outer patch returns, differing small-fist caps/divisions/returns and qualified lower-right open courses agree with native. Named fingers/laterality/nail ownership/punch sequence/source clipping remain unresolved. All fields and occurrence skill citations reviewed; subjects/view/functions/qualifiedpart_of registered, no forced roles or tone fields. Lost-and-found is bounded to observed still construction rather than artist removal process.",
+  "Definite d0b4:63 and separate c942:241 original values are text-identical to raw/decoded/current/legacy comparison. All31rows,1951raw/1950rstripscalars/1920rowcharacters match. Exact63operator scan[] and human_decisionsnull preserved; no unique global alias or approval transfer. Parent metadata installation equals proposal plus qpos9264 and preserves prior9264rawlines byte-for-byte; intake is not semantic acceptance. Current copied r1 references and pinned vocabulary independently equal current owners; full reading continuity and combined-output truncation limits explicit in REVIEW.",
+  "Actual soleAdd26098/FC26099ordinal26098/result26101 and metadata-only Update26149/FC26150ordinal26149/result26153 personally read and literal/completed replay exact27412B. Only inspected/review chronology changes from initialfd09ff60…; every semantic field/span unchanged. Handnote25987/25988 before samecallmeasure25991. All333 submitted raw records equal original log;156boundedactualtoolrecords frozen.25payloads independently decoded,13preAdd;fivehistoricalpanels preserveactualbytes and match art below88px header. Same-call missing outer-result StopIteration and inheritedresK62filter failure retained, no script semantic selection established. Genuine helper26150 eligibility only.",
+  "Fresh reviewer13ef34a8…root/literalaf583f75…source/localnative/regions/Gallery and actualboundedparentbrowser verified. P5card occlusion corrected from parent's initially overbroad coverage summary by direct inspection; allview provides whole-image coverage. Read-only first guessed reconciliation continuation subpath absent, actualmoduleOUT owner resolved before prefix comparison; no source/sharedwrites. No unresolved acceptance blocker established."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0063-01/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0063-01/boxed-view.html",
+  "boxed_view_sha256":"13ef34a8eaa85f8ba4aa118b70766be00da2105ef29ca1ecfd694e60635ac921",
+  "review_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0063-01",
+  "review":"REVIEW.md",
+  "review_sha256":"effe50e8c00035bd1d1d569ceb9d38708c241e467e4ad17d0d77350c59d2b603",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0063-01/files-sha256.json",
+  "snapshot_manifest_sha256":"be55c32309a07599790ce81886688c6e19c8b95187ad45bfe4b80cbd187a6660",
+  "files_verified":173,
+  "production":"independent-production-audit.json;actual-author-bounded-production.json;actual-source-26098.patch;actual-source-26149.patch;actual-native-image-payloads/",
+  "browser":"independent-browser-audit.json;actual-browser-calls-results.json;browser-*.png;browser-*.ax.txt;actual-browser-image-payloads/",
+  "checks":"independent-checks.json;independent-source-and-registry-checks.json;independent-intake-binding.json;second-text-identical-original-page.json.gz;submitted-view/"
+ },
+ "limits":"Exact static annotation only. No new original human decision, unique global mapping, named anatomy, physical motion/contact/material/light/process/clipping/LOD/temporal/removal/renderer/FPS/device acceptance. Actualbrowser covers p2/p4/p5 and closedall only, with cardocclusion/staleAX explicitly disclosed. Parent alone owns guarded integration; changed source requires new independent exact-hash review."
+}

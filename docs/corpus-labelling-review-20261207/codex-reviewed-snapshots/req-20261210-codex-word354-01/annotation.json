@@ -1,0 +1,92 @@
+{
+ "piece_id":"aahub-mlt:2311c40433d80dddf162116ddc2a3159:354",
+ "aliases":["熟語01 aa354 constructed 終了","word-art aa354"],
+ "inspected":{"media_viewed":["full528x304 original-text native rendering","full528x304 derived unmarked overlay; no original operator rectangle exists in inspected reconciliation","all16 complete original rows","original compressed page, aa351 plain 終了 heading and neighboring distinct constructed versions"],"view":"raw"},
+ "native_size":{"rows":16,"width_px":528,"height_px":304},
+ "whole_picture":{
+  "caption":"Constructed two-character lettering 終了, read through hollow □ courses against a regular field of filled ■ squares. The left character combines a narrow bent and branching component with a wider crossed component and two descending lower courses; the right character has a long upper bar, a stepped diagonal into a straight stem, and a leftward lower hook. This is the constructed word itself, distinct from the original plain aa351 heading.",
+  "medium":"two native square glyphs, ■ and □, rendered in Saitamaar16px with18px row pitch and8px padding",
+  "view":{"projection":"uncertain","framing":"complete two-character panel","orientation":"uncertain","notes":"Flat lettering; no physical camera, depth or exterior/interior setting is asserted."},
+  "composition":"The broad dark square field separates and surrounds two pale letter constructions. 終 occupies the left half; 了 has a long top course at the right and a narrow lower stem. Object spans sample the complete characters' vertical extent; passages supply every neighboring row of the selected components. Intervals include filled-square context and are not exclusive letter masks.",
+  "tone":"The difference is native glyph coverage: ■ has a solid square interior while □ has a dark frame and pale center. Regular gutters remain between neighboring square inks. This is block-like linguistic construction, not a shaded surface, a measured illumination gradient or a continuous black slab.",
+  "negative_space":"The pale centers of successive □ glyphs align to make the larger strokes legible. Filled-square courses preserve separation between the components and characters. There are no space characters inside the32-column panel; the visible paper is within and between rendered glyph inks, not a literal blank-text channel.",
+  "page_heading_or_caption_text":"終了",
+  "page_section":"Original plain aa351 heading; aa352 onward are distinct constructed versions under that heading, on 熟語01（二文字）",
+  "subjects":["constructed 終了 lettering","hollow and filled square contrast"],
+  "subjects_canonical":["lettering"],
+  "lod":"One16row construction; neighboring versions are separate sources, not an inspected scale or motion sequence."
+ },
+ "objects":[
+  {"oid":"o1","label":"constructed left character 終","canonical":"lettering","part_of":null,"view":"raw","bbox_px":[8,8,280,296],"size":{"rows":16,"width_px":272},"uncertain":false,"description":"The first17columns sample the two cooperating components of 終. Hollow-square courses bend and widen across neighboring rows; the lower left keeps a narrow stem while the lower right has two offset short diagonals. These samples include surrounding filled-square contrast; p1 and p2 record the full selected row sequences.","spans":[
+   {"row":0,"col0":0,"col1":17,"view":"raw","text":"■■■■□■■■■■□■■■■■■"},
+   {"row":8,"col0":0,"col1":17,"view":"raw","text":"■□□□□□□■■□□■■□□■■"},
+   {"row":15,"col0":0,"col1":17,"view":"raw","text":"■■■■□■■■■■■■■□□■■"}
+  ]},
+  {"oid":"o2","label":"constructed right character 了","canonical":"lettering","part_of":null,"view":"raw","bbox_px":[296,26,504,296],"size":{"rows":15,"width_px":208},"uncertain":false,"description":"A long □ top bar steps left in paired-square courses, narrows to a one-square-wide stem, then turns left at the bottom into four hollow squares. Filled-square context keeps it distinct from 終. Three representative row samples bound the character; p3 supplies its full neighboring-row construction.","spans":[
+   {"row":1,"col0":18,"col1":31,"view":"raw","text":"□□□□□□□□□□□□■"},
+   {"row":6,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□□■■■■■"},
+   {"row":15,"col0":18,"col1":31,"view":"raw","text":"■■■□□□□■■■■■■"}
+  ]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[8,8,136,296],"size":{"rows":16,"width_px":128},"glyphs":"□ → paired □□ steps; six □ across row8; lower central □ with separated side courses","operator_rect":null,"uncertain":false,"description":"In the left component of 終, row0's single hollow square shifts into two-square steps at1/2. Rows3–7 bend and separate these courses rather than maintaining one diagonal. Row8 spreads six □ across, followed by a single central □ at9. Rows10–12 put separate short side courses beside the retained central column, and13–15 keep its narrow descent. The intervals also contain adjacent component context at their right edge; they are not an exclusive radical segmentation. The pale centers and surrounding ■ cooperate to carry the linguistic stroke shape. Compare art-construction.md §6 Block/ANSI for glyph coverage as low-resolution drawing units, glyphs-materials-tone.md §4.4 items1–4 for neighboring-row continuation/separation/ink/weight, and proportional-sjis.md §15.1.3 for actual contextual lettering recognition. No physical limb, anatomy, motion or production method is inferred from this pattern.","spans":[
+   {"row":0,"col0":0,"col1":8,"view":"raw","text":"■■■■□■■■"},
+   {"row":1,"col0":0,"col1":8,"view":"raw","text":"■■■□□■■■"},
+   {"row":2,"col0":0,"col1":8,"view":"raw","text":"■■□□■■■■"},
+   {"row":3,"col0":0,"col1":8,"view":"raw","text":"■□□■■□■■"},
+   {"row":4,"col0":0,"col1":8,"view":"raw","text":"■■□■□□■■"},
+   {"row":5,"col0":0,"col1":8,"view":"raw","text":"■■■□□■■□"},
+   {"row":6,"col0":0,"col1":8,"view":"raw","text":"■■□□■■■■"},
+   {"row":7,"col0":0,"col1":8,"view":"raw","text":"■■□■■■□■"},
+   {"row":8,"col0":0,"col1":8,"view":"raw","text":"■□□□□□□■"},
+   {"row":9,"col0":0,"col1":8,"view":"raw","text":"■■■■□■■■"},
+   {"row":10,"col0":0,"col1":8,"view":"raw","text":"■■□■□■□■"},
+   {"row":11,"col0":0,"col1":8,"view":"raw","text":"■■□■□■□■"},
+   {"row":12,"col0":0,"col1":8,"view":"raw","text":"■□□■□■□■"},
+   {"row":13,"col0":0,"col1":8,"view":"raw","text":"■□■■□■■■"},
+   {"row":14,"col0":0,"col1":8,"view":"raw","text":"■■■■□■■■"},
+   {"row":15,"col0":0,"col1":8,"view":"raw","text":"■■■■□■■■"}
+  ]},
+  {"pid":"p2","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[136,8,280,296],"size":{"rows":16,"width_px":144},"glyphs":"upper single □; six-square bar; opposing paired steps; separated □□ diagonals below a filled row","operator_rect":null,"uncertain":false,"description":"The right component of 終 begins with one □ on each of0/1 and a six-square bar at2. Row3 separates hollow squares at the bar's sides;4/5 turn into unequal short connected courses. The center contracts to two □ at6, widens to four at7, and splits into paired outward courses at8/9. Rows10/11 put a short downward-right step below; row12 is all ■ in this interval. A new three-square run at13 shifts right at14 and narrows to two □ at15, preserving the separation between the lower marks. This is a contextual constructed character, not a hatch or a material-density sample. Compare glyphs-materials-tone.md §4.4 items1–4 for the unequal turns and deliberate separation, art-construction.md §2.1 for positive/negative shape and §6 for block-style scope, and proportional-sjis.md §15.1.3 for complete native-image plus row interpretation. The word is supported by the original heading and the full visible panel; a glyph-class count alone would not identify it.","spans":[
+   {"row":0,"col0":8,"col1":17,"view":"raw","text":"■■□■■■■■■"},
+   {"row":1,"col0":8,"col1":17,"view":"raw","text":"■■□■■■■■■"},
+   {"row":2,"col0":8,"col1":17,"view":"raw","text":"■□□□□□□■■"},
+   {"row":3,"col0":8,"col1":17,"view":"raw","text":"■□■■■■□■■"},
+   {"row":4,"col0":8,"col1":17,"view":"raw","text":"□□□■■□□■■"},
+   {"row":5,"col0":8,"col1":17,"view":"raw","text":"□■□□□□■■■"},
+   {"row":6,"col0":8,"col1":17,"view":"raw","text":"■■■□□■■■■"},
+   {"row":7,"col0":8,"col1":17,"view":"raw","text":"■■□□□□■■■"},
+   {"row":8,"col0":8,"col1":17,"view":"raw","text":"■□□■■□□■■"},
+   {"row":9,"col0":8,"col1":17,"view":"raw","text":"□□■■■■□□■"},
+   {"row":10,"col0":8,"col1":17,"view":"raw","text":"■■■□□■■■■"},
+   {"row":11,"col0":8,"col1":17,"view":"raw","text":"■■■■□□■■■"},
+   {"row":12,"col0":8,"col1":17,"view":"raw","text":"■■■■■■■■■"},
+   {"row":13,"col0":8,"col1":17,"view":"raw","text":"■□□□■■■■■"},
+   {"row":14,"col0":8,"col1":17,"view":"raw","text":"■■■□□□■■■"},
+   {"row":15,"col0":8,"col1":17,"view":"raw","text":"■■■■■□□■■"}
+  ]},
+  {"pid":"p3","depicts":["o2"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[296,26,504,296],"size":{"rows":15,"width_px":208},"glyphs":"twelve □ top bar; □□ stepping left; repeated single □ stem; four □ lower hook","operator_rect":null,"uncertain":false,"description":"Row1 has twelve □ across its top bar. The right end steps down-left through paired □ at2–6, moving one column per row; at7 the course narrows to a single hollow square. Rows7–14 repeat that one column as the straight stem of 了. Row15 extends three more hollow squares to its left, giving the lower hook. That upright repetition belongs to an explicitly straight written stroke, not a curved flank or a default contour recipe. Compare art-construction.md §6 for block units, glyphs-materials-tone.md §4.4 for the top/turn/stem/return relationship, sparse-line-rules.md upright qualification for real straight features, and proportional-sjis.md §15.3 for actual target-font placement. At this font the square advances align, but the visible inter-glyph gutters persist; no literal ink union, shaded cylinder, animation or scale behavior is established.","spans":[
+   {"row":1,"col0":18,"col1":31,"view":"raw","text":"□□□□□□□□□□□□■"},
+   {"row":2,"col0":18,"col1":31,"view":"raw","text":"■■■■■■■■■■□□■"},
+   {"row":3,"col0":18,"col1":31,"view":"raw","text":"■■■■■■■■■□□■■"},
+   {"row":4,"col0":18,"col1":31,"view":"raw","text":"■■■■■■■■□□■■■"},
+   {"row":5,"col0":18,"col1":31,"view":"raw","text":"■■■■■■■□□■■■■"},
+   {"row":6,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□□■■■■■"},
+   {"row":7,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":8,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":9,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":10,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":11,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":12,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":13,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":14,"col0":18,"col1":31,"view":"raw","text":"■■■■■■□■■■■■■"},
+   {"row":15,"col0":18,"col1":31,"view":"raw","text":"■■■□□□□■■■■■■"}
+  ]}
+ ],
+ "operator_links":[],
+ "relations":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["No local operator note, rectangle or approval exists in the inspected reconciliation; heuristic dense_filled study membership is discovery only.","This is constructed typography retained under the corpus rule, not a plain navigation or title-only heading; the separate original aa351 heading stays context.","No physical material/light, artist process, conversion workflow, motion, same-subject scale sequence or runtime behavior is established."],
+ "review":{"root_hand":{"date":"2026-12-10","worker":"Codex root actual thread01a23cac-ffdd-7851-bc1d-5fbd63924b81","result":"manual candidate awaiting a different exact-hash reviewer","changes":["Personally opened complete528x304 native and derived unmarked overlay, read all16rows, original compressed page/aa351heading/neighboring versions and reconciliation. Original compressed bytes match current origin/main. Immediate allcontinuation/inbox and actual7618ClaudeWrite/Edit collision scan clear. Hand-selected all intervals in native manual-intervals.txt before read-only measurement. All semantic labels and spans typed through native apply_patch; no script chooses or writes them. No self-approval or canonical integration."]}}
+}

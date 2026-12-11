@@ -1,0 +1,64 @@
+{
+  "request_id": "req-20261208-0108-R04",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:368",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0368.json",
+  "annotation_sha256": "fb303e84290112cda15f3a3513b8e7d76ede812d20893b03d1d15ce4767d722f",
+  "reviewed_at": "2026-12-08T22:27:30.889821+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personally opened complete23-row native, original overlay(no selections), original R04 approval panel/full sheet, four native region crops and fresh0108 boxed screenshot; read complete exact rows, all17objects/all7passages/spans, whole-picture fields, operator evidence, relations and uncertainties. Source production inspected and replayed.",
+  "resolved": [
+    "Observed left bounded hair tone, its eye-level light passage, lighter right lock courses and protected paper are explained without importing the Muse shadow-side contradiction. The 三→二→=→- fade is an observed variant explicitly distinguished from the skill erase-members recipe.",
+    "Seven passages explain unequal eye constructions, nose dot-column/wing strokes, mirrored weighted lip run, stepped jaw and chin, bounded tone/light gap, right hair courses and separate cap/hairline. Exact applicable local skill locators replace Muse placeholder URLs; comparisons are not artist-process claims.",
+    "Nostril versus philtrum support at r15 and neck-side versus hair-strand reading below the chin remain qualified. Archive BoA caption is attribution only. Static reference approval/sheet identity preserved; no source photograph, tracing, LOD series or motion established.",
+    "One native source Write plus four literal Edits replay exactly to fb303e84. Helpers only measure manually chosen intervals/check/render; no semantic label or span generation by scripts found. Source-aware operator links validate against actual reconciliation record IDs."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0368.png",
+    "native_image_sha256": "50028856468385ce5bf25a1b95df5a00b24ea7174344724a618fe1efe74b5b48",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r04_face.png",
+      "scratchpad/root/r04_left.png",
+      "scratchpad/root/r04_top.png",
+      "scratchpad/root/r04_right.png",
+      "scratchpad/root/r04_sheetpanel.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01EHHL9yy9CHRjCGrF5CnNmC",
+      "toolu_01ParVkn8Sfg9s9u88tadbdt",
+      "toolu_01LjBSzRvA3av7MXrPR8pSac",
+      "toolu_016xMkjCoJgxxcZDR59q9Ss6",
+      "toolu_011wwvufmJkJ626XyfuCmv9Y"
+    ],
+    "checks": [
+      "Actual native/overlay Reads22:19:35Z, full raw rows/hash/cmp/ink/captions/source evidence22:19:41Z, four region crops and approval panel22:19:50–54Z precede source Write. STATUS unchanged-mtime check follows its prior full read including R04 warnings.",
+      "Actual iv368.py and inline bbox helper read fully: manually typed interval dictionaries; no semantic source write or automatic interval selection.",
+      "Native Write22:24:33.215Z and four successful literal Edits22:24:46–22:25:03Z replay exactly. Candidate Read22:24:57.014Z follows independent annotation; final Edit adds only the qualified philtrum alternative. Subsequent actual validator/render commands read."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "368 ink, 0 unowned/nonancestor sharing/child outside parent per existing read-only validation. Mechanical integrity is not visual proof."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0108-R04/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0108-R04/boxed-view.html",
+    "boxed_view_sha256": "afed6c87f432b9456abb4afcbbad24f0a24a22a09208679d1aed94855c250615",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R04-368-req0108.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R04-368.html"
+  },
+  "next_action": "Read this decision and perform standalone guarded merge-reviewed at this exact hash. Continue existing serial /goal to the next skill-priority piece, independently inspect native/overlay/approval/complete rows and applicable skill, hand-write one record, submit exact hash and wait. Retired Claude workers stay retired; no guard change or batch stopping."
+}

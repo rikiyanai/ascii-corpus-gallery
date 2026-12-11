@@ -1,0 +1,188 @@
+{
+  "piece_id": "aahub-mlt:ab092f192d0ee1e4fef18f73b81d51c8:18",
+  "aliases": ["railway:mintetsu-kinki/resK-18", "resK-18", "mintetsu-kinki/res18", "catalog card 312"],
+  "inspected": {"media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs_json", "legacy_png", "legacy_txt"], "crops": ["complete native nearest2x", "six supplied-interval complete-context passage panels"]},
+  "native_size": {"rows": 20, "width_px": 272, "height_px": 376, "occupied_rows": [0, 19]},
+  "whole_picture": {
+    "caption": "Near-front railway vehicle with a narrow visible right side: raised sparse courses over a shallow roof/sign band, two round motifs above broad pale front panels and a narrow central frame, a lower colon band, and a detailed low assembly above a wide slanted-ended return.",
+    "subjects": ["railway vehicle", "raised roof-associated courses and sign-like panel", "framed pale front panels and paired circle motifs", "narrow right receding side", "lower assembly and adjacent separated strokes"],
+    "subjects_canonical": ["vehicle.train"],
+    "page_heading_or_caption_text": "近鉄 6600系 (immediately preceding original aa17 title-only entry)",
+    "view": {"projection": "uncertain", "orientation": "frontal", "framing": "isolated near-front train with a narrow visible right side and adjacent high/low courses", "notes": "The broad front and narrow right receding courses are visible. Frontal describes the dominant presentation; no calibrated perspective, exact facing angle, physical camera or present-day railway specification is supplied."},
+    "medium": "proportional Japanese AA in Saitamaar",
+    "composition": "High paired and diagonal courses occupy rows0–4; a broader shallow roof/sign band occupies5–6. Two ○ motifs flank a central cap at7; three pale framed front areas continue8–11. A colon band and segmented lower panels occupy12–15, the low assembly16–18, and separated upright/slant context19. The right side is visibly narrower than the front.",
+    "tone": "Colon strips and short dark packets contrast with wide pale front panels and open paper around the raised courses. Local bounded tone is retained without declaring metal, a measured light direction, a cast shadow or a global density rule.",
+    "negative_space": "Wide front rectangles and the narrower tall central opening remain pale. Paper separates roof-associated courses, narrow side strands and lower assembly cues. These are observed intervals, not a claim of glass reflection or mechanical clearance.",
+    "lod": "One static20-row drawing at272px native width. No related scale, deletion test, transition, motion, renderer or FPS evidence is supplied.",
+    "original_scope": "Original18 has human_decisions null and no exact saved swipe event. The original17 title and historical catalog/review identify a railway context, not operator approval. The title is not a claim about a current vehicle specification.",
+    "legacy_limit": "The actual west-part1 agent review calls this Kintetsu6600/near-front with right side and raised roof/pantograph. Those are historical interpretations. The new record recognizes the train and visible construction while leaving exact model, electrical apparatus, lamp function, glazing/door behavior, coupler mechanics and rail/contact identity unresolved. No physical attachment follows solely from adjacency."
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "whole near-front railway vehicle and adjacent line context", "canonical": "vehicle.train", "part_of": null,
+      "bbox_px": [8, 8, 264, 368], "rows": [0, 19], "size": {"rows": 20, "width_px": 256}, "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 13, "col1": 15, "text": "||"},
+        {"row": 1, "col0": 13, "col1": 16, "text": "|i＼"},
+        {"row": 2, "col0": 13, "col1": 16, "text": "＼i＼"},
+        {"row": 3, "col0": 8, "col1": 15, "text": "＿＿＿_ i＼"},
+        {"row": 4, "col0": 8, "col1": 18, "text": "/　＿＿_　ヽ　iヽ"},
+        {"row": 5, "col0": 3, "col1": 39, "text": ".. -‐ ・'' ￣:::::::::::::￣. ﾞ・ ‐- .._"},
+        {"row": 6, "col0": 1, "col1": 40, "text": "f´,.. -‐ ￣|::[::::i::・・・]::|￣ ‐- ... .i"},
+        {"row": 7, "col0": 1, "col1": 31, "text": "|::i__○＿__|:r―――､.l＿__○__i::|、"},
+        {"row": 8, "col0": 1, "col1": 41, "text": "|::|. 　 　　 |:|::|￣￣|::|:| 　　 　 .|::|::ヽ､"},
+        {"row": 9, "col0": 1, "col1": 51, "text": "|::|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|::|::ll::::`,,."},
+        {"row": 10, "col0": 1, "col1": 52, "text": "|::|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|::|::l|::i::l::i"},
+        {"row": 11, "col0": 1, "col1": 44, "text": "|::|.＿＿＿|:|i:|＿＿|::|:|＿＿＿.|::|::l|:i::l:::|"},
+        {"row": 12, "col0": 1, "col1": 75, "text": "|::::::::::::::::::::: | :::::::::::::: | :::::::::::::::::::::|_ll__.l__|"},
+        {"row": 13, "col0": 1, "col1": 27, "text": "i ―――‐‐l――― l ――――| ll　l　|"},
+        {"row": 14, "col0": 1, "col1": 32, "text": "|　===　　　|　_＿__　l　　　===　| ll　l　|"},
+        {"row": 15, "col0": 1, "col1": 29, "text": "|＿＿＿＿_ll´＿＿｀il＿＿＿＿.|_..-‐::\""},
+        {"row": 16, "col0": 0, "col1": 60, "text": ".　`i::::::::||　iﾛi:::::|lXl|ｺ|:::::iﾛi::ll::::::Y::|ﾉ:'':::'"},
+        {"row": 17, "col0": 0, "col1": 31, "text": ".　_.|.＿.||__￣￣l)--(l￣￣__ll＿___|"},
+        {"row": 18, "col0": 0, "col1": 16, "text": ".　＼＿＿＿＿＿＿＿＿＿＿__／"},
+        {"row": 19, "col0": 7, "col1": 16, "text": "| 　　　　　 ＼"}
+      ],
+      "description": "The broad framed front, narrower right side, roof-associated courses and low assembly together establish a railway vehicle. Whole-context spans preserve internal paper and isolated peripheral periods, not an exhaustive physical-part segmentation. Exact model and mechanical details are not authenticated by the historical heading.", "uncertain": false
+    },
+    {
+      "oid": "o2", "label": "roof-associated raised courses and upper band", "canonical": null, "part_of": "o1",
+      "bbox_px": [19, 8, 220, 134], "rows": [0, 6], "size": {"rows": 7, "width_px": 201}, "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 13, "col1": 15, "text": "||"},
+        {"row": 1, "col0": 13, "col1": 16, "text": "|i＼"},
+        {"row": 2, "col0": 13, "col1": 16, "text": "＼i＼"},
+        {"row": 3, "col0": 8, "col1": 15, "text": "＿＿＿_ i＼"},
+        {"row": 4, "col0": 8, "col1": 18, "text": "/　＿＿_　ヽ　iヽ"},
+        {"row": 5, "col0": 3, "col1": 39, "text": ".. -‐ ・'' ￣:::::::::::::￣. ﾞ・ ‐- .._"},
+        {"row": 6, "col0": 1, "col1": 40, "text": "f´,.. -‐ ￣|::[::::i::・・・]::|￣ ‐- ... .i"}
+      ],
+      "description": "Sparse paired uprights and staggered fullwidth slants sit above short low underscore courses and a shallow punctuation/overscore band. A central bracketed sign-like packet and colon strip belong to the roof-associated depiction. Exact electrical hardware, attachment and operation remain uncertain.", "uncertain": true
+    },
+    {
+      "oid": "o3", "label": "front facade with pale framed panels and lower band", "canonical": null, "part_of": "o1",
+      "bbox_px": [19, 134, 223, 296], "rows": [7, 15], "size": {"rows": 9, "width_px": 204}, "view": "raw",
+      "spans": [
+        {"row": 7, "col0": 1, "col1": 30, "text": "|::i__○＿__|:r―――､.l＿__○__i::|"},
+        {"row": 8, "col0": 1, "col1": 37, "text": "|::|. 　 　　 |:|::|￣￣|::|:| 　　 　 .|::|"},
+        {"row": 9, "col0": 1, "col1": 39, "text": "|::|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|::|"},
+        {"row": 10, "col0": 1, "col1": 39, "text": "|::|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|::|"},
+        {"row": 11, "col0": 1, "col1": 31, "text": "|::|.＿＿＿|:|i:|＿＿|::|:|＿＿＿.|::|"},
+        {"row": 12, "col0": 1, "col1": 65, "text": "|::::::::::::::::::::: | :::::::::::::: | :::::::::::::::::::::|"},
+        {"row": 13, "col0": 1, "col1": 20, "text": "i ―――‐‐l――― l ――――|"},
+        {"row": 14, "col0": 1, "col1": 25, "text": "|　===　　　|　_＿__　l　　　===　|"},
+        {"row": 15, "col0": 1, "col1": 21, "text": "|＿＿＿＿_ll´＿＿｀il＿＿＿＿.|"}
+      ],
+      "description": "Two ○ motifs and low ledges sit above broad pale rectangles flanking a narrower central frame. Bar/colon jambs, high top bars and low sills separate the pale areas; the lower colon band and short equals cues preserve front contrast. Window/door-like recognition is useful, while exact glazing, reflection, opening mechanism and panel functions remain unverified.", "uncertain": true
+    },
+    {
+      "oid": "o4", "label": "narrow right receding side courses", "canonical": null, "part_of": "o1",
+      "bbox_px": [221, 134, 264, 314], "rows": [7, 16], "size": {"rows": 10, "width_px": 43}, "view": "raw",
+      "spans": [
+        {"row": 7, "col0": 30, "col1": 31, "text": "、"},
+        {"row": 8, "col0": 37, "col1": 41, "text": "::ヽ､"},
+        {"row": 9, "col0": 39, "col1": 51, "text": "::ll::::`,,."},
+        {"row": 10, "col0": 39, "col1": 52, "text": "::l|::i::l::i"},
+        {"row": 11, "col0": 31, "col1": 44, "text": "::l|:i::l:::|"},
+        {"row": 12, "col0": 65, "col1": 75, "text": "_ll__.l__|"},
+        {"row": 13, "col0": 20, "col1": 27, "text": " ll　l　|"},
+        {"row": 14, "col0": 25, "col1": 32, "text": " ll　l　|"},
+        {"row": 15, "col0": 21, "col1": 29, "text": "_..-‐::\""},
+        {"row": 16, "col0": 52, "col1": 60, "text": "ﾉ:'':::'"}
+      ],
+      "description": "A short diagonal/punctuation entry transitions into narrow repeated bar/l/i and colon strips, lower separated uprights and an uneven shallow return. The side is much narrower on the page than the broad front. Exact bay count, vehicle length and hidden structure are unresolved; lower trailing marks retain context without proving wheels or ground contact.", "uncertain": true
+    },
+    {
+      "oid": "o5", "label": "lower assembly, broad return and adjacent strokes", "canonical": null, "part_of": "o1",
+      "bbox_px": [22, 296, 250, 368], "rows": [16, 19], "size": {"rows": 4, "width_px": 228}, "view": "raw",
+      "spans": [
+        {"row": 16, "col0": 2, "col1": 60, "text": "`i::::::::||　iﾛi:::::|lXl|ｺ|:::::iﾛi::ll::::::Y::|ﾉ:'':::'"},
+        {"row": 17, "col0": 2, "col1": 31, "text": "_.|.＿.||__￣￣l)--(l￣￣__ll＿___|"},
+        {"row": 18, "col0": 2, "col1": 16, "text": "＼＿＿＿＿＿＿＿＿＿＿__／"},
+        {"row": 19, "col0": 7, "col1": 16, "text": "| 　　　　　 ＼"}
+      ],
+      "description": "Small box-like kana/bar/X packets and colon strips sit over opposed parenthesis/dash cues, sparse side ledges and the wide slanted-ended low return. The last upright and slant are retained as adjacent context. Coupler, suspension, wheel, rail and contact identities are uncertain; part_of is depictive grouping rather than an attachment certificate.", "uncertain": true
+    },
+    {
+      "oid": "o6", "label": "paired single-glyph round front motifs", "canonical": null, "part_of": "o1",
+      "bbox_px": [42, 134, 200, 152], "rows": [7, 7], "size": {"rows": 1, "width_px": 158}, "view": "raw",
+      "spans": [{"row": 7, "col0": 7, "col1": 8, "text": "○"}, {"row": 7, "col0": 23, "col1": 24, "text": "○"}],
+      "description": "Two separated ○ glyphs with enclosed paper sit within neighboring low ledges on the front. They are lamp-like/round fitting motifs in context, not proven light sources, sphere volumes or multi-row circle constructions.", "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o2"], "roles": [], "plan_functions": ["contour", "continuation", "protected_negative_space", "bounded_tone"], "field_tone": ["bounded_tone"],
+      "spans": [
+        {"row": 0, "col0": 13, "col1": 15, "text": "||"},
+        {"row": 1, "col0": 13, "col1": 16, "text": "|i＼"},
+        {"row": 2, "col0": 13, "col1": 16, "text": "＼i＼"},
+        {"row": 3, "col0": 8, "col1": 15, "text": "＿＿＿_ i＼"},
+        {"row": 4, "col0": 8, "col1": 18, "text": "/　＿＿_　ヽ　iヽ"},
+        {"row": 5, "col0": 3, "col1": 39, "text": ".. -‐ ・'' ￣:::::::::::::￣. ﾞ・ ‐- .._"},
+        {"row": 6, "col0": 1, "col1": 40, "text": "f´,.. -‐ ￣|::[::::i::・・・]::|￣ ‐- ... .i"}
+      ],
+      "bbox_px": [19, 8, 220, 134], "size": {"rows": 7, "width_px": 201}, "glyphs": "| i ＼ ＿ _ / ヽ . - ‐ ・ ' ￣ : ﾞ f ´ , [ ]",
+      "description": "Paired narrow bars change into |i＼/＼i＼ and staggered fullwidth slants above unequal low underscore courses. Below, punctuation and high￣ shoulders flank a bounded colon strip, while the central bracketed packet remains distinct. Paper separates the raised courses from the broader cap. Skill: art-construction.md §2.1–2.2 and glyphs-materials-tone.md §4.4/§8 compare changing directions, native ink heights, local bounded contrast and protected intervals together; proportional-sjis.md §15 preserves unequal advances. This is no universal pantograph template or certified physical joint.", "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "opening", "protected_negative_space"], "field_tone": [],
+      "spans": [
+        {"row": 8, "col0": 4, "col1": 34, "text": "|. 　 　　 |:|::|￣￣|::|:| 　　 　 .|"},
+        {"row": 9, "col0": 4, "col1": 36, "text": "|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|"},
+        {"row": 10, "col0": 4, "col1": 36, "text": "|. 　 　　 |:|::|　 　 |::|:| 　　 　 .|"},
+        {"row": 11, "col0": 4, "col1": 28, "text": "|.＿＿＿|:|i:|＿＿|::|:|＿＿＿.|"}
+      ],
+      "bbox_px": [29, 152, 213, 224], "size": {"rows": 4, "width_px": 184}, "glyphs": "| . : ￣ ＿ i",
+      "description": "Broad pale rectangles flank a narrower central frame. Bar/colon jambs persist across rows8–10, high￣ closes the central top and low＿ sills articulate the bases at11. Internal paper and unequal front partitions matter together; this is not a glyph-count window recipe. Skill: art-construction.md §2.1–2.2 and construction-examples.md compare neighboring openings and surrounding supports, while proportional-sjis.md §15/glyphs-materials-tone.md §4.4 require native pen positions and in-box heights rather than scalar-grid alignment. Window/door-like depiction does not prove glass reflection or an opening mechanism.", "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o6"], "roles": [], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+      "spans": [{"row": 7, "col0": 7, "col1": 8, "text": "○"}, {"row": 7, "col0": 23, "col1": 24, "text": "○"}],
+      "bbox_px": [42, 134, 200, 152], "size": {"rows": 1, "width_px": 158}, "glyphs": "○",
+      "description": "Two intact ○ rings retain enclosed paper and separated positions inside the surrounding low ledges. Each is one glyph, not a constructed multi-row sphere or cap/flank/return sequence. Skill: rounded-constructions.md distinguishes single-symbol rounds from neighboring multi-row constructions; glyphs-materials-tone.md §4.4 compares native ink in its actual front-panel context. Lamp-like recognition is qualified; light emission, spherical shading and a physical lens design are unverified.", "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p4", "depicts": ["o5"], "roles": [], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": [],
+      "spans": [
+        {"row": 16, "col0": 2, "col1": 52, "text": "`i::::::::||　iﾛi:::::|lXl|ｺ|:::::iﾛi::ll::::::Y::|"},
+        {"row": 17, "col0": 2, "col1": 31, "text": "_.|.＿.||__￣￣l)--(l￣￣__ll＿___|"},
+        {"row": 18, "col0": 2, "col1": 16, "text": "＼＿＿＿＿＿＿＿＿＿＿__／"},
+        {"row": 19, "col0": 7, "col1": 16, "text": "| 　　　　　 ＼"}
+      ],
+      "bbox_px": [22, 296, 224, 368], "size": {"rows": 4, "width_px": 202}, "glyphs": "` i : | ﾛ l X ｺ Y _ . ＿ ￣ ) - ( ＼ ／",
+      "description": "Small kana/bar/X packets above, opposed parenthesis/dash cues below, sparse side uprights and low ledges, then the broad low-underscore course with fullwidth ＼/／ ends cooperate as a lower assembly. The last separated upright/slant remain context rather than proven supports or rails. Skill: construction-examples.md and art-construction.md §2.1–2.2 compare whole local returns and neighboring gaps; glyphs-materials-tone.md §4.4 distinguishes high￣ from low＿ and literal halfwidthﾛ/ｺ from Latin stroke glyphs. No coupler mechanism, physical contact, wheel inventory or artist process is established.", "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p5", "depicts": ["o4"], "roles": [], "plan_functions": ["contour", "continuation", "bounded_tone", "protected_negative_space"], "field_tone": ["bounded_tone"],
+      "spans": [
+        {"row": 8, "col0": 37, "col1": 41, "text": "::ヽ､"},
+        {"row": 9, "col0": 39, "col1": 51, "text": "::ll::::`,,."},
+        {"row": 10, "col0": 39, "col1": 52, "text": "::l|::i::l::i"},
+        {"row": 11, "col0": 31, "col1": 44, "text": "::l|:i::l:::|"},
+        {"row": 12, "col0": 65, "col1": 75, "text": "_ll__.l__|"},
+        {"row": 13, "col0": 20, "col1": 27, "text": " ll　l　|"},
+        {"row": 14, "col0": 25, "col1": 32, "text": " ll　l　|"},
+        {"row": 15, "col0": 21, "col1": 29, "text": "_..-‐::\""}
+      ],
+      "bbox_px": [223, 152, 264, 296], "size": {"rows": 8, "width_px": 41}, "glyphs": ": ヽ ､ l ` , . | i _ - ‐ \"",
+      "description": "A diagonal/punctuation entry gives way to narrow repeated l/bar/i and colon strips, lower pale intervals between uprights, and an uneven shallow underscore/dot/dash return. These short receding courses contrast with the broad front; they are not an arbitrary vertical fill or a calibrated perspective grid. Skill: art-construction.md §5, sparse-line-rules.md and structural-line-selection.md compare the actual side direction and structural rhythm; glyphs-materials-tone.md §4.4/§8 keeps local bounded contrast and surrounding paper. No exact bay count, material or lighting direction is inferred.", "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p6", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "bounded_tone", "protected_negative_space"], "field_tone": ["bounded_tone"],
+      "spans": [
+        {"row": 12, "col0": 1, "col1": 65, "text": "|::::::::::::::::::::: | :::::::::::::: | :::::::::::::::::::::|"},
+        {"row": 13, "col0": 1, "col1": 20, "text": "i ―――‐‐l――― l ――――|"},
+        {"row": 14, "col0": 1, "col1": 25, "text": "|　===　　　|　_＿__　l　　　===　|"},
+        {"row": 15, "col0": 1, "col1": 21, "text": "|＿＿＿＿_ll´＿＿｀il＿＿＿＿.|"}
+      ],
+      "bbox_px": [19, 224, 223, 296], "size": {"rows": 4, "width_px": 204}, "glyphs": "| : i ― ‐ l = _ ＿ ´ ｀ .",
+      "description": "A front colon band bounded by posts sits above separated shallow bars, short === cues flanking a central low cap, and a segmented low-underscore base. Bounded contrast belongs to this front band and its pale neighbors; it is not a measured shade gradient or a declaration of metal. Skill: glyphs-materials-tone.md §8 mark-purpose and art-construction.md §2.1–2.2 compare the repeated band with its posts, pale panels and nearby returns. No density threshold, deletion result or mandatory material recipe follows.", "operator_rect": null, "uncertain": true
+    }
+  ],
+  "operator_links": [],
+  "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}, {"a": "o4", "rel": "part_of", "b": "o1"}, {"a": "o5", "rel": "part_of", "b": "o1"}, {"a": "o6", "rel": "part_of", "b": "o1"}],
+  "temporal_candidates": [], "vocabulary_gaps": [],
+  "uncertain": ["Exact model, electrical apparatus and physical attachment are not authenticated by the historical title.", "Paired round motifs are lamp-like but do not establish light emission or sphere geometry.", "Pale framed panels do not prove glazing, reflection or door operation.", "Lower packets and final strokes do not establish coupler mechanics, wheels, rails or physical ground contact.", "One static drawing supplies no motion, LOD, removal, renderer, FPS or artist-process result."],
+  "review": {"codex_hand": {"date": "2026-12-11", "worker": "Codex /root/author_train_185, thread01a2604e-f9d0-75e3-8c82-169db53dda26", "result": "manual candidate awaiting genuinely different exact-hash review", "changes": ["Full native/overlay/distinct legacy/20rows/original17heading/event absence/current applicable full R1 references inspected; historical agent interpretation kept distinct from human approval.", "Native handwritten choices name all81 object/passage intervals before supplied-only measurement; semantic record authored through native apply_patch.", "Roof-associated courses, front pale panels, paired one-glyph circles, side recession, bounded contrast and lower returns described without hardware, material, camera or contact overclaims.", "No self-approval/shared canonical/gallery/index/metadata/skill/guard/staging mutation or Claude resumption."]}}
+}

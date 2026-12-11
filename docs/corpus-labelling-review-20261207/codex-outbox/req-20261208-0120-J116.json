@@ -1,0 +1,62 @@
+{
+  "request_id": "req-20261208-0120-J116",
+  "piece_id": "aahub-mlt:6d913673944b1c3b0a109e87d24c69bb:116",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/6d913673-0116.json",
+  "annotation_sha256": "7e1d9183a4c94ff50249186477fbfba0a71d543cc43cb929f6817106c9a2b0f3",
+  "reviewed_at": "2026-12-08T23:49:29.582070+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete18-row native, original no-selection overlay and November17 front approval board personally viewed. Complete exact rows, all16objects/fivepassages/global fields/relations/uncertainties/operator evidence, five enlarged crops and fresh hash-bound0120 boxed screenshot personally reviewed.",
+  "resolved": [
+    "Unequal three-row eye groups and neighboring fringe retain upper-run role and iris uncertainty. Nose dots are separate from both lower-eye marks; mouth weight and paper interval above chin are explained.",
+    "Hair strokes splay from the parting and turn into hanging side locks, with crown cap and protected paper; no forced Eminem recipe. Collar V converges downward, shoulder stair-step runs and collar turns cooperate across rows. Button/placket and partly covered ears remain qualified.",
+    "Exact applicable skill passages checked against explanations, including rendered combinations, purposeful dots, texture edge, shifted repeated runs and lost-and-found shoulder continuity. Static reference approval is not converter, motion or LOD acceptance."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6d913673/0116.png",
+    "native_image_sha256": "530e17f03747369b3a73b4f297e5dd3c9ed67a395d8eba766f939fbeaf84d1ff",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/j116_top.png",
+      "scratchpad/root/j116_face.png",
+      "scratchpad/root/j116_low.png",
+      "scratchpad/root/j116_left.png",
+      "scratchpad/root/j116_right.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01A46FXQG48hDcrR7rGNrfqA",
+      "toolu_01RZfKpqmSzCpcq16vomT3LN",
+      "toolu_01AnZ8325VETj11K9hZLnSpX",
+      "toolu_015rj9PRb96pxbu8L77NaVDz",
+      "toolu_01D1GkkKu3JNvdGcBVoudEq5"
+    ],
+    "checks": [
+      "One native annotation Write plus4 successful literal Edits replay exactly to requested bytes. Brief Write is separate. Actual successful image/overlay/board and five crop Reads precede annotation. Full current475line STATUS Read verified.",
+      "Full iv116.py expanded: explicitly hand-typed intervals, measurements/substrings/coverage only; no programmatic semantic group selection or label edits. All subsequent validation/render commands and actual results inspected; p3 bbox corrected by literal native Edit after check."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "259ink,0unowned/nonancestor shared ink/child outside parent. Mechanical integrity does not establish depiction correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0120-J116/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0120-J116/boxed-view.html",
+    "boxed_view_sha256": "2f3643495f5aa817bc16a6ac7138301066b869242d3a717b2f465cc78ad089b7",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/J116-116-req0120.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/J116-116.html"
+  },
+  "next_action": "Read decision and standalone guarded merge exactly0120. Continue existing serial /goal in operator priority order; one manual piece and fresh hash-bound Codex review before advancing. Retired workers remain retired. JP5 candidate warnings require independent actual art/rows/skill inspection."
+}

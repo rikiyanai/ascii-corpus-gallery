@@ -1,0 +1,45 @@
+{
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:15",
+  "aliases": ["V #15", "V#15", "aa-0015", "af2d0567 #15", "野菜・果物"],
+  "inspected": {"media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs_json"], "crops": []},
+  "native_size": {"rows": 3, "width_px": 60, "height_px": 70, "occupied_rows": [0, 2], "ink_bbox_px": [8, 8, 52, 62]},
+  "whole_picture": {
+    "caption": "A tiny three-row strawberry: a centered _ｗ_ leafy top, wider （ﾟ∵：） curved flanks with interior seed-like marks, and a separate narrower `ｰ\" bottom return. Original preceding heading イチゴ（苺） identifies the source group as strawberries; the picture itself supports that reading.",
+    "view": {"projection": "uncertain", "framing": "single small fruit", "orientation": "frontal", "notes": "No setting is drawn. Frontal describes the flat presentation; no measured camera projection is established."},
+    "medium": "proportional Japanese AA (Saitamaar)",
+    "composition": "A centered narrow upper course, one wider middle course, and a narrower low return; contextual x8–52, rows0–2.",
+    "tone": "The three interior punctuation glyphs supply separated seed-like marks, rather than a continuous shaded field. No lighting or material mechanism is inferred.",
+    "negative_space": "Paper separates the interior marks from one another and from the curved flanks. Gaps between the calyx, bracket row and narrower bottom return keep their different ink heights legible without a forced continuous outline.",
+    "lod": "One observed three-row still, 60px native canvas width; useful small-scale evidence without a proved transition or prescribed glyph substitution.",
+    "page_heading_or_caption_text": "イチゴ（苺）",
+    "page_section": "Original aa[14] immediately preceding aa[15] is イチゴ（苺） plus LF on the 野菜・果物 page. This is source identification context, separate from operator approval.",
+    "page_callout": "Historical swipe event209 callout is grass (稲穂 rice); preserved as original event metadata, not this fruit's depicted identity.",
+    "subjects": ["food > fruit > strawberry (small)"],
+    "subjects_canonical": ["nature.vegetation.fruit"]
+  },
+  "objects": [
+    {"oid": "o1", "label": "tiny strawberry", "canonical": "nature.vegetation.fruit", "part_of": null, "bbox_px": [8,8,52,62], "rows": [0,2], "spans": [], "size": {"rows":3,"width_px":44}, "view":"raw", "description":"Contextual group of leafy top o2 and two-row fruit body o3. Original heading and observed calyx/seed-like marks support the strawberry reading; the box is not a physical boundary mask.", "uncertain":false},
+    {"oid":"o2", "label":"calyx", "canonical":"nature.vegetation", "part_of":"o1", "bbox_px":[19,8,41,26], "rows":[0,0], "spans":[{"row":0,"col0":1,"col1":4,"text":"_ｗ_"}], "size":{"rows":1,"width_px":22}, "view":"raw", "description":"The centered fullwidth ｗ supplies two down/up turns and raised middle ink between low underscores; together they read as the leafy top above the broader fruit sides. No anatomical count of leaves is implied.", "uncertain":false},
+    {"oid":"o3", "label":"body with seed-like marks and lower return", "canonical":"nature.vegetation.fruit", "part_of":"o1", "bbox_px":[8,26,52,62], "rows":[1,2], "spans":[{"row":1,"col0":0,"col1":5,"text":"（ﾟ∵：）"},{"row":2,"col0":1,"col1":4,"text":"`ｰ\""}], "size":{"rows":2,"width_px":44}, "view":"raw", "description":"The middle row supplies curved paired sides around three punctuation glyphs. A separate narrower lower row returns through backtick/halfwidth ｰ/double-quote ink. Their neighboring turns and paper cooperate as the body; the bracket row alone is not its whole boundary.", "uncertain":false}
+  ],
+  "passages": [
+    {"pid":"p1", "depicts":["o3"], "roles":[], "plan_functions":["contour","texture"], "field_tone":[], "spans":[{"row":1,"col0":0,"col1":5,"text":"（ﾟ∵：）"}], "bbox_px":[8,26,52,44], "size":{"rows":1,"width_px":44}, "glyphs":"（ ﾟ ∵ ： ）", "description":"This selected middle row is the wider flank/interior course, not the whole two-row body. Fullwidth parentheses curve around ﾟ, ∵ and ：, whose rendered marks occupy different heights with paper between them and the sides. The narrower leafy course above and bottom return below complete the neighboring-row reading. Skill: glyphs-materials-tone.md §4.4 Line and material combinations compares actual in-box ink position, concave/convex turns, adjacent rows and protected negative shape; here those relationships distinguish fruit sides and seed-like marks from an undifferentiated dot field. Annotation-transfer-index.md Vegetables/rice V #15 note limits original209 YES to bare praise, with no invented rationale.", "operator_rect":null, "uncertain":false},
+    {"pid":"p2", "depicts":["o2","o3"], "roles":["rim_cap","return_base"], "plan_functions":["contour"], "field_tone":[], "spans":[{"row":0,"col0":1,"col1":4,"text":"_ｗ_"},{"row":2,"col0":1,"col1":4,"text":"`ｰ\""}], "bbox_px":[19,8,44,62], "size":{"rows":3,"width_px":25}, "glyphs":"_ｗ_ `ｰ\"", "description":"Two separated selected courses bracket the wider middle row in context. Above, low underscores flank the raised/down-up ink of fullwidth ｗ. Below, a backtick and double-quote accents sit above the low halfwidth ｰ return, narrowing the read while leaving paper gaps to the middle flanks. Skill: glyphs-materials-tone.md §4.4 connects ink height, continuation/turn and separation across neighboring rows. Rounded-constructions.md Small two-row spot rounds supplies only a limited comparison: small forms can read from cooperating cap/return marks and retained paper. Its pufferfish spots and internal :; tone are different occurrences, not this strawberry's spelling, physical structure or shading rule. These selected courses are not one closed polygon or evidence of a temporal operation.", "operator_rect":null, "uncertain":false}
+  ],
+  "operator_links": [
+    {"ref":"L209:note", "event_line":209, "verbatim":"YES ", "verdict":"yes", "scope":"Whole-entry bare yes, exact note with trailing space; rects[] supplies no local selection or construction rationale.", "covered_objects":[], "covered_passages":[], "interpretation":"The source is retained as an exemplar. Calyx/flank/return and seed-like readings are annotation observations, not an expanded operator rule.", "kind":"retained"}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "temporal_candidates":[],
+  "vocabulary_gaps":[],
+  "uncertain":["Seed-like punctuation is a visual interpretation supported by the strawberry heading; exact physical seed placement, leaf anatomy, lighting and camera projection are not established."],
+  "review": {
+    "codex_hand": {
+      "date":"2026-12-11", "author":"Codex root", "author_thread_id":"01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+      "method":"Native handwritten apply_patch after full native/overlay/three rows/five context panels and original source heading/operator evidence inspection. Native MANUAL-CHOICES.md precedes supplied-only interval measurement and this separate source Add.",
+      "prior_source":"continuation-20261208/priority-01-skill/af2d0567-0015.json", "prior_source_sha256":"68f5db011397dd17c41b4750c90058be3173a69f828b92ad1c65594e2a14bf50", "prior_decision":"req-20261210-1045-af2d0567-0015",
+      "changes":"Retained all six valid span occurrences/extents/two relations manually; restored original strawberry heading and separated historical callout from depiction; corrected p1's whole-body overclaim; explained actual neighboring ink heights/turns/paper and the limited rounded-spot analogy; removed unnecessary alternative-fruit uncertainty in view of source heading plus image. Original Claude source, native production history, old requests and return remain unchanged.",
+      "limits":"This new draft is not accepted. A different independent reviewer must inspect exact bytes/hash, originals, full rows/evidence, fresh boxed view and actual producing calls. No artist process, removal, transition, runtime or blanket page approval is supplied."
+    }
+  }
+}

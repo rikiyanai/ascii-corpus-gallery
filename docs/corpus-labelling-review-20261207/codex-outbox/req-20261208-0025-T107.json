@@ -1,0 +1,45 @@
+{
+  "request_id": "req-20261208-0025-T107",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:107",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0107.json",
+  "annotation_sha256": "4ef7508b2304703de154c15c37171210226b6816bf5413cea8224b431165ce6b",
+  "reviewed_at": "2026-12-08T14:06:37.528804+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. Near/far hill relationship is a visual interpretation of the meeting contours, not known3D geometry or temporal evidence. Cross/fence/hut/grave identity remains unresolved; no inference about the reason for bare GOOD.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0107.png",
+    "native_image_sha256": "14792ff4482e54d677bd9ffd0d7fea04f0f1d83b9fc07eb7bea343ca8b7273b1",
+    "directly_viewed": "Personally opened full native459x268 image, original L106:r1 overlay,4x native hills/ground crop and exact-hash all-boxes screenshot. Read all14 exact rows and all9 objects/5 passages with complete spans, relations, operator links, uncertainties and review metadata. Compared original reconciliation event/selected text and proved p1 span membership unchanged from pre-pass bytes.",
+    "construction": "Stars retain isolated mixed punctuation accents and paper rather than filled sky tone. Moon retains cap/left bracket/return and interior crescent stroke as one broken ring. Broad left hill crest/descending right flank continues below the saddle into rows9..11; the smaller right hill rises from the saddle and falls to the right. Separating these two coherent contour runs is supported by the native4x view; shared meeting is described rather than forced by glyph class. Cross and repeated upright/hump marks stand on a separate low ground line; bottom dots remain restricted to the two ends.",
+    "operator_scope": "Original L106 yes/empty note and GOOD with trailing space preserved. p1 is one selected glyph group containing stars, moon and row6 crest sliver; the rectangle is not treated as a whole-object boundary. Rationale remains unresolved, with no new endorsement of hills below row6 or ground marks."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected all root producing calls14:02:44.718Z through14:04:57.369Z. Full native/rows/record Reads and4x hill crop Read precede native hand Edits. All shell calls locate/read/check/crop/print native glyph positions/render/hash or await the decision. No Agent/Task dispatch or script choosing/writing semantic groups/spans in this pass.",
+    "revision_integrity": "In-memory replay of19 successful actual native Edits from committed pre-pass record reproduces approved SHA4ef7508b2304703de154c15c37171210226b6816bf5413cea8224b431165ce6b exactly. The single replace_all normalizes empty object view metadata; it neither generates semantic spans nor bulk approves records.",
+    "checks": "Read-only source/operator/rectangle validators clean;238 ink cells accounted for, no non-ancestor duplicate ownership or child containment issue. All own-span object/passage bbox and size values match glyph map; group extents match children. Mechanical cleanliness separate from direct visual judgement."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 238,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0025-T107/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0025-T107/boxed-view.html",
+    "boxed_view_sha256": "5e3f9e5f668566e148a401d9e6538effc726cd94cb565ea02dd6fb16c0c12354",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T107.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T107-req0025.png",
+    "hills_crop_path": "docs/corpus-labelling-review-20261207/visible-annotations/T107-hills-req0025.png"
+  },
+  "next_action": "Merge only this exact source/decision through merge-reviewed. Continue next saved serial piece with native full image/rows, hand edits, boxed/hash request and wait. No agents or semantic script generation/writes."
+}

@@ -1,0 +1,172 @@
+{
+ "piece_id":"aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:9",
+ "aliases":["V #9","V#9","aa-0009","af2d0567 #9","野菜・果物"],
+ "inspected":{"media_viewed":["complete463x358native","original operator overlay","complete explicit nearest2x","all19 original rows and glyph records","all12 complete old context panels"],"crops":[],"overlay_limit":"The duplicate unmarked-overlay preview abbreviates, but its complete saved bytes are retained beside the separately viewed full native/nearest2x. No alternate legacy ninth item was substituted."},
+ "native_size":{"rows":19,"width_px":463,"height_px":358,"occupied_rows":[0,18],"ink_bbox_px":[8,8,455,350]},
+ "whole_picture":{
+  "caption":"Source-titled アセロラ (acerola), depicted as a fruit sprig with two large leaves and overlapping rounded fruit-like forms. The big left leaf and broader right leaf spread above the >､__ﾚｰ――――ﾚく＿ twig, whose stem drops into the main round; a smaller left round is partly hidden behind it. Separate ｀ ‐- ､ dash courses sit at the right, and three periods sit at the left margin. The source identification is retained separately from species certainty based on the outlines alone.",
+  "view":{"projection":"uncertain","framing":"fruit sprig","orientation":"frontal","notes":"A single illustrated sprig on paper; no surrounding setting is drawn. Original203 praises a leaf without localizing which one. Neither the source title nor that note supplies a measured botanical view, physical motion or blanket approval of all marks."},
+  "medium":"proportional Japanese AA (Saitamaar)",
+  "composition":"Leaves on rows 0-6 (x 85-408), twig on rows 5-11 (x 182-337), streaks at the right (x 339-455, rows 8-11), fruits on rows 11-18 (x 162-316).",
+  "tone":"Outline only.",
+  "negative_space":"The leaves and fruits are open shapes with paper inside.",
+  "lod":"19 rows, 463 px wide; the main fruit is 7 rows by 131 px; the right leaf 7 rows by 180 px. This is one still, not an observed scale or temporal series.",
+  "page_heading_or_caption_text":"アセロラ\n",
+  "page_section":"Immediate original aa8 is アセロラ plus LF; this is source context, not a glyph inside aa9 or a new operator verdict.",
+  "page_callout":"grass (稲穂 rice)",
+  "subjects":["source-titled アセロラ (acerola), depicted as fruit on a leafy twig"],
+  "subjects_canonical":["nature.vegetation.fruit","nature.vegetation","uncertain"],
+  "source_notes":"Definite original af2d0567 aa[9].value raw5045ca9cf08e651a34fd8a7f8497766cd81d2b9619e06965f867508e75e86f0d equals current native TXT. Original203 retains separate grass (稲穂 rice) callout, empty section, YES, exact AMAZING LEAF with trailing space and rects[]. The immediately preceding aa8 source heading is independently アセロラ LF. Preserve all of these fields without turning the callout into depicted identity or the heading into operator testimony. Old1055/source9f2e459a… remains immutable historical evidence."
+ },
+ "objects":[
+  {"oid":"o1","label":"fruit sprig; original heading アセロラ","canonical":"nature.vegetation.fruit","part_of":null,"bbox_px":[85,8,455,350],"rows":[0,18],"spans":[],"size":{"rows":19,"width_px":370},"view":"raw","description":"Group only: leaves o2 and o3, twig o4, streaks o5, fruits o6 and o7. Immediate original aa8 identifies アセロラ; the generic fruit-sprig outline alone is not a species diagnostic. The context box is not a filled silhouette or exclusive object segmentation.","uncertain":true,"alternatives":["Source-titled アセロラ; exact species cannot be established from the outlines alone."]},
+  {"oid":"o2","label":"left leaf","canonical":"nature.vegetation","part_of":"o1","bbox_px":[85,44,212,134],"rows":[2,6],
+   "spans":[
+    {"row":2,"col0":10,"col1":17,"text":"／￣＞―　 ､"},
+    {"row":3,"col0":9,"col1":12,"text":"/　／"},
+    {"row":3,"col0":20,"col1":21,"text":"＼"},
+    {"row":4,"col0":7,"col1":10,"text":"ﾚ_´"},
+    {"row":4,"col0":19,"col1":21,"text":"',"},
+    {"row":5,"col0":14,"col1":16,"text":"‐-"},
+    {"row":6,"col0":19,"col1":20,"text":"＼"}
+   ],
+   "size":{"rows":5,"width_px":127},"view":"raw","description":"A pointed leaf with a ＞ tip at the top, / ／ ﾚ_´ edges and ＼ ', running down to the twig.","uncertain":false},
+  {"oid":"o3","label":"right leaf","canonical":"nature.vegetation","part_of":"o1","bbox_px":[228,8,408,134],"rows":[0,6],
+   "spans":[
+    {"row":0,"col0":30,"col1":31,"text":"＿"},
+    {"row":1,"col0":27,"col1":36,"text":",　　´　　　｀ヽ"},
+    {"row":2,"col0":27,"col1":28,"text":"´"},
+    {"row":2,"col0":35,"col1":39,"text":"/―‐ｧ"},
+    {"row":3,"col0":25,"col1":26,"text":"／"},
+    {"row":3,"col0":35,"col1":36,"text":"／"},
+    {"row":3,"col0":39,"col1":40,"text":"/"},
+    {"row":4,"col0":23,"col1":24,"text":"／"},
+    {"row":4,"col0":32,"col1":33,"text":","},
+    {"row":4,"col0":36,"col1":37,"text":"´"},
+    {"row":4,"col0":41,"col1":42,"text":"/"},
+    {"row":5,"col0":31,"col1":37,"text":"-‐''´/"},
+    {"row":5,"col0":43,"col1":44,"text":"／"},
+    {"row":6,"col0":26,"col1":27,"text":"／"},
+    {"row":6,"col0":34,"col1":43,"text":"/　,　-‐''´"}
+   ],
+   "size":{"rows":7,"width_px":180},"view":"raw","description":"A large leaf rising to the upper right: a ´ ｀ヽ tip, a /―‐ｧ fold and a -‐''´ midrib, with / ／ edges.","uncertain":false},
+  {"oid":"o4","label":"twig and stem","canonical":"nature.vegetation","part_of":"o1","bbox_px":[182,98,337,224],"rows":[5,11],
+   "spans":[
+    {"row":5,"col0":24,"col1":25,"text":"∨"},
+    {"row":6,"col0":24,"col1":25,"text":"!"},
+    {"row":7,"col0":21,"col1":34,"text":">､__ﾚｰ――――ﾚく＿"},
+    {"row":8,"col0":18,"col1":31,"text":"└ｰく￣￣ ｀ヾ￣｀＞､＿"},
+    {"row":9,"col0":21,"col1":31,"text":"ヽ__　 　 }ﾌ´"},
+    {"row":10,"col0":24,"col1":29,"text":"／｀ｰｧ′"},
+    {"row":11,"col0":24,"col1":26,"text":"､/"}
+   ],
+   "size":{"rows":7,"width_px":155},"view":"raw","description":"Where the leaves meet (∨ !), a horizontal twig (two rows of ―― and ￣￣) runs left-right, and a stem (}ﾌ, ｧ′, ､/) drops to the fruit.","uncertain":false},
+  {"oid":"o5","label":"dashed streaks trailing right","canonical":"uncertain","part_of":"o1","bbox_px":[339,152,455,224],"rows":[8,11],
+   "spans":[
+    {"row":8,"col0":32,"col1":39,"text":"｀　 ‐- ､"},
+    {"row":9,"col0":36,"col1":50,"text":"｀　 ‐- ､ ｀　‐- ､"},
+    {"row":10,"col0":42,"col1":50,"text":"｀　‐- ､ ｀"},
+    {"row":11,"col0":43,"col1":44,"text":"｀"}
+   ],
+   "size":{"rows":4,"width_px":116},"view":"raw","description":"Repeated ｀ ‐- ､ dashes running down-right from the twig's end.","uncertain":true,"alternatives":["motion or wind lines","a trailing ribbon or vine"]},
+  {"oid":"o6","label":"main round fruit","canonical":"nature.vegetation.fruit","part_of":"o1","bbox_px":[185,224,316,350],"rows":[12,18],
+   "spans":[
+    {"row":12,"col0":23,"col1":32,"text":", -－/--　､"},
+    {"row":13,"col0":19,"col1":28,"text":"／￣ ヾ　　　　ヽ"},
+    {"row":14,"col0":20,"col1":21,"text":"/"},
+    {"row":14,"col0":31,"col1":33,"text":"',"},
+    {"row":15,"col0":16,"col1":17,"text":"{"},
+    {"row":15,"col0":32,"col1":33,"text":"}"},
+    {"row":16,"col0":17,"col1":19,"text":"',"},
+    {"row":16,"col0":29,"col1":30,"text":"/"},
+    {"row":17,"col0":18,"col1":19,"text":"ヽ"},
+    {"row":17,"col0":30,"col1":31,"text":"/"},
+    {"row":18,"col0":19,"col1":26,"text":"｀ー――― ´"}
+   ],
+   "size":{"rows":7,"width_px":131},"view":"raw","description":"A round outline (/ { ', ヽ left, ', } / right, ｀ー――― ´ base) with the stem's / entering its top.","uncertain":false},
+  {"oid":"o7","label":"second fruit behind (left)","canonical":"nature.vegetation.fruit","part_of":"o1","bbox_px":[162,206,238,296],"rows":[11,15],
+   "spans":[
+    {"row":11,"col0":18,"col1":23,"text":"／￣｀ヾｰ"},
+    {"row":12,"col0":17,"col1":18,"text":"/"},
+    {"row":13,"col0":14,"col1":15,"text":"{"},
+    {"row":14,"col0":16,"col1":18,"text":"',"},
+    {"row":15,"col0":15,"col1":16,"text":"ヽ"}
+   ],
+   "size":{"rows":5,"width_px":76},"view":"raw","description":"The left edge of a second round fruit (／￣｀ヾｰ top, / { ', ヽ side), its right part hidden by the main fruit.","uncertain":true,"alternatives":["second fruit","back of the same fruit"]},
+  {"oid":"o8","label":"three dots at the left edge","canonical":"uncertain","part_of":null,"bbox_px":[8,44,11,116],"rows":[2,5],
+   "spans":[
+    {"row":2,"col0":0,"col1":1,"text":"."},
+    {"row":3,"col0":0,"col1":1,"text":"."},
+    {"row":5,"col0":0,"col1":1,"text":"."}
+   ],
+   "size":{"rows":4,"width_px":3},"view":"raw","description":"Margin dots.","uncertain":true,"alternatives":["margin marks","stray dots"]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o3"],"roles":[],"plan_functions":["contour","protected_negative_space"],"field_tone":[],
+   "spans":[
+    {"row":1,"col0":27,"col1":36,"text":",　　´　　　｀ヽ"},
+    {"row":2,"col0":35,"col1":39,"text":"/―‐ｧ"},
+    {"row":5,"col0":31,"col1":37,"text":"-‐''´/"}
+   ],
+   "bbox_px":[280,26,408,116],"size":{"rows":5,"width_px":128},"glyphs":"´ ｀ヽ ―‐ｧ -‐''´",
+   "description":"Annotator-selected comparison of the right leaf: the separated comma/acute and ｀ヽ course frames pale paper above the /―‐ｧ turned tip, while the lower -‐''´/ course changes altitude toward the inner slash. These selected passages cooperate with the full surrounding outline and its gaps; they are not a complete isolated leaf mask. Original203 says AMAZING LEAF with a final space but no rectangle or named side, so it does not establish that this particular right leaf or passage is the one praised.",
+   "skill_references":["annotation-transfer-index.md — V #9 note/203: leaf exemplar; no more specific articulation rationale or left/right identification supplied.","annotation-evidence.md — retain exact note scope; distinguish annotator comparison from a human-selected region.","glyphs-materials-tone.md — §4.4: compare neighboring partial-ink turns and protected paper in place, rather than treating a familiar sequence as a universal leaf recipe."],
+   "operator_rect":null,"uncertain":false},
+  {"pid":"p2","depicts":["o3"],"roles":["rim_cap","flank","return_base"],"plan_functions":["contour"],"field_tone":[],
+   "spans":[
+    {"row":0,"col0":30,"col1":31,"text":"＿"},
+    {"row":1,"col0":27,"col1":36,"text":",　　´　　　｀ヽ"},
+    {"row":2,"col0":27,"col1":28,"text":"´"},
+    {"row":2,"col0":35,"col1":39,"text":"/―‐ｧ"},
+    {"row":3,"col0":25,"col1":26,"text":"／"},
+    {"row":3,"col0":39,"col1":40,"text":"/"},
+    {"row":4,"col0":23,"col1":24,"text":"／"},
+    {"row":4,"col0":41,"col1":42,"text":"/"},
+    {"row":5,"col0":43,"col1":44,"text":"／"},
+    {"row":6,"col0":26,"col1":27,"text":"／"},
+    {"row":6,"col0":34,"col1":43,"text":"/　,　-‐''´"}
+   ],
+   "bbox_px":[228,8,408,134],"size":{"rows":7,"width_px":180},"glyphs":"＿ , ´ ｀ヽ /―‐ｧ ／ / -‐''´",
+   "description":"The right leaf's sparse envelope begins with ＿, separated comma/acute and ｀ヽ, beside the turned /―‐ｧ tip. Its selected far-right edge descends LEFT on rows3–5: ASCII / starts at x392, then ASCII / at x384, then fullwidth ／ at x366. Increasing scalar columns39,41,43 do not mean increasing proportional-font x. The lower /　,　-‐''´ course returns along the pale interior toward the attachment. The selected near edge is r2´, r3／, r4／ and r6／, with no selected near-edge slash on r5. Wide paper and interruptions separate outer edge, internal courses and twig approach without an equally strong continuous perimeter.",
+   "skill_references":["proportional-sjis.md — §15.3–4: actual glyph advances/ink positions govern spatial order; scalar indices are not a monospaced screen grid.","sparse-line-rules.md — §2: compare a slant unit and per-row shift using actual native placement; this occurrence mixes ASCII/fullwidth slash units.","structural-line-selection.md — Vocabulary: gestalt continuation/closure applies only where context supplies the deliberate gap.","vegetation-and-ground.md — Vegetation and landscape construction: preserve foliage readability without turning every leaf or branch into an equally strong line."],
+   "operator_rect":null,"uncertain":false},
+  {"pid":"p3","depicts":["o6","o7"],"roles":["rim_cap","flank","return_base","contact_junction"],"plan_functions":["contour","occlusion"],"field_tone":[],
+   "spans":[
+    {"row":12,"col0":23,"col1":32,"text":", -－/--　､"},
+    {"row":13,"col0":19,"col1":28,"text":"／￣ ヾ　　　　ヽ"},
+    {"row":14,"col0":20,"col1":21,"text":"/"},
+    {"row":14,"col0":31,"col1":33,"text":"',"},
+    {"row":15,"col0":16,"col1":17,"text":"{"},
+    {"row":15,"col0":32,"col1":33,"text":"}"},
+    {"row":16,"col0":17,"col1":19,"text":"',"},
+    {"row":16,"col0":29,"col1":30,"text":"/"},
+    {"row":17,"col0":18,"col1":19,"text":"ヽ"},
+    {"row":17,"col0":30,"col1":31,"text":"/"},
+    {"row":18,"col0":19,"col1":26,"text":"｀ー――― ´"}
+   ],
+   "bbox_px":[185,224,316,350],"size":{"rows":7,"width_px":131},"glyphs":", -－/-- ､ ／￣ ヾ ヽ ', { } / ｀ー――― ´",
+   "description":"The main fruit is a full round. The , -－/-- ､ cap has the stem's / entering it (r12), ／￣ ヾ … ヽ forms the shoulders (r13), ', and / the turns, a single { and } the widest row (r15), ', ヽ and / / the lower turns, and ｀ー――― ´ the return (r18). The fruit behind (o7) stops where this cap and shoulder pass in front of it, so the overlap order reads without hidden ink. Skill: rounded-constructions.md L98-99; art-construction.md L168-175 (overlap order keeps both forms readable without showing hidden ink).","operator_rect":null,"uncertain":false},
+  {"pid":"p4","depicts":["o4","o2","o3"],"roles":["contact_junction"],"plan_functions":["junction"],"field_tone":[],
+   "spans":[
+    {"row":5,"col0":24,"col1":25,"text":"∨"},
+    {"row":6,"col0":24,"col1":25,"text":"!"},
+    {"row":7,"col0":21,"col1":34,"text":">､__ﾚｰ――――ﾚく＿"},
+    {"row":8,"col0":18,"col1":31,"text":"└ｰく￣￣ ｀ヾ￣｀＞､＿"}
+   ],
+   "bbox_px":[182,98,337,170],"size":{"rows":4,"width_px":155},"glyphs":"∨ ! >､__ﾚｰ――――ﾚく＿ └ｰく￣￣",
+   "description":"The leaves meet the twig: the left leaf's stalk comes down ∨ / ! into the first ﾚ, and the right leaf's midrib reaches the second ﾚ. The twig itself is a ―――― run closed by >､ and く＿ at the ends, with a └ｰく￣￣ ｀ヾ￣｀＞､＿ underside below it. Skill: art-construction.md L118-120 (construct meetings and continuations jointly).","operator_rect":null,"uncertain":false}
+ ],
+ "operator_links":[
+  {"ref":"L203:note","event_line":203,"verbatim":"AMAZING LEAF ","verdict":"yes","scope":"Entry-level YES with an unlocalized leaf praise and rects[]. The note supplies no side, exact passage, articulation mechanism or blanket approval of every form in the piece.","covered_objects":[],"covered_passages":[],"interpretation":"Leaf exemplar (transfer-index203); either leaf could be meant. P1 is an annotator-selected right-leaf comparison, not a localized human-selected region. Original grass/rice callout and source アセロラ heading are preserved separately.","kind":"limited"}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"},{"a":"o5","rel":"part_of","b":"o1"},{"a":"o6","rel":"part_of","b":"o1"},{"a":"o7","rel":"part_of","b":"o1"}],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["o1: source heading names アセロラ; outline-only species certainty remains limited.","o5: motion lines or a trailing ribbon","o7: a second fruit or the back of the same fruit","L203:note: which leaf is meant; no local rectangle or exact passage is specified.","No physical motion, botanical mechanism, artist process, measured scale family or runtime behavior is established by this still."],
+ "review":{
+  "historical_root_hand_scope":"The following root_hand record is preserved historical Claude authorship/change history for old1055/source9f2e459a…, not a current acceptance or an E168 producing receipt. Old source and all prior requests/decisions remain immutable.",
+  "root_hand":{"date":"2026-12-09","worker":"root (main thread, native hand Write)","result":"first annotation",
+   "changes":["Vocabulary correction (root, 2026-12-10) per notice-20261210-root-priority01-vocabulary-sweep, by native Edits: view.setting 'unspecified' removed and recorded in view.notes. p2 'open_leaf_outline' became 'contour', p3 'round_fruit' became 'contour' (its 'occlusion' kept), and p4 'twig_join' became 'junction'. The construction detail stays in each passage's prose. Spans, objects, prose and links are unchanged.","First annotation of V #9(transfer-index L203), boxes and short labels by hand from the native PNG, overlay, verdict line 203 and the rows.","Strengthening revision (root, 2026-12-10), anticipating the construction/skill-link requirement Codex stated in req-20261209-0140. p1 gains a link to annotation-transfer-index.md L203. Hand-spanned passages were added, all re-checked against the native PNG: p2 the right leaf's open outline, p3 the main fruit round and its overlap over the fruit behind (art-construction.md L168-175), and p4 the leaf-to-twig join (art-construction.md L118-120). No object span changed.","Vocabulary correction under CODEX-0463 (labels.v1.7 check applied manually): food.fruit is not registered. By native Edit, the fruit sprig, main fruit and fruit behind are now nature.vegetation.fruit, and subjects_canonical is [nature.vegetation.fruit, nature.vegetation, uncertain]. Spans, passages and operator evidence are unchanged."]},
+  "manual_reinspection":{"date":"2026-12-11","worker":"Codex parallel /root/author_e168 native handwritten apply_patch","status":"candidate_awaiting_independent_review","superseded_candidate_sha256":"9f2e459aa779425f9ce289aa4efe2b79c32b56bc5a8e78022a9c8a5e4646d010","method":"Personally full-read old1055decision/REVIEW/all70manifest/currentoldsource/original8and9/203event/all19rows, opened complete native/overlay/nearest and all12oldcontextpanels. Native handwritten adoption note precedes supplied-only remeasurement of all81validoldintervals; contexto1intentionally has emptyspans. Full separate source is a native literal Add, no script semantic groups/labels/spans/copy-transform. Three narrow corrections: preserve source アセロラ heading separately from original grass/rice callout and outline-only certainty; unlocalize note/p1association and avoid blanket approval; correct p2descending-left actualfont positions/near-edge recital without moving endpoints. All81spanstrings/12extents/sixpart_of relations and useful other accounts retained. Fresh full repair/vegetation/sparse/structural/annotation/rounded reads, other unchanged applicable full-reference continuity from preceding E51/T148/T142 work; byte copies are not new reading claims. Preserve actual originalWrite+13Edits and first geometry/string fixes; no script semantic violation invented. Parent initially offered root review then corrected to genuine different Hands004 without alias/known-ineligible retry. No sharedcanonical/metadata/gallery/skills/guards/staging/commit edits or selfapproval; exactnewhash requires independent review."}
+ }
+}

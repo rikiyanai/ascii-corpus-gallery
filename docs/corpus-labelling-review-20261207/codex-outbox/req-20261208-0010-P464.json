@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261208-0010-P464",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:464",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0464.json",
+  "annotation_sha256": "738a2d821dc09d6ba0d82ee1591e20e8002889e1183b7e7c046b69687a46fb27",
+  "reviewed_at": "2026-12-08T12:51:03.954257+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. No demonstrated temporal playback or scale transition; semantic readings and alternatives remain interpretations.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0464.png",
+    "native_image_sha256": "3e99196e1d589cc58d7de113506fc6a9722bdd4123f44c02adc61dae5c81413f",
+    "directly_viewed": "Opened full native P464 image and exact-hash boxed screenshot P464-req0010.png. Read complete annotation JSON and all11 exact source rows/spans. The tuft, chevron crown, taper, shoulder cap, one left-of-centre ring eye, four interior marks, bounded body dots, rounded lower hooks, and detached lower curve agree with stored groups.",
+    "operator_scope": "Read original L1196 event with yes verdict and empty note/rect label. Its selected text is exactly rows5..8. pr1 preserves those glyphs, including the partially intersected cap row; no whole-object boundary is inferred from the rectangle. No reason or semantic approval was invented from the empty rect label.",
+    "source_comparison": "Read raw AAHub aa[453], aa[458], aa[463], aa[464]. The crown glyph runs agree with453 after removing only leading spaces;453 lettering supplies family identification.463->464 changes6..10 match the record;458 has same lower closure/curve and differing eye/interior positions. Recorded playback order remains candidate only."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected actual root native image/rows/full-record Reads12:47:28Z, every subsequent native Edit, all metric/source comparison Bash commands, validator and boxed-render call through req0010. Existing bb.py/v.py were read in full; they only check/print existing spans and measurements. No script generated or edited labels/spans in this root pass, and no agents were dispatched. Historical worker self-reports were not treated as acceptance.",
+    "specific_checks": "All object/passage dimensions independently checked against their own stored glyph advances: no discrepancy beyond the stated1px enclosing-edge convention. Corrected detached curve x101..131,width30 agrees. Whole and subobject spans checked against exact native rows; no unowned glyphs or unsupported body clipping."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 134,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "meaning": "Supporting source checks; direct visual review establishes this static annotation judgement."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0010-P464/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0010-P464/boxed-view.html",
+    "boxed_view_sha256": "36f7c020166ffb907bbfd179e912c4a2db8cf9d3d5828fe2008adb6aa9773209",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P464.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P464-req0010.png"
+  },
+  "next_action": "Merge only this approved source/decision via merge-reviewed. Continue existing serial goal with next ONE piece: root reads native image and exact rows, hand-edits labels, submits boxed/hash-bound request, waits. No agents, batch generation or script label writes."
+}

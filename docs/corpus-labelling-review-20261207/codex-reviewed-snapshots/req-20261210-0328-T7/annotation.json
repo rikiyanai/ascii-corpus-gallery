@@ -1,0 +1,71 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:7",
+ "aliases": ["T #7", "aa[7]", "地形 【木】 aa[7]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 13, "width_px": 348, "height_px": 250, "occupied_rows": [0, 12], "ink_bbox_px": [8, 8, 340, 242]},
+ "whole_picture": {
+  "caption": "A tree at the left edge of an open field. The leafy crown is a gapped field of \" ; ヾ ゞ marks: some stand alone with paper around them, others sit in small adjacent clusters (;ヾ, ;ゞ, ;\";;/\", ;ﾒヾ), and the gaps and cluster edges together make a loose, uneven envelope. メｿ / |ｿ forks lead from a narrow trunk into the crown. The trunk is a double stroke (I l ! | Ｉ edge, ; : marks, and a | on the right) that spreads into a 从 ゝ,, base. Two small ⊂⊃ clouds float to the right, a few ﾞ marks hang in the open air like falling leaves, and the ground is short '' \"\" patches separated by gaps.",
+  "view": {"projection": "uncertain", "framing": "landscape", "orientation": "frontal", "setting": "open field", "notes": "Most of the picture is paper; the tree is cropped at the left edge."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Crown x 8-147 (rows 0-5), trunk x 8-46 (rows 4-9), root x 8-47 (row 10), ground x 8-305 (rows 11-12), clouds x 202-340 (rows 1, 3), falling marks x 47-339 (rows 3-7).",
+  "tone": "Two punctuation fields with different jobs: in the crown, gapped \" ; marks and small clusters whose spacing and edges carry the foliage envelope; in the trunk, a narrow column of ; : marks bounded between the left I l ! | Ｉ stems and the right | stem, giving the trunk a mottled inner field. Whether the trunk marks read as bark or light is not established.",
+  "negative_space": "Open sky and field to the right of the tree.",
+  "lod": "13 rows, 348 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【木】",
+  "page_callout": "grass",
+  "subjects": ["landscape > tree at a field edge", "sky > clouds", "nature > falling leaves"],
+  "subjects_canonical": ["nature.vegetation", "nature.sky"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "leafy crown", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [8, 8, 147, 116], "rows": [0, 5],
+   "spans": [{"row": 0, "col0": 1, "col1": 20, "text": "\" \" ヾ　; \" ; \" ; ; ヾ"}, {"row": 1, "col0": 0, "col1": 24, "text": "\"ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ"}, {"row": 2, "col0": 0, "col1": 21, "text": "ヾ ; ;\";;/\" ; ;ヾ　;ヾ \"\""}, {"row": 3, "col0": 0, "col1": 19, "text": "; \"i \"; ;ヾ; ;ヾ; ;ﾒヾ"}, {"row": 4, "col0": 8, "col1": 15, "text": "ヾ; ;ゞ　\""}, {"row": 5, "col0": 10, "col1": 12, "text": "\"\""}],
+   "size": {"rows": 6, "width_px": 139}, "view": "raw", "description": "A crown built as a gapped field: some \" ; ヾ ゞ marks stand alone, others form small adjacent clusters (row 1 ;ヾ and ;ゞ, row 2 ;\";;/\", row 3 ;ヾ; and ;ﾒヾ, row 5 \"\"), with paper gaps between the clusters. The cluster edges and gaps together give the crown an uneven, notched envelope rather than a traced outline or solid speckle. It narrows at the bottom (rows 4-5) where the branches enter. Compare vegetation-and-ground.md L25-28 (bushy does not mean internally filled; envelope bulges, notches and jagged edge rhythm).", "uncertain": false},
+  {"oid": "o2", "label": "trunk and branch entry", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [8, 80, 46, 188], "rows": [4, 9],
+   "spans": [{"row": 4, "col0": 0, "col1": 7, "text": "ii;, メｿ"}, {"row": 5, "col0": 0, "col1": 7, "text": "|i;, |ｿ"}, {"row": 6, "col0": 0, "col1": 6, "text": "Il;: |"}, {"row": 7, "col0": 0, "col1": 6, "text": "!ｉ;: |"}, {"row": 8, "col0": 0, "col1": 6, "text": "|!;; |"}, {"row": 9, "col0": 0, "col1": 6, "text": "IＩ;; |"}],
+   "size": {"rows": 6, "width_px": 38}, "view": "raw", "description": "A narrow trunk: left I l ! | Ｉ edge strokes and a | on the right bound a column of ; : marks, so the two stems carry the trunk's form and the punctuation stays inside them as a mottled field; メｿ / |ｿ hooked forks at the top lead into the crown. Compare vegetation-and-ground.md L20-21 (a few fitted form lines can explain a cylinder without filling it); here the fill is bounded rather than absent.", "uncertain": false},
+  {"oid": "o3", "label": "root base", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [8, 188, 47, 206], "rows": [10, 10],
+   "spans": [{"row": 10, "col0": 0, "col1": 5, "text": "从 ゝ,,"}],
+   "size": {"rows": 1, "width_px": 39}, "view": "raw", "description": "The trunk spreads into the ground as 从 ゝ,,.", "uncertain": false},
+  {"oid": "o4", "label": "patchy ground", "canonical": "nature.terrain", "part_of": null, "bbox_px": [8, 206, 305, 242], "rows": [11, 12],
+   "spans": [{"row": 11, "col0": 0, "col1": 4, "text": "\"\"\"\""}, {"row": 12, "col0": 3, "col1": 44, "text": "''\"\"\" \"\"''\"\"\"''　　''\"\"\"\"\"\"''　　''\"\"\" \"\"\"\"''"}],
+   "size": {"rows": 2, "width_px": 297}, "view": "raw", "description": "Ground as short groups of '' \"\"\" marks separated by blank gaps, not one continuous line.", "uncertain": false},
+  {"oid": "o5", "label": "clouds", "canonical": "nature.sky", "part_of": null, "bbox_px": [202, 26, 340, 80], "rows": [1, 3],
+   "spans": [{"row": 1, "col0": 29, "col1": 31, "text": "⊂⊃"}, {"row": 3, "col0": 37, "col1": 39, "text": "⊂⊃"}],
+   "size": {"rows": 3, "width_px": 138}, "view": "raw", "description": "Two small clouds, each a single ⊂⊃ pair.", "uncertain": false},
+  {"oid": "o6", "label": "falling leaves", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [47, 62, 339, 152], "rows": [3, 7],
+   "spans": [{"row": 3, "col0": 28, "col1": 29, "text": "ﾞ"}, {"row": 4, "col0": 18, "col1": 19, "text": "ﾞ"}, {"row": 5, "col0": 35, "col1": 36, "text": "ﾞ"}, {"row": 7, "col0": 8, "col1": 9, "text": "ﾞ"}],
+   "size": {"rows": 5, "width_px": 292}, "view": "raw", "description": "Single ﾞ marks scattered in open air below and right of the crown. r3 ('falling leaves , good') selects only the row 3 and row 4 marks; reading the row 5 far-right and row 7 far-left marks as analogous leaf-like accents is my interpretation, not an r3 selection.", "uncertain": true}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o2", "o3", "o4", "o6"], "roles": ["return_base", "contact_junction"], "plan_functions": ["root_with_patchy_grass"], "field_tone": [],
+   "spans": [{"row": 7, "col0": 1, "col1": 9, "text": "ｉ;: |　 ﾞ"}, {"row": 8, "col0": 1, "col1": 6, "text": "!;; |"}, {"row": 9, "col0": 1, "col1": 6, "text": "Ｉ;; |"}, {"row": 10, "col0": 0, "col1": 5, "text": "从 ゝ,,"}, {"row": 11, "col0": 0, "col1": 4, "text": "\"\"\"\""}, {"row": 12, "col0": 3, "col1": 44, "text": "''\"\"\" \"\"''\"\"\"''　　''\"\"\"\"\"\"''　　''\"\"\" \"\"\"\"''"}],
+   "bbox_px": [8, 134, 305, 242], "size": {"rows": 6, "width_px": 297}, "glyphs": "ｉ;: | 从 ゝ,, \"\"\"\" ''\"\"\"''",
+   "description": "Selection of r1 ('root plus patchy grass, good'). I chose the intervals by hand from the full row cells against the rect (x15-340, rows 7-12): r7 1-9, r8 1-6, r9 1-6, r10 0-5, r11 0-4, r12 3-44. The lower trunk, with its ; : marks bounded between the stems, ends in a 从 ゝ,, base that spreads into the ground, and the ground is short '' \"\"\" groups with blank gaps between them. Skill: vegetation-and-ground.md L20 (compare root flare/ground contact: here 从 ゝ,, spreads the base sideways where it meets the first ground marks); L8-10 (plan patch envelopes and empty intervals: the ground groups alternate with blank runs); L20-21 for the bounded trunk punctuation (form carried by the stems, not by filling). Original note index: annotation-transfer-index.md L105.", "operator_rect": "L7:r1", "uncertain": false},
+  {"pid": "p2", "depicts": ["o1", "o2"], "roles": ["contact_junction"], "plan_functions": ["branch_entry_into_leaf"], "field_tone": [],
+   "spans": [{"row": 2, "col0": 0, "col1": 12, "text": "ヾ ; ;\";;/\" ;"}, {"row": 3, "col0": 2, "col1": 13, "text": "\"i \"; ;ヾ; ;"}, {"row": 4, "col0": 1, "col1": 10, "text": "i;, メｿ　ヾ;"}, {"row": 5, "col0": 1, "col1": 11, "text": "i;, |ｿ　　 \""}, {"row": 6, "col0": 1, "col1": 6, "text": "l;: |"}],
+   "bbox_px": [8, 44, 74, 134], "size": {"rows": 5, "width_px": 66}, "glyphs": "メｿ |ｿ / \" ; ヾ",
+   "description": "Selection of r2 ('minimal glyphs showing branches going up into leaf'). I chose the intervals by hand against the rect (x13-74, rows 2-6): r2 0-12, r3 2-13, r4 1-10, r5 1-11, r6 1-6. Two hooked forks, メｿ and |ｿ, carry the trunk into the crown's clustered marks, with a / on row 2 continuing the line upward: the branch entry is two glyph words rather than drawn limbs, and the paper around them (row 5's gap before \") keeps the entry readable. Skill: vegetation-and-ground.md L20-21 (compare branch entry and canopy gaps; a few fitted lines explain a form without filling it); L25-28 (keep support readable without making every branch an equally strong line). Original note index: annotation-transfer-index.md L105.", "operator_rect": "L7:r2", "uncertain": false},
+  {"pid": "p3", "depicts": ["o1", "o6"], "roles": [], "plan_functions": ["falling_leaves"], "field_tone": [],
+   "spans": [{"row": 2, "col0": 19, "col1": 21, "text": "\"\""}, {"row": 3, "col0": 28, "col1": 29, "text": "ﾞ"}, {"row": 4, "col0": 18, "col1": 19, "text": "ﾞ"}],
+   "bbox_px": [125, 44, 220, 98], "size": {"rows": 3, "width_px": 95}, "glyphs": "\"\" ﾞ",
+   "description": "Selection of r3 ('falling leaves , good'). I chose the intervals by hand against the rect (x127-285, rows 2-5): r2 19-21 (the crown's last \"\" on that row, which the rect's left edge reaches), r3 28-29, r4 18-19; row 5 has no ink inside the rect. The two selected ﾞ marks are single accents set apart in open air beside the crown, unlike the clustered crown marks. No falling motion or timing is inferred from the still. Skill: vegetation-and-ground.md L22-23 (keep falling leaves distinct from generic speckle; static references do not specify animation tempo). Original note index: annotation-transfer-index.md L105.", "operator_rect": "L7:r3", "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L7:note", "event_line": 7, "verbatim": "", "verdict": "yes", "scope": "Verdict yes with no note and three labelled rectangles.", "covered_objects": ["o1", "o2", "o3", "o4", "o5", "o6"], "covered_passages": ["p1", "p2", "p3"], "interpretation": "The reasons are in the three rect labels.", "kind": "retained"},
+  {"ref": "L7:r1", "event_line": 7, "verbatim": "root plus patchy grass, good", "verdict": "yes", "rect_px": {"x": 15, "y": 141, "w": 325, "h": 103}, "rect_text_rows": "7-12", "scope": "rect r1 (x15 y141 w325 h103, rows 7-12) labelled 'root plus patchy grass, good'.", "covered_objects": [], "covered_passages": ["p1"], "interpretation": "Applies directly to the cells selected in p1 only: the lower trunk rows 7-9, the root base and the gapped ground patches. It does not apply to the upper trunk/branch entry rows 4-6 of o2 or to the rest of any wider object.", "kind": "retained"},
+  {"ref": "L7:r2", "event_line": 7, "verbatim": "minimal glyphs showing branches going up into leaf", "verdict": "yes", "rect_px": {"x": 13, "y": 51, "w": 61, "h": 71}, "rect_text_rows": "2-6", "scope": "rect r2 (x13 y51 w61 h71, rows 2-6) labelled 'minimal glyphs showing branches going up into leaf'.", "covered_objects": [], "covered_passages": ["p2"], "interpretation": "Applies directly to the cells selected in p2 only: the メｿ / |ｿ branch entry and the nearby crown marks on rows 2-6. It does not apply to the whole crown o1 or the whole trunk o2.", "kind": "retained"},
+  {"ref": "L7:r3", "event_line": 7, "verbatim": "falling leaves , good ", "verdict": "yes", "rect_px": {"x": 127, "y": 61, "w": 158, "h": 64}, "rect_text_rows": "2-5", "scope": "rect r3 (x127 y61 w158 h64, rows 2-5) labelled 'falling leaves , good '.", "covered_objects": [], "covered_passages": ["p3"], "interpretation": "Applies directly to the cells selected in p3 only: the row 3 and row 4 ﾞ marks and the boundary \"\" on row 2. The other isolated ﾞ marks in o6 (row 5 far right, row 7 far left) are not selected by r3; any analogous reading of them is mine.", "kind": "retained"}
+ ],
+ "relations": [{"a": "o1", "rel": "above", "b": "o2"}, {"a": "o2", "rel": "above", "b": "o3"}, {"a": "o3", "rel": "on", "b": "o4"}, {"a": "o5", "rel": "right_of", "b": "o1"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["the crown/trunk boundary on rows 3-5"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "hand rewrite of earlier batch records",
+   "changes": [
+    "First root hand record for T #7; earlier batch records exist in rect-12, review-batch5-a, review-rect-12, root-patches-rect and visual-batch5-a and were not submitted. Root read the native PNG, the full row cells with x ranges (scratchpad/root/r7.txt), operator event L7 with its three labelled rects, and the reconciliation evidence. Root chose every object interval and the rect passages' triples by hand, recording the triples in each passage. A read-only script printed only the listed intervals' text with escapes. No script assigns ownership.",
+    "Correction for CODEX-0312 (reject of 3156eef7): root read the full 0312 outbox; vegetation-and-ground.md had been read natively in full earlier this session. Native Edits only, no span changed: caption, tone and o1 now describe the crown as a gapped field with adjacent clusters and the trunk's ; : as a field bounded by the stems (bark-versus-light left open); o2 and o1 add vegetation-and-ground.md L20-21 and L25-28 comparisons; o6 limits r3's direct selection to rows 3-4 and marks the other ﾞ marks as my analogous reading (uncertain); the r1/r2/r3 links now cover only their selected passages, with no wider objects; p1 adds L20 (root flare/ground contact), L8-10 and L20-21; p2 adds L20-21 and L25-28; p3 adds L22-23 and states that no motion or timing is inferred. Note-index citations are kept separate from construction-skill citations."
+   ]}
+ }
+}

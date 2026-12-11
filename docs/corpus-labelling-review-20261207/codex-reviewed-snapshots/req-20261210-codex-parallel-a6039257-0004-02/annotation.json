@@ -1,0 +1,61 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:4",
+ "aliases":["E #4","resK-04","res4"],
+ "inspected":{"media_viewed":["full285x178 current native","full no-rectangle operator overlay","full285x169 legacy","all9 complete rows","compressed aa4 and aa0 heading","original physical L1622","complete legacy render caption"],"crops":[]},
+ "native_size":{"rows":9,"width_px":285,"height_px":178},
+ "whole_picture":{
+  "caption":"A nearly round explosion-effect envelope crossed by one horizontal band of short upright marks and projecting side tips. A shallow upper cap widens through slants and short near-upright cues; lower turning glyphs return to a separate shallow base. Paper above and below the crossing band is otherwise open.",
+  "subjects":["round explosion-effect envelope","crossing band of short strokes","projecting lateral tips","open upper and lower interior"],
+  "subjects_canonical":["effect.explosion"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"Isolated stylized effect without a calibrated camera or ground plane. A circle-like envelope and crossing band do not establish a physical sphere, transparent shell, equator or airborne state. No interior/exterior setting is shown."},
+  "composition":"The round enclosure occupies the middle of the nine rows. The crossing row projects farther left and right than the surrounding side courses. Its central !!lll||!! group is closer-spaced than the separated outer !/｜/| cues. Large unmarked paper regions remain above and below that one-row band. The stored boxes select glyph/context groups including paper, not complete volume masks.",
+  "tone":"The short central vertical strokes create a denser local pattern on the crossing row. There is no distributed surface shading in the upper or lower paper interiors. This is not a measured lighting, heat or transparency model; sparse contour punctuation is part of the envelope account rather than automatic dust.",
+  "negative_space":"Paper between opposing side cues carries the broad round interior. The crossing row retains spaces between its upright groups, and the remaining upper/lower interior is unfilled. Those observed voids do not prove the physical object is transparent.",
+  "lod":"One9-row still. No growth sequence, camera movement, size variant, repeated-frame pattern or animation timing has been observed.",
+  "source_section":"Original page 爆発・煙, aa0 【爆発】. This is source context, not approval or a universal effect recipe.",
+  "source_notes":"Original physical L1622 at2026-10-09T15:13:13.902Z is whole-entry no with empty note and rects[]. Its reason is unstated; these descriptive labels do not promote the art as an approved style target. The old resK-04.render.json is an agent caption. Its airborne/transparent-shell/fireball identities, equatorial physics, debris assignment, template and one-row-radius animation recipe are not operator statements or evidence of the original production process."
+ },
+ "objects":[
+  {"oid":"o1","label":"round effect envelope and crossing context","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[65,8,246,170],"rows":[0,8],"size":{"rows":9,"width_px":181},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":12,"col1":23,"text":". -‐ニ￣ニ‐- ."},
+    {"row":1,"col0":8,"col1":21,"text":"／　　　　　　 　 　 ＼"},
+    {"row":2,"col0":6,"col1":24,"text":"/　　　　　　　　 　 　 　 ',"},
+    {"row":3,"col0":6,"col1":23,"text":".!　　　　　　　　　　　　　　!"},
+    {"row":4,"col0":5,"col1":32,"text":"从\u0060!　!!　｜ !!lll||!!　|　! 　 .尢"},
+    {"row":5,"col0":6,"col1":23,"text":".i　　　　　　　　　　　　　　i"},
+    {"row":6,"col0":6,"col1":24,"text":"ﾍ　　　　　　　　 　 　 　, '"},
+    {"row":7,"col0":8,"col1":21,"text":"＼　　　　　　 　 　 ／"},
+    {"row":8,"col0":12,"col1":22,"text":". ーニ＿ニ‐- ."}
+   ],"description":"The upper cap, changing opposing sides and lower return jointly read as a round effect. The middle sample includes the crossing band and lateral junction-like context; it is not an exact envelope-only mask or proof of literal shared strokes. Physical spherical geometry, calibrated depth and transparency remain unresolved."},
+  {"oid":"o2","label":"single crossing stroke band and lateral tips","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[35,80,277,98],"rows":[4,4],"size":{"rows":1,"width_px":242},"uncertain":true,
+   "spans":[{"row":4,"col0":3,"col1":35,"text":"ーニ从\u0060!　!!　｜ !!lll||!!　|　! 　 .尢ニ‐-"}],
+   "description":"One horizontal contextual group: left ーニ从, separated upright marks, compact !!lll||!! center and right .尢ニ‐-. It extends beyond the envelope's neighboring side rows. These are visible effect accents, not established debris, flame jets, a physical shock ring or measured surface cross-section."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[68,8,233,170],"size":{"rows":9,"width_px":165},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":12,"col1":23,"text":". -‐ニ￣ニ‐- ."},
+    {"row":1,"col0":8,"col1":21,"text":"／　　　　　　 　 　 ＼"},
+    {"row":2,"col0":6,"col1":24,"text":"/　　　　　　　　 　 　 　 ',"},
+    {"row":3,"col0":6,"col1":23,"text":".!　　　　　　　　　　　　　　!"},
+    {"row":5,"col0":6,"col1":23,"text":".i　　　　　　　　　　　　　　i"},
+    {"row":6,"col0":6,"col1":24,"text":"ﾍ　　　　　　　　 　 　 　, '"},
+    {"row":7,"col0":8,"col1":21,"text":"＼　　　　　　 　 　 ／"},
+    {"row":8,"col0":12,"col1":22,"text":". ーニ＿ニ‐- ."}
+   ],"glyphs":". -‐ニ￣ニ‐- . / ／…＼ / /…', / .!…! / .i…i / ﾍ…, ' / ＼…／ / . ーニ＿ニ‐- .",
+   "description":"The top . -‐ニ￣ニ‐- . occupies x110–204. Row1's ／…＼ widens to x84–219, row2 changes to / and ', at x74–229, and row3 uses .! and ! at x68–233. Below the crossing row, .i and i carry the short near-upright portions; ﾍ and , ' begin the inward lower turn, row7 uses ＼…／, and row8 returns to . ーニ＿ニ‐- . at x110–203. The top ￣ and bottom ＿ have different vertical ink placement, and the side vocabulary changes with their adjoining turns. Their paper intervals keep the round read without filling the upper/lower interiors. Compare rounded-constructions.md cap/shoulder/flank/return context and its open-envelope distinctions, glyphs-materials-tone.md §4.4 items1–4 for continuity, position, separation and weight, and proportional-sjis.md §15.3–4 for actual advances and width-bearing paper. This sample excludes the crossing row deliberately, not because it is missing from the original. No perfect geometric circle, common stroke owner, removal comparison or automatic small-circle recognizer is established.",
+   "skill_references":["rounded-constructions.md — Rounded constructions beyond one circle spelling; contextual cap, flank, return and protected paper.","glyphs-materials-tone.md — §4.4 items1–4, neighboring continuation, ink position, separation and weight.","proportional-sjis.md — §15.3–4, proportional advances and width-bearing whitespace."]},
+  {"pid":"p2","depicts":["o1","o2"],"roles":[],"plan_functions":["emphasis","protected_negative_space"],"field_tone":[],"bbox_px":[35,80,277,98],"size":{"rows":1,"width_px":242},"uncertain":true,
+   "spans":[{"row":4,"col0":3,"col1":35,"text":"ーニ从\u0060!　!!　｜ !!lll||!!　|　! 　 .尢ニ‐-"}],
+   "glyphs":"ーニ从 / accent+! / !! / ｜ / !!lll||!! / | / ! / .尢ニ‐-",
+   "description":"On the crossing row, left ーニ enters 从 beside a small accent and !; separated !! and the fullwidth ｜ lead to the more compact !!lll||!! center. To its right, separate | and ! retain wider paper intervals before .尢ニ‐-. The whole run spans x35–277, exceeding the row3 .!…! extent x68–233 and row5 .i…i extent x68–231. Thus the lateral tips and central groups cooperate with the round envelope rather than replacing all of its sides. 从 and 尢 are complete intact glyphs at these contextual meetings; their individual strokes are not assigned to separate objects or asserted to touch the neighboring side pixels. Reading=crossing effect emphasis; organization=one row with a compact center, spaced upright groups and wider lateral tips; owner=the explosion composition, with exact physical band identity unresolved. Compare glyphs-materials-tone.md §8 Mark-purpose test and construction-examples.md Cooperating joins and caps for complete neighboring relationships rather than a physical intersection inferred from a branch-shaped glyph; its Split-stroke ownership section requires an identified occurrence, assigned parts and surrounding separation cues before binding a specific witness. This passage does not supply such a binding. No hatching field or calibrated equator/shock wave is forced from this one row. Original no supplies no local reason; the old caption's debris, template and animation proposals remain agent commentary.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose test: reading, organization and owner; §4.4 contextual combination and separation.","construction-examples.md — Cooperating joins and caps; a symbol's contextual meeting is not evidence for splitting its strokes.","construction-examples.md — Split-stroke ownership: perceptual sharing differs from physical attachment; a specific witness needs identified occurrence, assigned parts and surrounding separation cues. No such within-glyph assignment is established here."]}
+ ],
+ "relations":[{"a":"o2","rel":"overlaps","b":"o1"}],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["physical meaning of the round effect and crossing band","whether any particular glyph stroke belongs to both envelope and band","camera, depth, ground or airborne state","physical transparency, temperature, fire/smoke/debris identities and lighting","original whole-entry no rationale","artist process, templates, removal behavior and growth/animation/LOD"],
+ "review":{"codex_hand":{"date":"2026-12-10","worker":"Codex parallel /root/author_e168","result":"manual candidate requiring different independent exact-hash review","changes":["Fresh exact canonical/all continuation/inbox and actual Claude Write/Edit ownership scans found no E4 claim or source. E3 remains separately frozen pending independent review.","Personally opened full285x178 native/no-rectangle overlay and285x169 legacy through literal absolute view_image calls, read all9 complete original rows and glyph addresses, compressed aa4/header, original physical L1622 and full agent caption. Original NO and absent reason/rectangles remain intact.","Hand-chosen groups/endpoints recorded via native apply_patch before read-only measurement. All semantic source fields/spans/labels/relations typed through native apply_patch after native observation. Scripts only render, measure supplied intervals and validate/project saved choices.","Applicable full current-owner art/source, construction, rounded, glyph/material/tone, sparse/structural, proportional, annotation-evidence/transfer and falsifier references read in this continuing lane. No whole-page approval, physical transparent sphere, actual debris, within-glyph split, artist recipe, tested removal, animation or runtime claim."]}}
+}

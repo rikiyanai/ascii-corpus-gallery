@@ -1,0 +1,50 @@
+{
+  "request_id": "req-20261208-0015-P488",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:488",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0488.json",
+  "annotation_sha256": "bd1b2cc505435be469d33e5abff6bdf7344235c65244d4d48a176850e386e802",
+  "reviewed_at": "2026-12-08T13:19:09.815192+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only. Lamb identity uses the actual title; uncertain lower blades, mound contents and body/limb seam readings remain interpretations. No motion/LOD-transition proof.",
+  "resolved": [
+    "P488-D1: stem uprights correctly fixed at x222..226 and231..235; column-index variation distinguished from visual displacement, with row14/20 exceptions and extra marks named.",
+    "P488-D2: new o25/p14 holds underside curves joining the stem, separated from leg group o5/p5. Connected upper leg strokes were inspected and included; actual limbs and fleece tufts retained. The row7 } atcol22 stays with the inner leg because it caps the vertical line below; the adjacent ＼_ is body underside. This grounded distinction resolves the defect without blindly moving the whole quoted run.",
+    "P488-D3: row17 } described as leaf edge away from stem; row19 } identified as actual left-leaf join."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0488.png",
+    "native_image_sha256": "f939fc1f9860eae6f3ca3576886ab4d610b8055e4bfa4c0e18b12da5b0b7f1bf",
+    "directly_viewed": "Personally opened full native P488, original operator overlay, boxed req0014 view,3x lamb crop and5x belly crop. Native bytes unchanged in req0015; personally opened its new exact-hash boxed screenshot and read every changed object/passage field and span against all29 exact native rows. Previously read entire current semantic record including separate middle section after output truncation.",
+    "construction": "New body underside traces the curved belly into the stem. Left-inner leg cap } continues to the upright below; right thigh contour and four tufts remain distinct from belly curves. Stem remains fixed despite changing text column indices. The two main leaves retain their independent outlines; the two row20 caps belong to shapes directly below in the ground mass. The mound remains a neutral group with separately labelled round caps, with no artificial thirds.",
+    "operator_scope": "Original L1220 exact CONTOUR/GLYPH CHOICE GOOD label including trailing space and selected head-end rows3..8 are unchanged. p3 preserves the selected glyph group and does not impose a complete-object boundary. No approval or reason beyond the operator wording is invented."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected original native image/row/full-record Reads, sips crops and native crop Reads; after rejection root read decision and a fresh5x belly crop, listed existing cells/positions read-only and made11 native Edits. All source/validation commands inspected: no script chose groups or wrote labels, no agent dispatch.",
+    "revision_integrity": "Applied the11 actual successful native Edits in memory to the preserved exact rejected req0014 bytes; reproduced req0015 SHA bd1b2cc505435be469d33e5abff6bdf7344235c65244d4d48a176850e386e802 exactly. Parsed field comparison accounted for every semantic and metadata change. Existing image/source/selection hashes unchanged; no hidden mutation.",
+    "specific_checks": "New o25/p14 and revised o5/p5 spans and dimensions independently checked against glyph map. All bboxes/widths match their stored spans. Shape grouping assessed directly in native image/crops, not accepted from validator output."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 394,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "meaning": "Supporting source consistency only; direct image review supplies semantic judgement."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0015-P488/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0015-P488/boxed-view.html",
+    "boxed_view_sha256": "12c84d58af884a977d71c1703ebc22a200bcff4df250ca68c130b47a6dcfded0",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P488.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P488-req0015.png",
+    "previous_decision": "req-20261208-0014-P488"
+  },
+  "next_action": "Merge only this exact approved source/decision via merge-reviewed. Continue next ONE piece by root native image/row reading and hand edits, submit boxed/hash request and wait. No agents or script semantic writes."
+}

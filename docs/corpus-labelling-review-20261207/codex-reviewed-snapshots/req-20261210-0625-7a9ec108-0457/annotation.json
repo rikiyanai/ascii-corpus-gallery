@@ -1,0 +1,61 @@
+{
+ "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:457",
+ "aliases": ["P #457", "aa[457]", "その他植物 【茨】 aa[457]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 11, "width_px": 163, "height_px": 214, "occupied_rows": [0, 10], "ink_bbox_px": [73, 10, 153, 205]},
+ "whole_picture": {
+  "caption": "A small mandrake with a face: the same chevron leaf tuft as P #453 over a rounded .: filled body. Two ○ eyes sit right of centre on row 6 and a ﾑ mouth below them. On the left edge of row 7 a small katakana ｨ with ' (,ｨ') bends the contour inward, and U handles stand at both sides of row 8. Short レ´￣ヽ､| legs close the bottom.",
+  "view": {"projection": "uncertain", "framing": "single object", "orientation": "three-quarter", "setting": "none", "notes": "The face is placed off-centre; the operator reads the ｨ as communicating face direction."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Leaf tuft x 74-155 (rows 0-4), body x 73-154 (rows 5-9), legs x 85-146 (row 10).",
+  "tone": "Body filled with alternating . : marks.",
+  "negative_space": "Only outside the figure.",
+  "lod": "11 rows, 163 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【茨】",
+  "page_callout": "grass / plants",
+  "subjects": ["plants > mandrake with face"],
+  "subjects_canonical": ["nature.vegetation"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "leaf tuft", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [74, 8, 155, 98], "rows": [0, 4],
+   "spans": [{"row": 0, "col0": 7, "col1": 15, "text": ",､,ﾍ∧ﾊ,､"}, {"row": 1, "col0": 6, "col1": 20, "text": "<::<:<::>:>::>"}, {"row": 2, "col0": 6, "col1": 23, "text": "<::<::<:::>::>::>"}, {"row": 3, "col0": 7, "col1": 18, "text": "ﾏﾍ::|i::/:/"}, {"row": 4, "col0": 8, "col1": 14, "text": "ﾏﾍ|ﾚ'/"}],
+   "size": {"rows": 5, "width_px": 81}, "view": "raw", "description": "A tuft of left- and right-pointing chevrons with : fill over a narrowing ﾏﾍ | / base, the same text as P #453's tuft.", "uncertain": false},
+  {"oid": "o2", "label": "body", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [73, 98, 154, 188], "rows": [5, 9],
+   "spans": [{"row": 5, "col0": 7, "col1": 21, "text": "γ.:.:.:.:.:.:ヽ"}, {"row": 6, "col0": 7, "col1": 17, "text": "ｌ.:.:○.:○l"}, {"row": 7, "col0": 7, "col1": 27, "text": ",ｨ'.:.:.:.:.ﾑ.:.:.:ヽ"}, {"row": 8, "col0": 6, "col1": 27, "text": "U|.:.:.:.:.:.:.:.:.|U"}, {"row": 9, "col0": 7, "col1": 26, "text": "|.:.:.:.:.:.:.:.:.|"}],
+   "size": {"rows": 5, "width_px": 81}, "view": "raw", "description": "A rounded body with γ … ヽ top, ｌ / | edges, U handles on row 8, and .: fill.", "uncertain": false},
+  {"oid": "o3", "label": "face marks", "canonical": "nature.vegetation", "part_of": "o2", "bbox_px": [76, 116, 139, 152], "rows": [6, 7],
+   "spans": [{"row": 6, "col0": 12, "col1": 16, "text": "○.:○"}, {"row": 7, "col0": 8, "col1": 9, "text": "ｨ"}, {"row": 7, "col0": 19, "col1": 20, "text": "ﾑ"}],
+   "size": {"rows": 2, "width_px": 63}, "view": "raw", "description": "Two ○ eyes and a ﾑ mouth right of centre, and the small ｨ at the left edge of row 7.", "uncertain": false},
+  {"oid": "o4", "label": "legs", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [85, 188, 146, 206], "rows": [10, 10],
+   "spans": [{"row": 10, "col0": 7, "col1": 13, "text": "レ´￣ヽ､|"}],
+   "size": {"rows": 1, "width_px": 61}, "view": "raw", "description": "Short leg/root ends: レ´￣ヽ､|.", "uncertain": false}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o2", "o3"], "roles": [], "plan_functions": ["face_direction_cue"], "field_tone": [],
+   "spans": [{"row": 5, "col0": 4, "col1": 21, "text": "　　 γ.:.:.:.:.:.:ヽ"}, {"row": 6, "col0": 4, "col1": 17, "text": "　　　ｌ.:.:○.:○l"}, {"row": 7, "col0": 4, "col1": 27, "text": " 　 ,ｨ'.:.:.:.:.ﾑ.:.:.:ヽ"}, {"row": 8, "col0": 4, "col1": 27, "text": "　　U|.:.:.:.:.:.:.:.:.|U"}],
+   "bbox_px": [52, 98, 154, 170], "size": {"rows": 4, "width_px": 102}, "glyphs": "ｨ ○ ﾑ",
+   "description": "Exact stored selection of r1 (rect x56 y107 w111 h62), rows 5-8. The saved spans include the stored leading paper: row 5 cols 4-21, row 6 cols 4-17, row 7 cols 4-27, row 8 cols 4-27. The operator's label is kept verbatim with its trailing space: 'ONLY THE KATA KANA 'I ' CHANGED MINAL LYPH CHANGE BUT DELIBERATE CHOICE SHOWS COMMUNICATES FACE DIRECTION CHANGING '. That label records the operator's comparison with another frame. This record does not identify or inspect that frame, so the baseline of the 'I' change is unresolved. What follows is the annotator's observation of this frame alone (not operator wording), with glyph start x. On row 6 the left edge ｌ (x85) is followed by .:.: tone before the first ○ (x101), while the second ○ (x123) is followed directly by the right edge l (x139) with no tone cell between, so the eye pair sits toward the right edge. Row 7 puts ﾑ (x113) below and between the eyes, with tone on both sides. Its left edge is ,ｨ' (x73-83), which sits further left than the row-6 ｌ (x85) and the row-8 | (x84), so the left contour bulges out on the mouth row, while the right edge only steps from l (x139) to ヽ (x142). Row 8 then has symmetric U| / |U side marks (x74-84 / x139-143), and row 9 returns to straight | edges (x85 / x140). Together, the eyes and mouth set toward the right, the tone left between the left edge and the face, and the outward ,ｨ' kink on the left may read as a face turned toward the viewer's right. That reading is the annotator's, not a demonstrated orientation. Skill: glyphs-materials-tone.md §4.4 L56-66 (items 2-3: compare endpoint turns and in-box ink position in place with adjacent rows). The temporal correspondence passages apply only to a demonstrated pair of frames; no pair is demonstrated here, so they are not cited for this observation. Original note index: annotation-transfer-index.md L83 (P #457 r1).", "operator_rect": "L1187:r1", "uncertain": false},
+  {"pid": "p2", "depicts": ["o3"], "roles": [], "plan_functions": ["minimal_glyph_change"], "field_tone": [],
+   "spans": [{"row": 7, "col0": 8, "col1": 9, "text": "ｨ"}],
+   "bbox_px": [76, 134, 83, 152], "size": {"rows": 1, "width_px": 7}, "glyphs": "ｨ",
+   "description": "The single small katakana ｨ (row 7, x76) that the label appears to name ('ONLY THE KATA KANA 'I ' CHANGED'). Taking this ｨ as the glyph the operator means is the annotator's reading of the label. The frame it changed against is unresolved: no compared source is inspected or bound in this record, so no substitution, timing or one-glyph whole-frame change is asserted. In this frame the ｨ sits between the , (x73) and ' (x83) of the row-7 left edge, the part of the contour that bulges outside the row-6 ｌ (x85) and the row-8 | (x84) (glyphs-materials-tone §4.4 L56-66, item 2: endpoint continuation and turn compared with adjacent rows).", "operator_rect": null, "uncertain": true}
+ ],
+ "operator_links": [
+  {"ref": "L1187:note", "event_line": 1187, "verbatim": "", "verdict": "yes", "scope": "Verdict yes with no note and one labelled rectangle.", "covered_objects": ["o1", "o2", "o3", "o4"], "covered_passages": [], "interpretation": "Bare yes with no note, kept as piece context only; the objects are context, not approved constructions. The specific reason is in the rect label and applies only to the selected passages.", "kind": "limited"},
+  {"ref": "L1187:r1", "event_line": 1187, "verbatim": "ONLY THE KATA KANA 'I ' CHANGED MINAL LYPH CHANGE BUT DELIBERATE CHOICE SHOWS COMMUNICATES FACE DIRECTION CHANGING ", "verdict": "yes", "rect_px": {"x": 56, "y": 107, "w": 111, "h": 62}, "rect_text_rows": "5-8", "scope": "rect r1 (x56 y107 w111 h62, rows 5-8) over the upper body and face.", "covered_objects": [], "covered_passages": ["p1", "p2"], "interpretation": "Applies directly to the selected cells (rows 5-8 in p1; p2 is the annotator's narrowing to the single ｨ), not to the tuft, row 9 or the legs. The operator states that only the katakana 'I' changed and that this deliberate minimal change communicates a changing face direction. That is the operator's comparison with another frame. The compared frame is not identified in this record, so the baseline of the change stays unresolved, and no substitution or timing is inferred.", "kind": "retained"}
+ ],
+ "relations": [{"a": "o1", "rel": "above", "b": "o2"}, {"a": "o2", "rel": "above", "b": "o4"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["which frame the operator's 'I' change is relative to (unresolved; no compared source is inspected in this record)", "whether the face reads as turned toward the viewer's right (annotator's reading only)"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "hand rewrite of earlier batch records",
+   "changes": [
+    "First root hand record for P #457; earlier batch records were not submitted. Root read the native PNG, the full row cells with x, operator event L1187 with its labelled rect, the reconciliation evidence and transfer-index L83. Root typed every interval by hand (scratchpad/root/L457.txt); a read-only script printed only the listed intervals' text with escapes. No script assigns ownership.",
+    "Scope/skill rework per CODEX-REWORK-SCOPE (applying the CODEX-0312 T #7 defects to pending 0323): native Edits only, no span changed. The r1 link has no wider covered objects and states its selected cells; the note link is whole-entry. p1 adds temporal-stroke-coherence.md L174-179 and L79-83; p2 adds L174-177 and glyphs-materials-tone.md L65; both are kept separate from the note index.",
+    "Standards correction (2026-12-10, root): root re-read the native PNG and printed the stored rect text. Native Edits: (1) the p1 spans now equal the operator rect's stored row texts exactly, including leading paper (the CODEX-0408 standard), and the extent is recomputed ([52,98,154,170], width 102). (2) The empty-note yes (L1187:note) is now limited with no covered passages and no whole-entry wording (the CODEX-0446 standard). Object spans and the rect label are unchanged.",
+    "CODEX-0564 correction (2026-12-10, root): root read the full decision, verified hash 3892f83e, re-read the native PNG and printed (read-only) rows 4-10 with glyph start x. media/7a9ec108 holds no 0456 source, so no inter-frame comparison was made. Native Edits, prose only, with no span, extent or rect changed. (D1) p1's description now gives the current saved selections including paper (rows 5-8, cols 4-21 / 4-17 / 4-27 / 4-27) instead of the old ink-only intervals. (D2) p1 now keeps the operator label verbatim, states that the 'I' change's baseline frame is unresolved, and gives root's observation of this frame alone: the eye pair set toward the right edge with tone on the left, ﾑ between and below the eyes, the outward ,ｨ' kink on the left of the mouth row against the ｌ / | above and below, the symmetric U side marks, and the straight row-9 edges. The face-turned-right reading is flagged as the annotator's. The temporal citations are removed from p1 and p2 because no frame pair is demonstrated; §4.4 L56-66 is cited for the in-frame comparison. p2 and the r1 link interpretation now qualify the ｨ substitution as the operator's comparison against an unidentified frame, not a fact. The uncertain list is updated to match."
+   ]}
+ }
+}

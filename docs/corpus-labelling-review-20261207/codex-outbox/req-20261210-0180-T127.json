@@ -1,0 +1,46 @@
+{
+ "request_id":"req-20261210-0180-T127",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:127",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/9636c240-0127.json",
+ "annotation_sha256":"d9b7b5f72161b921175241bff0d1c08868a7141138f86f6f05d20172260d6079",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "reviewer":"Codex root, independent of Claude author",
+ "reviewed_at":"2026-12-10",
+ "scope":"Exact static descriptive annotation: all10objects/5passages, complete17rows and every span, global field, empty relations/temporal lists and original mixed operator note. This accepts the annotation's bounded interpretation, not all art or its dots. Small marks remain explicitly uncertain. Historical0138 and0173 rejections remain immutable.",
+ "blocking_defects":[],
+ "resolved":[
+  "Unsupported physical clipping is replaced by continuation to the drawn margin inside8px paper, with further physical continuation unresolved.",
+  "The colon field no longer erases paper from the account: row2 cols33-37 and row15 cols44-47 are explicitly retained as wider open intervals among the tone/crease courses.",
+  "The mesa is mostly open with internal / and ∧ marks, top-corner ,， and ､ punctuation and two lower .∧ periods. It is no longer called outline-only, devoid of dots, or limited to two punctuation marks.",
+  "The hill's ::. groups are a possible target of the general BAD DOTS wording, not a region-specific rejection. Unboxed physical event126 supplies no local rectangles or reason.",
+  "Actual line constructions are described across neighboring rows: short rising words and changing right shoulder, repeated shifted half/full-width diagonals, mesa top/face/horizon gaps and nearer hill flank courses. Applicable full construction/tone/terrain/annotation passages were read and the submitted links inspected. No universal glyph-to-subject mapping or artist-process claim is accepted."
+ ],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0127.png",
+  "native_image_sha256":"77e2075816c0fe755e33eaa7531008db473ebfd345f297ac1d02c6e28ffe2be2",
+  "full_native_and_original_overlay_personally_viewed":true,
+  "fresh_boxed_screenshot_personally_viewed":true,
+  "method":"Personally opened full native and no-rectangle overlay; read all17 complete rows, full submitted0138 source, every exact interval/bbox/global field and all later changed descriptions. Verified0173/0180 parsed deltas retain all spans/objects/links and only revise specified descriptions/production notes. Personally inspected native mesa enlargement and explicit crease windows [330,110,400,170], [375,188,455,242], [320,224,400,278], each enlarged5x. Fresh0180 self-contained hash-bound browser p3 view was personally opened and saved, with corrected top/face punctuation and all15 regions available. V-shaped crease meetings are read pictorially; exact mask contact between every neighboring glyph is not claimed.",
+  "operator_scope":"Original physical event126 is yes with exact BAD DOTS GOOD LINES followed by a space, rects[]. The submitted account preserves retained lines/rejected dots without inventing why or exactly which small dots. Annotation boxes are selected glyph extents, not operator selections or physical object outlines.",
+  "limits":"No physical crop, removal comparison, multi-size behavior, animation, photo/tracing, exact 3D topology or artist production process established. Fence/rock/grass/peak candidates remain uncertain. No physical pointer-hover test claimed; actual region-picker highlight/card was tested."
+ },
+ "production_review":{
+  "session":"b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+  "log":"/Users/rikihernandez/.claude/projects/-Users-rikihernandez-ascii-art-archive/b605988e-d6f0-4f92-b598-4b19d6d37a6f.jsonl",
+  "initial_sequence":"Actual native image/overlay Reads and successful image results41411/41422, native Write41516/result41519 and successful p5size Edit41542/result41545 were inspected. Four string-not-found edits made no mutation. Native full rewrite41663/result41666 produced exact0138 bytes; actual renderer/validation result41679 verified that hash. The initial/final Write parsed differences and all relevant read-only interval commands were inspected.",
+  "first_revision":"Seven actual literal Edits45078,45083,45088,45093,45098,45103,45127 and success results45081,45086,45091,45096,45101,45114,45130 replay exactly from preserved0138 to0173 bytes.",
+  "final_revision":"Personally read actual Edits toolu_01Bi8QHn7Y9BvQH74HHmvxtX45762/result45765, toolu_01KfCCWtwJLuupzqmy4RmYCy45767/result45770 and toolu_01DSKAcgdwxiXzRCekcEotu145772/result45775. Replaying their literal old/new strings from preserved0173 bytes yields exactly current0180 source and requested SHA.",
+  "semantic_boundary":"Observed scripts print explicit manually supplied intervals/cell addresses, validate geometry/text and render. No first-wins box assignment, leftover bucket or semantic run generator was found in this T127 producing sequence. Later unrelated fish ownership violations do not automatically invalidate this distinct source; they remain rejected/withdrawn separately. No hook receipt was manufactured."
+ },
+ "mechanical_validation":{"all15_region_exact_text_and_extent_unions_match":true,"annotation_sha256_verified":true,"requested_boxed_sha256_verified":"913ea1c4b6fd47a913d7373729a271a89b0365c151ca8270a024eabc288fdef1","qualification":"These checks support integrity, not visual acceptance by themselves; unchanged spans were independently checked during0138 and compared byte-for-byte through revisions."},
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0180-T127/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0180-T127/boxed-view.html",
+  "boxed_view_sha256":"1455ae11ef71dfe3f87b19452ea3e9c559f60e32d99eb24c13b0f9aaf8f42234",
+  "boxed_screenshot_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0180-T127/browser-p3.png",
+  "assets":["native.png","operator-overlay.png","rows.txt","regions.json","operator-event.json","boxed-view-original.html","crease-r7.png","crease-r11.png","crease-r13.png"],
+  "snapshot_scope":"Exact source and original rendered HTML preserved. Snapshot changes presentation asset paths, visible hash metadata and review-status metadata only; saved semantic fields remain exact. Source/media hashes are visible and co-located assets load in the actual browser."
+ },
+ "next_action":"Read this full decision and integrate only exactd9b7b5f7 through the guarded standalone one-piece merge. Preserve prior rejection snapshots and all other pending/concurrent drafts. Do not treat this as approval of other sources or of the whole terrain style. Continue later non-overlapping manual work."
+}

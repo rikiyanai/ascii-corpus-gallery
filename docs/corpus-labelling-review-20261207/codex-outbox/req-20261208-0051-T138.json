@@ -1,0 +1,53 @@
+{
+  "request_id": "req-20261208-0051-T138",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:138",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0138.json",
+  "annotation_sha256": "8731c0353a93fd7388a297a268e91f2b8db67b44eddfcd984832a39097f02dc9",
+  "reviewed_at": "2026-12-08T16:53:34.198160+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original unlabelled rectangles establish selected glyphs, not whole-object boundaries or approval reasons. Ruin identity is title-supported; tiny openings, small trapezoids, bracket marks, plain-mark material and band/ground boundary remain qualified. The Y9 grass sentence is operator wording; binding to this piece remains explicitly agent interpretation. Sizes describe this sample, not measured scale transitions or temporal performance. Prior process claims remain history, not certified.",
+  "resolved": [
+    "T138-D1: o4/p5now describe offset bars and one upright separated by paper; no invented closed box/right side. Opening/facet reading tentative; truthful history correction appended.",
+    "T138-D2: unsupported o7contacts o3relation removed; current o7/p3describe near approach with white-column gap and text adjacency; smoothed8xclaim corrected in appended history.",
+    "T138-D3: p4states51single/10multi units and uncertain material, without false not-runs exclusion.",
+    "T138-D4: t52/t53left of top bar and t54right of its end correctly anchored."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0138.png",
+    "native_image_sha256": "40bbafd76b45654014f9122dfec3edc666467ddc803c949bc2f38713ea7d7b81",
+    "directly_viewed": "Personally opened full625x430native and original two-rectangle overlay, all23complete exact rows, every70object including all61local children, all9passages with exact spans, all globals/links/relations/uncertainties and full history; viewed fresh exact-hash boxed screenshot,3xruin,4xstructure and both8xjunction crops. Also independently viewed nearest-neighbour20xleft junction and10xcentral structure. Compared original swipe event137verbatim and selected rows, and recovered original Y9 source at effe5e1f12:L6085-6155 including operator grass wording and agent-bound reference picks. For0051read every changed field and appended history, verified unchanged native/operator links/all spans/boxes/sizes/61units, personally viewed fresh exact-hash boxed screenshot. Central structure and left junction match independently viewed nearest-neighbour crops.",
+    "construction": "Irregular ruin uprights, slabs, corner/box marks and interior colon tone cooperate as one title-supported building remnant. Sky streak runs preserve paper between bands and uncertain base/ground continuation. Small trapezoid has flat cap, inward shoulder marks, widening outer sides, offset interior bars/upright and base ticks; no forced material/opening identity. Tiny one-row trapezoid keeps flanking dot context. Plain is span-free group61local units with local sizes, not one592pxunit. Bracket marks and possible neighboring/base continuations stay qualified.",
+    "operator_scope": "Original r1/r2selected cells are unchanged; r1has3plain marks, r2whole∠二ヽwith partial o5dot run plus row22mark, and geometric edge overlap distinguished.61plain units retain local size; no forced identity. Ruin is title-supported, irregular uprights/slabs/box marks cooperate with interior tone; bands and base-run identity boundary remains uncertain."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read16:40:26.562Z, complete rows16:40:27.619Z, whole record16:40:30.582Z;3crop Reads16:41:12.444Z..16:41:14.488Z, both8xjunction Reads16:42:01.198Z/16:42:02.147Z. Inspected every producing call through16:45:06.300Z. Replayed18successful native Edits16:43:32.602Z..16:44:50.629Z against committed source in memory; exact request bytes reproduced. Bash only indexes all characters of named rows, measures literal prechosen intervals/cells, crops, validates, renders/hashes or waits. No semantic script writer/class/regex segmentation or Agent/Task dispatch. Reduced full-view c138_lowL is acknowledged unused, not treated as a zoom.",
+    "correction": "Actual rejection Read16:50:49.115Z. Read-only native-BMP pixel grids16:51:03.200Z;11successful native hand Edits16:51:15.999Z..16:51:38.811Z replay in memory exactly reproduce0051. Then Codex-generated nearest20x/10xcrops actually Read16:51:46.873/.883Z, full native16:51:47.280Z and rows16:51:48.229Z before resubmission16:52:00.867Z. These rereads occurred after corrections, not before; initial full native and crops had preceded original pass. No changed spans/boxes/units; only unsupported contacts relation deleted. No semantic script writer/generator or new Agent/Task dispatch.",
+    "provenance_note": "The /tmp nearest-neighbour crops were generated by Codex for inspection, not supplied by the operator (request production_commands loosely calls them user-supplied). Pixel grids provide coordinate evidence; personal image review establishes drawing interpretation."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 962,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "group_child_union": "o6bound equals61children;51single/10multi",
+    "meaning": "Consistency only; false closure/contact prose is not validated by these checks."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0051-T138/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0051-T138/boxed-view.html",
+    "boxed_view_sha256": "48df81b8ced475cd39788dd7d23ffafc2c3637a2bbf17d4ae1b75850678a34f6",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0138.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T138-req0051.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0050-T138.json"
+  },
+  "next_action": "Read exact decision, record exact-hash approval and standalone guarded merge; then next saved serial T139. No agents, semantic scripts or guard disabling. Each piece submits exact-hash request and waits for Codex."
+}

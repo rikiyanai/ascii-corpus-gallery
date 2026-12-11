@@ -1,0 +1,61 @@
+{
+  "request_id": "req-20261208-0061-T25",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:25",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0025.json",
+  "annotation_sha256": "765355fb154bfc51cb80d42afa36f30937a36b468d596859e12cf43e70eff477",
+  "reviewed_at": "2026-12-08T17:42:39.306402+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original event 25 retains a selected night-sky glyph group, including moon, sky marks and one edge-cut foliage glyph. This does not approve unselected stars or tree regions. Adjacent pairs are local mark readings, not claims of touching ink. Exterior moon points remain qualified star/fringe interpretations. Trunk continuity, one tree versus two, branch dash and neutral burst-mark identities remain uncertain. Local sizes and a static paper gap establish no temporal behavior or scale transition. Earlier worker process claims remain history, not certified.",
+  "resolved": [
+    "T25-D1: row13 col27 and row15 cols16–17 now remain with the intact lower-foliage fringe runs `.,..;(（` and `..:.;ツヾ`. Removed star children o3s65/o3s68 and corrected star/foliage passages.",
+    "T25-D2: complete cap, brackets, lower return and interior dots form a three-row, 41 px moon (x46–87). Exterior upper-right point and lower-left pair are distinct one-row instances o3s86/o3s87 with explicit moon-fringe alternatives. Selected sky-mark count is 53 of 85; original rectangle selection and verbatim unchanged."
+  ],
+  "non_blocking_notes": [
+    {
+      "locator": "o3.label and o3.description ID shorthand",
+      "note": "The prose still says o3s01-o3s85. Actual authoritative part_of membership is 85 children: o3s01–64, o3s66–67, o3s69–87. Retired IDs65/68 are absent; new86/87 are present. This is stale descriptive shorthand, not a missing instance, wrong cell, wrong count or incorrect training ownership. Record this clarification in CODEX_APPROVALS.md without changing reviewed annotation bytes. Any later source edit requires fresh hash review."
+    }
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0025.png",
+    "native_image_sha256": "79d96994daaebaa18bbf7fcf864c05e10343fe9eb480405d9e287e9160ad1de2",
+    "directly_viewed": "Personally opened full 676×484 native image, original operator-rectangle overlay and both fresh exact-hash boxed screenshots. Read all 26 complete exact rows, all 123 final objects including every star/accent instance with complete spans and semantic fields, all six passages, globals, links, relations, uncertainties and full old/new review history. Compared original swipe event 25 verbatim. Viewed independent nearest-neighbour native crops: moon6×, upper panels4× and lower foliage edge5×. For req-0061, read every changed field and changed complete passage, confirmed all unaffected fields/spans and personally viewed the fresh exact-hash boxed screenshot.",
+    "construction": "Short cap, side brackets and lower turns preserve a small bounded moon and its interior dot tone. Exterior points are distinguished from that ring. Differently weighted sky marks retain local sizes; the grouped field extent is not an individual mark size. Three previously isolated points now participate in the tapering lower-foliage edge. Two speckled tiers, qualified burst accents, trunk panels, dash and intervening paper retain their cooperating construction; uncertain boundaries of lower trunk fill remain declared.",
+    "operator_scope": "Event25 has yes, empty note and r1 [21,46,239,208] labelled GREAT NIGHT SKY EXAMPLE with its exact trailing space. Stored selected rows2–13 remain unchanged. All moon cells, 53/85 sky-mark instances and one edge-cut ヾ at row2 x259–271 are selected. Partial sky/tree membership is distinguished from whole-object approval. Row2/13 cell boxes cross top/bottom edges; the row4 plus cell crosses the right edge. No approval extends to unselected stars or tree regions."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read17:31:56.505Z, complete rows17:31:57.606Z and whole-record Read17:31:59.864Z precede21 successful native hand Edits. Replay exactly reproduces req0060. Inspected all Bash calls: existing span/cell and selection measurements, validation/render/hash or wait. No semantic script writer, regex/class segmentation or new Agent/Task dispatch.",
+    "correction": "Actual rejection Read17:38:33.040Z and native crop Reads17:38:36.792Z/17:38:37.542Z precede16 successful native hand Edits17:39:08.168Z–17:40:00.223Z. Replay from frozen req0060 exactly reproduces approved hash. Bash prints cell indexes for named existing rows, validates, searches stale prose, renders/hashes or waits. It does not choose semantic groups or write labels.",
+    "checks": "1,729 ink cells; zero unowned, unrelated shared ink or child outside parent. Four validators empty; no own-span extent differences. Exactly85 star children, with53 fully selected; source covered_objects equals those53 plus moon. All28 burst-accent children unchanged. Original p7 spans, rectangle and verbatim unchanged. The six moved ink cells change only visual ownership. Consistency checks do not establish correctness alone."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1729,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "star_instances": 85,
+    "selected_star_instances": 53
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0061-T25/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0061-T25/boxed-view.html",
+    "boxed_view_sha256": "14710f188575226fe034f76f63970131eb4047ebda94f5c6c91b9fe0ff7b4a7d",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0025.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T25-req0061.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0060-T25.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0060-T25/native-moon-6x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0060-T25/native-foliage-edge-5x.png"
+    ]
+  },
+  "next_action": "Read decision, record exact-hash approval plus nonblocking ID-range clarification in CODEX_APPROVALS.md without changing annotation bytes, then standalone guarded merge. Continue saved serial /goal with review-rect-09/9636c240-0027.json (T27). Personally read native image and complete rows before native hand edits; submit one piece and wait for Codex. No agents, semantic scripts or guard changes. A batch boundary is not completion."
+}

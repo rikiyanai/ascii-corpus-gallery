@@ -1,0 +1,97 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:1",
+ "aliases":["E #1","resK-01","res1"],
+ "inspected":{"media_viewed":["png","operator_rects_png","legacy_png","rows_txt","glyphs_json"],"crops":[]},
+ "native_size":{"rows":7,"width_px":362,"height_px":142,"occupied_rows":[0,6],"ink_bbox_px":[8,9,354,133]},
+ "whole_picture":{
+  "caption":"A low, broad explosion-like burst: a shallow domed upper envelope above a dense irregular lower skirt, crossed by long lateral horizontal bands. The dome's interior is predominantly paper. The original explosion-page heading and callout support the effect reading; the still does not establish a physical shock wave, temperature, a nuclear event or a particular material.",
+  "view":{"projection":"uncertain","framing":"single_subject","orientation":"frontal","notes":"Diagram-like side-on read; no measured camera, interior/exterior setting or physical ground plane is established."},
+  "medium":"proportional Japanese AA (Saitamaar)",
+  "composition":"The shallow crest and descending shoulders occupy rows0–2. Row2's lateral stacks extend beyond the dome flanks, while row3 places separated horizontal segments at another altitude across its lower width. Row4 has long flanking rules and a much more open middle. Rows5–6 gather dense irregular strokes into a shorter lower band. These are neighboring courses in one static effect, not animation frames.",
+  "tone":"The upper interior is paper, with most upper ink on the shallow crest, shoulders and separated horizontal segments. The lower band mixes short uprights, diagonals, kana/kanji strokes and punctuation, with gaps remaining between clusters. This contrast describes organization and an irregular burst edge; it is not calibrated shading or a monotonic density ramp.",
+  "negative_space":"Broad paper beneath the cap separates the left and right flanks. Horizontal gaps break the lower cross-band rather than filling a solid ellipse. Paper in row4 separates the few scattered marks before the denser lower skirt. The skirt itself has a conspicuous central gap on its bottom row.",
+  "lod":"One seven-row native still. No size series, removal experiment, time sequence or measured runtime behavior is supplied.",
+  "page_heading_or_caption_text":null,"page_section":"【爆発】","page_callout":"bakuhatsu explosion",
+  "subjects":["effects > low broad explosion-like burst"],"subjects_canonical":["effect.explosion"]
+ },
+ "objects":[
+  {"oid":"o1","label":"complete low burst composition","canonical":"effect.explosion","part_of":null,"bbox_px":[8,8,354,134],"rows":[0,6],
+   "spans":[
+    {"row":0,"col0":12,"col1":23,"text":". -‐ニ￣ニ‐- ."},
+    {"row":1,"col0":7,"col1":22,"text":"＿／　　　　　　 　 　 ＼＿"},
+    {"row":2,"col0":1,"col1":27,"text":"＝二￣　/　　　　　　　　 　 　 　 ', ￣二＝"},
+    {"row":3,"col0":4,"col1":21,"text":"￣7'' ――　＿＿＿　―― 戈￣"},
+    {"row":4,"col0":0,"col1":34,"text":"―――　从,,i　; 　　　　　　　 \u0060.　､ .尢r､――――――"},
+    {"row":5,"col0":6,"col1":32,"text":"/\\じ'jl|此ﾄ=ﾒ　i;_,,爻,,i| 刈ゞﾒ"},
+    {"row":6,"col0":7,"col1":28,"text":"｀\u0060‐ヾ:;!Iﾂﾞ 〃!iﾒﾄ辷-\" ^"}
+   ],
+   "size":{"rows":7,"width_px":346},"view":"raw",
+   "description":"The effect reads jointly from a broad convex cap, laterally extended horizontal courses and a dense irregular lower band. The cap is not a closed sphere, and the lower skirt is not an independently outlined solid object. Long rules on row4 flank the central burst; they can suggest a ground-level spread in context, but an actual ground surface or shock-wave mechanism is not proved. The picture's construction is recorded despite the original whole-entry rejection. Skill comparison: art-construction.md §2.1 on gesture, positive/negative shapes and relationships; rounded-constructions.md Domed cap versus complete circle and the final Transfer paragraph. Operator L1619 supplies no reason, so no one component is newly praised or blamed.",
+   "uncertain":false},
+  {"oid":"o2","label":"shallow upper cap and open interior","canonical":"effect.explosion","part_of":"o1","bbox_px":[73,8,240,62],"rows":[0,2],
+   "spans":[
+    {"row":0,"col0":12,"col1":23,"text":". -‐ニ￣ニ‐- ."},
+    {"row":1,"col0":7,"col1":22,"text":"＿／　　　　　　 　 　 ＼＿"},
+    {"row":2,"col0":5,"col1":23,"text":"/　　　　　　　　 　 　 　 ',"}
+   ],
+   "size":{"rows":3,"width_px":167},"view":"raw",
+   "description":"The central high ￣ with neighboring ニ strokes forms a shallow crest. Lower hyphen-like marks and periods extend its ends at lower ink altitudes. The following row's ＿／ and ＼＿ widen the envelope and turn down toward the lower / and ', on row2. Large paper intervals inside these rows keep a hollow dome read. This contextual cap selection includes its interior paper; it is not an all-ink mask or an operator rectangle. The lower cross-band belongs to p2 rather than being silently added to this cap selection.",
+   "uncertain":false},
+  {"oid":"o3","label":"irregular lower burst skirt","canonical":"effect.explosion","part_of":"o1","bbox_px":[62,80,258,134],"rows":[4,6],
+   "spans":[
+    {"row":4,"col0":4,"col1":28,"text":"从,,i　; 　　　　　　　 \u0060.　､ .尢r､"},
+    {"row":5,"col0":6,"col1":32,"text":"/\\じ'jl|此ﾄ=ﾒ　i;_,,爻,,i| 刈ゞﾒ"},
+    {"row":6,"col0":7,"col1":28,"text":"｀\u0060‐ヾ:;!Iﾂﾞ 〃!iﾒﾄ辷-\" ^"}
+   ],
+   "size":{"rows":3,"width_px":196},"view":"raw",
+   "description":"Row4 has sparse, separated signs across an open center. Row5 gathers a left /\\ and mixed j/l/|/此/ﾄ/=/ﾒ strokes, then spaced i;_,,爻,,i| and 刈ゞﾒ groups. Row6 turns inward through ｀\u0060‐ヾ on the left and ﾄ辷-\" on the right, while a paper interval divides the denser central clusters. The irregular strokes and local gaps carry a ragged lower envelope without a smooth closed outline. Flame tongues, individual debris pieces and smoke cannot be reliably separated here; those physical identities remain unresolved.",
+   "uncertain":true}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":["rim_cap","shoulder"],"plan_functions":["contour","protected_negative_space"],"field_tone":[],
+   "spans":[
+    {"row":0,"col0":12,"col1":23,"text":". -‐ニ￣ニ‐- ."},
+    {"row":1,"col0":7,"col1":22,"text":"＿／　　　　　　 　 　 ＼＿"},
+    {"row":2,"col0":5,"col1":23,"text":"/　　　　　　　　 　 　 　 ',"}
+   ],
+   "bbox_px":[73,8,240,62],"size":{"rows":3,"width_px":167},"glyphs":". -‐ニ￣ニ‐- . / ＿／ ＼＿ / ',",
+   "description":"The upper cap is carried across three neighboring rows rather than by a single round symbol. The central ￣ crest is paired with ニ, lower ‐/- marks and terminal periods, giving the top a shallow change of altitude. Row1's ＿／ and ＼＿ provide the wider shoulders; row2's / and ', sit farther down the flanks. They cooperate through placement and paper, without a claim that every endpoint physically touches. The broad white interior is essential to the hollow cap reading; it is not missing fill. rim_cap means the crest where vertical direction reverses, and shoulder means the transition into the steeper side, matching these observed positions. No whole_circle or ellipse_rim is assigned: a cap alone is not a closed circle or the rim of an opening. Skill links: rounded-constructions.md table Domed cap versus complete circle and Transfer paragraph on cap/shoulder/flank/paper; glyphs-materials-tone.md §4.4 items1–4, neighboring-row continuation, in-box ink altitude and edge character; art-construction.md §2.1 protected negative shapes. Original hand evidence is only L1619's unexplained whole-entry no. These are descriptive comparisons, not an approved cap recipe or an inferred artist workflow.",
+   "operator_rect":null,"uncertain":false},
+  {"pid":"p2","depicts":["o1"],"roles":[],"plan_functions":["contour"],"field_tone":[],
+   "spans":[
+    {"row":2,"col0":1,"col1":4,"text":"＝二￣"},
+    {"row":2,"col0":24,"col1":27,"text":"￣二＝"},
+    {"row":3,"col0":4,"col1":21,"text":"￣7'' ――　＿＿＿　―― 戈￣"}
+   ],
+   "bbox_px":[19,44,286,80],"size":{"rows":2,"width_px":267},"glyphs":"＝二￣ / ￣二＝ / ￣7'' ―― ＿＿＿ ―― 戈￣",
+   "description":"The row2 lateral stacks ＝二￣ and ￣二＝ extend beyond the dome's side marks while leaving intervening paper. On row3, ￣7'' at the left and 戈￣ at the right turn more irregularly, with ―― / ＿＿＿ / ―― separated across the center. The high horizontal strokes and the lower underscores occupy different altitudes in the neighboring cells; their stepped arrangement suggests a broad band crossing the lower cap rather than a uniform filled bar. The glyph selection deliberately includes the paper between these courses. The surrounding upper dome and the lower skirt supply the effect context; the passage itself does not prove outward motion, a shock wave or an elliptical opening. Skill links: glyphs-materials-tone.md §4.4 items2–4 on endpoint continuation, ink position and edge character, and art-construction.md §2.1 on constructed relationships and scene-scale gesture. Original L1619 contains no marked ring or stated reason. The legacy agent caption's animation prescription is not operator evidence and is not adopted.",
+   "operator_rect":null,"uncertain":true},
+  {"pid":"p3","depicts":["o3"],"roles":[],"plan_functions":["silhouette","texture"],"field_tone":[],
+   "spans":[
+    {"row":4,"col0":4,"col1":28,"text":"从,,i　; 　　　　　　　 \u0060.　､ .尢r､"},
+    {"row":5,"col0":6,"col1":32,"text":"/\\じ'jl|此ﾄ=ﾒ　i;_,,爻,,i| 刈ゞﾒ"},
+    {"row":6,"col0":7,"col1":28,"text":"｀\u0060‐ヾ:;!Iﾂﾞ 〃!iﾒﾄ辷-\" ^"}
+   ],
+   "bbox_px":[62,80,258,134],"size":{"rows":3,"width_px":196},"glyphs":"从 /\\じ'jl|此ﾄ=ﾒ i;_,,爻,,i| 刈ゞﾒ / ｀\u0060‐ヾ:;!Iﾂﾞ 〃!iﾒﾄ辷-\" ^",
+   "description":"The skirt's dense appearance comes from mixed upright/diagonal strokes and compound glyph ink grouped into short clusters, not a repeated dot fill. Row4's separated 从,,i and right-side 尢r､ frame a large open middle; row5 brings the groups closer across the center. The bottom row's ｀\u0060‐ヾ descent and rightward ﾄ辷-\" course narrow the lower envelope, while the internal blank before 〃 keeps two heavier groups apart. The marks carry both ragged boundary and interior agitation in the static burst reading. Their physical ownership as smoke, flame or debris is unresolved; individual letters/kanji are not assigned literal object identities. No tone_mid, periodic_band or physical shade category is forced because neither a thinning band nor a regular material rhythm is demonstrated. Skill links: art-construction.md §2.2 Let texture carry an edge when it already does, and glyphs-materials-tone.md §8 Mark-purpose test, reading + organization + owner, including dense inner strokes and surrounding emptiness. L1619 rejects the whole entry without explanation: this account does not override that verdict or invent a local rejection rationale.",
+   "operator_rect":null,"uncertain":true}
+ ],
+ "operator_links":[
+  {"ref":"L1619:note","event_line":1619,"verbatim":"","verdict":"no","scope":"Whole original entry rejected; no written rationale and no rectangles.","covered_objects":["o1","o2","o3"],"covered_passages":["p1","p2","p3"],"interpretation":"All listed groups are context within the rejected picture, not separately rejected for an invented reason and not retained construction targets. The construction descriptions are annotator observations only.","kind":"rejected"}
+ ],
+ "relations":[{"a":"o2","rel":"above","b":"o3"}],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["The original whole-entry rejection has no stated reason.","Whether the irregular lower skirt depicts flame, smoke, debris or a merged stylization is unresolved.","The lateral bands suggest spreading effect context but do not establish a physical shock wave or actual motion.","Legacy agent caption ratio/animation/material prescriptions are not operator approval or demonstrated behavior."],
+ "review":{
+  "codex_hand":{
+   "worker":"Codex parallel /root/author_e168",
+   "result":"Manual new annotation awaiting a different independent reviewer; no self-approval.",
+   "source_identity":"Original aahub-mlt a60392576bd5eefca3ed22d55606b85f aa[1], not an authored GIF or generated rotation revision.",
+   "observations":"Personally opened full original resK-01 legacy and newly rendered native/empty original-overlay view, read all7 complete rows, original physicalL1619, full reconciliation, source-page header and original entry. Source compressed bytes match freshly fetched archive origin/main. The original agent caption is separate evidence, not a hand note.",
+   "construction_sources":"Full applicable ASCII authoring art-construction, rounded-constructions, glyphs-materials-tone, annotation-evidence, approved-sources and source-roots reread before this native Add; full proportional/construction/repair/falsifier and corpus instructions retained in the continuing lane. Pinned role definitions and registered effect.explosion subject/function/tone registry inspected directly.",
+   "production":"Semantic groups, exact endpoints and descriptions were chosen manually after viewing the actual native. A read-only script measured only the explicitly supplied intervals; native apply_patch types this complete annotation. Rendering merely reproduces the unchanged original text at Saitamaar16px/18px rows/pad8. No script chooses semantic groups or writes labels/spans.",
+   "scope":"Record the rejected reference and useful observed construction facts for the corpus without turning it into a positive style source. No canonical, guard, staging, commit or other author's source mutation."
+  }
+ }
+}

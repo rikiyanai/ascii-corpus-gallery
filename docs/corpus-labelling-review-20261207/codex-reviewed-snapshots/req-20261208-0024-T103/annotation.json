@@ -1,0 +1,153 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:103",
+ "aliases": ["T #103", "inset009", "PDF-red-super-far-horizon", "T#103", "aa-0103", "9636c2401facd04b90778f4bfea720c3/aa-0103", "inset 009", "荒野 #103/#138", "06:12 picks", "#103", "9636c240 #103", "地形（木・草原・荒野・砂漠・地割れ・クレーター）", "【草原・荒野】"],
+ "inspected": {
+  "media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs", "crops"],
+  "crops": ["scratchpad/R07/p103_right.png (4x, x400-604 y120-340)", "scratchpad/R07/p103_left.png (3x, x0-330 y0-200)"]
+ },
+ "native_size": {"rows": 20, "width_px": 604, "height_px": 376, "occupied_rows": [0, 19], "ink_bbox_px": [8, 8, 596, 368]},
+ "whole_picture": {
+  "caption": "A distant plain: a small flat-based outline cloud at left and a larger multi-lobed cloud at upper right in blank sky, a thin jagged horizon line (flat dashes at left, small peaks at centre, falling away to dashes at right) over a heavy broken baseline, a diagonal strip of tiny tree or scrub marks (个 with ~^ ticks) stepping down the right-hand side, sparse separated dashes on the ground below and a tiny flower (a ＠ head on a ψ stem) at the lower right.",
+  "view": {"projection": "perspective", "framing": "eye-level over open ground; horizon at rows 7-9", "orientation": "frontal", "setting": "exterior", "notes": "far scale: small clouds, a low horizon and tiny tree marks; the ground dashes are scattered without a clear size gradient"},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "clouds rows 0-6; horizon rows 7-9; tree strip right rows 9-14; ground dashes rows 10-19. Horizontal extents are glyph advance boxes, not raster ink: left cloud x=85-185, right cloud x=338-502, horizon line x=8-531, baseline x=8-445, tree strip x=445-586, ground dashes x=8-564, flower x=560-596. The raster ink bounding box of the whole picture is native_size.ink_bbox_px [8,8,596,368].",
+  "tone": "no tone; line and dashes only",
+  "negative_space": "the sky and the ground between dashes are blank paper",
+  "lod": "The picture fills all 20 text rows of the 604x376 PNG. The horizon line is 2 rows (523 px) over a 1-row baseline (437 px); the clouds are 3 rows (100 px) and 5 rows (164 px); each tree mark is 1-2 glyphs in a 6-row strip; ground dashes are 2-6 glyphs each; the flower is 2 rows (36 px).",
+  "page_heading_or_caption_text": null,
+  "page_section": "【草原・荒野】",
+  "page_callout": null,
+  "subjects": ["atmosphere > cloud > cumulus", "terrain > ridge (horizon silhouette)", "terrain > plain > horizon (baseline)", "vegetation > forest (far tree strip)", "terrain > ground", "vegetation > flower"],
+  "subjects_canonical": ["atmosphere.cloud.cumulus", "terrain.ridge", "terrain.plain.horizon", "nature.vegetation.forest", "terrain.ground", "nature.vegetation.flower"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "cloud puff, upper left", "canonical": "atmosphere.cloud.cumulus", "part_of": null, "bbox_px": [85, 80, 185, 134], "rows": [4, 6],
+   "spans": [{"row": 4, "col0": 9, "col1": 14, "text": "(⌒,,ヽ"}, {"row": 5, "col0": 7, "col1": 16, "text": "(,⌒´,,,,）"}, {"row": 5, "col0": 17, "col1": 23, "text": "｀⌒｀,,)"}, {"row": 6, "col0": 8, "col1": 14, "text": "￣￣ ￣￣￣"}],
+   "size": {"rows": 3, "width_px": 100}, "view": "raw",
+   "description": "Rows 4-6: a small outline puff of (⌒,,ヽ over (,⌒´,,,,） ｀⌒｀,,) arcs with a ￣￣ ￣￣￣ flat base; interior blank paper, so it reads flat-bottomed.", "uncertain": false},
+  {"oid": "o2", "label": "cloud, upper right (stacked lobes)", "canonical": "atmosphere.cloud.cumulus", "part_of": null, "bbox_px": [338, 8, 502, 98], "rows": [0, 4],
+   "spans": [{"row": 0, "col0": 34, "col1": 39, "text": "(⌒,-､"}, {"row": 1, "col0": 31, "col1": 44, "text": "(^ヽ ,ゝ´ ''`ｰ､"}, {"row": 2, "col0": 31, "col1": 34, "text": "ゝ　ﾍ"}, {"row": 2, "col0": 36, "col1": 44, "text": "ヽ　,,ﾊ,-､"}, {"row": 3, "col0": 30, "col1": 41, "text": "(\"⌒,, ⌒)　,ﾉ"}, {"row": 3, "col0": 43, "col1": 52, "text": ",,ノ｀⌒`,,)"}, {"row": 4, "col0": 32, "col1": 42, "text": "￣￣￣ ￣￣￣￣￣￣"}],
+   "size": {"rows": 5, "width_px": 164}, "view": "raw",
+   "description": "Rows 0-4: a taller cloud of stacked lobes: a (⌒,-､ cap, (^ヽ ,ゝ´ ｀ｰ､ and ゝ ﾍ ヽ ,,ﾊ,-､ arcs, a lower row of two bumps (\"⌒,, ⌒) and ,,ノ｀⌒`,,) on a ￣￣￣ ￣￣￣￣￣￣ flat base; interior blank.", "uncertain": false},
+  {"oid": "o3", "label": "horizon silhouette line (far hills / ridge)", "canonical": "terrain.ridge", "part_of": null, "bbox_px": [8, 134, 531, 170], "rows": [7, 8],
+   "spans": [{"row": 7, "col0": 31, "col1": 36, "text": "/ヽ、,､"}, {"row": 8, "col0": 0, "col1": 15, "text": "_人/ヽ'´ゝ､_,､__ _"}, {"row": 8, "col0": 19, "col1": 51, "text": "_　_ _ __,､,､／｀yヽﾉ＼,ﾍヘ'ゝ/ゝУヾуヽへ'´"}, {"row": 8, "col0": 51, "col1": 67, "text": "Vゝ'^ヽ､,_,､__ _ _"}],
+   "size": {"rows": 2, "width_px": 523}, "view": "raw",
+   "description": "One long thin line carried on row 8: a short peak _人/ヽ at the far left, flat separated dashes, a jagged central stretch ／｀yヽﾉ＼,ﾍヘ'ゝ/ゝУヾуヽへ'´ with a small peak /ヽ、,､ rising above it on row 7, a V where it turns down, and a falling run ゝ'^ヽ､,_,､__ _ _ to the right edge (that last run continues the horizon line, not the trees). Peaks read as inflections of one line; gaps make the left part a lost-and-found edge.", "uncertain": false},
+  {"oid": "o4", "label": "heavy broken baseline: far edge of the plain", "canonical": "terrain.plain.horizon", "part_of": null, "bbox_px": [8, 170, 445, 188], "rows": [9, 9],
+   "spans": [{"row": 9, "col0": 0, "col1": 34, "text": "ーー─'────────'ｰｰ────'ー──'ー──'ー──'ｰｰ"}],
+   "size": {"rows": 1, "width_px": 437}, "view": "raw",
+   "description": "Row 9: a heavy line of ー ─ segments joined by ' ticks that ends in ｰｰ where the tree strip begins; the silhouette sits on it. On this land (grass/wilderness) page it reads as the far edge of the plain; a shore line or field edge are the alternatives (not a sea horizon).", "uncertain": true, "alternatives": ["field edge", "shore line"]},
+  {"oid": "o5", "label": "strip of remote tree or scrub marks stepping down the right", "canonical": "nature.vegetation.forest", "part_of": null, "bbox_px": [445, 170, 586, 278], "rows": [9, 14],
+   "spans": [{"row": 9, "col0": 34, "col1": 49, "text": "个~^ｨ~⌒ｨ~~^~~ヾ^~"}, {"row": 10, "col0": 58, "col1": 71, "text": "ﾞ\"个彳个^~ｨ~　^^~"}, {"row": 11, "col0": 55, "col1": 67, "text": "ﾞ\"~イｱ~ ^^~ ~"}, {"row": 12, "col0": 67, "col1": 74, "text": "个チ ~~ ﾞ"}, {"row": 13, "col0": 64, "col1": 71, "text": "｀ﾞ\"~彳`\""}, {"row": 14, "col0": 74, "col1": 77, "text": "ﾞ~^"}],
+   "size": {"rows": 6, "width_px": 141}, "view": "raw",
+   "description": "Rows 9-14: a diagonal strip of tiny upright marks (个 with a vertical stem, 彳, イ, チ, ア) with ~ ^ ﾞ \" tick groups beside them, stepping down to the lower right from the end of the baseline; read as a far grove or scrub strip on the plain. The ground dashes that share rows 11 and 13 belong to the ground object.", "uncertain": true, "alternatives": ["bushes", "buildings"]},
+  {"oid": "o6", "label": "sparse separated ground dashes", "canonical": "terrain.ground", "part_of": null, "bbox_px": [8, 188, 564, 368], "rows": [10, 19],
+   "spans": [{"row": 10, "col0": 7, "col1": 18, "text": "_ _,　_ __,,"}, {"row": 10, "col0": 32, "col1": 39, "text": ",,,,　,,"}, {"row": 10, "col0": 44, "col1": 56, "text": ",,,, ＿,, ,,,"}, {"row": 11, "col0": 0, "col1": 3, "text": "＿,,"}, {"row": 11, "col0": 22, "col1": 23, "text": ","}, {"row": 11, "col0": 25, "col1": 28, "text": ",,_"}, {"row": 11, "col0": 37, "col1": 42, "text": "_ _,,"}, {"row": 11, "col0": 47, "col1": 54, "text": "､＿,,　_,"}, {"row": 12, "col0": 2, "col1": 5, "text": "_,,"}, {"row": 12, "col0": 16, "col1": 19, "text": "_,,"}, {"row": 12, "col0": 22, "col1": 26, "text": "__,,"}, {"row": 12, "col0": 41, "col1": 50, "text": "_, _ _,,,"}, {"row": 13, "col0": 3, "col1": 10, "text": "_,,　_,,"}, {"row": 13, "col0": 21, "col1": 27, "text": "_,,_,,"}, {"row": 13, "col0": 30, "col1": 33, "text": "_,,"}, {"row": 13, "col0": 46, "col1": 53, "text": "_ _　_,,"}, {"row": 13, "col0": 55, "col1": 60, "text": "､,＿,,"}, {"row": 14, "col0": 0, "col1": 6, "text": "_ __,,"}, {"row": 14, "col0": 9, "col1": 12, "text": "_,,"}, {"row": 14, "col0": 15, "col1": 21, "text": ",,　_,,"}, {"row": 14, "col0": 44, "col1": 46, "text": "__"}, {"row": 14, "col0": 49, "col1": 58, "text": "_, _ _,,,"}, {"row": 14, "col0": 62, "col1": 73, "text": "､,,　_ __,,,"}, {"row": 15, "col0": 4, "col1": 9, "text": "_ _,,"}, {"row": 15, "col0": 15, "col1": 21, "text": "_ __,,"}, {"row": 15, "col0": 35, "col1": 42, "text": ",,,,　,,"}, {"row": 15, "col0": 49, "col1": 52, "text": "_,,"}, {"row": 15, "col0": 55, "col1": 57, "text": "__"}, {"row": 16, "col0": 1, "col1": 4, "text": "､,,"}, {"row": 16, "col0": 7, "col1": 11, "text": ",　,,"}, {"row": 16, "col0": 22, "col1": 26, "text": "､_,,"}, {"row": 16, "col0": 28, "col1": 33, "text": "_ _,,"}, {"row": 16, "col0": 44, "col1": 50, "text": "_,,_,,"}, {"row": 16, "col0": 54, "col1": 57, "text": ",,_"}, {"row": 17, "col0": 17, "col1": 18, "text": ","}, {"row": 17, "col0": 21, "col1": 23, "text": ",,"}, {"row": 17, "col0": 26, "col1": 28, "text": "､,"}, {"row": 17, "col0": 35, "col1": 39, "text": ",,,,"}, {"row": 17, "col0": 56, "col1": 62, "text": "_ _ ,,"}, {"row": 18, "col0": 1, "col1": 4, "text": "､,,"}, {"row": 18, "col0": 14, "col1": 21, "text": "__ _　,,"}, {"row": 18, "col0": 24, "col1": 28, "text": "_ _v"}, {"row": 18, "col0": 31, "col1": 34, "text": "､,,"}, {"row": 18, "col0": 39, "col1": 43, "text": "､_,,"}, {"row": 18, "col0": 50, "col1": 56, "text": "_v v,,"}, {"row": 18, "col0": 59, "col1": 64, "text": "､!;,_"}, {"row": 18, "col0": 68, "col1": 74, "text": "__ ,,_"}, {"row": 19, "col0": 2, "col1": 11, "text": "､,,＿,, ,,"}, {"row": 19, "col0": 26, "col1": 37, "text": ",,＿､ ,,＿　,,"}, {"row": 19, "col0": 41, "col1": 46, "text": ",,､,,"}, {"row": 19, "col0": 52, "col1": 58, "text": ",, ,,＿"}, {"row": 19, "col0": 61, "col1": 70, "text": ",,＿,　､.,."}],
+   "size": {"rows": 10, "width_px": 556}, "view": "raw",
+   "description": "Rows 10-19: short runs of _ , ､ ＿ (2-6 glyphs each, a few with a small v or !;) scattered across the ground with wide paper between them; the paper between them is the ground. A flat texture of ground marks; sparse grass tufts or stones are possible readings, the glyphs do not settle it. Not tone.", "uncertain": true, "alternatives": ["sparse grass tufts", "stones"]},
+  {"oid": "o7", "label": "small flower: ＠ head over a ψ stem at the lower right", "canonical": "nature.vegetation.flower", "part_of": null, "bbox_px": [560, 296, 596, 332], "rows": [16, 17],
+   "spans": [{"row": 16, "col0": 70, "col1": 73, "text": ",　＠"}, {"row": 17, "col0": 66, "col1": 71, "text": ",,ψ_,"}],
+   "size": {"rows": 2, "width_px": 36}, "view": "raw",
+   "description": "Rows 16-17 right: a ＠ spiral head over a ψ stem with ,, _, leaf ticks and a small , beside the head: a tiny bloom on a stem, the same ＠-over-stem construction as the flowers of the neighbouring pages. Snail or sparkle are the alternatives.", "uncertain": true, "alternatives": ["snail", "sparkle"]}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o1", "o2", "o3", "o4", "o5", "o6"], "roles": [], "plan_functions": ["contour", "silhouette", "continuation"], "field_tone": [],
+   "spans": [{"row": 1, "col0": 31, "col1": 44, "text": "(^ヽ ,ゝ´ ''`ｰ､"}, {"row": 2, "col0": 31, "col1": 34, "text": "ゝ　ﾍ"}, {"row": 2, "col0": 36, "col1": 44, "text": "ヽ　,,ﾊ,-､"}, {"row": 3, "col0": 30, "col1": 41, "text": "(\"⌒,, ⌒)　,ﾉ"}, {"row": 3, "col0": 43, "col1": 52, "text": ",,ノ｀⌒`,,)"}, {"row": 4, "col0": 9, "col1": 14, "text": "(⌒,,ヽ"}, {"row": 4, "col0": 32, "col1": 42, "text": "￣￣￣ ￣￣￣￣￣￣"}, {"row": 5, "col0": 7, "col1": 16, "text": "(,⌒´,,,,）"}, {"row": 5, "col0": 17, "col1": 23, "text": "｀⌒｀,,)"}, {"row": 6, "col0": 8, "col1": 14, "text": "￣￣ ￣￣￣"}, {"row": 7, "col0": 31, "col1": 36, "text": "/ヽ、,､"}, {"row": 8, "col0": 0, "col1": 15, "text": "_人/ヽ'´ゝ､_,､__ _"}, {"row": 8, "col0": 19, "col1": 51, "text": "_　_ _ __,､,､／｀yヽﾉ＼,ﾍヘ'ゝ/ゝУヾуヽへ'´"}, {"row": 8, "col0": 51, "col1": 67, "text": "Vゝ'^ヽ､,_,､__ _ _"}, {"row": 9, "col0": 0, "col1": 34, "text": "ーー─'────────'ｰｰ────'ー──'ー──'ー──'ｰｰ"}, {"row": 9, "col0": 34, "col1": 47, "text": "个~^ｨ~⌒ｨ~~^~~ヾ"}, {"row": 10, "col0": 7, "col1": 18, "text": "_ _,　_ __,,"}, {"row": 10, "col0": 32, "col1": 39, "text": ",,,,　,,"}, {"row": 10, "col0": 44, "col1": 56, "text": ",,,, ＿,, ,,,"}, {"row": 10, "col0": 58, "col1": 67, "text": "ﾞ\"个彳个^~ｨ~"}],
+   "bbox_px": [8, 26, 559, 206], "size": {"rows": 10, "width_px": 551}, "glyphs": "every glyph cell the box overlaps, rows 1-10: the right cloud's lobes and flat base (rows 1-4, row 0 cap not selected), the left cloud (rows 4-6), the horizon line (rows 7-8), the baseline (row 9), the first two tree-strip rows (row 9 to ヾ, row 10 ﾞ\"个彳个^~ｨ~) and the first dash row (row 10)",
+   "description": "Operator rect L102:r1: the stored selection, exactly the glyph cells overlapping the box (rows 1-10, partial rows included; the right cloud's row-0 cap lies above the box and is not selected). It is a glyph selection that crosses several objects: both clouds' outline arcs over flat ￣ bases, the thin jagged horizon line with its peaks, the heavy ー─ baseline and, incidentally, the upper edge of the tree strip and the first row of ground dashes. The label names the horizon/mountain line and the cloud; it does not name the strip edge or the dashes.",
+   "operator_rect": "L102:r1", "uncertain": false},
+  {"pid": "p2", "depicts": ["o1"], "roles": ["rim_cap", "shoulder", "return_base"], "plan_functions": ["contour", "silhouette", "protected_negative_space"], "field_tone": [],
+   "spans": [{"row": 4, "col0": 9, "col1": 14, "text": "(⌒,,ヽ"}, {"row": 5, "col0": 7, "col1": 16, "text": "(,⌒´,,,,）"}, {"row": 5, "col0": 17, "col1": 23, "text": "｀⌒｀,,)"}, {"row": 6, "col0": 8, "col1": 14, "text": "￣￣ ￣￣￣"}],
+   "bbox_px": [85, 80, 185, 134], "size": {"rows": 3, "width_px": 100}, "glyphs": "(⌒,,ヽ (,⌒´,,,,） ｀⌒｀,,) ￣￣ ￣￣￣",
+   "description": "The left cloud as a construction: outline arcs over a flat ￣ base with blank paper inside.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p3", "depicts": ["o2"], "roles": ["rim_cap", "shoulder", "return_base"], "plan_functions": ["contour", "silhouette", "protected_negative_space"], "field_tone": [],
+   "spans": [{"row": 0, "col0": 34, "col1": 39, "text": "(⌒,-､"}, {"row": 1, "col0": 31, "col1": 44, "text": "(^ヽ ,ゝ´ ''`ｰ､"}, {"row": 2, "col0": 31, "col1": 34, "text": "ゝ　ﾍ"}, {"row": 2, "col0": 36, "col1": 44, "text": "ヽ　,,ﾊ,-､"}, {"row": 3, "col0": 30, "col1": 41, "text": "(\"⌒,, ⌒)　,ﾉ"}, {"row": 3, "col0": 43, "col1": 52, "text": ",,ノ｀⌒`,,)"}, {"row": 4, "col0": 32, "col1": 42, "text": "￣￣￣ ￣￣￣￣￣￣"}],
+   "bbox_px": [338, 8, 502, 98], "size": {"rows": 5, "width_px": 164}, "glyphs": "(⌒,-､ (^ヽ ゝ ﾍ ヽ ,,ﾊ,-､ (\"⌒,, ⌒) ,,ノ｀⌒`,,) ￣￣￣",
+   "description": "The right cloud as a construction, including its row-0 cap: stacked lobes over a flat ￣ base, blank interior.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p4", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "continuation", "silhouette", "lost_and_found_edge"], "field_tone": [],
+   "spans": [{"row": 7, "col0": 31, "col1": 36, "text": "/ヽ、,､"}, {"row": 8, "col0": 0, "col1": 15, "text": "_人/ヽ'´ゝ､_,､__ _"}, {"row": 8, "col0": 19, "col1": 51, "text": "_　_ _ __,､,､／｀yヽﾉ＼,ﾍヘ'ゝ/ゝУヾуヽへ'´"}, {"row": 8, "col0": 51, "col1": 67, "text": "Vゝ'^ヽ､,_,､__ _ _"}],
+   "bbox_px": [8, 134, 531, 170], "size": {"rows": 2, "width_px": 523}, "glyphs": "_人 /ヽ ゝ､ ／｀yヽﾉ＼ ﾍヘ ゝ/ゝ У ヾ у ヽへ V ゝ'^ヽ､",
+   "description": "The horizon line on rows 7-8 as one connected thin line whose peaks are inflections of the line, with gaps on the left where only dashes carry it.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p5", "depicts": ["o4"], "roles": ["periodic_band"], "plan_functions": ["contour", "continuation", "contact"], "field_tone": [],
+   "spans": [{"row": 9, "col0": 0, "col1": 34, "text": "ーー─'────────'ｰｰ────'ー──'ー──'ー──'ｰｰ"}],
+   "bbox_px": [8, 170, 445, 188], "size": {"rows": 1, "width_px": 437}, "glyphs": "ー ─ ' ｰ",
+   "description": "The heavy baseline of repeated ー─ runs with ' ticks under the silhouette, up to the ｰｰ that opens the tree strip.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p6", "depicts": ["o5"], "roles": [], "plan_functions": ["texture", "contour", "continuation"], "field_tone": [],
+   "spans": [{"row": 9, "col0": 34, "col1": 49, "text": "个~^ｨ~⌒ｨ~~^~~ヾ^~"}, {"row": 10, "col0": 58, "col1": 71, "text": "ﾞ\"个彳个^~ｨ~　^^~"}, {"row": 11, "col0": 55, "col1": 67, "text": "ﾞ\"~イｱ~ ^^~ ~"}, {"row": 12, "col0": 67, "col1": 74, "text": "个チ ~~ ﾞ"}, {"row": 13, "col0": 64, "col1": 71, "text": "｀ﾞ\"~彳`\""}, {"row": 14, "col0": 74, "col1": 77, "text": "ﾞ~^"}],
+   "bbox_px": [445, 170, 586, 278], "size": {"rows": 6, "width_px": 141}, "glyphs": "个 彳 イ ｱ チ ~ ^ ﾞ \"",
+   "description": "The whole tree strip: short upright marks as trunks with ~^ tick groups, each row shifted right of the one above so the strip steps down toward the lower right.",
+   "operator_rect": null, "uncertain": true}
+ ],
+ "operator_links": [
+  {"ref": "L102:note", "event_line": 102, "verbatim": "", "verdict": "yes", "scope": "verdict yes with an empty note: the piece as recorded; the judgment is in r1. The event line (102) is not the piece index (103).", "covered_objects": [], "covered_passages": [], "interpretation": "A retention; the reason is in r1 only.", "kind": "retained"},
+  {"ref": "L102:r1", "event_line": 102, "verbatim": "PERFECT HORIZON MOUNTAIN LINE EXAMPLE AND CLOUD EXAMPLE ", "verdict": "yes",
+   "scope": "rect 539x170 px at (11,29): the stored selection, every glyph cell overlapping the box (rows 1-10), held exactly by passage p1. It holds both clouds (the right cloud's top row is above the box), the whole horizon line on rows 7-8 and the baseline on row 9, plus the upper edge of the tree strip (rows 9-10) and the first row of ground dashes (row 10) that the box also overlaps. The label names the horizon/mountain line and the cloud; it does not name the strip edge or the dashes, and does not cover the rest of the strip, the ground below row 10 or the ＠ψ flower.",
+   "covered_objects": [], "covered_passages": ["p1"],
+   "interpretation": "Interpretation: within the selection, the connected jagged horizon line (peaks as inflections, over its baseline) and the outline clouds on flat bases are the retained exemplars; the strip edge and dashes are only incidental selected glyphs. The brief also records a PDF-reference mapping (inset 009) that is only a candidate and is not used here. Which objects the selected glyphs sit in (o1-o6) is context only.",
+   "kind": "retained",
+   "scope_parts": [
+    {"part": "PERFECT HORIZON MOUNTAIN LINE EXAMPLE", "applies_to": ["p1"], "status": "retained", "reading": "INTERPRETATION: the selected horizon-line glyphs on rows 7-8 and the baseline glyphs on row 9"},
+    {"part": "AND CLOUD EXAMPLE", "applies_to": ["p1"], "status": "retained", "reading": "INTERPRETATION: the selected cloud glyphs on rows 1-6"}
+   ],
+   "rect_px": [11, 29, 539, 170],
+   "objects_inside_box_by_glyph": ["o1", "o2", "o3", "o4", "o5", "o6"]}
+ ],
+ "relations": [
+  {"a": "o3", "rel": "contacts", "b": "o4"},
+  {"a": "o5", "rel": "contacts", "b": "o4"},
+  {"a": "o5", "rel": "contacts", "b": "o3"}
+ ],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": [
+  "o4 baseline is a plain's far edge, a shore or a field edge",
+  "o5 far trees, bushes or buildings",
+  "o6 dashes read as sparse ground marks; grass tufts or stones are possible",
+  "o7 reads as a tiny flower from the ＠-over-stem construction"
+ ],
+ "review": {
+  "root_hand": {"date": "2026-12-08", "worker": "root (Claude Opus 5.5), serial hand pass for Codex review", "changes": ["measurements set to span extents: o1/p2 bbox x0 56 -> 85 (the cloud's first glyph `(` is at x=85); o3/p4 [8,134,580,170] w572 -> [8,134,531,170] w523; o4/p5 [8,170,450,188] w442 -> [8,170,445,188] w437; o6 [8,188,560,368] w552 -> [8,188,564,368] w556", "stray per-span `view` keys removed from the spans of o1 and p2 (spans carry only row/col/text)", "o6: uncertain true (it lists alternatives); 'thinning toward the bottom and left' removed (not borne out by the image: the dashes are scattered with no clear gradient); view.notes reworded likewise; 'stones' added as an alternative", "composition and lod: measured advance extents per part distinct from the raster ink bbox [8,8,596,368]", "alias 'T annotation ([\\'r1\\'])' removed; every object view '' set to 'raw'"], "checked_unchanged": ["whole picture and the right side at 3x (scratchpad/root/c103_r.png): clouds, horizon line with its peaks, baseline, the stepping tree strip, ground dashes and the ＠ψ flower kept as grouped", "p1 = stored L102:r1 selection; verbatim 'PERFECT HORIZON MOUNTAIN LINE EXAMPLE AND CLOUD EXAMPLE ' kept", "native_size 604x376 = PNG"], "production": "Native Read of media/9636c240/0103.png, 0103.rows.txt, the whole record and one sips crop; read-only: scratchpad/root/v.py and bb.py. Hand Edits only (one replace_all of ` \"view\": \"\",`); no script chose or wrote any label or span."},
+  "full_reinspection": {
+   "date": "2026-12-08", "worker": "rect-07 (Sonnet 5.5, whole-record re-inspection)", "result": "corrected",
+   "media_opened": ["media/9636c240/0103.png", "media/9636c240/0103.operator-rects.png", "scratchpad/R07/p103_right.png", "scratchpad/R07/p103_left.png (written, not opened separately; whole picture and right crop looked at)", "rows via column-indexed print and the stored rect selection"],
+   "crops": ["scratchpad/R07/p103_right.png"],
+   "objects_checked": 7, "passages_checked": 7,
+   "changes": [
+    "caption: the right cloud is a taller multi-lobed cloud; the tree marks are a diagonal strip of 个 trunks with ~^ ticks stepping down the right; the horizon continues to the right edge as falling dashes",
+    "o3 horizon: row 8 cols 51-67 (Vゝ'^ヽ､,_,､__ _ _), held by the tree object before, is the falling right end of the horizon line and now belongs to o3",
+    "o4 baseline: ｰｰ (row 9 cols 32-33) joined to the baseline; canonical changed from water.sea.horizon to terrain.plain.horizon (a land page; the root note on T #139 also rejects the sea reading for these lines); subjects fixed",
+    "o5 tree marks: the ground dashes on rows 11 (cols 48-53) and 13 (cols 55-59) that had been swept into the trees now belong to the ground object; the ﾞ~^ tail on row 14 (cols 74-76) moves from the ground to the tree strip; canonical forest (a strip read as a mass, trees/bushes/buildings alternatives)",
+    "o7 flower: the ＠ head (row 16 col 72) had been left in the ground-dash object; moved into o7 (it is the flower's head)",
+    "o1: the flat base row 6 was missing from its spans; added",
+    "rect passages rebuilt to the stored selection (overlap rule): the old p1 held the right cloud's row-0 cap that lies above the box; the old horizon passage stopped at row 8 col 51 and held row 9 only to col 31, omitting row 8 cols 51-66, row 9 cols 32-46 and the row-10 cells the box also overlaps. Now p1-p6 together hold exactly the selected cells; p1/p2 clouds, p3 horizon, p4 baseline, p5/p6 the selected edges of the tree strip and dashes (location only)",
+    "removed the duplicate ground-dash passage that repeated o6's spans (description now in o6); added p7, the whole tree strip passage",
+    "link L102:r1 reworded: it names the horizon line and the cloud only, not the tree strip edge or the dashes"
+   ],
+   "disputed": "none",
+   "production": "scripts run: crop.py (crop and 4x/3x magnify), rows.py (prints rows with column indices and the stored rect selection via rect_selected_cells), uncov.py (lists ink cells held by no object), val.py (validators). None chose a glyph or wrote a label; all spans typed by hand from the rows against the image."
+  },
+  "rect_reinspection": {
+   "date": "2026-12-08", "worker": "rect-07 (Sonnet 5.5)",
+   "rects": [
+    {"ref": "L102:r1", "crop": "scratchpad/R07/p103_right.png", "result": "corrected", "changes": ["passages rebuilt to exactly the stored selection (dropped the cloud's unselected row 0, added the omitted horizon, baseline, tree-strip and dash cells); link scope now names which selected glyph groups the label covers and which it does not"]}
+   ]
+  },
+  "independent_reinspection_review": {
+   "date": "2026-12-08", "reviewer": "IR07a", "result": "corrected",
+   "changes": [
+    "rect L102:r1: the worker split the selection into six per-object fragments (p1-p6, each tagged operator_rect), which were object crops cut by the box (the right cloud without its row-0 cap, the tree strip and dashes as 'edges'). Replaced by one passage p1 holding exactly the stored selection (rows 1-10, cell overlap, 20 hand-typed spans) with depicts listing the objects the glyphs sit in as context only",
+    "the whole-object passages (left cloud, right cloud with its row-0 cap, horizon, baseline, tree strip) are now separate passages p2-p6 with no operator_rect; the old p7 became p6",
+    "link L102:r1: covered_objects emptied (a rect covers a glyph selection, not objects), covered_passages [p1], scope_parts point to p1 and name the glyph rows; objects the glyphs sit in kept as context in objects_inside_box_by_glyph",
+    "o5: bbox and size measured from its spans ([445,170,586,278], width 141; the worker's box ended at x=596, y=260)",
+    "removed history wording ('held before', 'old description') from object descriptions o1, o3, o5, o7"
+   ],
+   "disputed": "none: the worker's visual readings were confirmed by eye on the full PNG and 3x/4x crops (clouds with flat bases, the row-8 jagged ridge over the row-9 heavy baseline, the diagonal strip of 个 trunks with ~^ ticks, sparse ground dashes, the ＠ over ψ bloom). Open and left as the worker had them: baseline = plain edge vs shore/field edge, strip = grove vs bushes/buildings, ＠ψ = flower vs snail/sparkle",
+   "crops": ["scratchpad/IR07a/c103_right.png (4x x400-604 y120-340)", "scratchpad/IR07a/c103_hor.png (3x x0-420 y120-200)", "scratchpad/IR07a/c103_clouds.png (3x x40-520 y0-140)", "scratchpad/IR07a/c103_ov_right.png (4x overlay x400-604 y120-260)"],
+   "full_json_read": true
+  }
+ }
+}

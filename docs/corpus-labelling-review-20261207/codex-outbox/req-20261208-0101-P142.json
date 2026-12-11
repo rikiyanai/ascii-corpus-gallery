@@ -1,0 +1,56 @@
+{
+  "request_id": "req-20261208-0101-P142",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:142",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0142.json",
+  "annotation_sha256": "fa7d4f0606da9b583733439652df5c2f1682ddd4468d660b3209b3bb6c36a836",
+  "reviewed_at": "2026-12-08T21:36:39.046830+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete22-row native and original approval/overlay retained from direct0100 review, all unchanged25 object spans/grouping rechecked against frozen0100, all revised fields and6 complete passage span sets/descriptions/skill links read personally; four new enlarged regions and fresh exact-hash boxed screenshot personally opened before decision. Static interpretation only.",
+  "resolved": [
+    "D1: differentiated multi-row eye words now explain upper/dark ink, inner/outer turns, unequal openings and protected paper, with exact applicable portrait and glyph-combination skill locators. Lid/iris/anatomy interpretation remains qualified.",
+    "D2: passage now includes both flanks and their punctuation, top/return and open middle; bounded tone describes a rounded surface turn owned by o24. The uncertain run beyond the right base remains qualified, not invented as a confirmed shadow.",
+    "D3: hand-like two-row return, long contours and their paper channel are described jointly; separate outer/interior rising/falling courses explain the right sweep without forcing sleeve/hair/finger identity. Course/chain is a perceptual continuation, not proof of zero-gap ink continuity or physical attachment.",
+    "Original static approval and original exact text preserved. Archive caption136 supplies SheenaRingo subject attribution separately from operator approval and unresolved source photograph. No tracing process, animation or LOD series inferred.",
+    "Only object descriptions16/17/20 changed; unchanged object grouping/spans remain within personally reviewed original drawing. Broad bottom-mark field remains explicitly uncertain and does not claim separate identified objects."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0142.png",
+    "native_image_sha256": "e49d348f8a347299618721caafec6ea2a9da6f1098d74b009fefe1558a329c51",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "original_overlay": "collections/aahub-analyses/corpus-labelling/media/39813187/0142.operator-rects.png; no original rectangles",
+    "original_approval_image": "/Users/rikihernandez/.agents/skills/ascii-art-authoring/assets/portrait-references-20261115/approved-original-142.png",
+    "crops_personally_viewed": [
+      "scratchpad/root/r2_eyes.png",
+      "scratchpad/root/r2_hand.png",
+      "scratchpad/root/r2_sweep.png",
+      "scratchpad/root/r2_cyl.png"
+    ],
+    "boxed_screenshot_directly_viewed_before_decision": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": [
+      "Actual native decision/source/image/skill Reads21:24:02–11Z and four crop Reads21:24:41–44Z verified; full technique audit21:27:19.511Z, photo findings21:27:20.110Z and updated goal Labels/Execution21:27:25.739Z actually read.",
+      "All actual producing Bash expanded/read: fixed manually typed interval printers ivx.py and ivp142.py only read original rows/glyph geometry and print text/extents/bboxes. No semantic label or span records selected or written by script.",
+      "14 successful native source Write/Edit calls from initial write through revision replay exactly to fa7d4f06. Failed literal Edit21:33:26.821Z excluded, then source reread and successful corrected literal Edit. No scripted source mutations.",
+      "Read-only validators/bbox/duplicate-key/render commands inspected. No new Muse report applied to revision; candidates remain hypotheses. Root is waiting on0101 before advancing."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "literal_successful_native_replay_exact": true,
+    "validators": "annotation[],operator_links[],rect_leaks[],selection_missing[];1083ink,0unowned/nonancestor-shared/child outside parent. Supplementary to personal visual review."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0101-P142/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0101-P142/boxed-view.html",
+    "boxed_view_sha256": "4ea16e8f1c4061958fe5ba65429dcbf9ed4321f61e55118dcf986ca6fdb9dbcd",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P142-req0101.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P142.html"
+  },
+  "next_action": "Read decision and perform standalone merge-reviewed for exact fa7d4f06 and this decision only. Continue serially to R01 actor317 with full original art/rows/approval and concrete technique connections; read MuseR01 STATUS limitations before candidate use. Retired Claude workers stay retired. Changed annotation bytes require fresh review. Older140/441/T50 enrichments remain separate pending manual revisions, not retroactive changes to approved snapshots."
+}

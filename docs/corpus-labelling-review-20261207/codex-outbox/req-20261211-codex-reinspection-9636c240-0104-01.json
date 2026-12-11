@@ -1,0 +1,44 @@
+{
+ "request_id":"req-20261211-codex-reinspection-9636c240-0104-01",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:104",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0104.json",
+ "annotation_sha256":"41cf1c84d3d3c4eb69db70f25e27668a9f2f9961559500e18982fc34e0647f30",
+ "annotation_bytes":25931,
+ "author":"Codex root manual",
+ "reviewer":"Codex independent /root/author_train_185",
+ "reviewed_at":"2026-12-11T12:32:46Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "independent_review":{"agent_id":"/root/author_train_185","thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","author_agent_id":"/root","scope":"Different actual author. Personal full source/native/legacy/unmarkedoverlay/20drawingrows+terminalLF/all101spans/tenextents/tenfreshpanels/manualcrops/preceding103 comparison/currentfull applicable references and continued unchanged readings/actual soleAdd+note+results/sevenpayloads/fresh hash view/actual bounded browser."},
+ "approved":{"piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:104","annotation_sha256":"41cf1c84d3d3c4eb69db70f25e27668a9f2f9961559500e18982fc34e0647f30"},
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0104.png",
+  "native_image_sha256":"698ccdbea484910764c9d2042a293b66e02855074eb2ec6872ff6f05fe565cf6",
+  "complete_drawing_rows_personally_read":20,
+  "LF_entries":21,
+  "all_spans_personally_reviewed":101,
+  "all_extents_personally_reviewed":10,
+  "actual_browser":"Actual parent loop93267→completed93269→output93270 selectedp1,p3,p4; Close/Showall93272→completed93274→output93275. FourfullPageJPEGdespitepngsuffix/fullAXpairs independentlydecoded/bytecompared/personallyopened/read. P1leftsky/p4leftsamplesvisible, fixedrightcard occludesrightsky/mostp3/rightgroundsamples. Separateclosedall entire604x376native/tenextentsunobscured/no popover/Hideall1, stale p4pinAXonly. Exacthash/descriptions/category/skills present. No controlledphysicalhover/everyselectorclaim."
+ },
+ "findings":[
+  "The new accounts match two actualcolonspacingbands+clearrow6, unequalpeak/ridge/baselinecourses, discrete rightobliquepackets with no forcedsingletrunk/leaves/physicalattachment, variedsinglecomma/bareunderscore/comma-only/mixedaltitudegroundgroups and qualifiedtwo-rowflower. Fiveoccurrencepassages explain neighbors/paper/skills; p4 explicitlysampledcomparison. Registeredcategories/functions/roles[]/fieldtone[]/relations[]appropriate. No material/weatherlight/process/removedvariant/motion/LOD/runtimeclaim.",
+  "Currentoriginalverdictstore21a48f34… andactualphysical101–103events verified. Physical103/index104 YES is exactly SAME AS PREV with trailing space andno rectangles. Preceding103 lowerrows7–19 identical; upperclouds differ from104colonbands. Candidatepreviousreferent retained without coordinates/cloud/blanketcolonapproval transfer. Originalgzip/currentTXT/legacyTXT/currentoriginbytes agree. Prior0522 immutabledecision/fullREVIEW read andpreserved; historicalPDF/captions notnewoperatorauthority.",
+  "ActualAddcall92930→FC92932ordinal92931→success92933 literalinput/completedcontent replayexact25931B. Nativehandnote92905→FC92906 before samecall suppliedmeasure92908/result92909; all73object+28passageintervalsmatchtypednote. Sevenactualpayloadsbyteequal/sixpreAdd at92739/92743,92830/92835,92895/92901; postboard92950/92954. All21submittedrecords equaloriginal,104boundedrecords retained. ExtraLFconveniencecopy disclosed, soleAdd/noUpdate. Historicalautomaticrowsegmentaddresses preserved; newmanualadoption notretroactivehistory. Helper92932 eligibilityonly; no newsemanticselector/scriptedlabelwrite established.",
+  "All57authorfiles and18currentr1skillcopies verify. Fresh complete router/art/vegetation/glyph/annotationevidence/transfer readings and unchanged continuing fullroutedreadings distinguished fromcopychecks. Abbreviatedoverlaypreview cured by pixelequality/fullnearest2x inspection. Freshviewd4fdcc19…exactfields/101strings/tenbounds andactualnewbrowser independentlyaudited. No author/source/canonical/sharedmutation by reviewer."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0104-01/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0104-01/boxed-view.html",
+  "boxed_view_sha256":"d4fdcc196248622e6e59d4265cd83c804d4c5506920c41c7be7c3ccba018f98c",
+  "review_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0104-01",
+  "review":"REVIEW.md",
+  "review_sha256":"5e979f09760b25ec0b44d76454003760ebeae16792c381436811c05dd846cb1b",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0104-01/files-sha256.json",
+  "snapshot_manifest_sha256":"bf359dee8b6f5f25ded14952a9b59d6e801fdf79101ae2b069c690952cce9b1e",
+  "files_verified":123,
+  "production":"independent-production-audit.json;actual-author-bounded-production.json;actual-source-92930.patch;actual-note-92905.patch;actual-author-image-payloads/",
+  "browser":"independent-browser-audit.json;actual-browser-calls-results.json;browser-*.png;browser-*.ax.txt;actual-browser-image-payloads/",
+  "checks":"independent-checks.json;current-skill-bindings.json;original-events.json;original-neighbor-events101-103.json;submitted-view/"
+ },
+ "limits":"Exact staticdescriptiveannotation only. Originalnote remains scoped andpreviousreferentcandidate; no newlocalhumanapproval, physicaltopology/process/temporal/LOD/renderer/FPS acceptance. Browser p1,p3,p4,closedall only with cardocclusion/staleAX disclosed. Parentaloneintegrates unchangedguard; changedsource needsnewindependentreview. AlloldClaude sources/0522return preserved."
+}

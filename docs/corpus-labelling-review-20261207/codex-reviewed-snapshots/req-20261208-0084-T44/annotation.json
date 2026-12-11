@@ -1,0 +1,782 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:44",
+ "aliases": [
+  "T #44",
+  "aa-0044",
+  "9636c2401facd04b90778f4bfea720c3/aa-0044",
+  "T#44",
+  "#44",
+  "9636c240 #44",
+  "地形（木・草原・荒野・砂漠・地割れ・クレーター）",
+  "【木】"
+ ],
+ "inspected": {
+  "media_viewed": [
+   "png",
+   "operator_overlay",
+   "rows_txt",
+   "crops"
+  ],
+  "crops": [
+   "RI10/crops/c44_crown.png",
+   "RI10/crops/c44_trunk.png",
+   "RI10/crops/c44_sheet.png",
+   "RI10/crops/c44_cart.png"
+  ]
+ },
+ "whole_picture": {
+  "caption": "A tree with a speckled crown carrying scattered * accent marks (fruit, stars or blossom, open) over a dense bark-column trunk, standing above a flat tick row at ground level (lawn strip, distant grass line or ground edge, open); below it a large trapezoid with a top edge and two slanted sides, open at the bottom (sheet, road or stage, open), holds three AA characters and a small stand. At the right, a cart (or food tray on wheels) loaded with a pile of five ■ items (rice balls or blocks), on two ring wheels, is pushed by a character in a matching ■ cap.",
+  "view": {
+   "projection": "parallel",
+   "parallel_kind": "oblique",
+   "framing": "tree elevation above; the trapezoid below is seen from above at a slant",
+   "orientation": "frontal",
+   "setting": "exterior",
+   "notes": "two projections in one sheet: the tree in elevation, the trapezoid in plan-oblique"
+  },
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "crown rows 0-5 at the upper left (x 8-317); trunk rows 3-14 (x 71-140) with the base flare on row 15; tick band row 13 across the width (x 8-587); trapezoid rows 14-20 (x 74-465) with three characters and a stand inside; cart rows 15-19 (x 450-564) and its pusher (x 557-642) at the right",
+  "tone": "crown marks and trunk shuffles are the only tone; the row-13 band is tick runs",
+  "negative_space": "sky is paper; the trapezoid interior is paper around the characters",
+  "lod": "tree 16 rows (0-15), 309 px; crown 6 rows; * accents 8 px each; trunk 12 rows, 47-69 px; characters 4-5 rows, 41-85 px (o12 41, o13 80, o14 46, pusher o10 85); stand o15 24 px; held oval o16 48 px; cart 5 rows, 114 px, with a 1-row wheel pair",
+  "page_heading_or_caption_text": null,
+  "page_section": "【木】",
+  "page_callout": null,
+  "subjects": [
+   "vegetation > tree",
+   "tree > crown",
+   "* accent marks in the crown (fruit, stars or blossom, open)",
+   "tree > trunk",
+   "tree > root (base flare)",
+   "terrain > ground band (lawn strip, distant grass line or ground edge, open)",
+   "prop",
+   "character > AA mascot"
+  ],
+  "subjects_canonical": [
+   "nature.vegetation.tree",
+   "nature.vegetation.tree.crown",
+   "nature.vegetation.tree.trunk",
+   "nature.vegetation.tree.root",
+   "terrain.ground",
+   "prop",
+   "character.aa_mascot"
+  ]
+ },
+ "back_references": [],
+ "vocabulary_gaps": [],
+ "uncertain": [
+  "o3s01-o3s26 * marks as fruit: the operator's wording for the contrast; stars or blossom are alternatives",
+  "o6 row-13 band: lawn strip, distant grass line or ground edge",
+  "o7 trapezoid (three edges, open bottom): a picnic sheet, a road or path in perspective, or a stage",
+  "o8 cart: pushcart with a load (o8a rice balls or blocks); a food tray on wheels is the alternative; o8c ┏ as the handle or the pusher's hand",
+  "o15 stand: stool or stand with a cup, stone lantern, or box/shelf",
+  "o11 is a group; its members are o12-o16",
+  "o16 （⊂⊃）: held ring or hoop, dish or plate, or o12's own folded paws; the holding is inferred",
+  "the column widening onto the ground, the characters standing in the trapezoid and the pusher pushing the cart are inferred readings, qualified in prose; no categorical contact or attachment relation is recorded"
+ ],
+ "review": {
+  "worker": "RI10",
+  "date": "2026-12-08",
+  "previous_review": {
+   "worker": "visual-batch6-b",
+   "reviewer": "review-batch6-b",
+   "note": "superseded by this full re-inspection; no independent acceptance of these bytes yet"
+  },
+  "rect_reinspection": {
+   "date": "2026-12-08",
+   "worker": "RI10",
+   "rects": [
+    {
+     "ref": "L44:r1",
+     "crop": "RI10/crops/c44_crown.png",
+     "result": "corrected",
+     "changes": [
+      "old p1 (the whole crown, rows 0-5) carried the rect; the box covers only a block of crown marks on rows 1-6 and also catches the top of the trunk (rows 3-6 right of its centre); replaced by p7 equal to the stored selection"
+     ]
+    },
+    {
+     "ref": "L44:r2",
+     "crop": "RI10/crops/c44_trunk.png",
+     "result": "corrected",
+     "changes": [
+      "old p2 (the whole trunk column, rows 3-14) carried the rect and the link called the box the lower trunk column and the lawn's left end; the stored selection is rows 10-13 and also holds lawn ticks on row 13; replaced by p8 equal to the stored selection",
+      "interpretation now says the rejection is of the dense tonal lines in that glyph group, not of the whole trunk"
+     ]
+    },
+    {
+     "ref": "L44:r3",
+     "crop": "RI10/crops/c44_cart.png",
+     "result": "corrected",
+     "changes": [
+      "old p5 held only the row-19 wheels; the stored selection also holds the cart bed edge |￣￣￣￣￣￣| on row 18 and two ＼ strokes of the trapezoid's right edge; replaced by p9 equal to the stored selection (rect_selection_missing would have flagged the dropped cells)"
+     ]
+    }
+   ]
+  },
+  "full_reinspection": {
+   "date": "2026-12-08",
+   "worker": "RI10",
+   "result": "corrected",
+   "changes": [
+    "the crown was split into o2 (ヾ \" ; marks) and o3 (* marks) cell by cell; that is a cut by mark type within one speckle field, so o2 now holds the whole field including the * cells and o3 keeps the * marks as accents inside it (part_of o2)",
+    "o7 was called a picnic sheet with no alternatives; the glyphs only give a trapezoid of slanted edges and a top run, so it is neutral with alternatives",
+    "o6 (row-13 band) is marked uncertain and p4 lost its grass_patch role; p3 lost return_base",
+    "no unowned ink and no overlap of unrelated objects were found; characters, cart, wheels and trunk were re-checked against the image and kept"
+   ],
+   "objects_checked": 14,
+   "passages_checked": 9,
+   "crops": [
+    "RI10/crops/c44_crown.png",
+    "RI10/crops/c44_trunk.png",
+    "RI10/crops/c44_sheet.png",
+    "RI10/crops/c44_cart.png"
+   ]
+  },
+  "independent_reinspection_review": {
+   "date": "2026-12-08",
+   "reviewer": "IR10a",
+   "result": "corrected",
+   "changes": [
+    "o3 (the * accent marks) carried the definite class nature.vegetation.fruit although the record lists fruit, stars and blossom as open readings; now canonical uncertain with alternatives fruit (operator's wording), stars, blossom; caption and subjects reworded and fruit removed from subjects_canonical",
+    "p1 (foliage_texture on the crown field) depicted the open o3; depicts is now o2 only (the * cells stay inside the crown field spans)",
+    "o6 (row-13 tick band) was canonical terrain.grassland although its alternatives are lawn strip, distant grass line or ground edge; now terrain.ground (generic ground plane holds under all three); caption and subjects reworded",
+    "o9 (wheels) is part_of o8 but its row-19 cells were not held by the parent; o8 now holds them (rows 15-19, bbox and size updated), as other parents in this record hold their children",
+    "p9 (GOOD FOR WHEEL rect passage, role whole_circle) depicted the open trapezoid o7; depicts is now o8 and o9 (the box still holds the two ＼ strokes, as the description says)",
+    "o11 (group of three characters) was uncertain:true with no alternatives although its class is certain and its members are separated as o12-o14; now uncertain:false. o14 was uncertain:true with no alternatives; alternatives added (stool or box)",
+    "o1 label said a starry crown; reworded to a speckled crown with * accents (the stars reading is open)",
+    "p8 description claimed the lawn ticks are 'not what is meant'; the note does not say, so the wording now says the note does not state whether they are part of the rejection",
+    "checked and kept: crown field, trunk column, base flare, trapezoid edges, cart load, pusher, characters; every other span (674 ink cells all owned, no non-ancestor sharing); p7, p8 and p9 equal the stored selections (72, 82 and 20 cells); verbatims exact (r1 and r2 end in a space as stored)"
+   ],
+   "disputed": [
+    "o2/o3: the * marks are interleaved with the ヾ \" ; marks as one speckle field; kept as accents inside the crown (part_of o2). If the * marks are stars or blossom they might sit outside the crown class; region x8-317, y8-116.",
+    "o8 cart: the ■ blocks in (,,■) holders with ,.-､ tops look like rice balls (the pusher's head cap /■＼ repeats the shape); kept as a prop with the alternative food tray on wheels. Region x450-564, y278-368."
+   ],
+   "full_json_read": true
+  },
+  "root_hand": {
+   "date": "2026-12-08",
+   "request": "req-20261208-0082-T44 (rejected), req-20261208-0083-T44 (rejected), req-20261208-0084-T44",
+   "worker": "root (serial hand labelling, no agents)",
+   "changes": [
+    "T115 rule: o3 (26 isolated * marks in one leaf) is now a span-free group of 26 one-glyph children o3s01-o3s26 (still part_of the crown o2). Cited neighbours were checked; o3s21 has a \" between it and the trunk's ノ.",
+    "cart, viewed on a 3x crop of rows 14-20 (scratchpad/root/c44_low.png, region confirmed): o8 is a span-free group of the load o8a (five ■ items, with a rice-ball alternative), the bed o8b and the handle o8c, plus the wheels o9. The ┏ (row 17, x 546-562) rises over the bed's right end and is gripped by the pusher's と, so it moves from the pusher o10 to the cart as its handle, with the pusher's hand kept as an alternative. The o10 box is now x 557-642.",
+    "o14 bundled a character with a separate stack. 日 / {≡} / ||-|| / ||-|| stand in one narrow column at x 320-344, left of the character's ∩∩ / ('∀` ) / ⊂ ） / U~ヽ) at x 344-390. The stack is now the prop o15 (stand; stool with cup, stone lantern or box as alternatives). o14 keeps the character, uncertain false. p6 no longer includes the stand's cells.",
+    "o7: 'a trapezoid of four edges' was wrong; three edges are drawn and the bottom is open (Muse #3). Edge steps are measured (16-17 px and 15-18 px per row).",
+    "o13: Muse #4 checked in pixels and rejected. Its / (x 231-239) and ﾉ (x 283-291) stand under the face's edges (x 228-298) as body sides; the measured positions are written in.",
+    "relations removed as categorical: o5 attaches_to o4, o6 contacts o5 (Muse #1 proposed o6 contacts o4 instead; no contact relation is recorded), o11/o12/o13/o14 contacts o7, and o10 contacts o8. 'o11 overlaps o7' (geometric) is added; 'o8 overlaps o7' is kept. The inferred readings are qualified in prose.",
+    "p2 drops periodic_band (Muse #2: each row is a different shuffle). p3 drops role contact_junction and plan function contact, and keeps one located, qualified junction.",
+    "rects: glyph membership is stated separately from box containment in p7, p8 and p9. covered_objects: L44:r1 = the nine wholly selected * accents; L44:r3 = [o8b, o9]; L44:r2 none. p9 depicts o8b and o9. Bboxes fixed for p6 (y 260-350, x 150-610) and p9 (y 332-386). Verbatims, kinds and scopes are unchanged.",
+    "o4 trunk width is measured (47-56 px upright, 63-69 px at the top) instead of 'about 15 glyphs'. Caption, composition, lod and the uncertain list are updated. The junk alias `T annotation (['r1–3'])` is removed; object view '' -> 'raw'.",
+    "Muse #5 (p9 depicts and the ＼ caught by the box) is preserved: p9 now depicts o8b and o9 only, and its description keeps the caught ＼ strokes.",
+    "kept unchanged: crown field o2, trunk, base flare, tick band, trapezoid spans, characters o12 and o13, 'o4 supports o2' and L44:note.",
+    "req-0083 (after Codex reject req-0082), D1: o12 classed the whole （　つ（⊂⊃） run as certain arms. On re-reading the 3x crop (scratchpad/root/c44_low.png) beside row 18's cell positions, つ (x 169-184) is the projecting paw and （⊂⊃） (x 184-232) is a distinct closed horizontal oval directly to its right. The oval is now o16, part_of the group o11, uncertain: held ring or hoop, dish or plate, or the character's folded paws. o12 keeps （　つ (box now x 150-191, 41 px), and the holding is qualified. The o11 description and the uncertain list are updated. No operator selection changed.",
+    "req-0084 (after Codex reject req-0083), D2: the D1 repair made o12 41 px wide, but whole_picture.lod still gave characters as 46-85 px. It now reads 41-85 px, listing the four widths (o12 41, o13 80, o14 46, pusher o10 85) and the stand o15 (24 px) and oval o16 (48 px). No other size prose depends on o12's width; o11's description gives no widths."
+   ],
+   "production": "Native Read of media/9636c240/0044.png, the complete 0044.rows.txt, the whole record and the Muse T44 report. sips 3x crop c44_low.png (rows 14-20, x 150-650) read natively, region confirmed. x extents of the existing o3/o4/o7/o8/o10/o12-o14 spans; per-cell positions for the split rows; neighbour-cell checks for cited adjacencies; per-object ink counts inside the stored p7, p8 and p9 selections. Edit tool only (replace_all only for the empty object view). Read-only after: v.py, bb.py and a duplicate-key check. No range generator, class or regex run to choose cells, and no agent."
+  }
+ },
+ "native_size": {
+  "rows": 21,
+  "width_px": 650,
+  "height_px": 394,
+  "occupied_rows": [0, 20],
+  "ink_bbox_px": [8, 8, 642, 386]
+ },
+ "objects": [
+  {
+   "oid": "o1",
+   "label": "tree with a speckled crown (with * accents), bark-column trunk and open root base",
+   "canonical": "nature.vegetation.tree",
+   "part_of": null,
+   "bbox_px": [8, 8, 317, 296],
+   "rows": [0, 15],
+   "spans": [
+    {"row": 0, "col0": 0, "col1": 50, "text": ";　; ヾ \"　;\"* ; ;ヾ\";　* ;\" ; ;ヾ;*ヾ ;　;\";ヾ; ;\" ; 　*; ;"},
+    {"row": 1, "col0": 0, "col1": 50, "text": "; ;*ヾ;ヾ ;*;ヾ; \"; *; ;ヾ\";　*ヾ\" ;;ヾ; ; \"; 　;*\"ヾ; ; \";"},
+    {"row": 2, "col0": 0, "col1": 44, "text": "ヾ\";*　ヾ\" ;*;　; ;ヾ*; ヾ \"; *ヾ*;\"ヾ; ; ;\" ;ヾ;*; ヾ"},
+    {"row": 3, "col0": 0, "col1": 51, "text": "ヾ\" ; ; *ヾ;ヽi;i; i;; i;;iﾉヾ\"ヾ; ;* ;\" ;　*ヾ\" ;;ヾ; ; \";"},
+    {"row": 4, "col0": 0, "col1": 49, "text": "* ;\" ; ;ヾ;*ヽ|l;; |!ll|il|ノ\"*ヾ;;\"ヾ ; ;　\"ヾ; ; \";*　\""},
+    {"row": 5, "col0": 0, "col1": 41, "text": "ヾ\"*　;\" ;ヾ;|;|!|!i|;l!l|; \"; *ヾ;\"ヾ*; ; ;\"*"},
+    {"row": 6, "col0": 7, "col1": 21, "text": "|!lli ;;|!i;;|"},
+    {"row": 7, "col0": 7, "col1": 21, "text": "|;|l!|ill|!il|"},
+    {"row": 8, "col0": 7, "col1": 21, "text": "|il;; |i|lil!|"},
+    {"row": 9, "col0": 7, "col1": 21, "text": "|!!l!|lil|i;;|"},
+    {"row": 10, "col0": 7, "col1": 22, "text": "|i !il;;|llil;|"},
+    {"row": 11, "col0": 7, "col1": 22, "text": "|l!il|;;|;;|ll|"},
+    {"row": 12, "col0": 7, "col1": 22, "text": "|l;; il!|!ii;;|"},
+    {"row": 13, "col0": 22, "col1": 37, "text": "|!ll|!il|!l|il|"},
+    {"row": 14, "col0": 7, "col1": 23, "text": "|!i;;|!l!i|l;;;|"},
+    {"row": 15, "col0": 6, "col1": 23, "text": "/i!l;; !il il;!iヽ"}
+   ],
+   "size": {"rows": 16, "width_px": 309},
+   "view": "raw",
+   "description": "One tree: a crown of ヾ \" ; and * marks over a dense column of | ! l i ; marks with a flared base. Spans are its own glyphs only; the AA characters and the row-13 band are separate objects. Holds the spans of its parts.",
+   "uncertain": false
+  },
+  {
+   "oid": "o2",
+   "label": "crown of leaf marks and * accents",
+   "canonical": "nature.vegetation.tree.crown",
+   "part_of": "o1",
+   "bbox_px": [8, 8, 317, 116],
+   "rows": [0, 5],
+   "spans": [
+    {"row": 0, "col0": 0, "col1": 50, "text": ";　; ヾ \"　;\"* ; ;ヾ\";　* ;\" ; ;ヾ;*ヾ ;　;\";ヾ; ;\" ; 　*; ;"},
+    {"row": 1, "col0": 0, "col1": 50, "text": "; ;*ヾ;ヾ ;*;ヾ; \"; *; ;ヾ\";　*ヾ\" ;;ヾ; ; \"; 　;*\"ヾ; ; \";"},
+    {"row": 2, "col0": 0, "col1": 44, "text": "ヾ\";*　ヾ\" ;*;　; ;ヾ*; ヾ \"; *ヾ*;\"ヾ; ; ;\" ;ヾ;*; ヾ"},
+    {"row": 3, "col0": 0, "col1": 10, "text": "ヾ\" ; ; *ヾ;"},
+    {"row": 3, "col0": 25, "col1": 51, "text": "ヾ\"ヾ; ;* ;\" ;　*ヾ\" ;;ヾ; ; \";"},
+    {"row": 4, "col0": 0, "col1": 11, "text": "* ;\" ; ;ヾ;*"},
+    {"row": 4, "col0": 26, "col1": 49, "text": "\"*ヾ;;\"ヾ ; ;　\"ヾ; ; \";*　\""},
+    {"row": 5, "col0": 0, "col1": 10, "text": "ヾ\"*　;\" ;ヾ;"},
+    {"row": 5, "col0": 23, "col1": 41, "text": "; \"; *ヾ;\"ヾ*; ; ;\"*"}
+   ],
+   "size": {"rows": 6, "width_px": 309},
+   "view": "raw",
+   "description": "Rows 0-5: ヾ \" ; marks with * accents scattered among them and paper between; the crown is the field of marks and its ragged edge, with no outline. The field is held whole here, * cells included.",
+   "uncertain": false
+  },
+  {
+   "oid": "o3",
+   "label": "fruit-like * marks in the crown",
+   "canonical": "uncertain",
+   "part_of": "o2",
+   "bbox_px": [8, 8, 306, 116],
+   "rows": [0, 5],
+   "spans": [],
+   "size": {"rows": 6, "width_px": 298},
+   "view": "raw",
+   "description": "Group only (T115 rule). There are 26 isolated * marks set among the leaf marks on rows 0-5, each its own 1-glyph 8 px child (o3s01-o3s26). The group box spans them all and is not the size of any one. The * is a different mark shape from ヾ \" ;, so the marks stand out. Fruit is the operator's wording for the * contrast (\"NICE CONTRACT FOR FRUIT\"); the glyph could also be a star or flower.",
+   "uncertain": true,
+   "alternatives": ["fruit (the operator's wording)", "stars", "blossom"]
+  },
+  {"oid": "o3s01", "label": "* (row 0)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [77, 8, 85, 26], "rows": [0, 0], "spans": [{"row": 0, "col0": 10, "col1": 11, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 0, x 77-85.", "uncertain": true},
+  {"oid": "o3s02", "label": "* (row 0)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [135, 8, 143, 26], "rows": [0, 0], "spans": [{"row": 0, "col0": 19, "col1": 20, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 0, x 135-143.", "uncertain": true},
+  {"oid": "o3s03", "label": "* (row 0)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [190, 8, 198, 26], "rows": [0, 0], "spans": [{"row": 0, "col0": 29, "col1": 30, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 0, x 190-198.", "uncertain": true},
+  {"oid": "o3s04", "label": "* (row 0)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [298, 8, 306, 26], "rows": [0, 0], "spans": [{"row": 0, "col0": 46, "col1": 47, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 0, x 298-306.", "uncertain": true},
+  {"oid": "o3s05", "label": "* (row 1)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [19, 26, 27, 44], "rows": [1, 1], "spans": [{"row": 1, "col0": 3, "col1": 4, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 1, x 19-27.", "uncertain": true},
+  {"oid": "o3s06", "label": "* (row 1)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [62, 26, 70, 44], "rows": [1, 1], "spans": [{"row": 1, "col0": 9, "col1": 10, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 1, x 62-70.", "uncertain": true},
+  {"oid": "o3s07", "label": "* (row 1)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [109, 26, 117, 44], "rows": [1, 1], "spans": [{"row": 1, "col0": 17, "col1": 18, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 1, x 109-117.", "uncertain": true},
+  {"oid": "o3s08", "label": "* (row 1)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [162, 26, 170, 44], "rows": [1, 1], "spans": [{"row": 1, "col0": 25, "col1": 26, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 1, x 162-170.", "uncertain": true},
+  {"oid": "o3s09", "label": "* (row 1)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [259, 26, 267, 44], "rows": [1, 1], "spans": [{"row": 1, "col0": 41, "col1": 42, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 1, x 259-267.", "uncertain": true},
+  {"oid": "o3s10", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [31, 44, 39, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 3, "col1": 4, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 31-39.", "uncertain": true},
+  {"oid": "o3s11", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [78, 44, 86, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 9, "col1": 10, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 78-86.", "uncertain": true},
+  {"oid": "o3s12", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [123, 44, 131, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 16, "col1": 17, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 123-131.", "uncertain": true},
+  {"oid": "o3s13", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [172, 44, 180, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 24, "col1": 25, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 172-180.", "uncertain": true},
+  {"oid": "o3s14", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [192, 44, 200, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 26, "col1": 27, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 192-200, with one ヾ glyph between it and o3s13.", "uncertain": true},
+  {"oid": "o3s15", "label": "* (row 2)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [273, 44, 281, 62], "rows": [2, 2], "spans": [{"row": 2, "col0": 40, "col1": 41, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 2, x 273-281.", "uncertain": true},
+  {"oid": "o3s16", "label": "* (row 3)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [49, 62, 57, 80], "rows": [3, 3], "spans": [{"row": 3, "col0": 7, "col1": 8, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 3, x 49-57.", "uncertain": true},
+  {"oid": "o3s17", "label": "* (row 3)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [178, 62, 186, 80], "rows": [3, 3], "spans": [{"row": 3, "col0": 31, "col1": 32, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 3, x 178-186.", "uncertain": true},
+  {"oid": "o3s18", "label": "* (row 3)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [221, 62, 229, 80], "rows": [3, 3], "spans": [{"row": 3, "col0": 38, "col1": 39, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 3, x 221-229.", "uncertain": true},
+  {"oid": "o3s19", "label": "* (row 4)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [8, 80, 16, 98], "rows": [4, 4], "spans": [{"row": 4, "col0": 0, "col1": 1, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 4, x 8-16, at the left edge.", "uncertain": true},
+  {"oid": "o3s20", "label": "* (row 4)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [63, 80, 71, 98], "rows": [4, 4], "spans": [{"row": 4, "col0": 10, "col1": 11, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 4, x 63-71, directly before the trunk's ヽ entry stroke.", "uncertain": true},
+  {"oid": "o3s21", "label": "* (row 4)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [148, 80, 156, 98], "rows": [4, 4], "spans": [{"row": 4, "col0": 27, "col1": 28, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 4, x 148-156, right of the trunk's ノ entry stroke, with one \" between them.", "uncertain": true},
+  {"oid": "o3s22", "label": "* (row 4)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [268, 80, 276, 98], "rows": [4, 4], "spans": [{"row": 4, "col0": 46, "col1": 47, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 4, x 268-276.", "uncertain": true},
+  {"oid": "o3s23", "label": "* (row 5)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [28, 98, 36, 116], "rows": [5, 5], "spans": [{"row": 5, "col0": 2, "col1": 3, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 5, x 28-36.", "uncertain": true},
+  {"oid": "o3s24", "label": "* (row 5)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [152, 98, 160, 116], "rows": [5, 5], "spans": [{"row": 5, "col0": 28, "col1": 29, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 5, x 152-160.", "uncertain": true},
+  {"oid": "o3s25", "label": "* (row 5)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [195, 98, 203, 116], "rows": [5, 5], "spans": [{"row": 5, "col0": 33, "col1": 34, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 5, x 195-203.", "uncertain": true},
+  {"oid": "o3s26", "label": "* (row 5)", "canonical": "uncertain", "part_of": "o3", "bbox_px": [230, 98, 238, 116], "rows": [5, 5], "spans": [{"row": 5, "col0": 40, "col1": 41, "text": "*"}], "size": {"rows": 1, "width_px": 8}, "view": "raw", "description": "Row 5, x 230-238, at the crown's lower right end.", "uncertain": true},
+  {
+   "oid": "o4",
+   "label": "trunk, dense bark column",
+   "canonical": "nature.vegetation.tree.trunk",
+   "part_of": "o1",
+   "bbox_px": [71, 62, 140, 278],
+   "rows": [3, 14],
+   "spans": [
+    {"row": 3, "col0": 10, "col1": 25, "text": "ヽi;i; i;; i;;iﾉ"},
+    {"row": 4, "col0": 11, "col1": 26, "text": "ヽ|l;; |!ll|il|ノ"},
+    {"row": 5, "col0": 10, "col1": 23, "text": "|;|!|!i|;l!l|"},
+    {"row": 6, "col0": 7, "col1": 21, "text": "|!lli ;;|!i;;|"},
+    {"row": 7, "col0": 7, "col1": 21, "text": "|;|l!|ill|!il|"},
+    {"row": 8, "col0": 7, "col1": 21, "text": "|il;; |i|lil!|"},
+    {"row": 9, "col0": 7, "col1": 21, "text": "|!!l!|lil|i;;|"},
+    {"row": 10, "col0": 7, "col1": 22, "text": "|i !il;;|llil;|"},
+    {"row": 11, "col0": 7, "col1": 22, "text": "|l!il|;;|;;|ll|"},
+    {"row": 12, "col0": 7, "col1": 22, "text": "|l;; il!|!ii;;|"},
+    {"row": 13, "col0": 22, "col1": 37, "text": "|!ll|!il|!l|il|"},
+    {"row": 14, "col0": 7, "col1": 23, "text": "|!i;;|!l!i|l;;;|"}
+   ],
+   "size": {"rows": 12, "width_px": 69},
+   "view": "raw",
+   "description": "Rows 3-14, x 71-140: each row a different shuffle of | ! l i ; marks between two | edges, so the column reads as rough bark with vertical grain. Measured from the spans, rows 5-14 stand upright at x 78-134 (47-56 px wide). The top rows 3-4 widen to 63-69 px with ヽ and ノ strokes where the column enters the crown. On row 13 the trunk's marks sit after the narrow lawn ticks, at the same x as the rows above (x 78-131).",
+   "uncertain": false
+  },
+  {
+   "oid": "o5",
+   "label": "trunk base flare",
+   "canonical": "nature.vegetation.tree.root",
+   "part_of": "o1",
+   "bbox_px": [74, 278, 146, 296],
+   "rows": [15, 15],
+   "spans": [
+    {"row": 15, "col0": 6, "col1": 23, "text": "/i!l;; !il il;!iヽ"}
+   ],
+   "size": {"rows": 1, "width_px": 72},
+   "view": "raw",
+   "description": "Row 15: /i!l;; !il il;!iヽ, a slanted / at the left and a ヽ at the right widening the base of the column to the ground.",
+   "uncertain": false
+  },
+  {
+   "oid": "o6",
+   "label": "row-13 tick band across the sheet",
+   "canonical": "terrain.ground",
+   "part_of": null,
+   "bbox_px": [8, 242, 587, 260],
+   "rows": [13, 13],
+   "spans": [
+    {"row": 13, "col0": 0, "col1": 22, "text": ",,,,.,.,. ;,;.;,, .,,."},
+    {"row": 13, "col0": 37, "col1": 175, "text": ",,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;.,.,.,,,,_ ;;,;;_,,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;."}
+   ],
+   "size": {"rows": 1, "width_px": 579},
+   "view": "raw",
+   "description": "Row 13: a continuous line of , . ; _ tick runs the full width with a gap for the trunk; reads as a flat strip at the foot of the tree, a lawn or ground edge.",
+   "uncertain": true,
+   "alternatives": ["lawn strip", "distant grass line", "ground edge"]
+  },
+  {
+   "oid": "o7",
+   "label": "slanted-edge trapezoid under the tree",
+   "canonical": "uncertain",
+   "part_of": null,
+   "bbox_px": [74, 260, 465, 386],
+   "rows": [14, 20],
+   "spans": [
+    {"row": 14, "col0": 27, "col1": 31, "text": "＿＿＿＿"},
+    {"row": 14, "col0": 36, "col1": 41, "text": "_＿＿＿＿"},
+    {"row": 15, "col0": 24, "col1": 25, "text": "／"},
+    {"row": 15, "col0": 45, "col1": 46, "text": "＼"},
+    {"row": 16, "col0": 12, "col1": 13, "text": "／"},
+    {"row": 16, "col0": 35, "col1": 36, "text": "＼"},
+    {"row": 17, "col0": 11, "col1": 12, "text": "／"},
+    {"row": 17, "col0": 42, "col1": 43, "text": "＼"},
+    {"row": 18, "col0": 9, "col1": 10, "text": "／"},
+    {"row": 18, "col0": 40, "col1": 41, "text": "＼"},
+    {"row": 19, "col0": 8, "col1": 9, "text": "／"},
+    {"row": 19, "col0": 46, "col1": 47, "text": "＼"},
+    {"row": 20, "col0": 6, "col1": 7, "text": "／"},
+    {"row": 20, "col0": 45, "col1": 46, "text": "＼"}
+   ],
+   "size": {"rows": 7, "width_px": 391},
+   "view": "raw",
+   "description": "Rows 14-20, x 74-465: a trapezoid drawn with three edges and an open bottom. The top edge is ＿ in two runs on row 14 (x 172-236 and x 300-369), with o13's ears ∧＿∧ between them. The ／ left edge steps out 16-17 px per row from x 157 (row 15) to x 74 (row 20), and the ＼ right edge 15-18 px per row from x 369 to x 465. No bottom edge is drawn; row 20 is the last row. It reads as a flat area seen from above at a slant, with the AA characters inside it.",
+   "uncertain": true,
+   "alternatives": ["picnic sheet", "road or path in perspective", "stage or floor"]
+  },
+  {
+   "oid": "o8",
+   "label": "cart with a load of ■ rice-ball-like items (group of o8a, o8b, o8c, o9)",
+   "canonical": "prop",
+   "part_of": null,
+   "bbox_px": [450, 278, 564, 368],
+   "rows": [15, 19],
+   "spans": [],
+   "size": {"rows": 5, "width_px": 114},
+   "view": "raw",
+   "description": "Group only. Rows 15-19, x 450-564, seen on a 3x crop of rows 14-20 (scratchpad/root/c44_low.png). It has a load o8a (a pile of five ■ items in (,,■) rounded shapes with ,.-､ tops, rows 15-17), a bed edge o8b (|￣￣￣￣￣￣|, row 18), a handle o8c (┏ on row 17 at the bed's right end, gripped by the pusher's と) and wheels o9 (row 19). Together they read as a pushcart with its load. The group box spans its children.",
+   "uncertain": true,
+   "alternatives": ["food tray on wheels"]
+  },
+  {"oid": "o8a", "label": "load: pile of five ■ items", "canonical": "uncertain", "part_of": "o8", "bbox_px": [460, 278, 546, 332], "rows": [15, 17], "spans": [{"row": 15, "col0": 57, "col1": 66, "text": ",.-､ ,.-､"}, {"row": 16, "col0": 42, "col1": 55, "text": ",.-､(,,■),,■)"}, {"row": 17, "col0": 47, "col1": 60, "text": "(,,■(,,■),,■)"}], "size": {"rows": 3, "width_px": 86}, "view": "raw", "description": "Rows 15-17, x 460-546: three ■ items in (,,■) shapes on row 17 and two on row 16, each topped by a ,.-､ cap on the row above. It is a pyramid of five black-wrapped items; the pusher's /■＼ cap repeats the shape.", "uncertain": true, "alternatives": ["rice balls (onigiri)", "black blocks"]},
+  {"oid": "o8b", "label": "cart bed |￣￣￣￣￣￣|", "canonical": "prop", "part_of": "o8", "bbox_px": [456, 332, 560, 350], "rows": [18, 18], "spans": [{"row": 18, "col0": 43, "col1": 51, "text": "|￣￣￣￣￣￣|"}], "size": {"rows": 1, "width_px": 104}, "view": "raw", "description": "Row 18, x 456-560: a flat bed edge with | ends, under the load and over the wheels.", "uncertain": false},
+  {"oid": "o8c", "label": "cart handle ┏", "canonical": "prop", "part_of": "o8", "bbox_px": [546, 314, 562, 332], "rows": [17, 17], "spans": [{"row": 17, "col0": 60, "col1": 61, "text": "┏"}], "size": {"rows": 1, "width_px": 16}, "view": "raw", "description": "Row 17, x 546-562: a heavy corner ┏ rising over the bed's right end (x 556-560). Directly right of it is the pusher's paw と (x 562-574; text glyphs with no blank character between them, no ink contact claimed). It reads by eye as the cart's handle in the pusher's grip; it was formerly held as part of the pusher.", "uncertain": true, "alternatives": ["part of the pusher's hand"]},
+  {
+   "oid": "o9",
+   "label": "cart wheels",
+   "canonical": "prop",
+   "part_of": "o8",
+   "bbox_px": [450, 350, 564, 368],
+   "rows": [19, 19],
+   "spans": [
+    {"row": 19, "col0": 47, "col1": 57, "text": "└（Ｏ）―‐（Ｏ）┘"}
+   ],
+   "size": {"rows": 1, "width_px": 114},
+   "view": "raw",
+   "description": "Row 19: （Ｏ） and （Ｏ） rings joined by ―‐ with └ and ┘ corners; each wheel is a closed ring.",
+   "uncertain": false
+  },
+  {
+   "oid": "o10",
+   "label": "character pushing the cart",
+   "canonical": "character.aa_mascot",
+   "part_of": null,
+   "bbox_px": [557, 278, 642, 368],
+   "rows": [15, 19],
+   "spans": [
+    {"row": 15, "col0": 68, "col1": 71, "text": "/■＼"},
+    {"row": 16, "col0": 56, "col1": 62, "text": "（Д｀； ）"},
+    {"row": 17, "col0": 61, "col1": 62, "text": "と"},
+    {"row": 17, "col0": 65, "col1": 66, "text": "＼"},
+    {"row": 18, "col0": 52, "col1": 58, "text": "〈　〈＼ ＼"},
+    {"row": 19, "col0": 58, "col1": 68, "text": "（_＿）（____）"}
+   ],
+   "size": {"rows": 5, "width_px": 85},
+   "view": "raw",
+   "description": "At the right, rows 15-19, x 557-642: a /■＼ cap shaped like the load's items, a （Д｀；） sweating face, a と paw gripping the cart handle o8c, a ＼ back line, 〈 〈＼ ＼ legs in a leaning stride and （_＿）（____） feet. An AA mascot overlay, not a plant. Pushing the cart is an inferred reading, not a recorded contact.",
+   "uncertain": false
+  },
+  {
+   "oid": "o11",
+   "label": "AA characters inside the trapezoid (group)",
+   "canonical": "character.aa_mascot",
+   "part_of": null,
+   "bbox_px": [150, 260, 390, 386],
+   "rows": [14, 20],
+   "spans": [
+    {"row": 14, "col0": 31, "col1": 34, "text": "∧＿∧"},
+    {"row": 15, "col0": 30, "col1": 38, "text": "（　´∀｀）'）"},
+    {"row": 16, "col0": 13, "col1": 15, "text": "∧∧"},
+    {"row": 16, "col0": 20, "col1": 21, "text": "/"},
+    {"row": 16, "col0": 25, "col1": 26, "text": "ﾉ"},
+    {"row": 17, "col0": 13, "col1": 19, "text": "(=ﾟーﾟ)"},
+    {"row": 17, "col0": 22, "col1": 33, "text": "（,（⌒）_,,_⌒)"},
+    {"row": 17, "col0": 36, "col1": 40, "text": "日 ∩∩"},
+    {"row": 18, "col0": 13, "col1": 20, "text": "（　つ（⊂⊃）"},
+    {"row": 18, "col0": 28, "col1": 37, "text": "{≡}('∀` )"},
+    {"row": 19, "col0": 14, "col1": 18, "text": "(/~U"},
+    {"row": 19, "col0": 33, "col1": 42, "text": "||-||⊂　　）"},
+    {"row": 20, "col0": 29, "col1": 39, "text": "||-||　U~ヽ)"}
+   ],
+   "size": {"rows": 7, "width_px": 240},
+   "view": "raw",
+   "description": "Three overlay AA characters standing and sitting inside the trapezoid, and a small stand: a cat-like ∧＿∧ with （´∀｀） at the top centre (o13), a (=ﾟーﾟ) with a paw つ at left (o12) holding out a closed oval （⊂⊃） of unsettled identity (o16), a ∩∩ ('∀` ) at right (o14), and the stand 日 {≡} ||-|| directly left of o14 (o15). They are not individually identified further; they are cut from other pages and are not terrain. The members are separated as o12-o16, so the group is not uncertain.",
+   "uncertain": false
+  },
+  {
+   "oid": "o12",
+   "label": "left character (cat-like)",
+   "canonical": "character.aa_mascot",
+   "part_of": "o11",
+   "bbox_px": [150, 296, 191, 368],
+   "rows": [16, 19],
+   "spans": [
+    {"row": 16, "col0": 13, "col1": 15, "text": "∧∧"},
+    {"row": 17, "col0": 13, "col1": 19, "text": "(=ﾟーﾟ)"},
+    {"row": 18, "col0": 13, "col1": 16, "text": "（　つ"},
+    {"row": 19, "col0": 14, "col1": 18, "text": "(/~U"}
+   ],
+   "size": {"rows": 4, "width_px": 41},
+   "view": "raw",
+   "description": "Rows 16-19, x 150-191: ∧∧ ears, a (=ﾟーﾟ) face, a （ body side with a projecting paw つ (row 18, x 169-184) and (/~U legs. The closed oval （⊂⊃） directly right of the paw is a separate held form, o16. Holding it is an inferred reading.",
+   "uncertain": false
+  },
+  {
+   "oid": "o16",
+   "label": "closed oval （⊂⊃） at o12's paw",
+   "canonical": "uncertain",
+   "part_of": "o11",
+   "bbox_px": [184, 332, 232, 350],
+   "rows": [18, 18],
+   "spans": [
+    {"row": 18, "col0": 16, "col1": 20, "text": "（⊂⊃）"}
+   ],
+   "size": {"rows": 1, "width_px": 48},
+   "view": "raw",
+   "description": "Row 18, x 184-232: a closed horizontal oval （ ） with ⊂⊃ inside, directly right of o12's paw つ (text glyphs with no blank between; no ink contact claimed). Seen on the 3x crop (scratchpad/root/c44_low.png, re-read for req-0083), it is a distinct form beside the paw, not established anatomy. By eye it is held out by the paw; that, and what it is, are not settled.",
+   "uncertain": true,
+   "alternatives": ["held ring or hoop", "dish or plate", "the character's other paws folded together (⊂⊃)"]
+  },
+  {
+   "oid": "o13",
+   "label": "top-centre character",
+   "canonical": "character.aa_mascot",
+   "part_of": "o11",
+   "bbox_px": [224, 260, 304, 332],
+   "rows": [14, 17],
+   "spans": [
+    {"row": 14, "col0": 31, "col1": 34, "text": "∧＿∧"},
+    {"row": 15, "col0": 30, "col1": 38, "text": "（　´∀｀）'）"},
+    {"row": 16, "col0": 20, "col1": 21, "text": "/"},
+    {"row": 16, "col0": 25, "col1": 26, "text": "ﾉ"},
+    {"row": 17, "col0": 22, "col1": 33, "text": "（,（⌒）_,,_⌒)"}
+   ],
+   "size": {"rows": 4, "width_px": 80},
+   "view": "raw",
+   "description": "Rows 14-17, x 224-304, stacked: ∧＿∧ ears (x 236-284) set into the trapezoid's top edge, a （　´∀｀）'） face (x 228-298), a / (x 231-239) and a ﾉ (x 283-291) under the face's left and right edges as the body's sides, and a （,（⌒）_,,_⌒) seated lower body (x 224-304). Seen on the 3x crop, the / and ﾉ stand inside this figure's x range, between face and lower body.",
+   "uncertain": false
+  },
+  {
+   "oid": "o14",
+   "label": "right character ('∀` ) with ∩∩ ears",
+   "canonical": "character.aa_mascot",
+   "part_of": "o11",
+   "bbox_px": [344, 314, 390, 386],
+   "rows": [17, 20],
+   "spans": [
+    {"row": 17, "col0": 38, "col1": 40, "text": "∩∩"},
+    {"row": 18, "col0": 31, "col1": 37, "text": "('∀` )"},
+    {"row": 19, "col0": 38, "col1": 42, "text": "⊂　　）"},
+    {"row": 20, "col0": 35, "col1": 39, "text": "U~ヽ)"}
+   ],
+   "size": {"rows": 4, "width_px": 46},
+   "view": "raw",
+   "description": "Rows 17-20, x 344-390, stacked: ∩∩ ears (x 346-378) over a ('∀` ) face (x 344-385), a ⊂ arm and ） body side (x 344-390) and U~ヽ) feet (x 355-389). On a 3x crop the stand o15 stands directly at its left (x 320-344). The face's ( follows the stand's {≡} directly (text glyphs; no join claimed).",
+   "uncertain": false
+  },
+  {
+   "oid": "o15",
+   "label": "stand: 日 over {≡} on two ||-|| legs",
+   "canonical": "prop",
+   "part_of": "o11",
+   "bbox_px": [320, 314, 344, 386],
+   "rows": [17, 20],
+   "spans": [
+    {"row": 17, "col0": 36, "col1": 37, "text": "日"},
+    {"row": 18, "col0": 28, "col1": 31, "text": "{≡}"},
+    {"row": 19, "col0": 33, "col1": 38, "text": "||-||"},
+    {"row": 20, "col0": 29, "col1": 34, "text": "||-||"}
+   ],
+   "size": {"rows": 4, "width_px": 24},
+   "view": "raw",
+   "description": "Rows 17-20, x 320-344, stacked in one narrow column left of the character o14: a 日 (row 17), a {≡} box (row 18) and two ||-|| ladder-like rows (rows 19-20). Split out of o14, which held it as part of the character. What it is is not settled.",
+   "uncertain": true,
+   "alternatives": ["stool or small stand with a cup 日 on it", "stone lantern", "box or shelf"]
+  }
+ ],
+ "passages": [
+  {
+   "pid": "p1",
+   "depicts": ["o2"],
+   "roles": ["texture_boundary"],
+   "plan_functions": ["contour", "lost_and_found_edge"],
+   "field_tone": ["foliage_texture"],
+   "spans": [
+    {"row": 0, "col0": 0, "col1": 50, "text": ";　; ヾ \"　;\"* ; ;ヾ\";　* ;\" ; ;ヾ;*ヾ ;　;\";ヾ; ;\" ; 　*; ;"},
+    {"row": 1, "col0": 0, "col1": 50, "text": "; ;*ヾ;ヾ ;*;ヾ; \"; *; ;ヾ\";　*ヾ\" ;;ヾ; ; \"; 　;*\"ヾ; ; \";"},
+    {"row": 2, "col0": 0, "col1": 44, "text": "ヾ\";*　ヾ\" ;*;　; ;ヾ*; ヾ \"; *ヾ*;\"ヾ; ; ;\" ;ヾ;*; ヾ"},
+    {"row": 3, "col0": 0, "col1": 10, "text": "ヾ\" ; ; *ヾ;"},
+    {"row": 3, "col0": 25, "col1": 51, "text": "ヾ\"ヾ; ;* ;\" ;　*ヾ\" ;;ヾ; ; \";"},
+    {"row": 4, "col0": 0, "col1": 11, "text": "* ;\" ; ;ヾ;*"},
+    {"row": 4, "col0": 26, "col1": 49, "text": "\"*ヾ;;\"ヾ ; ;　\"ヾ; ; \";*　\""},
+    {"row": 5, "col0": 0, "col1": 10, "text": "ヾ\"*　;\" ;ヾ;"},
+    {"row": 5, "col0": 23, "col1": 41, "text": "; \"; *ヾ;\"ヾ*; ; ;\"*"}
+   ],
+   "bbox_px": [8, 8, 317, 116],
+   "size": {"rows": 6, "width_px": 309},
+   "glyphs": "ヾ \" ; *",
+   "description": "Crown as a field of marks with an unoutlined edge; the * marks contrast with the ヾ \" ; marks.",
+   "operator_rect": null,
+   "uncertain": false
+  },
+  {
+   "pid": "p2",
+   "depicts": ["o4"],
+   "roles": ["side"],
+   "plan_functions": ["texture", "contour"],
+   "field_tone": ["hatching"],
+   "spans": [
+    {"row": 3, "col0": 10, "col1": 25, "text": "ヽi;i; i;; i;;iﾉ"},
+    {"row": 4, "col0": 11, "col1": 26, "text": "ヽ|l;; |!ll|il|ノ"},
+    {"row": 5, "col0": 10, "col1": 23, "text": "|;|!|!i|;l!l|"},
+    {"row": 6, "col0": 7, "col1": 21, "text": "|!lli ;;|!i;;|"},
+    {"row": 7, "col0": 7, "col1": 21, "text": "|;|l!|ill|!il|"},
+    {"row": 8, "col0": 7, "col1": 21, "text": "|il;; |i|lil!|"},
+    {"row": 9, "col0": 7, "col1": 21, "text": "|!!l!|lil|i;;|"},
+    {"row": 10, "col0": 7, "col1": 22, "text": "|i !il;;|llil;|"},
+    {"row": 11, "col0": 7, "col1": 22, "text": "|l!il|;;|;;|ll|"},
+    {"row": 12, "col0": 7, "col1": 22, "text": "|l;; il!|!ii;;|"},
+    {"row": 13, "col0": 22, "col1": 37, "text": "|!ll|!il|!l|il|"},
+    {"row": 14, "col0": 7, "col1": 23, "text": "|!i;;|!l!i|l;;;|"}
+   ],
+   "bbox_px": [71, 62, 140, 278],
+   "size": {"rows": 12, "width_px": 69},
+   "glyphs": "| ! l i ; shuffles",
+   "description": "Dense column: every row a different shuffle of | ! l i ; marks between | edges.",
+   "operator_rect": null,
+   "uncertain": false
+  },
+  {
+   "pid": "p3",
+   "depicts": ["o5"],
+   "roles": [],
+   "plan_functions": ["junction"],
+   "field_tone": [],
+   "spans": [
+    {"row": 15, "col0": 6, "col1": 23, "text": "/i!l;; !il il;!iヽ"}
+   ],
+   "bbox_px": [74, 278, 146, 296],
+   "size": {"rows": 1, "width_px": 72},
+   "glyphs": "/i!l;; ヽ",
+   "description": "Base flare (row 15, x 74-146): / at the left and ヽ at the right, wider than the column above (x 79-134). The junction is located here: by eye the column widens onto the ground. That is an inferred reading, qualified.",
+   "operator_rect": null,
+   "uncertain": false
+  },
+  {
+   "pid": "p4",
+   "depicts": ["o6"],
+   "roles": [],
+   "plan_functions": ["texture"],
+   "field_tone": [],
+   "spans": [
+    {"row": 13, "col0": 0, "col1": 22, "text": ",,,,.,.,. ;,;.;,, .,,."},
+    {"row": 13, "col0": 37, "col1": 175, "text": ",,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;.,.,.,,,,_ ;;,;;_,,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;."}
+   ],
+   "bbox_px": [8, 242, 587, 260],
+   "size": {"rows": 1, "width_px": 579},
+   "glyphs": ", . ; _ runs",
+   "description": "Tick run along row 13. No role is claimed because the band's reading (lawn, distant grass line or ground edge) is undecided.",
+   "operator_rect": null,
+   "uncertain": true
+  },
+  {
+   "pid": "p5",
+   "depicts": ["o9"],
+   "roles": ["whole_circle"],
+   "plan_functions": ["contour"],
+   "field_tone": [],
+   "spans": [
+    {"row": 19, "col0": 47, "col1": 57, "text": "└（Ｏ）―‐（Ｏ）┘"}
+   ],
+   "bbox_px": [450, 350, 564, 368],
+   "size": {"rows": 1, "width_px": 114},
+   "glyphs": "（Ｏ）―‐（Ｏ）",
+   "description": "Two wheel rings (Ｏ) inside （ ） brackets, joined by an ―‐ axle, with └ ┘ corners.",
+   "operator_rect": null,
+   "uncertain": false
+  },
+  {
+   "pid": "p6",
+   "depicts": ["o12", "o13", "o14", "o10"],
+   "roles": ["small_face"],
+   "plan_functions": ["contour"],
+   "field_tone": [],
+   "spans": [
+    {"row": 14, "col0": 31, "col1": 34, "text": "∧＿∧"},
+    {"row": 15, "col0": 30, "col1": 38, "text": "（　´∀｀）'）"},
+    {"row": 16, "col0": 13, "col1": 15, "text": "∧∧"},
+    {"row": 16, "col0": 56, "col1": 62, "text": "（Д｀； ）"},
+    {"row": 17, "col0": 13, "col1": 19, "text": "(=ﾟーﾟ)"},
+    {"row": 17, "col0": 38, "col1": 40, "text": "∩∩"},
+    {"row": 18, "col0": 31, "col1": 37, "text": "('∀` )"}
+   ],
+   "bbox_px": [150, 260, 610, 350],
+   "size": {"rows": 5, "width_px": 460},
+   "glyphs": "∧＿∧ （　´∀｀）'） ∧∧ (=ﾟーﾟ) ∩∩ ('∀` ) （Д｀；）",
+   "description": "Small face constructions of four of the characters: ears over a face with eyes and a mouth. The stand o15's 日 and {≡} are no longer included.",
+   "operator_rect": null,
+   "uncertain": false
+  },
+  {
+   "pid": "p7",
+   "depicts": ["o2", "o3s07", "o3s08", "o3s12", "o3s13", "o3s14", "o3s17", "o3s21", "o3s24", "o3s25", "o4"],
+   "roles": [],
+   "plan_functions": ["emphasis"],
+   "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 17, "col1": 32, "text": "*; ;ヾ\";　*ヾ\" ;;ヾ"},
+    {"row": 2, "col0": 15, "col1": 29, "text": "ヾ*; ヾ \"; *ヾ*;\""},
+    {"row": 3, "col0": 20, "col1": 37, "text": "i;;iﾉヾ\"ヾ; ;* ;\" ;"},
+    {"row": 4, "col0": 20, "col1": 37, "text": "l|il|ノ\"*ヾ;;\"ヾ ; ;"},
+    {"row": 5, "col0": 18, "col1": 35, "text": ";l!l|; \"; *ヾ;\"ヾ*;"},
+    {"row": 6, "col0": 16, "col1": 21, "text": "!i;;|"}
+   ],
+   "bbox_px": [109, 26, 213, 134],
+   "size": {"rows": 6, "width_px": 104},
+   "glyphs": "* ヾ \" ; i;;iﾉ l|il|ノ",
+   "description": "Operator rect L44:r1 (\"NICE CONTRACT FOR FRUIT \"), exactly its stored selection (rows 1-6, cell-overlap rule): a block of crown marks with several * accents among the ヾ \" ; marks, and at its lower left the top-right part of the trunk (i;;iﾉ, l|il|ノ, ;l!l|;, !i;;|). The operator reads the * against the leaf marks as the fruit contrast.\n\nThe bbox is the selected ink extent (rect x 113-208, y 38-119).\n\nGlyph membership: nine * accents are wholly selected (o3s07, s08, s12, s13, s14, s17, s21, s24, s25). Partly selected: the crown field o2 (51 of 176 cells) and the trunk o4 (21 of 168).\n\nBox containment: seven of the nine * boxes lie inside the rect. o3s07 (x 109-117) is crossed by its left edge and o3s08 (row 1, y 26-44) by its top edge.",
+   "operator_rect": "L44:r1",
+   "uncertain": false
+  },
+  {
+   "pid": "p8",
+   "depicts": ["o4", "o6"],
+   "roles": [],
+   "plan_functions": [],
+   "field_tone": [],
+   "spans": [
+    {"row": 10, "col0": 7, "col1": 22, "text": "|i !il;;|llil;|"},
+    {"row": 11, "col0": 7, "col1": 22, "text": "|l!il|;;|;;|ll|"},
+    {"row": 12, "col0": 7, "col1": 22, "text": "|l;; il!|!ii;;|"},
+    {"row": 13, "col0": 18, "col1": 58, "text": ".,,.|!ll|!il|!l|il|,,.,..,;; ,.;,._,.;.,"}
+   ],
+   "bbox_px": [66, 188, 198, 260],
+   "size": {"rows": 4, "width_px": 132},
+   "glyphs": "|i !il;;|llil;| |l!il|;;|;;|ll| |l;; il!|!ii;;| |!ll|!il|!l|il|",
+   "description": "Operator rect L44:r2 (\"BAD EXAMPEL OF DENSE BS LINES TONAL \"), exactly its stored selection (rows 10-13, cell-overlap rule): three full rows of the trunk column's shuffled | ! l i ; marks, and on row 13 the trunk's last strokes with the lawn ticks on both sides of them. The operator rejects the dense tonal lines of this glyph group as a bad example; the lawn ticks are caught by the box, and the note does not say whether they are part of the rejection.\n\nThe bbox is the selected ink extent (rect x 63-198, y 193-257). Glyph membership: no object is wholly selected. The trunk o4 has 58 of 168 cells selected and the tick band o6 24 of 149.",
+   "operator_rect": "L44:r2",
+   "uncertain": false
+  },
+  {
+   "pid": "p9",
+   "depicts": ["o8b", "o9"],
+   "roles": ["whole_circle"],
+   "plan_functions": ["contour"],
+   "field_tone": [],
+   "spans": [
+    {"row": 18, "col0": 43, "col1": 51, "text": "|￣￣￣￣￣￣|"},
+    {"row": 19, "col0": 46, "col1": 57, "text": "＼└（Ｏ）―‐（Ｏ）┘"},
+    {"row": 20, "col0": 45, "col1": 46, "text": "＼"}
+   ],
+   "bbox_px": [434, 332, 564, 386],
+   "size": {"rows": 3, "width_px": 130},
+   "glyphs": "|￣￣￣￣￣￣| （Ｏ）―‐（Ｏ）",
+   "description": "Operator rect L44:r3 (\"GOOD FOR WHEEL\"), exactly its stored selection (rows 18-20, cell-overlap rule): the cart bed edge |￣￣￣￣￣￣|, the two （Ｏ） wheel rings joined by an ―‐ axle with └ ┘ corners, and two ＼ strokes of the trapezoid's right edge that the box catches.\n\nThe bbox is the selected ink extent (rect x 447-562, y 339-374).\n\nGlyph membership: all of the bed o8b (8 cells) and the wheels o9 (10 cells) are selected; the trapezoid o7 only partly (2 of 21).\n\nBox containment: o8b's box (row 18, y 332-350) is crossed by the rect's top edge (y 339), and o9's box (x 450-564) by its right edge (x 562).",
+   "operator_rect": "L44:r3",
+   "uncertain": false
+  }
+ ],
+ "relations": [
+  {"a": "o2", "rel": "part_of", "b": "o1"},
+  {"a": "o3", "rel": "part_of", "b": "o2"},
+  {"a": "o4", "rel": "part_of", "b": "o1"},
+  {"a": "o5", "rel": "part_of", "b": "o1"},
+  {"a": "o9", "rel": "part_of", "b": "o8"},
+  {"a": "o4", "rel": "supports", "b": "o2"},
+  {"a": "o8", "rel": "overlaps", "b": "o7"},
+  {"a": "o8a", "rel": "part_of", "b": "o8"},
+  {"a": "o8b", "rel": "part_of", "b": "o8"},
+  {"a": "o8c", "rel": "part_of", "b": "o8"},
+  {"a": "o12", "rel": "part_of", "b": "o11"},
+  {"a": "o13", "rel": "part_of", "b": "o11"},
+  {"a": "o14", "rel": "part_of", "b": "o11"},
+  {"a": "o15", "rel": "part_of", "b": "o11"},
+  {"a": "o16", "rel": "part_of", "b": "o11"},
+  {"a": "o11", "rel": "overlaps", "b": "o7"}
+ ],
+ "operator_links": [
+  {
+   "ref": "L44:note",
+   "event_line": 44,
+   "verdict": "yes",
+   "verbatim": "",
+   "scope": "verdict yes with an empty note: the piece as recorded; the written judgments are in r1, r2 and r3",
+   "covered_objects": [],
+   "covered_passages": [],
+   "interpretation": "A bare retention verdict with no written reason; the reasons are in the three rects only and do not widen to the characters, the trapezoid or the row-13 band.",
+   "kind": "retained"
+  },
+  {
+   "ref": "L44:r1",
+   "event_line": 44,
+   "verbatim": "NICE CONTRACT FOR FRUIT ",
+   "verdict": "yes",
+   "scope": "Rect x113 y38 w95 h81, rows 1-6: the stored selection is a block of crown marks with * accents and, at its lower left, the top-right part of the trunk. It does not cover the rest of the crown or the rest of the trunk. All glyphs of nine * accents (o3s07, s08, s12, s13, s14, s17, s21, s24, s25) are selected; the crown field and trunk only partly.",
+   "covered_objects": ["o3s07", "o3s08", "o3s12", "o3s13", "o3s14", "o3s17", "o3s21", "o3s24", "o3s25"],
+   "covered_passages": ["p7"],
+   "interpretation": "Interpretation: the * marks against the ヾ \" ; leaf marks supply the fruit contrast the operator likes in that glyph group.",
+   "kind": "retained"
+  },
+  {
+   "ref": "L44:r2",
+   "event_line": 44,
+   "verbatim": "BAD EXAMPEL OF DENSE BS LINES TONAL ",
+   "verdict": "yes",
+   "scope": "Rect x63 y193 w135 h64, rows 10-13: the stored selection is three rows of the trunk column and, on row 13, the trunk's last strokes with the lawn ticks beside them. It rejects dense tonal line fill in that glyph group (the wording BS is the operator's). It does not reject the crown, the fruit marks or the characters; the piece verdict stays yes.",
+   "covered_objects": [],
+   "covered_passages": ["p8"],
+   "interpretation": "Interpretation: the dense | ! l i ; shuffled rows are the bad example of dense tonal lines; this is a negative exemplar for that part of the trunk column, and the column is not approved by r1 or r3.",
+   "kind": "rejected"
+  },
+  {
+   "ref": "L44:r3",
+   "event_line": 44,
+   "verbatim": "GOOD FOR WHEEL",
+   "verdict": "yes",
+   "scope": "Rect x447 y339 w115 h35, rows 18-20: the stored selection is the cart bed edge, the two （Ｏ） wheels with their axle, and two ＼ strokes of the trapezoid's edge. Wheel exemplar only; no claim about the cart load or the rest of the piece. All glyphs of the bed o8b and the wheels o9 are selected.",
+   "covered_objects": ["o8b", "o9"],
+   "covered_passages": ["p9"],
+   "interpretation": "Interpretation: the two closed rings joined by an axle are the wheel the operator wants kept; other-use scope: wheel construction, not a tree rule.",
+   "kind": "retained"
+  }
+ ]
+}

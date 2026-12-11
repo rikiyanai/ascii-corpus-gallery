@@ -1,0 +1,87 @@
+{
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:21",
+  "aliases": ["V #21", "V#21", "aa-0021", "af2d0567 #21", "野菜・果物"],
+  "inspected": {"media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs_json"], "crops": []},
+  "native_size": {"rows": 9, "width_px": 207, "height_px": 178, "occupied_rows": [0, 8], "ink_bbox_px": [85, 9, 198, 157]},
+  "whole_picture": {
+    "caption": "A strawberry-like fruit on open paper: two unequal curling leafy courses sit above a broad upper body, which narrows through short flank packets into a detached punctuation return. Dense colon/high-quote/low-comma courses occupy the body above more open lower spacing.",
+    "view": {"projection": "uncertain", "framing": "single fruit", "orientation": "uncertain", "notes": "No setting is drawn. This static illustration does not establish a precise three-dimensional view."},
+    "medium": "proportional Japanese AA (Saitamaar)",
+    "composition": "The upper _ゞy,ﾍ（i,,_ノ; course is narrower than the ,r'（ ﾉ\"i,ｿ::ゞﾉヽ） course beneath it. Together they spread over the body's shoulders. The right body edge widens through rows2–4 before returning inward; the left starts stay aligned through rows2–4 and then move right. Row7's slant/prime endpoints and row8's separate high punctuation imply a lower return without a literal continuous perimeter. Original aa14 イチゴ（苺） plus LF supports recognition; aa21 itself has no caption. Historical grass/rice callout and empty operator section are preserved separately from picture identity.",
+    "tone": "Rows2–6 contain recurring colon groups with high ‘ and low fullwidth ， interruptions. Row7 changes to colon/semicolon groups separated by two literal ASCII spaces; row8 contains only ｀ﾞﾞ\"゛. This observed pattern is not positive source approval: the operator's LOD note expressly says not to take the dots seriously. Neither the field nor the taper proves a physical seed count, lighting gradient, material or artist mechanism.",
+    "negative_space": "Broad surrounding paper separates the single fruit from the page margins. Within the upper packet, a literal ASCII gap follows （ in row1, and smaller in-box gaps separate the curling strokes. The dense body's upper rows have fine glyph-box paper rather than a broad clear interior. Row7's two explicit spaces and the paper beneath row8's high accents produce different lower spacing. No removal comparison was performed.",
+    "lod": "Nine native rows and a 114px advance/context extent around the complete fruit grouping. Original215 calls this an LOD example but supplies one static drawing, without a corresponding scale pair, transition, removal result or measured smallest tier.",
+    "page_heading_or_caption_text": null, "page_section": null,
+    "page_callout": "Historical operator-event metadata: grass (稲穂 rice); not adopted as picture identity.",
+    "subjects": ["strawberry-like fruit with curling leafy top"], "subjects_canonical": ["nature.vegetation.fruit"]
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "strawberry-like fruit grouping", "canonical": "nature.vegetation.fruit", "part_of": null,
+      "bbox_px": [85, 8, 199, 170], "rows": [0, 8], "spans": [], "size": {"rows": 9, "width_px": 114}, "view": "raw",
+      "description": "Context/group only: o2's curling leafy top and o3's tapering patterned body support the fruit reading beside original aa14's strawberry heading. Empty spans do not assert an exclusive mask, complete physical perimeter or another operator selection. Skill: art-construction.md §2.1 compares positive/negative shapes and part relationships; rounded-constructions.md Transfer compares the cap, shoulders, flanks, return and surrounding paper. Original215's LOD praise remains qualified by its dot warning; botanical identity beyond this visual reading is not authenticated.", "uncertain": false
+    },
+    {
+      "oid": "o2", "label": "curling leafy crown / calyx-like top", "canonical": "nature.vegetation", "part_of": "o1",
+      "bbox_px": [90, 8, 191, 44], "rows": [0, 1],
+      "spans": [{"row": 0, "col0": 11, "col1": 23, "text": "_ゞy,ﾍ（i,,_ノ;"}, {"row": 1, "col0": 8, "col1": 24, "text": ",r'（ ﾉ\"i,ｿ::ゞﾉヽ）"}],
+      "size": {"rows": 2, "width_px": 101}, "view": "raw",
+      "description": "A narrower upper low-underscore/fork/slant/curve packet sits above the wider ,r'（...ヽ） course. Mixed-height punctuation and kana suggest curled leafy tips over the shoulders rather than a repeated identical crown. Row1's ASCII gap after （ and small in-box paper keep the curls distinct. Skill: glyphs-materials-tone.md §4.4 and art-construction.md §2.1 compare these unequal neighboring rows and gaps jointly. The calyx-like label is a qualified reading, not a proven organ, leaf count or physical attachment; p3 records its actual construction.", "uncertain": true
+    },
+    {
+      "oid": "o3", "label": "tapering fruit body with dense punctuation", "canonical": "nature.vegetation.fruit", "part_of": "o1",
+      "bbox_px": [85, 44, 199, 170], "rows": [2, 8],
+      "spans": [
+        {"row": 2, "col0": 7, "col1": 32, "text": "i':::‘:::，::‘:::，::‘:::ﾟi"},
+        {"row": 3, "col0": 7, "col1": 31, "text": "ｌ:‘:::，::‘:::，::‘:::，:'i"},
+        {"row": 4, "col0": 7, "col1": 32, "text": "'i::‘:::，::‘:::，::‘:::，i'"},
+        {"row": 5, "col0": 8, "col1": 31, "text": "'i::‘:::，::‘:::，::‘::'i"},
+        {"row": 6, "col0": 8, "col1": 29, "text": "'i::‘:::，::‘:::，:;:''"},
+        {"row": 7, "col0": 9, "col1": 26, "text": "ヽ:::: ::: ::;;:''"},
+        {"row": 8, "col0": 11, "col1": 16, "text": "｀ﾞﾞ\"゛"}
+      ],
+      "size": {"rows": 7, "width_px": 114}, "view": "raw",
+      "description": "Upright-plus-prime flank packets surround colon/high-quote/low-comma courses. The upper right broadens while the left starts stay aligned; lower inward shifts change to left ヽ, right prime pairs and a separate five-mark high return. Row7's explicit spaces and row8's lack of the upper repeated pattern distinguish the lower construction. Skill: proportional-sjis.md §15 and glyphs-materials-tone.md §4.4 require actual advances and ink heights; rounded-constructions.md Transfer compares the whole contextual turn and paper without forcing closure. Repeated upright portions are recorded as a transfer limitation, not promoted into a MAIN curved-flank recipe. Original215 withholds dot approval; no per-mark seed identity or shading cause is established.", "uncertain": false
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o3"], "roles": [], "plan_functions": ["texture", "bounded_tone"], "field_tone": ["bounded_tone"],
+      "spans": [{"row": 3, "col0": 7, "col1": 31, "text": "ｌ:‘:::，::‘:::，::‘:::，:'i"}],
+      "bbox_px": [85, 62, 197, 80], "size": {"rows": 1, "width_px": 112}, "glyphs": "ｌ : ‘ ， ' i",
+      "description": "This selected complete row intentionally includes left ｌ and right 'i as context around the enclosed colon/‘/， field. High quote ink and low fullwidth comma ink interrupt the two-height colons, suggesting a seed-like surface pattern in the fruit reading. Neighboring row2 begins with a longer ::: group; row4 begins 'i:: before its first high accent. Lower row7 instead has spaced colon/semicolon groups, and row8 has no such repeated field. It is not one identical full-row stamp or a seed mark on every row. Skill: glyphs-materials-tone.md §8 asks for owner, organization and read; §4.4 compares the actual ink heights and neighboring variations. Annotation-transfer-index.md V21 and annotation-evidence.md preserve original215's LOD praise and express dot qualification. No seed count, positive fill recipe or tested removal result is inferred.",
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o3"], "roles": ["flank", "return_base"], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 7, "col1": 9, "text": "i'"}, {"row": 3, "col0": 7, "col1": 8, "text": "ｌ"},
+        {"row": 4, "col0": 7, "col1": 9, "text": "'i"}, {"row": 5, "col0": 8, "col1": 10, "text": "'i"},
+        {"row": 6, "col0": 8, "col1": 10, "text": "'i"}, {"row": 7, "col0": 9, "col1": 10, "text": "ヽ"},
+        {"row": 2, "col0": 30, "col1": 32, "text": "ﾟi"}, {"row": 3, "col0": 29, "col1": 31, "text": "'i"},
+        {"row": 4, "col0": 30, "col1": 32, "text": "i'"}, {"row": 5, "col0": 29, "col1": 31, "text": "'i"},
+        {"row": 6, "col0": 27, "col1": 29, "text": "''"}, {"row": 7, "col0": 24, "col1": 26, "text": "''"},
+        {"row": 8, "col0": 11, "col1": 16, "text": "｀ﾞﾞ\"゛"}
+      ],
+      "bbox_px": [85, 44, 199, 170], "size": {"rows": 7, "width_px": 114}, "glyphs": "i' ｌ 'i ヽ ﾟi i' '' ｀ﾞﾞ\"゛",
+      "description": "Left i'/ｌ/'i have the same advance start through rows2–4; right ﾟi/'i/i' first moves outward. From row4 to5 the right endpoint moves inward while left 'i moves right, and later rows narrow further through left ヽ and right prime pairs. Row8's ｀ﾞﾞ\"゛ is a detached high punctuation return. Unselected row7 colon/semicolon context and its two ASCII spaces remain visible: the selected flank packets alone do not form a continuously closed outline. Unequal glyph widths, heights and paper matter as well as row shifts. Skill: proportional-sjis.md §15 and glyphs-materials-tone.md §4.4 distinguish native ink from scalar columns; rounded-constructions.md Transfer compares the broken return in context. Sparse-line-rules.md's upright discussion identifies a limitation for transferring these repeated narrow upright portions into MAIN's curved-form vocabulary, not another operator rejection. Original215 supplies no local flank approval, paired tier or motion test.",
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o2"], "roles": ["rim_cap"], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": [],
+      "spans": [{"row": 0, "col0": 11, "col1": 23, "text": "_ゞy,ﾍ（i,,_ノ;"}, {"row": 1, "col0": 8, "col1": 24, "text": ",r'（ ﾉ\"i,ｿ::ゞﾉヽ）"}],
+      "bbox_px": [90, 8, 191, 44], "size": {"rows": 2, "width_px": 101}, "glyphs": "_ ゞ y , ﾍ （ i ノ ; r ' ﾉ \" ｿ : ヽ ）",
+      "description": "Upper _ゞy,ﾍ（i,,_ノ; combines low underscores/commas, a fork, slant and curved turns. The wider ,r'（...ヽ） below spreads to either side, with an explicit ASCII gap after （ before ﾉ and smaller ink-box gaps among i,ｿ::ゞ. Together the unequal courses read as a curling leafy top over the shoulders, rather than repeated cap glyphs or individually proved botanical attachments. Skill: art-construction.md §2.1–2.2 and glyphs-materials-tone.md §4.4 compare neighboring turns and protected gaps jointly; rounded-constructions.md Transfer keeps the cap with body context. No specific operator calyx approval, removal counterexample or production mechanism is invented.",
+      "operator_rect": null, "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {"ref": "L215:note", "event_line": 215, "verbatim": "LOD EXAMPLE OTHERWISE DONT TAKE DOTS SERIOUSLY ", "verdict": "yes", "scope": "Whole-entry YES with this exact qualifying note and no rectangles. Static LOD-exemplar praise expressly does not positively approve the dots; no passage was specifically selected.", "covered_objects": ["o1"], "covered_passages": [], "interpretation": "Keep the original note and its dot qualification separate from occurrence descriptions. No corresponding scale pair, local approval, removal result or blanket punctuation rejection follows.", "kind": "retained"}
+  ],
+  "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}],
+  "temporal_candidates": [], "vocabulary_gaps": [], "uncertain": [],
+  "review": {
+    "codex_hand": {"date": "2026-12-11", "worker": "/root", "thread": "01a23cac-ffdd-7851-bc1d-5fbd63924b81", "result": "new revision after separate native image observation; awaiting genuinely different review",
+      "changes": ["Personally inspected current native/unmarked overlay/distinct legacy/all nine rows/original heading and215 event. Reopened full native in a completed standalone call before this new native Add; original anatomical/subject uncertainties and the dot qualification remain explicit.", "Native MANUAL-CHOICES supplies25 deliberate intervals/six extents/two depictive part_of relations before measurement. No script selects semantic groups or writes this source. This revision retains those inspected choices while clarifying the surrounding paper, unequal shoulder shifts and unselected row7 context around the detached lower return.", "The earlier unsubmitted af2d0567-0021.json root draft bbeaf852… remains preserved. Its combined image/write call recorded the image output after FileChange, so the unchanged authorship check rejected it. This is a separate handwritten semantic revision after a completed standalone image observation, not delete/readd, a fabricated old receipt, a replayed claim of earlier observation or a guard exception.", "Old Claude34fc5cb7 source and four pending requests remain unchanged. The new source needs full genuine Train185 exact-hash/image/row/span/field/current-skill/actual-production review and a fresh boxed view before any guarded canonical integration. No static reference is presented as tested removal, scale correspondence, animation, artist workflow or runtime proof."]}
+  }
+}

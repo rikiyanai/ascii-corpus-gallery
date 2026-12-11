@@ -1,0 +1,58 @@
+{
+  "request_id": "req-20261211-codex-reinspection-9636c240-0070-02",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:70",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0070.json",
+  "annotation_sha256": "bf4c8f373ca1955e96cec62250c1b0a907e7f3245eb52d2890a6fe1ca2332dc1",
+  "annotation_bytes": 18385,
+  "author": "Codex parallel /root/author_e168",
+  "reviewer": "Codex independent /root/author_train_185",
+  "reviewed_at": "2026-12-11T07:59:38Z",
+  "original_full_review_at": "2026-12-11T07:49:00Z",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "independent_review": {
+    "agent_id": "/root/author_train_185",
+    "thread_id": "01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "author_agent_id": "/root/author_e168",
+    "scope": "Administrative reaffirmation of my completed independent full visual, source, skill, production and browser review under request01. No repeated image observation or new semantic authoring is claimed."
+  },
+  "administrative_reaffirmation": {
+    "prior_request_id": "req-20261211-codex-reinspection-9636c240-0070-01",
+    "prior_decision_sha256": "36ca50ac62406d03dd28a6892b62df92f1faf31176e3a9f2c5344f2823d7fe48",
+    "reason": "My decision01 put snapshot locators only under approved instead of the required evidence keys. The unchanged guard held import before canonical mutation. This decision corrects only that metadata placement and binds a separately frozen copy of the same reviewed evidence. Original01 remains immutable; source, native image, boxed view, author and reviewer are unchanged."
+  },
+  "approved": {
+    "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:70",
+    "annotation_sha256": "bf4c8f373ca1955e96cec62250c1b0a907e7f3245eb52d2890a6fe1ca2332dc1"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0070.png",
+    "native_image_sha256": "f5a843b8b2b35fa048eef236a2b6de298b373e49e80c5935b4f31b4f2974a0a7",
+    "full_native_overlay_legacy_personally_opened": true,
+    "all_complete_rows_personally_read": 37,
+    "all_spans_personally_reviewed": 77,
+    "all_extents_personally_reviewed": 5,
+    "actual_browser": "Original01 review: parent operated o2 and p1 selection/pinning plus closed-all. I personally opened all three screenshots, read full AX, and audited five actual calls and three byte-equal payloads. Selected views clip the top and their fixed cards occlude right portions. Closed-all shows the complete image and five extents without a card; stale pin text remains in AX. No deliberate physical hover was tested."
+  },
+  "findings": [
+    "The full original01 review remains valid for exactly these bytes. All three1067 defects were resolved: row11 tilde and clear paper are explicit, eleven terminal glyph starts and advance ends are distinguished from raster ink contacts, and the original grass callout is separate from the tree depiction and source caption.",
+    "All four objects, one passage, 77 spans, five extents, empty relations and original unlabelled r1 selection including paper were reviewed. Crown, branch entry, straight cropped trunk and returned underside are supported without an inferred density gradient or artist process.",
+    "Actual sole Add22392 to22393 to22395 and hand note22377/22378 followed by supplied measurement replay the exact source; five image payloads were byte-audited. Full producing and browser evidence are preserved, not replaced by validation."
+  ],
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0070-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0070-02/boxed-view.html",
+    "boxed_view_sha256": "2ae055b1de3d87cb3077caa9359428d9040b05983c7debf97a1e2050d655b565",
+    "review_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0070-02",
+    "review": "REVIEW.md",
+    "review_sha256": "e65e87623941b6f749932f388b4e2b4334baee2f32796909ba664332fae5bba8",
+    "administrative_review": "ADMIN-REVIEW.md",
+    "administrative_review_sha256": "e5c15b757549f1659f893f0f211bf4b14da6fc3343ac8632d39b96d2415cdd07",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0070-02/files-sha256.json",
+    "snapshot_manifest_sha256": "05c301cb8774c4c8642c5e0da3b8820d94db13b97e3546c13937257c575c81c1",
+    "files_verified": 143,
+    "production": "production-review.json; actual-production/actual-producing-calls-results.json; actual-production/actual-support-lifecycle.json",
+    "browser": "actual-browser-calls-results.json; independent-browser-audit.json"
+  },
+  "limits": "Exact descriptive annotation acceptance only. Original operator skip and historical Claude decisions remain unchanged. This administrative decision supplies no new visual result, artist process, motion, LOD or runtime acceptance. Reviewer did not modify source, canonical annotations, guards or staging. Parent alone integrates. Changed bytes require fresh independent review."
+}

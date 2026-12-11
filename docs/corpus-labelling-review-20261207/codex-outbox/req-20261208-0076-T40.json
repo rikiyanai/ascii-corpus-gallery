@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0076-T40",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:40",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0040.json",
+  "annotation_sha256": "c859d3b6e147d2575e3aaf897ef7750f59e6f1cb73a506fd582c2911e50955c5",
+  "reviewed_at": "2026-12-08T18:55:40.119496+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only. The five operator selections retain their original scope: r1-r3 unlabelled, r4 underside okay, r5 LateLetter only and explicitly no Shallot transfer. Dense strip, slash identities, leaf/dust marks, tiny hooks, ground and bench-end specks retain alternatives. Static sizes and inferred seated poses establish no temporal coherence or animated LOD behavior.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0040.png",
+    "native_image_sha256": "bd1c532b13c6981ca973d17d221a7687497a24c1b1f6fa98463a7c0f0c664978",
+    "directly_viewed": "Personally viewed the full461x394 native, original five-box overlay, native left-trunk4x and bench3x crops and first0075 boxed screenshot, then fresh0076 exact-hash boxed screenshot after correction. Read all21 complete exact rows, all45 objects and full spans, all11 passages, globals, links/relations/uncertainties and complete history. Final changed bytes read explicitly; original operator event40 checked verbatim. Unchanged source image was not repeatedly reopened.",
+    "construction": "Speckle crown, dense neutral strip, two near-upright hatched trunks, rising left slash and separate tiny hooks, uncertain right slash,13 locally sized marks, face-on bench with two seated four-row characters and local ear/face/body parts, speech, ground tufts and broken dotted ground line. Seven marks occupy the inter-trunk paper; six lie right of the right trunk. Eye-inferred structural joins stay qualified; mask contact is not used to decide depicted attachment.",
+    "operator_scope": "r1-r3 unlabelled location-only; r4 UNDERSIDE OKAY EXMAPEK trailing space preserved, selected underside group only; r5 GOOD FOR LATELETTER NOT RELATED TO SHALLOT PORT trailing space preserved and no Shallot transfer. Ears above r5 not included; selected partial glyph-cell overlaps distinguished from box containment."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Full native Read18:47:05.310Z, complete rows18:47:06.157Z, full JSON Read18:47:06.807Z, Muse hypothesis Read18:47:07.356Z, left/bench native crop Reads18:47:30.153Z/18:47:31.104Z precede29 literal native Edits18:48:10.047Z..18:50:30.575Z. In-memory replay from HEAD exactly matches541f172a. Every producing Bash inspected: native crops, existing chosen span bounds/selection counts, validators, duplicate-key check, renderer/hash and wait. No semantic generation/writing script or new Claude Agent/Task. Correction: decision native Read18:54:07.641Z, four targeted literal Edits18:54:14.015Z..18:54:20.172Z, read-only validators/bbox/stale-count search/render/hash18:54:23.417Z. In-memory replay from frozen0075 exactly matches finalc859d3b6. No other semantic fields changed and no semantic-writing script or Agent/Task."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 760,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; not visual correctness.",
+    "duplicate_keys": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0076-T40/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0076-T40/boxed-view.html",
+    "boxed_view_sha256": "00816346135500fad7fa2f90c800c24636486d84f9137094e27c8a14162a9bb3",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0040.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T40-req0076.png",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0075-T40/native-left.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0075-T40/native-bench.png"
+    ]
+  },
+  "next_action": "Read exact approval, record limited operator scope and standalone guarded merge. Continue existing serial /goal on T41 then T42 onward in saved rect10 order; one piece, full native/complete rows, native hand Edits, exact hash request and wait. Read Muse T41/T42/T43 candidates as hypotheses only. T43 candidate repeatedly infers spatial separation from character-column counts: verify actual proportional pixel advances/native image before adopting any such ownership claim. Keep retired Claude workers retired, no semantic generation scripts or guard changes. Codex saves only stable T40; T41 active draft stays unstaged.",
+  "resolved": [
+    "T40-D1: two spatial-summary sentences now agree with the native image and all13 local marks: seven between trunks and six to the right. All local objects, exact spans, IDs, boxes, selections and operator verbatims are unchanged.",
+    "Separate rising slash/hooks, locally sized stray marks and ground specks, ears/face/lower-body parts for both seated figures, neutral dense strip/right slash, measured trunk widths and mixed view description match the visible construction."
+  ]
+}

@@ -1,0 +1,4273 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:9636c2401facd04b90778f4bfea720c3:47</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A tall speckled tree stands at the left edge with a long loose trunk and a root base, and a few curling strokes trace the crown&#x27;s upper right edge. Below it is a wide quote-mark field where 16 overlay AA characters stand and sit. Among them are a large round-headed character with cheek marks at the lower left, a small flower beside a seated figure, and a cat holding a teacup that leans over a box labelled しぃ near the centre. A slanted platform with ｳﾏｰ above its face is at the centre, and a wheeled cart with ころころ～ is at the right.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0047.json · SHA256 31538951a9816010ab4f1e21964b006b039ab36fec02676039d7df9e1c9fb930 · raw view · PNG 804×628</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:1000px;max-width:100%" viewBox="0 0 804 628" xmlns="http://www.w3.org/2000/svg"><image width="804" height="628" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyQAAAJ0CAAAAADGmLibAAA0VUlEQVR4nO19267kKrJt7q4p7ee0Vrb2+v+Pa6lK4vksqVPzaObNgCOICG4GewyVambaEASYkQbMcPzP9wUAgBT+lTwLAABIAgAScCcBAAEgCQAIAEkAQABIAgACQBIAEACSAICeJIuUFhgHuFh7kGS5uMV2KRbp6BJ/U+eMM8dfVEilE20QCdp4ndXbyYsFNCeJWy6OuxT+/5uT7NHF/fzbnpBzbjJ7X7T9I5VOtEEkaON1Zm8nLhbQDv+T2ru1XuOfD+vlD08GB+g+8jlBGaKO0r2Nzs34nUon2ggTtPFaWxtg2In7zw+cs59cj7r1S5Rcyhlmjr6of0JdTsUSCdp4DY7MTJJgGBBfSnKMwA8c1jN0Gu2Qo0o60cg2QRuvMa2Yfwk4vobBwAAsAUvOg8RzkjcRkj+j62zcei9J5OR/oul08V8hXTjXJsrcJmjhNe4lx5q4b75wU05+1SVY6DLlbJDOOHHn7ZV6g1WqGfClTahZhtFc8gEokgFQ5MxI3kl8aFdes9JoF0Jrp9OijddY/j0YSXBBgdNCucERHAHOCwVJbimO3KK/eiRy3jJNcPlS58UK3Fp5DRyIJPfUc+F79FePRM57pgkuX+q8WIF7K6+B45AkOdJ6n7QPxxI5rRNiyYnUebECxC6uOl4Dx1vdAoCzAspEAKj1MBGoj3WvTnAU47Gh5bsWPd5GkpdOQVtPl0KcWeopDenj6lZgdZdsQZFMcVncG4tvCRwZlySRSOp1kN60GKfdJotkibR1oZTtGc6dDKWhxu9Udk53yXmwkSkuztOerBsowZGBJ+5ML6a3MW7SErsfY41enlJQkkNK+fkEpDBQ3Qqk7jJOahZXYr/jdKtbyh81MdntT172dgRR5cuzT5NEY235zE1wN5l1q3x2sjRHwJLcZgeGWAJWCkyFZNITZo1UK5UwQ4+ry5dn3/9GZJVLBUcmIYlSwxclo1R+CetkKSnDTDkZSkOu3KQXG7uxoaUCSzBzn++Je/mIK19l0mFeotVwGeclnlmiiIR88z0twd1kJJz5YWKjtaRciqwTd3DkZHu3pGn7fmj0a52/vGVKAxyIJLjg5hbDG+tONty64UfRBlBkmtUtpYbvJqa458kZGcP1lYZJpOwXmqax/OznKjUCdLqTKDV8dykFPdiS5YyM4fpKwyRS9gtNZ7yjGBhrTqLU8DHrs9I0RE6XXvitqDRU+anNjunXQQFlIgAIgDIRAASAJDuCFbQBY5Nk0esLWbGhTT4Y7gVju8j+gRa5BMoKbNOXxT0BdiJJKgZg/J0TUtnkg2yURU3unoEWuQTKCpDpwZIpJ+48J7Qcse5C1FikcncPtEi4EeVZHdAugtHpsEw2LklqXJsqvFElq/0yODkdKeK1Gasl9gT2Gm7VGAzbBE4lqq6ugRaZFGwexEk87JwELEkDLDknwok7p8FL/sgyOkHbYcG4IkRj40CL2xSED1RSocJYypp84j7+vKR7FLnFIqJSVBgz9wkwszJxhECLZooA82HivVv9l7cMecqWsbC6NRQmJskBAI5MAezdGgOYv89JEl6BSKfTyQeNQRZvQwZatBSYsOPdSPxFLwy25iEJr0Ck0+nkg8Ygi/chAy1aCuTtBGQINoABk8xJeAUinU4nH9SqFy/W3NbpueRILYmjscLAgMDEHQAEYOIOAAJAkkMuc2GxrBNJeor+CgWB9YI7Lspc0knGzrqTi5Np1pi6aDVmQCFJeor+SgWBFYM7Pk7LuYSTjB0vraN5V2d677Anpv3Evbvor0wQWC2442pZYzx1krCzcbpgiQ4YhCQKVElnJAh1pI7eL2ePCEsQc+nKJMAow62uor+MaG7xkTph63LUk9TJbBUmODLVnAQs2YEl4Mj4JNlP9JcR8zDW/dUJ7sioBuNc4kmJJQ3n7EDPJ+5dFU0585LI3hzzEr4RwJHplIkjiP562uuClNPgyCFCL/RIp8WUXapoDRzYEdjgOALAkaGBvVsDAByZhSSDiP6MgsBqwR3lotIlW+IlRmnBkWlIMojozygIrBXcUVFUumRLvMQwLTgyzZxkENGfURCoNJEnj0xu4LLs7krbBUYHJu4AIAATdwDQkwQ6nTmhvm64wKUkIYVFZkFeIoAg/XECJWT/wpuoECFXLCcJoWb7NKv//+Yke5TS/OlyDqWEbF740keFCLlim4n72jk0UsAoEaX5YzSKIyshmxeOta6ZNe4/QmzzyfWoW79EyaWcYeboi3pnI7uGLNkIEzQv/JfSJDAeSYIxgSsLYlgrJvNeSsiWhd/+6MwCIy4BE68V4U/yB6MzYMkl/0k9MNxzElqQx5wk9IxUci6W4MBKyJaFAweauG++cBNOfqklWOgy5RxDCdmocEzbjxQzUXM1NX1oAIrkYtfCgQn2blV6bRSdZnQlZLPCMW0/EkkwLGgCNOuBNjjiYjbBDeOyg5DkluKIMQSiLudQSsiWhWP99ygkuaceNBtDIOpyDqWEbFg47s9HmZOoXsxmv9yzKCFbFg7MASgTAUAAlIkAIAAkAQCTfJcUQ0Xf4o1Jib1I/ClhA9NSnlQQNlEHdDXRyCoth7GXa6bQC5sgaFsZXSQ2pPMweVVnNqczk4bZCDGgEDqRLUUlqzQchqh2svduiTEECL1gnv7P8MIr4T1bXNKkqJLcrRnUjEyulVUm3E07DYyucd8+DdnI6II0v8g8bF7Fmc3pzKTbbCHRKBVZVDM+uUJWmXTeUD9ggol7cqAjbM3TSEvE00K0RC4pm0jlQFyzXMGYQpQCbckBVrdSF1F6Qj0vS+KagSVnB0OSlIaPgyzBE8R5S3WWMHpJIXQi75Agq2RaINEwuJcc4Ym7tNsiJ2/BxP1xxB/HixP3TQ7JgfTyhU0zhon7uZSJo8Au+6soFCyTVQLn2ru1m6IufydlhZqVySqBk21L6S2EWGcF5qyuXs3Uy7/AofCvORR13Sa40AoCWpKkNHzcz62s8bOFKKzAEmWBXM3kmtBhFPMiNAKTkSSl4eNG4bLGzxaiMETWvUtZIFczuSZ0GMW8CI3AXBN3cRdXIk+Vhd86UBZoX+amczL2oE2cHVAmAoAAiK4AQABIMiIgxBqbJJlKRIMybymJTGjTTlYIdyjZ27SItiVSdcSWrpFJklIi8sosozIvPzIhcaZxrEXJ3qaFlC2RcgfRDQefuCc5wSsRLYcpCaA2MiGxnCRpJ2WjBfa2LaLd04jNLHOSJPO6WQnidTS1MfqU9S12rdMp6wR+TAZ/uJU5ErbEGHTLu4vYIxPaNYa90ynrhBnHzHOSPizJyMWdAkuA7hN3Tom4nS1bJHihjI8ujPGBNuhZi9feGJSFO1Q4qW4JRiwJzDpx10M/w1hc6t09z8OJAPJpnWLKw07ptPMS7LCfBzsoEz2WUDB1n9EoogQoMhV6790S71SmW9loy1tKYHlrLgxHEgA4+d4tcAQ4FEk8IV2sqbNJ8NbDuRwRhJKpZDXCHRpMpi3fIE88GEk8IV2sqbNJ8NbDuWOttFAymaxGuEODybTlO+SJxyKJ96vP7avQSfDKlXlKoaR12p2vTJSS8i2B8eaEgDIRAARAdAUApnBwJ8RRan2UegxNEiJCWlPFn+ocq4IUxIAGQSWjkapW9T6dF2LGPpGuoq0SjRV/mnPcYVEMqA/tSIoAK1a9V+eFmLH7xL294o9KoDwsiwGNoR1bVR0CxOOTRIEq6ewSRVMy4/vvK1Ydq72HXt3qqmWyi68syawxIipWHaKRYy8BH4cl5vfvgiWATJKOij9GcMjqEENX0mJAFonzeVXX1ho43BP3rjKlZvOSrHlBxapDXXVgZeJgSr6eAEWA7NALPdLVRkZoRyxvAefa4IhVWKACDr3BEQEQgTYk6aj4YwSHKR0iL5eUAiAy2cqrrq01cBySdFT8MYLDlA6Rl0tKARCZbOVV19YaOMycpKPijxEcpnSIvFxSq3+0rRcbdp+UCzCBQXHsiTsAVMChJ+4AUAMgCQCY5Lv8C903n0uEglXVi8kEiTfjt5BfqhWRwJwkIafMQVjDKkLByurFZALvEJ29svxSr4gEppy4C8tK8edcoWB19SKXwLNHm64tvyxTRAKTrm6JBElnsSFHvZhKkHi3ntKmMV35tjFgwom7P8SoJBTMzCmaTUaKo3PXFpaFAEfOsroFlsStoAYeux+fJIQ4sJJQsJJ6cWM7GU+RVhHWlV9iGeu0T9z7zksy1IupBJ492nQzzRgm7EfCDjETe6kX96MIcCyMs3er9o/vnstbmLYfCuOQ5EjAaOtQwN6tBoAi8hQkkdR1WULBmurFtJfiiQbyS0kRCRyNJNJlzhEKVlUvpr0UTzSQX0qKSOBkrxTKFwpWUi+mvRRPNJBfghnHBSbuACAAE3cAEACSdAf2r0xPkoRUzyK9Y3oCHfUt+rhLeMZkgtBFSfwlnMa75icnSUqqp/jOmBEOR6f3CM+YTBDIMwUhlWgf0Q3nn7jrOPE6yvcYy+GAEaX6wIYCx8CffPvA1CTRX9/k3iQrQQLeGY32FDgWFg4c405S6SLbWKJ80ACWAEPMSSpNKS1BENeD8li+pPAaMuDCwoFjTNxJ/R+xYiPIDRl1Inl4vX+YWLKLwDEByj5whol7zcE9d3gdb8kjrobhGVMJTKIrzEuOhwGUiR5LUthLRwhd4umRt3er3s+l2lLj12R1swfMh2m2pWj7au0+DY4AO5MEv9PA1CThVYds0pvxcD5H9hU4FiUFDkQSXnW4GYMwgj/xcP5YZl+BY1FS4DgkEV/Js02qUyfW0PLtK3AsSgpMBygTAeAoq1sAMEY4uNPhjHUGsklCRHGLvzFyQT5Pdemg1iWFG4tGBGbxDTg+SWLFnDacYCJPbelgxQiHzyRJlaAgUQROPnHfyvuYDhmvgLWTDmpdUriRl0RbP+BME/egP7hgTzu7WaN078iStqF1SeFGXhJw5JQgSaIeVIiBCY22+ZMVIxzmJcFA67yg7yRgCVgCJEhiCifI30uqSwfNEQ61HmidxL3krGCfuKu1RmLUNaNtfnJcUXaVlwT6q3PiazCKlGcDRYAhQi9QCRtLByuaz0uC5d/TAhscAUAANjgCgJkkBeEEO0oHb/U8MDgJnBJbkhSEE+woHbzX88DgJHBK/KvRlLWxdNAw91YIIbVOAucEJu4AIAATdwAQcHJlYnss53RguRwIFZSJAwQyNNpXRX6scpl3l2nt48Cyd7UHUyaOEMjQaD+sCy20rHSZd4+QuI8Dbu9qD6RMHCSQodE+UReIEIGmysTGakQ2gcu1H7j/ixNaHumXENhRmThKiLZ8+2SE1EONp4G9lYnTs4R+lA6WABWViaMEMrTb5wARIlBdmThKIMMs++UqSOAEKFQmjhLIsLJ9UASopkwcJZBhpn1y2o4NjUCEU29wxO5eQIMzb3C8YdoBdFcmjhLIUGOfW/+FCBFoqkwcJZChxj432IIIERDnJAXKxFECGWrsS3kB4INTT9wBQIMzT9wBQAWQJBPYBHnmt6WYNHzW4IlL+lj4cbGa26Ri3VM5lkyOTZCnJUlKw6f4zpgRDlOnI/WgxhwhQGbcszp2eOkdYJq46zixhkxkOqHlcCATpEvWmSM2q9SQTQJnh08SfU/hNj1lESTgXa65/F4OfgCWO0ml/mJjSe6TEbAE2GNOUmkyypghD68H2cJ15vJ9xxQcsEzcOQ2f9IorRgqoOey9X0LFkoUzxxTK+ZgKoQgA6ol7TSUhd3gdb+054sJaFWBWJvaEx5J9AIoADfZu1evWexNkDBeAoYFtKRhpAWOTBL/iwNQkuenleowUUDycwZEbay5dqCWEIgAoSXLn5XpOJwUUD2fMBu6suXShlhCKAKAjSfzW9gSYh+a2wzps92MprRtCKAJAACgTAUAAVrcAoEbMxLNt2zhbfYHsmInbbVE2cJlEKaNV7lgZUB0CypiJQW/J3AK4kIJgyhgrShRz1gdUhwA33HKp3sLIZzdbheXt69suuIRHV45Etrt1Xqx7AbqJexRqkPsR/8V+JV8Nx3ZBLiIjnQYAhlgCzg9v8PzFX4NYS2J1zQ55PNYARnxOUhAEZLn852+KI2AJcKznJLHUzxtxPdef/ElI+NW5v3/rjKZDFHon0tEZAWCnJ+7CvWR91cn2azARTxqNkvMnoI0CJlAm6jWE3hKVIgsoAkxLEpfLkp9kXFpDaAdM3IEJ927pHuc9O3f6nXO+UcUJLP8C02xwVLBkwQ0AOBtJbluWJOSBy+I0TzcK9YGQFwJDkSSS8P2w5CkP/GHAmwWfrx5FUoOkQn0g5IXASKIrOohi4XvhCvWBkBcCHQFlIgAIgDIRAGqQJLUfnlBIUWkAY0MDo5Pk3fP1MQdNaGx+VkASORNJ3hNzdcxBGxqbnxaQRE5EErITL4offUKqqDUPYFvBVCR5awN5jWARGpsHgMrA6hYACABJAEAASAIAAkASABAAkgBAPZJEr9gCgJPAQJI/Lf0AgGGB4RYA1CMJtlkB54SaJE7xeNyXKmKXBXAUYLgFAAKgTAQAAbiTAEBjkpBRqwDgSMCdBAAEgCQAUPFFEC9xIvueB0+8GIUuOQ2W5Uy1PQtMoRdsOOFeryhiC3AMNBxunW+v1+3xNPXnPcW4oxwJDe8k58PzDcX31x3ltfkAd5bz3EnsY+3zjc4fb9x/vwTGucf8BBw50Z0EI21NIy3+S2Dcz+8E2m1+YLjVcuIOhpxw4i4tWJ1wQYueuAPnJYm0YHW+BS164g4cCnji3mDiDpyUJDfNgtX5FrRCuMWPqgqcTU/CXHw6WBwAnPBOgp4PnBZQJgKAAEzcAaBuzERym7x1Or/P9L5BqT0qcva1kHPeSfaJDNig1B4VQRjFc5Jkn8iADUrtURGEUZyNJGI4xEiLyPzO7rNC3KDUHhXBcvrB7yQn38kFHAUtSXLynVzAUYAlYADYS5m4YPUSON9b5W3AjBM4CjDcAgABIAkACABJAEAASAIAO65uAcDpVrfEd+W4MHYiFriAQwDDLQAQAGUiAAjAnQQA6ioTN0eiU6RQMWcO/95tv8YwwEpAVaA5p38X8PPlLE9V00vb5PDClprti+acfbj14oh7suOlkl3FssKvIH4kRUDx2E6Z+ImZGB2PT9DpjFjvHJGWXLql7KGhnw3dl+eXiaNJDnknYVjw6vzysAssGQ6Lew8IJsSQJHkgiPMxbfueFktw55g7KMW4JOGgmb+DVEPcOZbX59mDUjSMmQicF0sUNXLuoBQzx0xchvXs9HBx1MhXNMk5Mehzkui5CP0bNG2jnwiOiSZ5xpiJv/q9ceu3Yvp3+93QAcCOM03c/yhPFL5x6znv9h4eOu/Pl2L6dx/3BnlO3L3/58PIq1uv5ZE4wpq8dDXtff2wcOeYuN/+pKoZnShtjtd85DHvC4a1/lkW016MA8OdYuJ+/6nkq+tGeIsQ1xN0OgPePHBk15e2pRQUDDSCm7hltSTp/evs0kf8OwwAtAWUiQAw8cQdAGZVJibDJGpiKFqA3TA1GgitWATcSeYGN1cMtT3Y8HlCkiyMkud0injtegpY0msXMBVyJBheRUEVtXJbXfk/pS/hE3h/P3b0Hb0C6E+SrgEQKVa9XgsZPFWMFoL976dgCX8j+VT//cDpDM2x+8PErgEQt8/UiV2kn8vv6O+nxPpgG6yohkF3AqZ6upIEhyWLTkbzqv5RG2FMknRu7aiLTy1HqAw0Q28Mu7qFQXResz3fVTb9xtuhMCxJAuBGAuyIr/lGFb8fu/bPq07USvvdcthpWWeMSxIfwVqvRpp4ZHVi8D4yLQtAl8MPtzKmK+gVx13f640ZSfLWwL+/UX9P0j+0yxsnaY4xYiZSqsT1oJOP14Fs8CydIsmSTyOAI+e7kwDGX4Oz/GQ0ApSJACAAdxIAqE+SxCi4WshEYA9A5SiSxAtY5UmXKnXx2HjpX4Ppug5UqBOd29qCs6gcF/XBcfH9xvXxb/0bfvRAHPJPXZmDgfHSv6F5RdIdCrY5JMGa3o6rfOKaTqg326gKjXBhL8LV//g+/mbBlc7mn46S7MaRx4dqBa8elJkYjyONSHKlkpMHxwW/uuXtkHrtL7z9+ew0/NyZF/f8/Pzrn/aT7InbH78qA1ir61A1KBQ8S/RXZ5ZIPdmuMnaDE1GLAa+sjDeLh7GWMhGfkMpq29VqqBwXR8tMp2IJS5KJ6pAEtU1gV2spE3HXkbpScVeDylEDy1bZmcg/KXqzBFdUAzxMHAvxAqu04NpSwFlB5bg4wkfy4MgASQZD3BOlnol7QXtUUCZ1fSMXMJPKcaHe8jTfq58qkGTKRS/gAagcNcBwC9DAFdxIwgkIefDwJJmmrkASUDlW1JMIj2bJN5QCM0B1pZbzXU4Mt4APoHKkAWUiAAjAnQQA2sRMTCSEMjHdfOfDQuuuliMoE+tL4IqkfAbJ4Du95AxnusjZ/OaLi9e6bz7Lnq9Q12VjfPnsbgngNqtp0mUs6jZF+ChLEgKna7Ey8btYYmXQYYluRuezyjM4rxQYbZSLSvftZxNNVqGuV50L21SChrGo27RRJhJaPF52KCkTe3EkuFpSN+L8KnJ223wvfD4Ebn2azdOBGt3f1NycO/agQHN5NXIkbPKkhrEuR0zkWe8kHP6qRZIO+OvxL6uXtcKmz1y3Dntua92Lz4cmbLlpDzLwl1+CFlclSerCVGFx4r5MtDVr+fNx9yF+SyUVzjdDuNfv4bDntpfK5H5owpab9iADS5EJ0um6lymusxYiSdxpVYjNsGxfsNxS7qjLW6Hh3PqR0rVzufr9Vq1F2SpsiZl4wg0JVfHetPO5VqdqT+eTYaeaZ27P/zrYr3QofnO559tuRndt3R+n8gHS5ZFOVfc0zxaeuHdBzst4gAbIav9/HVKZ+BG/ZZ5vBO3vWJn7I1T+902d9BnbknRqp8vUgiQTLX/thdPdQL50cS0niW15yOGWJH7rLY4zllfm/hiVd1rjT3fG1jCqScLvgdn7Zjg8+t1Hbl2yqKDs2FPcY1V6krAmUCYOi4wuN0Uv3RnjDwiLEf+kucO6r3iEB211BqBMBIAzTtwBoPtwq2hOssOg11Rknn+LODF1rPXPk0U+x0KPqjaHR59RLEb/6HozrdHPr2BPMLM3fyNd4LBNbNzsz59PJI5PcQ4y29WZbf+8fZNa4r1VftWSpHd/v0tkPM51xIKaQp+rtWTxhO0qMae4HDQCkiTKLyPJEBzhSOJJPipz5IcOgZ7kQxJNb0h4bHfFgLpiuKuhWE2CChxZ+at0zpfvJisaqKoCQZWX9v3VJ8t6JtXtt+I8beJNXTNJ0oIjQSsE/8t3u5THTIZAxvf+pHN+zViXI9/pxlJUMEysu0p0B/F+r7xOaSJJQqj1MvtXLklqK8WSiYUbHZXE+Gts4Ej0JbyOCtOKRrwSIlK/7/3f/4sSh7RiHayGq+aUquBrWQf5a/1jq+eXYSrTcJOWSa1ilbZwsf/W4yZ0nSxbtjM8tSrx2sl/Uv6uWy63Gdtv61watSTdQV6HMoK6fpaA910mMalVsqUt7id4k3NlddVeWTGQW3WPH4nc7XJzSSdC9dMq1gsy1oTj9jNxfpaKGOkO8jqk33r5AWImGjH6ouvl7nUDhWhpPetnrAtHesC7NYKI8WTbUrxmDscUw4+1skZBfo/UbEJZ9ZLt6ub40Q+dvpUjeRcQT9ybN/GqLOqCm7vlBSvdZqwHty1y7/3vzUnyy/8woDKRhVuK7gWWvKE47yuXNmaPzaOm9sOti8gSnZKxwk9N1rQrjyR//A+DKRPtv1DqTmjqrb44j1hRoQV55c5Tb6p6H0j63/hNZC7JEp2SsYKIMet34GzDrZKBtzHr2gdu99sTq8RJb8vm8WuqHtvIzVgRaZZoSq4wZ8pbv8sjyZKMtbAzrFe60ppuwpH77/888fsu2Sp0Pv3qhMSKRYd3LrhCltRYV7gPqkw8yi7gKrcghZEOW5j3wuJGccDmySGHW65F4oILzK/Jlpazd6+zwU3qAJSJAHDGOwkA7EySxAyLnMd3ntg3KW60xYlU+3M7pbbH+y+7LDXzWI0tFWMmDgBTEMMoa/HAl7C7Mbq8cRkJz3WT1zpRFH7xc9xPHgc6zIsHuehjF+asntVacQsuoi2ypb9Z/1pDH7A5bdcomPQ9XGGb0GtkSdtEKpGVTSzTCb64J9ZqRIdexyMZXVbEtW+TOiurxag8Bs1UbISTAepjJnLe0MrEqDRKdBV8CBVhV/pfAUeeJa9dn6cJkWirjowq0IgkVDBFWxaq/ykETZFGz8yRK3W1JBnqNaMJ6F+payeOrKIrVqSxbs0q3aT1y/u3OeD9e7sSuBQfpP19PjfW3KqJREHhkc12yHoVyGe9//npF+Hn50k9/+DKpZtW+nshr1by6tE7COIm2KTY5rH2Rc/AL6kTbfBlsP6nhl7MU435BzYnK0G1qeOZiCm8+ROwEvtPfjMuMj8Q1bbEL3lXiyjfSSniI1Z5oZc9Q5kokqReF9kECPQPVIseWOpfDFsHtKOwxz56D23i1bGILlmJJS7zapHxrJIpNkeM20v8zPe2S8BjLeX0AdefHqpat/sj5DzsLeVwiz1Fic+lPwp4mNi0eRX4p1nuR78iazAYS/4RU0RHbJclXPvNuKJHJ4mqTbq/zsOD+/u/Bbn/+/ecNzO32Jsgl9nlF7FQmbj5MhiG58jlcvl3s7y8qnF3arlFqIZL5DGpQsIWyBKU5Gm9ggWCkZSJ4fxOtbrKJ0pxpN54xX1sGa4flaV/0OkShO+r0DXBO49l7h01Spag5KhvS3m0uitK1O11HgXPSaRkA/PG+b6Z6mO5G8RLx3soEzdf9sb7lqxae/ISEbv/xu1fDPaejme4u+RU0XA3iC9iQ2ViuuDo1HYzYN/eVqm4VC3DrwORKaPue/4WLBllL+sdSM5eSSV7vOFWpYtuHWvpYvo0xkB8beVu+MrXhbuBPg5uxhKZ7QNlIgCc/DkJAPSOmbiZdJCzEDpvJ2yjGa4eEBtQ3d5O7zgpeAxJdit9npYmlIk20ZYKJqVb8mDa7rMlXATzlqAprlz5BVp+Gsd/hZr+miwlif1UHVfknlu9szp3pEUhBSmEyE0tfrEo377FgxvbvKu8O/YjGiSlWkndU06ptnhmibJDAZzymlxLEoep8utgzKiR7GmVibT8zP+0kR1uNIj+QYPyjfQj8sE3SSWtQJICjnjauh04YlY4En22A0eu/rXjay7W5tqLI9/y6tbtz3tI8BLZBNOQzZf337e2pcHQ5fbn9W8L+9I596bQDKeCxgjc44Q+2VogInWOwrF+gHQFNteOlLrJnvV71aW4urVkbs1qt6Nr+fP618Z6GUfeg+zuHMmZghNvUGmPZXPt6Acd43BEJsl4z6eaKhhzW/Oe+n6vrZe7V3H8ZyNTw8A9DIhrt2VJ5fFHoTn1c5JubwLbFZOsa9XBg2oNA/fokXFDs7ReN2Xi3le0C7JbM7lJSPEspkBqV0fhOBpL/hnp1whP3Gu25o5lZSgcH9tw3ZAscVJtDH7vpUw8JvJbM5YpBN9JDUOJXo5JbVc4umUUjlw295J/j8ORo+0CFlVGiRXggtY0T9uL9HL3agrH6q85q3bp0rXpy5GjkaQABa35+mn/xFwXbyRFejk2tbUCPwvJLuNdbX1+4FJ6nr4cabe6NeY6CX8jKWnN90+7W57jF+lGUqaXux9vdUu/xnW7LIvhdWd1bpRfecvbdNnvo4+HapcBB1xtOLLm/exMSBVZqJerN0B6CpMu48DJdbubHK7UVsbAohNslSdc2HSI7RFgdCz7vdgCykQAEIAlYADovrq1y87SYpTdx21vgWg2ZuAMhwPk+Owcl2vZ02vDbnxagRAdt4g7Ehv7dZHH0kbpoFV0pKXvfvDrY4tvFabf1IUzJRRxzW34qyqpeM2KxWMMTCqYJLJJEpEhSKCVCZ6cI88Or6dJmL4WR8IEe3LkGvkjdaN0+nocoUnCy/euG2VZwArBTuwX5SetOWSViLxRItU4HHm1o6n4MP1WOVqDJIaGv6qSJoSuoZnaJKnIkW9y4v4rOSokQguS0rLtJy9c4jvbJicdNZGPpcgaJVIxMpQd9jX+Cp6uqB7URunDptFOSEh45Rsa3uVFUNT0gRpQB35UgCIJI/p7vcg/UpZxV3h97f8aLVyhJ6TTJHLqRIqpVDtwpKKssqFI02Z9Kb4Qw4IiCfeM+NnbYwomWBJ90pCXTpPIqftFSKTaY3989ARWcyvh0rcNM2mwXnwhDrIETF9M7jGoz5JxG2YUDckke+NOia/MN3r7cPSjES/1uCwZhSO6WCrAuE/c03NMflvm+AEz9uOINU5mflzNefCP9z/1vTR9LkwhqskBJUeRIPWgV3WY+whweWt211ip8ffS9E1Jkr68E1/7XTnivYVX5YaUXl5AUbu2G/4d6Xbj76Xp281J8iQX47T8qPeR11ROvdfNmn4+uMcrtPnvpenbbZUHR9rx0SppSafPfJw4wc/ZzjivnuSA85EsloAjIs5LkkNi1w3lhwVIAgACoEwEAAFnfO9W70ecGPPMjniHfrzZnhcQsGoQu5oqaV9RbkHWLmhQBWtVa9n5lpuQE/tUKLpJU4kISELl9j+AI3k4Fke+9SQ5BkcCknACtKRrKffF+hVUvU7Ww3PkVVANO9ePr+lWXM8fhCNyzETFMrqYBEvxu6HWq35va6BDZi/4B9L5c65uibuDxt8NfFTUUgEuq6BwcenrKZ0/IElUPwpgyaio9ZPuTr1GV+c5CVgCHBiVHiaCJWfB4tKXWzp/QJIcbQoGAPttS9G8BgWYH0v0mijr+QOSBDcSAEiTBBwBQnjvv8k6PztJbptz4AgABHoSUAIA0lvlwRHAiuUkizNQJgKAACgTAaCuMnEpX7U46j35DFiii5d8B9iBBvDKLfWfvfzFEFUo6Q3/qtScEEFrpKlRrb0cq0UKjnSu761zXHd4Ray7ZuuMev8VYCJJHcnStTlHpP6X3XtqGNXaG58jPEKWzM4RE0nqcCSyo9TEMe3NXWiSXtfC3lPFqJchae+ZwWI1iglprmWyQPn6E78A/gXcXNF5OCIrE1uMMU2Wnpo4k8KO1MaVCuZqGU0K/LyDtkpbmyjDxGJ/WyqdpYKvo65uVZyHWWb/T02cSWFHauNKBXO1jCYFft5BW6UrhCIsNeG0DTFf2EQ1SaquVRh61lMTd5yFkrohCPNStzHhlBd1vsupJUnl9bxD7X8DDn5RlSSpvubdsEFJbVypYK620SZO7g23zOt7+cPEBs+FDvfeGWCZbRjVKLBoRbT6xSS1caWCudpGmzi5MxYuvuz0KI+ZmI1ZO8NZ4YTrRS1oX85CkmZVbcISUhtXKpirbbSJk8AeysTmPwfoDVPBWR8JubMoE9vW9DDteA4s7pTX9kOS41QJ6Ivl8PoHKBMBQACUiQBQ+JpTKf+pQLVG9JD5+VX35Jk0dxkeS8PUY2LkNzgurybW/mWsPKEtJOUPsbyzuODg8+vnYGA0LuFjzvNwU0TavXRLGNrL0MSLrU+sFbJezt5/E9DraHrDrp1JaP1ilQ9XCJf/+WmThBDveSIxUgTlGQvcfuUIZYB5Ms30WcKWQZ50/bZCqZfb+28Cl6NzhCLJ+s3CkWSDbPu7xJG438V+XgVRX0JFqBI1em5Z+tGVb4Nk0+zNgRJ5YmJ1K3ustd68XHEqS7GpBz3RSXXdXgnl9H4x2tQpD2krnqgvIe4zSP/sos+LGdM/XfhqUDVdxrYPKRn73PFJsLjPZUlcHi+VwSBgn7hP13Ymh7U7LB5GH3Pq99R/SVr0/y/1lbDiifpcFenffCrBke4kJRzZabjVDO6yMLsPR/ccaEmSovvIAMMt165QEON0+Ncxxlo8br+LTSyPl5joBmjK8VZlD4H+d5JCjuwz3PrNrNJ8lXTMh1GncdLU1UNfmbs5yDMKvhrcR7KGW8U3r687dZRhzv2rxGiJxY1ZdgXWZLEXnP06zT8sIZ6T7FSp8mIJC7f7r+eH+68/eWUpk36edXz+Kc0yHg7bt5YTkuSLeP3mPp6Uvz7lx0L0cOz+GQT920toKUnnltn3j1nCw0cdRu1azurYqBXJIsl97zqVF+wetQhGSF/FJTlDIvd4q87zf63ZrYePOgzbtZythxyAI0dTJpY+QR4hCiCego8GKBMBQACUiQBgJsmOUrJlfxMKBY7FFnVUV8SQir6l7GBuqXQJyznvJETADko9luhlik3qSQulM7OXyHDhn7uvUsYgLeusLKazKe+sOr2loMMXuCm/PjWUhJq6jLlOjEZmJ0SFayR+iexcEtbCuzDW8PUH8TnvWPSXUROG+ireFZVQyKYqsmqQrnFuvm1Y97MKTrUNm0CnClWHgXuDJEn68kmni3At4YiSJJTOz8vO9ewPF1ZKbI4xZEk661XthcjPOhyxaRBXll8Jl8l6bFqsA0c2FzDdZYI20Pff7erWz4hDENhp9Xc5KNqj72xpoiePvAox2jrChwfcSKLS2qjwb7DgXL11zTEYCSyu6KAOa1bzc1wpQ9gG6uag5yTu58XAN7ZE4XQRDBtok8N5e/A+voXj1qR8ZPy27Aduq9W0xmDcDS5/DuQsbaCvI7OJ7uepdWJvn3C6zxPdxy3v1bOsmvVnSUG/TJgwVHUxVCdM2/hprjkG435w5C2dax/DDoCwDfR1ZEji0rGXhdNlUJp+pPoRDX6Gh0WoVJ/P0Gk9wlrepgX4JpMloc265FdeT20azE1n/L1dqs7LHVJFFtZV21b//G9RMcdnyWUvDPWcJG9U6gxhyLj+Wr5pL2FBVx33938tPgAx2v1uD0mS7tF9ku27WaEwckRdHX83/8nhfv77zcWVIgWcDcc2I6rfsodzYq7k++uU03ZqH/x6jFvjIpdJo0SfA4fYkF0OnSz0JeBsOf4flCRtJj1ZHPFuJM/NJlHm4Bg7RyfK0Bw5N5yiE7yeTzVtOzlmoh239z9L8iojrnSmLI74NxL3g7hI4pjZMyC31V5vD2wbHXujTHxDKDV1+qkO1L9CgU6bdS9JL1yTR4ViLHL4VHGRZ8m0gLpdXI/W+5Ck3vBG+SqEMDmBLIfWgX1w9Ocg9zBKMmgoW38WrJgIUCYCwJRLwAAwELarW5oNrIrTddChkNfosNDKz5Qj7Wx8doTm1WOxTeiqbAJul8MKfoO+sN2+sprkraXwJBWeCsouTNBGNHqpg8r916hHDCGjEroydYQmi+WEMOs7Q8FzLVB5mWEuzNh4w5AkZIlfSHOOVCNJwhDJdtFeC46IJLFw5FtiSQ+OmAuzNt74c5JgHPP+kvuXMN5lXT/pRBqfqLc//6T6aOwx0nsvum5pEStyr0sWSjsDC1qZGH5gXaoLf3t5s0KiIl21UpKmzLu9vNNejERTdEPeMO2NQkPZflqSz/xLQ4x/J2mIBk3L/EznG3zr52zKwoS9n1gryqPAcCRZe1KnhZ0mPz90Dyywt/4da73rRBiIJL3R6Ba9Yclgi7nA1CTxfjQ7oFnfjVgyFkeeomeSxxhvzUCSFzsm50jU28biCDA9STqiad/1WDIYR17u0Dc73EqmIMnjrt+joNbv7/EeOhwALvW64qobUzJ52riZxyJJLzTvu6+LPRpHPv7QI0LcSvopEwvgutxIOvTdR3/rUM7N8o/OrIBjf+Br73DM4mnrdl5J0uqNjDYchCOPq92jnLvlX/woij5q6btL9V3AGSxZJlQmDg93nJuiHxNb/Edn1sE9dg1tevBnCxNzPAN22ULzdoYyEQAEnHPiDgB1YiYKd702++Eiq8u0sRo7bRcsDD4hHNttz+PSPMMh7yTakHtVYwHmN/17sC9GBAxzlYZcEc2H36PwjcGxYJ66VG59XZI2yChwGGUiaTVbmGmKBWgWp6r9NmnhXnHgLLHK/lI7+Ckj0Omukr5VPfnxvZ4e9Lqtjxja0VgvS0qrPLGcJJtAm0VQdrbsqxQJPclCFSeElNdkBL9IorwxYWBJliJ8++vgl/huobB9rjX+etYEGrUjSY6Et1iZWFWAuRHIVV+YJsV9bCn64oOUry90WdyKpWfh9X7bfovycYFryJelvhMaiaW52KaNVfrC7B/nmkb0qYue70FiyrJ5EEcoKopYpM7cUj69VP1Vbd1kNUjyrO48LCnxU1vJdzq12n1z4tme71d5+XEh4+82PDJb2qDFdXWtI6hWbbIKJPn0h0qt+ZBaD044yb+a/sdxIePvdlgyto1n0Aj1m6yQJGuhw3ftUqirKjWEKTLi5570ugHE37Ogy/gpYZnryrZosiKSbEYIhfiMMuaF5LxbftNN7ld7ayQ+ULeJ3hHVVge8XVnuMicqNlm1h4nH1iKEMwZdutLIiJuuWwr+SWXM2zUu0TIrR8YMB6e+A0hz1wFvJZ/n5+XzETYy4lrt14dXMMB64Obt/ILslLOS+qh4IdS7rpmu5AnkRrk0T09eXeXjFuudzm8ukXuWU7gSI5a96fi3+41mCyiyIUmVd2iqwMSiXQ+OxBL/VUe6x6v5hT01GyXGng/quH/vUlzwRO/+mxoJlj9dOA7YmIktIXBkKJawXzao4LM/88kyICgTV9P+gc1oIhE875Sor0xUtnBayxb8qE6CAbxVKxP9A94dfHME+AGUiQBwFD0JAIy4uqV7tCytVU2A4oCJlfwA3vBXMC5pPJI1HpznbtIXI4XVk5kkZAlaEUNpQDCri4nyMoRIFu/LQqC1Cr13tSlOfPWZAmJ6RsEjnPogSZJEs4ocKe6FvgYJHOEb4oAc+Y4/iF5v02+lbVfFKYkkNM8sfinzKvFsOELdl1S2ZdxHym8pBl1khlhPr7KUbQQ1jn7o1tzfnWSIV+l6qC6NMn1BT11Xt+iHifTUQqdeLJuWLI7RsNUKHujZ6wWuqLwqbbShxo1B0ayyySzyZq/ZUwCi39WvS593intOEmZholBemqPKeweVBfUCV1Rzsd5uWOw1+4hAlOIiXXolR+h9Bh+ScHoJotxeF5TWsNVWtnXsneyurcMukLlBarY8F8mccIpRMRJLwBJLeurEAaACEptGY6UvpWKkHiZGgomhYwACAIXwRYRvecwzIAZ76v3RLUvQy8mHiazSoRtHwMTTwr1jyisn7mT6IONm2xp3arWZoSfxWAKOAB3gaqZfT/5jOGXeu8XGACyUslbPCcwPtxhFbOr0//3bZZxSb3DsGQMwHA8CwkX5aa31kwpRcmPu5nCvV3drPSLS0z/e/xZOFW+V/8z+ieNshgxAM2pqrM+Lf2xjlCj5cOKdxejQNv2HCmv7bLZMbk+V6kni1/Sux5nkWsMAcHzRFXX/Wmf6RmPgFjAaoEwEAAFQJgKAAJAEAPQkqRj3rk5ovd6B+lrVpk3raFttqqotNZsoo38w8JUnrQRnBXqdPgq5prVp0zraVpuqateaTZTRPxhcRuSISc6ms5Z0eKqOxFWGbrWpqnat1USZHZrDkKtbdbWHtZWMe6OuvBGQUfvN5TVQO1bpsR5snk/euDuGvJMAwEjAEjAACABJAEAASAIAAkASABAAkgCAAJAEAASAJAAgACQBAAEgCQAIAEkAQABIAgACQBIAqK9MHEWIt4OCUmVsn9bsU+qln0sjYXhlTq5/BVmLxDz7tGafUr/7uTQSzMrE7lf/OhlHHh/2aKX2pX73c4m6jrthfD3JbGq7fQSCA8oSb0UujVShEZWJAWZT2+0jEBxQlrgUuTRUhca/kwDAzsASMAAIAEkAQABIAgACQBIAEACSAIAAkAQABIAkACAAJAEAASAJAAgASQBAAEgCAAJAEgAQAJIAgACQBAAEgCQAIAAkAQABIAkACABJAOCSxv8HZl11635Ywm4AAAAASUVORK5CYII="/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="8.0" y="8" width="402.0" height="468"/><text x="10.0" y="17">o1</text><g class="cells"><rect x="8.0" y="8" width="380.0" height="18"/><rect x="8.0" y="26" width="86.0" height="18"/><rect x="102.0" y="26" width="204.0" height="18"/><rect x="311.0" y="26" width="66.0" height="18"/><rect x="8.0" y="44" width="347.0" height="18"/><rect x="360.0" y="44" width="15.0" height="18"/><rect x="8.0" y="62" width="373.0" height="18"/><rect x="8.0" y="80" width="367.0" height="18"/><rect x="8.0" y="98" width="44.0" height="18"/><rect x="60.0" y="98" width="210.0" height="18"/><rect x="278.0" y="98" width="111.0" height="18"/><rect x="8.0" y="116" width="373.0" height="18"/><rect x="8.0" y="134" width="211.0" height="18"/><rect x="227.0" y="134" width="129.0" height="18"/><rect x="8.0" y="152" width="331.0" height="18"/><rect x="347.0" y="152" width="8.0" height="18"/><rect x="8.0" y="170" width="333.0" height="18"/><rect x="368.0" y="170" width="8.0" height="18"/><rect x="8.0" y="188" width="298.0" height="18"/><rect x="8.0" y="206" width="242.0" height="18"/><rect x="258.0" y="206" width="27.0" height="18"/><rect x="350.0" y="206" width="8.0" height="18"/><rect x="8.0" y="224" width="259.0" height="18"/><rect x="310.0" y="224" width="8.0" height="18"/><rect x="8.0" y="242" width="28.0" height="18"/><rect x="52.0" y="242" width="6.0" height="18"/><rect x="106.0" y="242" width="86.0" height="18"/><rect x="274.0" y="242" width="8.0" height="18"/><rect x="58.0" y="242" width="22.0" height="18"/><rect x="35.0" y="260" width="68.0" height="18"/><rect x="35.0" y="278" width="66.0" height="18"/><rect x="35.0" y="296" width="67.0" height="18"/><rect x="35.0" y="314" width="67.0" height="18"/><rect x="35.0" y="332" width="68.0" height="18"/><rect x="35.0" y="350" width="66.0" height="18"/><rect x="35.0" y="368" width="66.0" height="18"/><rect x="35.0" y="386" width="65.0" height="18"/><rect x="35.0" y="404" width="66.0" height="18"/><rect x="35.0" y="422" width="64.0" height="18"/><rect x="33.0" y="440" width="16.0" height="18"/><rect x="63.0" y="440" width="44.0" height="18"/><rect x="27.0" y="458" width="8.0" height="18"/><rect x="64.0" y="458" width="12.0" height="18"/><rect x="97.0" y="458" width="12.0" height="18"/><rect x="36.0" y="242" width="16.0" height="18"/><rect x="80.0" y="242" width="21.0" height="18"/><rect x="377.0" y="26" width="32.0" height="18"/><rect x="375.0" y="44" width="35.0" height="18"/><rect x="386.0" y="62" width="16.0" height="18"/><rect x="380.0" y="80" width="8.0" height="18"/><rect x="94.0" y="26" width="8.0" height="18"/><rect x="52.0" y="98" width="8.0" height="18"/><rect x="270.0" y="98" width="8.0" height="18"/><rect x="219.0" y="134" width="8.0" height="18"/><rect x="339.0" y="152" width="8.0" height="18"/><rect x="250.0" y="206" width="8.0" height="18"/></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="8.0" y="8" width="402.0" height="252"/><text x="10.0" y="17">o2</text><g class="cells"><rect x="8.0" y="8" width="380.0" height="18"/><rect x="8.0" y="26" width="86.0" height="18"/><rect x="102.0" y="26" width="204.0" height="18"/><rect x="311.0" y="26" width="66.0" height="18"/><rect x="8.0" y="44" width="347.0" height="18"/><rect x="360.0" y="44" width="15.0" height="18"/><rect x="8.0" y="62" width="373.0" height="18"/><rect x="8.0" y="80" width="367.0" height="18"/><rect x="8.0" y="98" width="44.0" height="18"/><rect x="60.0" y="98" width="210.0" height="18"/><rect x="278.0" y="98" width="111.0" height="18"/><rect x="8.0" y="116" width="373.0" height="18"/><rect x="8.0" y="134" width="211.0" height="18"/><rect x="227.0" y="134" width="129.0" height="18"/><rect x="8.0" y="152" width="331.0" height="18"/><rect x="347.0" y="152" width="8.0" height="18"/><rect x="8.0" y="170" width="333.0" height="18"/><rect x="368.0" y="170" width="8.0" height="18"/><rect x="8.0" y="188" width="298.0" height="18"/><rect x="8.0" y="206" width="242.0" height="18"/><rect x="258.0" y="206" width="27.0" height="18"/><rect x="350.0" y="206" width="8.0" height="18"/><rect x="8.0" y="224" width="259.0" height="18"/><rect x="310.0" y="224" width="8.0" height="18"/><rect x="8.0" y="242" width="28.0" height="18"/><rect x="52.0" y="242" width="6.0" height="18"/><rect x="106.0" y="242" width="86.0" height="18"/><rect x="274.0" y="242" width="8.0" height="18"/><rect x="94.0" y="26" width="8.0" height="18"/><rect x="52.0" y="98" width="8.0" height="18"/><rect x="270.0" y="98" width="8.0" height="18"/><rect x="219.0" y="134" width="8.0" height="18"/><rect x="339.0" y="152" width="8.0" height="18"/><rect x="250.0" y="206" width="8.0" height="18"/><rect x="377.0" y="26" width="32.0" height="18"/><rect x="375.0" y="44" width="35.0" height="18"/><rect x="386.0" y="62" width="16.0" height="18"/><rect x="380.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="375.0" y="26" width="35.0" height="72"/><text x="377.0" y="35">o3</text><g class="cells"><rect x="377.0" y="26" width="32.0" height="18"/><rect x="375.0" y="44" width="35.0" height="18"/><rect x="386.0" y="62" width="16.0" height="18"/><rect x="380.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="35.0" y="242" width="68.0" height="198"/><text x="37.0" y="251">o4</text><g class="cells"><rect x="58.0" y="242" width="22.0" height="18"/><rect x="35.0" y="260" width="68.0" height="18"/><rect x="35.0" y="278" width="66.0" height="18"/><rect x="35.0" y="296" width="67.0" height="18"/><rect x="35.0" y="314" width="67.0" height="18"/><rect x="35.0" y="332" width="68.0" height="18"/><rect x="35.0" y="350" width="66.0" height="18"/><rect x="35.0" y="368" width="66.0" height="18"/><rect x="35.0" y="386" width="65.0" height="18"/><rect x="35.0" y="404" width="66.0" height="18"/><rect x="35.0" y="422" width="64.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="27.0" y="440" width="82.0" height="36"/><text x="29.0" y="449">o5</text><g class="cells"><rect x="33.0" y="440" width="16.0" height="18"/><rect x="63.0" y="440" width="44.0" height="18"/><rect x="27.0" y="458" width="8.0" height="18"/><rect x="64.0" y="458" width="12.0" height="18"/><rect x="97.0" y="458" width="12.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="113" y="8" width="492" height="324"/><text x="115" y="17">o6</text><g class="cells"></g></g><g class="object" data-id="o6m01" style="--color:#401ab2"><rect class="bounds" x="437.0" y="8" width="8.0" height="18"/><text x="439.0" y="17">o6m01</text><g class="cells"><rect x="437.0" y="8" width="8.0" height="18"/></g></g><g class="object" data-id="o6m02" style="--color:#21b21a"><rect class="bounds" x="468.0" y="62" width="8.0" height="18"/><text x="470.0" y="71">o6m02</text><g class="cells"><rect x="468.0" y="62" width="8.0" height="18"/></g></g><g class="object" data-id="o6m03" style="--color:#b21a4d"><rect class="bounds" x="448.0" y="80" width="8.0" height="18"/><text x="450.0" y="89">o6m03</text><g class="cells"><rect x="448.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o6m04" style="--color:#1a79b2"><rect class="bounds" x="489.0" y="80" width="8.0" height="18"/><text x="491.0" y="89">o6m04</text><g class="cells"><rect x="489.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o6m05" style="--color:#a6b21a"><rect class="bounds" x="403.0" y="116" width="8.0" height="18"/><text x="405.0" y="125">o6m05</text><g class="cells"><rect x="403.0" y="116" width="8.0" height="18"/></g></g><g class="object" data-id="o6m06" style="--color:#921ab2"><rect class="bounds" x="454.0" y="134" width="8.0" height="18"/><text x="456.0" y="143">o6m06</text><g class="cells"><rect x="454.0" y="134" width="8.0" height="18"/></g></g><g class="object" data-id="o6m07" style="--color:#1ab266"><rect class="bounds" x="479.0" y="206" width="8.0" height="18"/><text x="481.0" y="215">o6m07</text><g class="cells"><rect x="479.0" y="206" width="8.0" height="18"/></g></g><g class="object" data-id="o6m08" style="--color:#b23a1a"><rect class="bounds" x="597.0" y="206" width="8.0" height="18"/><text x="599.0" y="215">o6m08</text><g class="cells"><rect x="597.0" y="206" width="8.0" height="18"/></g></g><g class="object" data-id="o6m09" style="--color:#1a27b2"><rect class="bounds" x="395.0" y="260" width="8.0" height="18"/><text x="397.0" y="269">o6m09</text><g class="cells"><rect x="395.0" y="260" width="8.0" height="18"/></g></g><g class="object" data-id="o6m10" style="--color:#53b21a"><rect class="bounds" x="113.0" y="296" width="8.0" height="18"/><text x="115.0" y="305">o6m10</text><g class="cells"><rect x="113.0" y="296" width="8.0" height="18"/></g></g><g class="object" data-id="o6m11" style="--color:#b21a80"><rect class="bounds" x="231.0" y="296" width="8.0" height="18"/><text x="233.0" y="305">o6m11</text><g class="cells"><rect x="231.0" y="296" width="8.0" height="18"/></g></g><g class="object" data-id="o6m12" style="--color:#1aacb2"><rect class="bounds" x="314.0" y="296" width="8.0" height="18"/><text x="316.0" y="305">o6m12</text><g class="cells"><rect x="314.0" y="296" width="8.0" height="18"/></g></g><g class="object" data-id="o6m13" style="--color:#b28c1a"><rect class="bounds" x="414.0" y="296" width="8.0" height="18"/><text x="416.0" y="305">o6m13</text><g class="cells"><rect x="414.0" y="296" width="8.0" height="18"/></g></g><g class="object" data-id="o6m14" style="--color:#5f1ab2"><rect class="bounds" x="502.0" y="314" width="8.0" height="18"/><text x="504.0" y="323">o6m14</text><g class="cells"><rect x="502.0" y="314" width="8.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#1ab233"><rect class="bounds" x="8.0" y="260" width="768.0" height="360"/><text x="10.0" y="269">o7</text><g class="cells"><rect x="19.0" y="260" width="16.0" height="18"/><rect x="114.0" y="260" width="16.0" height="18"/><rect x="8.0" y="350" width="27.0" height="18"/><rect x="101.0" y="350" width="80.0" height="18"/><rect x="192.0" y="350" width="116.0" height="18"/><rect x="313.0" y="350" width="78.0" height="18"/><rect x="423.0" y="350" width="16.0" height="18"/><rect x="8.0" y="368" width="27.0" height="18"/><rect x="106.0" y="368" width="93.0" height="18"/><rect x="204.0" y="368" width="6.0" height="18"/><rect x="258.0" y="368" width="93.0" height="18"/><rect x="381.0" y="368" width="20.0" height="18"/><rect x="454.0" y="368" width="9.0" height="18"/><rect x="511.0" y="368" width="3.0" height="18"/><rect x="514.0" y="368" width="84.0" height="18"/><rect x="681.0" y="368" width="61.0" height="18"/><rect x="758.0" y="368" width="6.0" height="18"/><rect x="8.0" y="386" width="27.0" height="18"/><rect x="100.0" y="386" width="16.0" height="18"/><rect x="121.0" y="386" width="80.0" height="18"/><rect x="265.0" y="386" width="32.0" height="18"/><rect x="529.0" y="386" width="77.0" height="18"/><rect x="687.0" y="386" width="62.0" height="18"/><rect x="761.0" y="386" width="8.0" height="18"/><rect x="8.0" y="404" width="8.0" height="18"/><rect x="32.0" y="404" width="3.0" height="18"/><rect x="106.0" y="404" width="86.0" height="18"/><rect x="266.0" y="404" width="14.0" height="18"/><rect x="515.0" y="404" width="107.0" height="18"/><rect x="757.0" y="404" width="16.0" height="18"/><rect x="8.0" y="422" width="27.0" height="18"/><rect x="99.0" y="422" width="40.0" height="18"/><rect x="144.0" y="422" width="29.0" height="18"/><rect x="178.0" y="422" width="25.0" height="18"/><rect x="441.0" y="422" width="8.0" height="18"/><rect x="519.0" y="422" width="24.0" height="18"/><rect x="548.0" y="422" width="40.0" height="18"/><rect x="593.0" y="422" width="46.0" height="18"/><rect x="749.0" y="422" width="16.0" height="18"/><rect x="19.0" y="440" width="3.0" height="18"/><rect x="49.0" y="440" width="14.0" height="18"/><rect x="107.0" y="440" width="6.0" height="18"/><rect x="124.0" y="440" width="120.0" height="18"/><rect x="373.0" y="440" width="3.0" height="18"/><rect x="440.0" y="440" width="14.0" height="18"/><rect x="526.0" y="440" width="103.0" height="18"/><rect x="640.0" y="440" width="8.0" height="18"/><rect x="728.0" y="440" width="40.0" height="18"/><rect x="8.0" y="458" width="3.0" height="18"/><rect x="11.0" y="458" width="16.0" height="18"/><rect x="40.0" y="458" width="24.0" height="18"/><rect x="76.0" y="458" width="16.0" height="18"/><rect x="109.0" y="458" width="16.0" height="18"/><rect x="136.0" y="458" width="48.0" height="18"/><rect x="195.0" y="458" width="48.0" height="18"/><rect x="355.0" y="458" width="24.0" height="18"/><rect x="390.0" y="458" width="91.0" height="18"/><rect x="486.0" y="458" width="70.0" height="18"/><rect x="604.0" y="458" width="8.0" height="18"/><rect x="617.0" y="458" width="56.0" height="18"/><rect x="689.0" y="458" width="80.0" height="18"/><rect x="8.0" y="476" width="3.0" height="18"/><rect x="128.0" y="476" width="78.0" height="18"/><rect x="243.0" y="476" width="48.0" height="18"/><rect x="328.0" y="476" width="43.0" height="18"/><rect x="408.0" y="476" width="143.0" height="18"/><rect x="610.0" y="476" width="22.0" height="18"/><rect x="643.0" y="476" width="128.0" height="18"/><rect x="8.0" y="494" width="3.0" height="18"/><rect x="153.0" y="494" width="48.0" height="18"/><rect x="254.0" y="494" width="16.0" height="18"/><rect x="347.0" y="494" width="8.0" height="18"/><rect x="360.0" y="494" width="8.0" height="18"/><rect x="413.0" y="494" width="22.0" height="18"/><rect x="440.0" y="494" width="65.0" height="18"/><rect x="510.0" y="494" width="46.0" height="18"/><rect x="616.0" y="494" width="160.0" height="18"/><rect x="8.0" y="512" width="3.0" height="18"/><rect x="156.0" y="512" width="29.0" height="18"/><rect x="243.0" y="512" width="14.0" height="18"/><rect x="411.0" y="512" width="32.0" height="18"/><rect x="448.0" y="512" width="89.0" height="18"/><rect x="542.0" y="512" width="8.0" height="18"/><rect x="602.0" y="512" width="53.0" height="18"/><rect x="719.0" y="512" width="16.0" height="18"/><rect x="740.0" y="512" width="25.0" height="18"/><rect x="8.0" y="530" width="3.0" height="18"/><rect x="161.0" y="530" width="8.0" height="18"/><rect x="174.0" y="530" width="64.0" height="18"/><rect x="363.0" y="530" width="8.0" height="18"/><rect x="416.0" y="530" width="3.0" height="18"/><rect x="424.0" y="530" width="67.0" height="18"/><rect x="529.0" y="530" width="16.0" height="18"/><rect x="606.0" y="530" width="40.0" height="18"/><rect x="715.0" y="530" width="48.0" height="18"/><rect x="8.0" y="548" width="3.0" height="18"/><rect x="166.0" y="548" width="88.0" height="18"/><rect x="346.0" y="548" width="19.0" height="18"/><rect x="461.0" y="548" width="30.0" height="18"/><rect x="548.0" y="548" width="107.0" height="18"/><rect x="752.0" y="548" width="16.0" height="18"/><rect x="8.0" y="566" width="3.0" height="18"/><rect x="155.0" y="566" width="68.0" height="18"/><rect x="228.0" y="566" width="24.0" height="18"/><rect x="257.0" y="566" width="3.0" height="18"/><rect x="324.0" y="566" width="118.0" height="18"/><rect x="462.0" y="566" width="32.0" height="18"/><rect x="524.0" y="566" width="8.0" height="18"/><rect x="537.0" y="566" width="115.0" height="18"/><rect x="8.0" y="584" width="761.0" height="18"/><rect x="8.0" y="602" width="661.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#b21a2e"><rect class="bounds" x="243.0" y="494" width="120.0" height="90"/><text x="245.0" y="503">o8</text><g class="cells"><rect x="270.0" y="494" width="16.0" height="18"/><rect x="257.0" y="512" width="20.0" height="18"/><rect x="347.0" y="512" width="16.0" height="18"/><rect x="243.0" y="530" width="120.0" height="18"/><rect x="259.0" y="548" width="4.0" height="18"/><rect x="285.0" y="548" width="25.0" height="18"/><rect x="326.0" y="548" width="20.0" height="18"/><rect x="260.0" y="566" width="64.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#1a5ab2"><rect class="bounds" x="285.0" y="548" width="25.0" height="18"/><text x="287.0" y="557">o9</text><g class="cells"><rect x="285.0" y="548" width="25.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#86b21a"><rect class="bounds" x="726.0" y="566" width="70.0" height="18"/><text x="728.0" y="575">o10</text><g class="cells"><rect x="726.0" y="566" width="70.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#b21ab2"><rect class="bounds" x="11.0" y="314" width="708.0" height="270"/><text x="13.0" y="323">o11</text><g class="cells"><rect x="177.0" y="314" width="18.0" height="18"/><rect x="211.0" y="314" width="5.0" height="18"/><rect x="178.0" y="332" width="42.0" height="18"/><rect x="434.0" y="332" width="59.0" height="18"/><rect x="510.0" y="350" width="59.0" height="18"/><rect x="602.0" y="350" width="37.0" height="18"/><rect x="210.0" y="368" width="48.0" height="18"/><rect x="401.0" y="368" width="48.0" height="18"/><rect x="463.0" y="368" width="48.0" height="18"/><rect x="598.0" y="368" width="46.0" height="18"/><rect x="644.0" y="368" width="37.0" height="18"/><rect x="206.0" y="386" width="59.0" height="18"/><rect x="345.0" y="386" width="34.0" height="18"/><rect x="395.0" y="386" width="59.0" height="18"/><rect x="459.0" y="386" width="70.0" height="18"/><rect x="633.0" y="386" width="54.0" height="18"/><rect x="203.0" y="404" width="23.0" height="18"/><rect x="248.0" y="404" width="18.0" height="18"/><rect x="382.0" y="404" width="16.0" height="18"/><rect x="436.0" y="404" width="79.0" height="18"/><rect x="641.0" y="404" width="28.0" height="18"/><rect x="203.0" y="422" width="60.0" height="18"/><rect x="454.0" y="422" width="16.0" height="18"/><rect x="503.0" y="422" width="16.0" height="18"/><rect x="660.0" y="422" width="16.0" height="18"/><rect x="454.0" y="440" width="67.0" height="18"/><rect x="556.0" y="458" width="48.0" height="18"/><rect x="32.0" y="476" width="96.0" height="18"/><rect x="206.0" y="476" width="37.0" height="18"/><rect x="291.0" y="476" width="37.0" height="18"/><rect x="371.0" y="476" width="37.0" height="18"/><rect x="551.0" y="476" width="59.0" height="18"/><rect x="16.0" y="494" width="16.0" height="18"/><rect x="81.0" y="494" width="16.0" height="18"/><rect x="119.0" y="494" width="23.0" height="18"/><rect x="201.0" y="494" width="48.0" height="18"/><rect x="286.0" y="494" width="61.0" height="18"/><rect x="373.0" y="494" width="40.0" height="18"/><rect x="556.0" y="494" width="8.0" height="18"/><rect x="608.0" y="494" width="8.0" height="18"/><rect x="16.0" y="512" width="13.0" height="18"/><rect x="51.0" y="512" width="9.0" height="18"/><rect x="82.0" y="512" width="9.0" height="18"/><rect x="129.0" y="512" width="6.0" height="18"/><rect x="140.0" y="512" width="16.0" height="18"/><rect x="185.0" y="512" width="58.0" height="18"/><rect x="288.0" y="512" width="59.0" height="18"/><rect x="368.0" y="512" width="43.0" height="18"/><rect x="550.0" y="512" width="52.0" height="18"/><rect x="655.0" y="512" width="64.0" height="18"/><rect x="16.0" y="530" width="13.0" height="18"/><rect x="56.0" y="530" width="4.0" height="18"/><rect x="136.0" y="530" width="25.0" height="18"/><rect x="376.0" y="530" width="4.0" height="18"/><rect x="407.0" y="530" width="4.0" height="18"/><rect x="491.0" y="530" width="38.0" height="18"/><rect x="545.0" y="530" width="61.0" height="18"/><rect x="16.0" y="548" width="13.0" height="18"/><rect x="56.0" y="548" width="30.0" height="18"/><rect x="113.0" y="548" width="48.0" height="18"/><rect x="365.0" y="548" width="96.0" height="18"/><rect x="491.0" y="548" width="57.0" height="18"/><rect x="11.0" y="566" width="144.0" height="18"/><rect x="442.0" y="566" width="20.0" height="18"/><rect x="499.0" y="566" width="25.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#1ab285"><rect class="bounds" x="36" y="242" width="65" height="18"/><text x="38" y="251">o12</text><g class="cells"></g></g><g class="object" data-id="o12a" style="--color:#b2591a"><rect class="bounds" x="36.0" y="242" width="16.0" height="18"/><text x="38.0" y="251">o12a</text><g class="cells"><rect x="36.0" y="242" width="16.0" height="18"/></g></g><g class="object" data-id="o12b" style="--color:#2d1ab2"><rect class="bounds" x="80.0" y="242" width="21.0" height="18"/><text x="82.0" y="251">o12b</text><g class="cells"><rect x="80.0" y="242" width="21.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#34b21a"><rect class="bounds" x="11.0" y="476" width="150.0" height="108"/><text x="13.0" y="485">o13</text><g class="cells"><rect x="32.0" y="476" width="96.0" height="18"/><rect x="16.0" y="494" width="16.0" height="18"/><rect x="81.0" y="494" width="16.0" height="18"/><rect x="119.0" y="494" width="23.0" height="18"/><rect x="16.0" y="512" width="13.0" height="18"/><rect x="51.0" y="512" width="9.0" height="18"/><rect x="82.0" y="512" width="9.0" height="18"/><rect x="129.0" y="512" width="6.0" height="18"/><rect x="140.0" y="512" width="16.0" height="18"/><rect x="16.0" y="530" width="13.0" height="18"/><rect x="56.0" y="530" width="4.0" height="18"/><rect x="136.0" y="530" width="25.0" height="18"/><rect x="16.0" y="548" width="13.0" height="18"/><rect x="56.0" y="548" width="30.0" height="18"/><rect x="113.0" y="548" width="48.0" height="18"/><rect x="11.0" y="566" width="144.0" height="18"/></g></g><g class="object" data-id="o14" style="--color:#b21a60"><rect class="bounds" x="52" y="26" width="295" height="198"/><text x="54" y="35">o14</text><g class="cells"></g></g><g class="object" data-id="o14a" style="--color:#1a8db2"><rect class="bounds" x="94.0" y="26" width="8.0" height="18"/><text x="96.0" y="35">o14a</text><g class="cells"><rect x="94.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o14b" style="--color:#b2ab1a"><rect class="bounds" x="52.0" y="98" width="8.0" height="18"/><text x="54.0" y="107">o14b</text><g class="cells"><rect x="52.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o14c" style="--color:#7f1ab2"><rect class="bounds" x="270.0" y="98" width="8.0" height="18"/><text x="272.0" y="107">o14c</text><g class="cells"><rect x="270.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o14d" style="--color:#1ab253"><rect class="bounds" x="219.0" y="134" width="8.0" height="18"/><text x="221.0" y="143">o14d</text><g class="cells"><rect x="219.0" y="134" width="8.0" height="18"/></g></g><g class="object" data-id="o14e" style="--color:#b2261a"><rect class="bounds" x="339.0" y="152" width="8.0" height="18"/><text x="341.0" y="161">o14e</text><g class="cells"><rect x="339.0" y="152" width="8.0" height="18"/></g></g><g class="object" data-id="o14f" style="--color:#1a3bb2"><rect class="bounds" x="250.0" y="206" width="8.0" height="18"/><text x="252.0" y="215">o14f</text><g class="cells"><rect x="250.0" y="206" width="8.0" height="18"/></g></g><g class="object" data-id="o15" style="--color:#67b21a"><rect class="bounds" x="177.0" y="314" width="43.0" height="36"/><text x="179.0" y="323">o15</text><g class="cells"><rect x="177.0" y="314" width="18.0" height="18"/><rect x="211.0" y="314" width="5.0" height="18"/><rect x="178.0" y="332" width="42.0" height="18"/></g></g><g class="object" data-id="o41" style="--color:#b21a93"><rect class="bounds" x="145.0" y="314" width="33.0" height="36"/><text x="147.0" y="323">o41</text><g class="cells"><rect x="145.0" y="314" width="32.0" height="18"/><rect x="146.0" y="332" width="32.0" height="18"/></g></g><g class="object" data-id="o16" style="--color:#1ab2a5"><rect class="bounds" x="434.0" y="332" width="59.0" height="18"/><text x="436.0" y="341">o16</text><g class="cells"><rect x="434.0" y="332" width="59.0" height="18"/></g></g><g class="object" data-id="o17" style="--color:#b2781a"><rect class="bounds" x="510.0" y="350" width="59.0" height="18"/><text x="512.0" y="359">o17</text><g class="cells"><rect x="510.0" y="350" width="59.0" height="18"/></g></g><g class="object" data-id="o18" style="--color:#4c1ab2"><rect class="bounds" x="598.0" y="350" width="46.0" height="36"/><text x="600.0" y="359">o18</text><g class="cells"><rect x="602.0" y="350" width="37.0" height="18"/><rect x="598.0" y="368" width="46.0" height="18"/></g></g><g class="object" data-id="o19" style="--color:#1ab220"><rect class="bounds" x="633.0" y="368" width="54.0" height="72"/><text x="635.0" y="377">o19</text><g class="cells"><rect x="644.0" y="368" width="37.0" height="18"/><rect x="633.0" y="386" width="54.0" height="18"/><rect x="641.0" y="404" width="28.0" height="18"/><rect x="660.0" y="422" width="16.0" height="18"/></g></g><g class="object" data-id="o20" style="--color:#b21a41"><rect class="bounds" x="606.0" y="386" width="155.0" height="72"/><text x="608.0" y="395">o20</text><g class="cells"><rect x="606.0" y="386" width="16.0" height="18"/><rect x="749.0" y="386" width="12.0" height="18"/><rect x="622.0" y="404" width="19.0" height="18"/><rect x="674.0" y="404" width="83.0" height="18"/><rect x="639.0" y="422" width="16.0" height="18"/><rect x="681.0" y="422" width="19.0" height="18"/><rect x="733.0" y="422" width="16.0" height="18"/><rect x="648.0" y="440" width="80.0" height="18"/></g></g><g class="object" data-id="o21" style="--color:#1a6db2"><rect class="bounds" x="203.0" y="368" width="63.0" height="72"/><text x="205.0" y="377">o21</text><g class="cells"><rect x="210.0" y="368" width="48.0" height="18"/><rect x="206.0" y="386" width="59.0" height="18"/><rect x="203.0" y="404" width="23.0" height="18"/><rect x="248.0" y="404" width="18.0" height="18"/><rect x="203.0" y="422" width="60.0" height="18"/></g></g><g class="object" data-id="o22" style="--color:#9ab21a"><rect class="bounds" x="345.0" y="386" width="34.0" height="18"/><text x="347.0" y="395">o22</text><g class="cells"><rect x="345.0" y="386" width="34.0" height="18"/></g></g><g class="object" data-id="o23" style="--color:#9e1ab2"><rect class="bounds" x="351.0" y="368" width="30.0" height="18"/><text x="353.0" y="377">o23</text><g class="cells"><rect x="351.0" y="368" width="30.0" height="18"/></g></g><g class="object" data-id="o24" style="--color:#1ab272"><rect class="bounds" x="382.0" y="368" width="72.0" height="54"/><text x="384.0" y="377">o24</text><g class="cells"><rect x="401.0" y="368" width="48.0" height="18"/><rect x="395.0" y="386" width="59.0" height="18"/><rect x="382.0" y="404" width="16.0" height="18"/><rect x="436.0" y="404" width="16.0" height="18"/></g></g><g class="object" data-id="o25" style="--color:#b2461a"><rect class="bounds" x="452.0" y="368" width="77.0" height="90"/><text x="454.0" y="377">o25</text><g class="cells"><rect x="463.0" y="368" width="48.0" height="18"/><rect x="459.0" y="386" width="70.0" height="18"/><rect x="452.0" y="404" width="63.0" height="18"/><rect x="454.0" y="422" width="16.0" height="18"/><rect x="503.0" y="422" width="16.0" height="18"/><rect x="454.0" y="440" width="67.0" height="18"/></g></g><g class="object" data-id="o26" style="--color:#1a1bb2"><rect class="bounds" x="185.0" y="476" width="64.0" height="54"/><text x="187.0" y="485">o26</text><g class="cells"><rect x="206.0" y="476" width="37.0" height="18"/><rect x="201.0" y="494" width="48.0" height="18"/><rect x="185.0" y="512" width="58.0" height="18"/></g></g><g class="object" data-id="o27" style="--color:#47b21a"><rect class="bounds" x="286.0" y="476" width="61.0" height="54"/><text x="288.0" y="485">o27</text><g class="cells"><rect x="291.0" y="476" width="37.0" height="18"/><rect x="286.0" y="494" width="61.0" height="18"/><rect x="288.0" y="512" width="43.0" height="18"/></g></g><g class="object" data-id="o28" style="--color:#b21a74"><rect class="bounds" x="365.0" y="476" width="97.0" height="108"/><text x="367.0" y="485">o28</text><g class="cells"><rect x="371.0" y="476" width="37.0" height="18"/><rect x="373.0" y="494" width="40.0" height="18"/><rect x="391.0" y="512" width="20.0" height="18"/><rect x="376.0" y="530" width="4.0" height="18"/><rect x="407.0" y="530" width="4.0" height="18"/><rect x="365.0" y="548" width="96.0" height="18"/><rect x="442.0" y="566" width="20.0" height="18"/></g></g><g class="object" data-id="o29" style="--color:#1aa0b2"><rect class="bounds" x="545.0" y="458" width="71.0" height="90"/><text x="547.0" y="467">o29</text><g class="cells"><rect x="556.0" y="458" width="48.0" height="18"/><rect x="551.0" y="476" width="59.0" height="18"/><rect x="556.0" y="494" width="8.0" height="18"/><rect x="608.0" y="494" width="8.0" height="18"/><rect x="550.0" y="512" width="52.0" height="18"/><rect x="545.0" y="530" width="61.0" height="18"/></g></g><g class="object" data-id="o30" style="--color:#b2981a"><rect class="bounds" x="491.0" y="530" width="57.0" height="54"/><text x="493.0" y="539">o30</text><g class="cells"><rect x="491.0" y="530" width="38.0" height="18"/><rect x="491.0" y="548" width="57.0" height="18"/><rect x="499.0" y="566" width="25.0" height="18"/></g></g><g class="object" data-id="o31" style="--color:#6b1ab2"><rect class="bounds" x="655.0" y="512" width="64.0" height="18"/><text x="657.0" y="521">o31</text><g class="cells"><rect x="655.0" y="512" width="64.0" height="18"/></g></g><g class="object" data-id="o32" style="--color:#1ab23f"><rect class="bounds" x="651.0" y="530" width="101.0" height="54"/><text x="653.0" y="539">o32</text><g class="cells"><rect x="651.0" y="530" width="64.0" height="18"/><rect x="655.0" y="548" width="16.0" height="18"/><rect x="704.0" y="548" width="48.0" height="18"/><rect x="657.0" y="566" width="64.0" height="18"/></g></g><g class="object" data-id="o33" style="--color:#b21a22"><rect class="bounds" x="243.0" y="386" width="152.0" height="90"/><text x="245.0" y="395">o33</text><g class="cells"><rect x="297.0" y="386" width="48.0" height="18"/><rect x="379.0" y="386" width="16.0" height="18"/><rect x="280.0" y="404" width="16.0" height="18"/><rect x="263.0" y="422" width="16.0" height="18"/><rect x="249.0" y="440" width="16.0" height="18"/><rect x="325.0" y="440" width="48.0" height="18"/><rect x="243.0" y="458" width="112.0" height="18"/></g></g><g class="object" data-id="o34" style="--color:#1a4eb2"><rect class="bounds" x="323.0" y="404" width="118.0" height="36"/><text x="325.0" y="413">o34</text><g class="cells"><rect x="328.0" y="404" width="32.0" height="18"/><rect x="323.0" y="422" width="37.0" height="18"/><rect x="371.0" y="422" width="24.0" height="18"/><rect x="433.0" y="422" width="8.0" height="18"/></g></g><g class="object" data-id="o35" style="--color:#7ab21a"><rect class="bounds" x="376.0" y="440" width="64.0" height="18"/><text x="378.0" y="449">o35</text><g class="cells"><rect x="376.0" y="440" width="64.0" height="18"/></g></g><g class="object" data-id="o36" style="--color:#b21aa6"><rect class="bounds" x="332" y="278" width="290" height="54"/><text x="334" y="287">o36</text><g class="cells"></g></g><g class="object" data-id="o36a" style="--color:#1ab291"><rect class="bounds" x="332.0" y="278" width="24.0" height="18"/><text x="334.0" y="287">o36a</text><g class="cells"><rect x="332.0" y="278" width="24.0" height="18"/></g></g><g class="object" data-id="o36b" style="--color:#b2651a"><rect class="bounds" x="598.0" y="314" width="24.0" height="18"/><text x="600.0" y="323">o36b</text><g class="cells"><rect x="598.0" y="314" width="24.0" height="18"/></g></g><g class="object" data-id="o37" style="--color:#391ab2"><rect class="bounds" x="391" y="350" width="367" height="36"/><text x="393" y="359">o37</text><g class="cells"></g></g><g class="object" data-id="o37a" style="--color:#28b21a"><rect class="bounds" x="391.0" y="350" width="32.0" height="18"/><text x="393.0" y="359">o37a</text><g class="cells"><rect x="391.0" y="350" width="32.0" height="18"/></g></g><g class="object" data-id="o37b" style="--color:#b21a54"><rect class="bounds" x="439.0" y="350" width="16.0" height="18"/><text x="441.0" y="359">o37b</text><g class="cells"><rect x="439.0" y="350" width="16.0" height="18"/></g></g><g class="object" data-id="o37c" style="--color:#1a81b2"><rect class="bounds" x="742.0" y="368" width="16.0" height="18"/><text x="744.0" y="377">o37c</text><g class="cells"><rect x="742.0" y="368" width="16.0" height="18"/></g></g><g class="object" data-id="o38" style="--color:#adb21a"><rect class="bounds" x="307.0" y="404" width="16.0" height="18"/><text x="309.0" y="413">o38</text><g class="cells"><rect x="307.0" y="404" width="16.0" height="18"/></g></g><g class="object" data-id="o39" style="--color:#8b1ab2"><rect class="bounds" x="331.0" y="512" width="16.0" height="18"/><text x="333.0" y="521">o39</text><g class="cells"><rect x="331.0" y="512" width="16.0" height="18"/></g></g><g class="object" data-id="o40" style="--color:#1ab25f"><rect class="bounds" x="368.0" y="512" width="23.0" height="18"/><text x="370.0" y="521">o40</text><g class="cells"><rect x="368.0" y="512" width="23.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · tree at the left: speckled crown, long loose trunk, root base</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;tree at the left: speckled crown, long loose trunk, root base&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    410,
+    476
+  ],
+  &quot;rows&quot;: [
+    0,
+    25
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;゛ ヾ;ｿ ヾ; ;ゞ \&quot;ヾゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ; ;ゞ ;\&quot; \&quot;ゞ ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;\&quot; ;ヾ ; ;\&quot;;ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;\&quot; ; ;ヾ　;ヾ;ヾ; ;ヾ ; ; ヾ ; ゞ　\&quot; ;ヾ ;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 56,
+      &quot;text&quot;: &quot;\&quot;ヾ;ゝゝ\&quot;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot; \&quot;; ;ヾ; ;ヾ; ;ヾ \&quot;　;ヾ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ; ヾ ;ゞ \&quot;ゝ;&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ;ヾ ; ;\&quot;;ヾ; ;\&quot;ヾ\&quot;;ヾ;　;ヾ; ヾ\&quot; ゞ;`&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;゛ ヾ;ｿ ヾ; ;ゞ \&quot;ヾゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ \&quot;ゞ ; ; ; ゞ ; ;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;\&quot; ;ヾ ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;\&quot; ; ;ヾ　;ヾ 　;ヾヾ､ゝヾヾヾ;ゞ ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot; ;ヾゞ; ;ゞ; ;ヾ; ;ヾヾ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;; ;ヾ; ;ヾ; ;ﾒヾ \&quot;ゞ　;ヾ ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ;\&quot; \&quot;ゞ\&quot;;ヾ; ;ヾ;;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ;;ヾ ; ;\&quot;;ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;\&quot; ;　゛ ;ゞ ;\&quot; \&quot;ゞ; ; ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;\&quot; ;ヾヾ ; ;\&quot;;ヾ; ;\&quot; ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 59,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;i \&quot;; ;ヾ; ;ヾ; ;ﾒヾ\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ \&quot; 　;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゝゞ ; ; ; ゞ ; ;ヾ ; ;ゞ ;\&quot; \&quot;ゞ; ; ; ゞ゛; ; ゞ ;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ ゞ ; ;ヾ ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;\&quot; ;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;i \&quot;; ;ヾ; ;ヾ; ;ﾒヾ \&quot;ヾ ;;ヾ;ヾ; ;\&quot; ; ; ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;゛ ヾ;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;;;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;ヾ; ;ゞ \&quot;ゝゞ ; ;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ｉi ;ｉi&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;|l!|| ∥ｌl||ｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;ｌ;l!ｌｌ |l l!|ｌi ｌ&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|:l||ｌ || l ｌ:i |&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|;l!ｌ| |ｌ!l||!ｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|ilｌ|| ｌｌ l||ｌｌ ｌ&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;ｌliｌ|ｌ ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|::ｌ|ｌ ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|liｌ|! !!ll||ｌl |&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;ｌliｌ|! ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|:l||ｌ || l ｌi |&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;ﾉﾒ&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ゞ ＾ﾒヽ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;ﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;メｿ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;⌒彡&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;冫、）&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 26,
+    &quot;width_px&quot;: 402
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A tall tree cut by the left edge: a large crown of ヾ ゞ ; \&quot; marks over a 10-row trunk of | ｌ l i ! : ; uprights and a ﾉﾒヽ root base; the crown&#x27;s upper right edge is traced by ⌒彡 and a few curling strokes. Holds the spans of its parts.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · crown of leaf marks</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;crown of leaf marks&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.crown&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    410,
+    260
+  ],
+  &quot;rows&quot;: [
+    0,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;゛ ヾ;ｿ ヾ; ;ゞ \&quot;ヾゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ; ;ゞ ;\&quot; \&quot;ゞ ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;\&quot; ;ヾ ; ;\&quot;;ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;\&quot; ; ;ヾ　;ヾ;ヾ; ;ヾ ; ; ヾ ; ゞ　\&quot; ;ヾ ;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 56,
+      &quot;text&quot;: &quot;\&quot;ヾ;ゝゝ\&quot;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot; \&quot;; ;ヾ; ;ヾ; ;ヾ \&quot;　;ヾ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ; ヾ ;ゞ \&quot;ゝ;&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ;ヾ ; ;\&quot;;ヾ; ;\&quot;ヾ\&quot;;ヾ;　;ヾ; ヾ\&quot; ゞ;`&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;゛ ヾ;ｿ ヾ; ;ゞ \&quot;ヾゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ \&quot;ゞ ; ; ; ゞ ; ;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;\&quot; ;ヾ ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;\&quot; ; ;ヾ　;ヾ 　;ヾヾ､ゝヾヾヾ;ゞ ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot; ;ヾゞ; ;ゞ; ;ヾ; ;ヾヾ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;; ;ヾ; ;ヾ; ;ﾒヾ \&quot;ゞ　;ヾ ;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ;\&quot; \&quot;ゞ\&quot;;ヾ; ;ヾ;;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ;;ヾ ; ;\&quot;;ヾ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;\&quot; ;　゛ ;ゞ ;\&quot; \&quot;ゞ; ; ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;\&quot; ;ヾヾ ; ;\&quot;;ヾ; ;\&quot; ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞゞ; ;ゞ ;\&quot; \&quot;ゞ ; ; ; ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 59,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;i \&quot;; ;ヾ; ;ヾ; ;ﾒヾ\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ \&quot; 　;ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゝゞ ; ; ; ゞ ; ;ヾ ; ;ゞ ;\&quot; \&quot;ゞ; ; ; ゞ゛; ; ゞ ;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;゛;ゞ ;\&quot; \&quot;ゞ ; ; ; ゞ ; ;ヾ ; ; ヾ ;ゞ ゞ ; ;ヾ ;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;\&quot; ;ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;ヾ ;\&quot;; \&quot;i \&quot;; ;ヾ; ;ヾ; ;ﾒヾ \&quot;ヾ ;;ヾ;ヾ; ;\&quot; ; ; ; ゞ&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;゛ ヾ;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;;;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;ヾ; ;ゞ \&quot;ゝゞ ; ;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;゛&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;⌒彡&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;冫、）&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 14,
+    &quot;width_px&quot;: 402
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-13: ヾ ゞ ; \&quot; marks with paper between them, the same mark vocabulary as the neighbouring tree drawings; dense on the left, ragged on the right where the edge strokes begin. The ゛ marks at the lower right of the crown (rows 9-13) sit inside its envelope. As parent it also holds the cells of its children: the traced edge strokes o3 (rows 1-4) and the single / strokes o14.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · crown right-edge outline strokes</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;crown right-edge outline strokes&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.crown&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    375,
+    26,
+    410,
+    98
+  ],
+  &quot;rows&quot;: [
+    1,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;⌒彡&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;冫、）&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 35
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;⌒彡 on row 1, 冫、） on row 2, ／ on row 3 and / on row 4: a few traced strokes curling down the upper right edge of the crown, the only drawn outline on the tree.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · trunk, long bundle of uprights</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;trunk, long bundle of uprights&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.trunk&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    35,
+    242,
+    103,
+    440
+  ],
+  &quot;rows&quot;: [
+    13,
+    23
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ｉi ;ｉi&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;|l!|| ∥ｌl||ｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;ｌ;l!ｌｌ |l l!|ｌi ｌ&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|:l||ｌ || l ｌ:i |&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|;l!ｌ| |ｌ!l||!ｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|ilｌ|| ｌｌ l||ｌｌ ｌ&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;ｌliｌ|ｌ ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|::ｌ|ｌ ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|liｌ|! !!ll||ｌl |&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;ｌliｌ|! ｌ!ll||ｌｌ |&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;|:l||ｌ || l ｌi |&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 11,
+    &quot;width_px&quot;: 68
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 13-23: lines of | ｌ l i ! : ; uprights shuffled differently each row, with ｉi entries at the top.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · root base</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;root base&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.root&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    27,
+    440,
+    109,
+    476
+  ],
+  &quot;rows&quot;: [
+    24,
+    25
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;ﾉﾒ&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ゞ ＾ﾒヽ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;ﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ヽ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 82
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 24-25: ﾉﾒ ゞ ＾ﾒヽ strokes at the foot and ﾉ / ヽ marks on the ground row.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · isolated ゛ marks in the sky</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;isolated ゛ marks in the sky&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    113,
+    8,
+    605,
+    332
+  ],
+  &quot;rows&quot;: [
+    0,
+    17
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 18,
+    &quot;width_px&quot;: 492
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only (T115 rule). There are 14 isolated ゛ marks in the open paper to the right of and below the crown on rows 0-17, each with paper around it and each its own 8 px child (o6m01-o6m14): 8 right of the crown&#x27;s edge (rows 0-11, x 403-605) and 6 below it (rows 14-17, x 113-510). The group box spans them all and is not the size of any one. The ones on rows 14-17 were first held by the ground field, although they hover above the characters in the same open paper.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;falling leaves&quot;,
+    &quot;crown specks drifting off the edge&quot;
+  ]
+}</pre></details></section><section><button data-select="o6m01" style="border-left:6px solid #401ab2">o6m01 · ゛ (row 0)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m01&quot;,
+  &quot;label&quot;: &quot;゛ (row 0)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    437,
+    8,
+    445,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 66,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0, x 437-445, right of the crown.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m02" style="border-left:6px solid #21b21a">o6m02 · ゛ (row 3)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m02&quot;,
+  &quot;label&quot;: &quot;゛ (row 3)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    468,
+    62,
+    476,
+    80
+  ],
+  &quot;rows&quot;: [
+    3,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 3, x 468-476.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m03" style="border-left:6px solid #b21a4d">o6m03 · ゛ (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m03&quot;,
+  &quot;label&quot;: &quot;゛ (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    448,
+    80,
+    456,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 448-456.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m04" style="border-left:6px solid #1a79b2">o6m04 · ゛ (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m04&quot;,
+  &quot;label&quot;: &quot;゛ (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    489,
+    80,
+    497,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 489-497.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m05" style="border-left:6px solid #a6b21a">o6m05 · ゛ (row 6)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m05&quot;,
+  &quot;label&quot;: &quot;゛ (row 6)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    403,
+    116,
+    411,
+    134
+  ],
+  &quot;rows&quot;: [
+    6,
+    6
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 6, x 403-411, just right of the crown&#x27;s ragged edge.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m06" style="border-left:6px solid #921ab2">o6m06 · ゛ (row 7)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m06&quot;,
+  &quot;label&quot;: &quot;゛ (row 7)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    454,
+    134,
+    462,
+    152
+  ],
+  &quot;rows&quot;: [
+    7,
+    7
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 7, x 454-462.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m07" style="border-left:6px solid #1ab266">o6m07 · ゛ (row 11)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m07&quot;,
+  &quot;label&quot;: &quot;゛ (row 11)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    479,
+    206,
+    487,
+    224
+  ],
+  &quot;rows&quot;: [
+    11,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 11, x 479-487.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m08" style="border-left:6px solid #b23a1a">o6m08 · ゛ (row 11)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m08&quot;,
+  &quot;label&quot;: &quot;゛ (row 11)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    597,
+    206,
+    605,
+    224
+  ],
+  &quot;rows&quot;: [
+    11,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 76,
+      &quot;col1&quot;: 77,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 11, x 597-605.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m09" style="border-left:6px solid #1a27b2">o6m09 · ゛ (row 14)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m09&quot;,
+  &quot;label&quot;: &quot;゛ (row 14)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    395,
+    260,
+    403,
+    278
+  ],
+  &quot;rows&quot;: [
+    14,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 14, x 395-403, below the crown.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m10" style="border-left:6px solid #53b21a">o6m10 · ゛ (row 16)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m10&quot;,
+  &quot;label&quot;: &quot;゛ (row 16)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    113,
+    296,
+    121,
+    314
+  ],
+  &quot;rows&quot;: [
+    16,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 16, x 113-121, right of the trunk.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m11" style="border-left:6px solid #b21a80">o6m11 · ゛ (row 16)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m11&quot;,
+  &quot;label&quot;: &quot;゛ (row 16)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    231,
+    296,
+    239,
+    314
+  ],
+  &quot;rows&quot;: [
+    16,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 16, x 231-239.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m12" style="border-left:6px solid #1aacb2">o6m12 · ゛ (row 16)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m12&quot;,
+  &quot;label&quot;: &quot;゛ (row 16)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    314,
+    296,
+    322,
+    314
+  ],
+  &quot;rows&quot;: [
+    16,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 16, x 314-322.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m13" style="border-left:6px solid #b28c1a">o6m13 · ゛ (row 16)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m13&quot;,
+  &quot;label&quot;: &quot;゛ (row 16)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    414,
+    296,
+    422,
+    314
+  ],
+  &quot;rows&quot;: [
+    16,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 16, x 414-422.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o6m14" style="border-left:6px solid #5f1ab2">o6m14 · ゛ (row 17)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6m14&quot;,
+  &quot;label&quot;: &quot;゛ (row 17)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o6&quot;,
+  &quot;bbox_px&quot;: [
+    502,
+    314,
+    510,
+    332
+  ],
+  &quot;rows&quot;: [
+    17,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 17, x 502-510.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #1ab233">o7 · quote-mark field under the characters</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;quote-mark field under the characters&quot;,
+  &quot;canonical&quot;: &quot;terrain.ground&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    260,
+    776,
+    620
+  ],
+  &quot;rows&quot;: [
+    14,
+    33
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;\&quot;\&quot;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;&#x27;&#x27;&#x27;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;&#x27;&#x27;,&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 70,
+      &quot;col1&quot;: 71,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 71,
+      &quot;col1&quot;: 84,
+      &quot;text&quot;: &quot;&#x27;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 93,
+      &quot;col1&quot;: 101,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 102,
+      &quot;col1&quot;: 104,
+      &quot;text&quot;: &quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;&#x27;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;\&quot; &#x27;&#x27;\&quot; \&quot; \&quot; &#x27;&#x27;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 74,
+      &quot;col1&quot;: 84,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 93,
+      &quot;col1&quot;: 103,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot; &#x27;&#x27;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 105,
+      &quot;col1&quot;: 106,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;&#x27;&#x27;&#x27;&#x27; &#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;\&quot;\&quot; \&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 48,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 73,
+      &quot;col1&quot;: 88,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot; \&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 102,
+      &quot;col1&quot;: 104,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;\&quot;\&quot; \&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;&#x27;&#x27;&#x27;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 73,
+      &quot;col1&quot;: 78,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 79,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 97,
+      &quot;col1&quot;: 99,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 2,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;\&quot;　&#x27;&#x27;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot; &#x27;&#x27;　\&quot;\&quot; &#x27;&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 79,
+      &quot;text&quot;: &quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot; \&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 80,
+      &quot;col1&quot;: 81,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 86,
+      &quot;col1&quot;: 91,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 23,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 66,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 75,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 77,
+      &quot;col1&quot;: 87,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;&#x27; \&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 76,
+      &quot;text&quot;: &quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 77,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 54,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;&#x27;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 78,
+      &quot;col1&quot;: 98,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;\&quot;\&quot; \&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;\&quot;&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 66,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 79,
+      &quot;text&quot;: &quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 86,
+      &quot;col1&quot;: 88,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 89,
+      &quot;col1&quot;: 94,
+      &quot;text&quot;: &quot;\&quot;&#x27;&#x27;\&quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 48,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;\&quot;,,,,,,,,,,,,,,,&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 73,
+      &quot;col1&quot;: 75,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 81,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 92,
+      &quot;col1&quot;: 98,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27; \&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;&#x27;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;,,,,,,,,,,&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 70,
+      &quot;col1&quot;: 85,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; &#x27;&#x27;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 92,
+      &quot;col1&quot;: 94,
+      &quot;text&quot;: &quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;&#x27;&#x27;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;\&quot;\&quot; &#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 56,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 78,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; &#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 32,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 101,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;　\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27; \&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27; \&quot;\&quot;&#x27;&#x27;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 33,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 89,
+      &quot;text&quot;: &quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27; \&quot;\&quot;\&quot;\&quot;\&quot;\&quot;　\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot; \&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;\&quot;&#x27;&#x27;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 20,
+    &quot;width_px&quot;: 768
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 14-33 (row 14 holds only two pairs of \&quot; marks beside the trunk top, the field proper starts at row 19): runs of \&quot; and &#x27; marks in long bands and small tufts across the field, thicker toward the bottom rows, plus a left-edge column of commas on rows 25-30; they carry the ground plane under the characters.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;general ground texture&quot;,
+    &quot;grass lawn&quot;
+  ]
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #b21a2e">o8 · cardboard box with the name しぃ</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;cardboard box with the name しぃ&quot;,
+  &quot;canonical&quot;: &quot;prop.vessel&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    243,
+    494,
+    363,
+    584
+  ],
+  &quot;rows&quot;: [
+    27,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;＿&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;／|&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;／|￣￣￣￣|＼／&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;しぃ&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;|／&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;￣￣￣￣&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 120
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 27-31: a |￣￣￣￣| top edge with ／ ＼ flaps, | sides and a ￣￣￣￣ bottom; the words しぃ (o9) sit inside. The slanted ／ ＼ flaps (a ＿ and ／| standing up at the left, ＼ at the right, and ／ at the lower right), the | sides and the flat bottom read as a box; the cat character o27 leans over its top at row 28. As parent it holds the cells of the lettering child o9.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #1a5ab2">o9 · lettering しぃ inside the box</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;lettering しぃ inside the box&quot;,
+  &quot;canonical&quot;: &quot;lettering.caption&quot;,
+  &quot;part_of&quot;: &quot;o8&quot;,
+  &quot;bbox_px&quot;: [
+    285,
+    548,
+    310,
+    566
+  ],
+  &quot;rows&quot;: [
+    30,
+    30
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;しぃ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 25
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;しぃ on row 30: a character name written on the box.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #86b21a">o10 · sound word ころころ～</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;sound word ころころ～&quot;,
+  &quot;canonical&quot;: &quot;lettering.sfx&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    726,
+    566,
+    796,
+    584
+  ],
+  &quot;rows&quot;: [
+    31,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 84,
+      &quot;col1&quot;: 89,
+      &quot;text&quot;: &quot;ころころ～&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 70
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;ころころ～ at the right end of row 31 beside a wheeled character: the sound of rolling.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #b21ab2">o11 · AA characters on the field (overlay group)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;AA characters on the field (overlay group)&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    11,
+    314,
+    719,
+    584
+  ],
+  &quot;rows&quot;: [
+    17,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;(_-&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;)&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;(∩∩)&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;=（　・∀）&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 71,
+      &quot;col1&quot;: 77,
+      &quot;text&quot;: &quot;=（　・∀）&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 80,
+      &quot;col1&quot;: 83,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 84,
+      &quot;col1&quot;: 90,
+      &quot;text&quot;: &quot;( ´ー｀)&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 90,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 39,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;（　・∀・）&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;(ﾟДﾟ)&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;（´∀｀　）&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 74,
+      &quot;text&quot;: &quot;&#x27;X ﾍ ﾊ ヽX&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 86,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;&lt; (´ー｀)&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;（つ&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;つ.&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 59,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;⊂&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;⊃&#x27;（＾∀＾ヽﾟ|&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 90,
+      &quot;col1&quot;: 92,
+      &quot;text&quot;: &quot;⊂ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;（￣__）__）&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;⊂&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;§&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 88,
+      &quot;col1&quot;: 89,
+      &quot;text&quot;: &quot;⊂&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;（＿（　￣）&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;／￣￣￣￣＼&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;（　´_ゝ`）&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;≡&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;≡､&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;(,,・Д・)&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;(*ﾟー＾)∬&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;(ﾟДﾟ,,)&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;（&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 77,
+      &quot;col1&quot;: 78,
+      &quot;text&quot;: &quot;）&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;|Y&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;Y&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;,,,&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;,,&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;～（＿__ﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;/つ つ旦&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;~旦⊂|&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;｜ ｜　|&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 79,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;ヽ(´ー｀)ノ&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;| |&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;▼ |&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;∧,,∧&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 75,
+      &quot;col1&quot;: 81,
+      &quot;text&quot;: &quot;（_＿）＿）&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;| |&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;|へ _&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;､＿人_|&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot;⊂　〇)～～′&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;ミ,,ﾟДﾟ彡&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;丶＼／（＿_）＿＿＿ノ&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;UU&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 57,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;U U&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 15,
+    &quot;width_px&quot;: 708
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group object for the overlay AA characters of the field. There are 16 characters, each its own child:\n- o13: the large round-headed one;\n- o15: the small seated (_-　) figure beside the flower o41;\n- o16 and o17: the two peeking =（　・∀） faces;\n- o18 and o19: the two cats of the right pair;\n- o21: the cat left of the platform;\n- o22: the (ﾟДﾟ) face on the platform;\n- o24 and o25: the two cats right of it;\n- o26, o27 and o28: the three cats around the box;\n- o29: the tall cat;\n- o30: the ミ,,ﾟДﾟ彡 cat;\n- o31: the cat on the cart.\nIt also holds the two cups held by o27 and o28 (o39, o40). This parent holds exactly their cells. The following are separate objects: the cart, the axle, the platform edges, the cup on the platform (o38), the lettering ウマー, the ticks and the sky marks.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #1ab285">o12 · diagonal and slash strokes at the trunk top</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;diagonal and slash strokes at the trunk top&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    36,
+    242,
+    101,
+    260
+  ],
+  &quot;rows&quot;: [
+    13,
+    13
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 65
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. Row 13 has two separate strokes on either side of the trunk&#x27;s head: ＼ at the left (o12a, x 36-52) and メｿ at the right (o12b, x 80-101), between the trunk&#x27;s head and the crown. The group box spans both.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;limb entries where branches leave the trunk into the crown&quot;,
+    &quot;crown fringe strokes&quot;
+  ]
+}</pre></details></section><section><button data-select="o12a" style="border-left:6px solid #b2591a">o12a · ＼ left of the trunk top</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12a&quot;,
+  &quot;label&quot;: &quot;＼ left of the trunk top&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o12&quot;,
+  &quot;bbox_px&quot;: [
+    36,
+    242,
+    52,
+    260
+  ],
+  &quot;rows&quot;: [
+    13,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;＼&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 13, x 36-52, left of the trunk&#x27;s ｉi head.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;limb entry&quot;,
+    &quot;crown fringe stroke&quot;
+  ]
+}</pre></details></section><section><button data-select="o12b" style="border-left:6px solid #2d1ab2">o12b · メｿ right of the trunk top</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12b&quot;,
+  &quot;label&quot;: &quot;メｿ right of the trunk top&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o12&quot;,
+  &quot;bbox_px&quot;: [
+    80,
+    242,
+    101,
+    260
+  ],
+  &quot;rows&quot;: [
+    13,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;メｿ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 21
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 13, x 80-101, directly after the trunk&#x27;s ｉi head (text glyphs; no ink contact claimed).&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;limb entry&quot;,
+    &quot;crown fringe strokes&quot;
+  ]
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #34b21a">o13 · large round-headed character at lower left</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;large round-headed character at lower left&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    11,
+    476,
+    161,
+    584
+  ],
+  &quot;rows&quot;: [
+    26,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;／￣￣￣￣＼&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;≡&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;≡､&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;|Y&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;Y&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;,,,&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;,,&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;| |&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;▼ |&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;| |&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;|へ _&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;､＿人_|&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;丶＼／（＿_）＿＿＿ノ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 6,
+    &quot;width_px&quot;: 150
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A large round-headed character with:\n- an octagonal head outlined by ／￣￣￣￣＼ and slanted sides;\n- ≡ ≡ eyes and, on row 28, cheek marks just below them: ,,, under the left eye (x 82-91) and ,, under the right eye (x 129-135). They sit inside the head outline (on a 4x crop, scratchpad/root/c47_dog.png) and were formerly held by the field o7.\n- a solid ▼ nose and a ＿人_ mouth;\n- two | | uprights with Y Y at the left (arms or legs);\n- a rounded （＿_）＿＿＿ノ base.\nIt uses the same glyph vocabulary as the small characters but is drawn larger. It is 150 px wide over 6 rows, and its head top alone (x 32-128) is 96 px. The cats are 46-97 px wide and 1-6 rows tall.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o14" style="border-left:6px solid #b21a60">o14 · single long / strokes inside the crown</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14&quot;,
+  &quot;label&quot;: &quot;single long / strokes inside the crown&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    52,
+    26,
+    347,
+    224
+  ],
+  &quot;rows&quot;: [
+    1,
+    11
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 11,
+    &quot;width_px&quot;: 295
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only (T115 rule). There are six single / glyphs scattered through the crown, each between two \&quot; marks and each its own 8 px child (o14a-o14f; rows 1, 5, 5, 7, 8 and 11). By eye each is a full-height slanting stroke, longer than the ヾ ゞ ; \&quot; marks around it, so not foliage speckle. The \&quot; marks beside them stay with the crown. The curling edge strokes o3 are separate. The group box spans all six and is not the size of any one.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpses&quot;,
+    &quot;leaf slashes&quot;
+  ]
+}</pre></details></section><section><button data-select="o14a" style="border-left:6px solid #1a8db2">o14a · / (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14a&quot;,
+  &quot;label&quot;: &quot;/ (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    94,
+    26,
+    102,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 94-102.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o14b" style="border-left:6px solid #b2ab1a">o14b · / (row 5, left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14b&quot;,
+  &quot;label&quot;: &quot;/ (row 5, left)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    52,
+    98,
+    60,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 52-60.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o14c" style="border-left:6px solid #7f1ab2">o14c · / (row 5)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14c&quot;,
+  &quot;label&quot;: &quot;/ (row 5)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    270,
+    98,
+    278,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 270-278.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o14d" style="border-left:6px solid #1ab253">o14d · / (row 7)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14d&quot;,
+  &quot;label&quot;: &quot;/ (row 7)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    219,
+    134,
+    227,
+    152
+  ],
+  &quot;rows&quot;: [
+    7,
+    7
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 7, x 219-227.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o14e" style="border-left:6px solid #b2261a">o14e · / (row 8)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14e&quot;,
+  &quot;label&quot;: &quot;/ (row 8)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    339,
+    152,
+    347,
+    170
+  ],
+  &quot;rows&quot;: [
+    8,
+    8
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 8, x 339-347.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o14f" style="border-left:6px solid #1a3bb2">o14f · / (row 11)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14f&quot;,
+  &quot;label&quot;: &quot;/ (row 11)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o14&quot;,
+  &quot;bbox_px&quot;: [
+    250,
+    206,
+    258,
+    224
+  ],
+  &quot;rows&quot;: [
+    11,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 11, x 250-258.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;branch glimpse&quot;,
+    &quot;leaf slash&quot;
+  ]
+}</pre></details></section><section><button data-select="o15" style="border-left:6px solid #67b21a">o15 · small seated figure (_-　) over (∩∩)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o15&quot;,
+  &quot;label&quot;: &quot;small seated figure (_-　) over (∩∩)&quot;,
+  &quot;canonical&quot;: &quot;character&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    177,
+    314,
+    220,
+    350
+  ],
+  &quot;rows&quot;: [
+    17,
+    18
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;(_-&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;)&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;(∩∩)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 43
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A small seated figure above the field at the left, beside the flower o41. It has a (_-　) head on row 17 (x 177-216) over a (∩∩) row on row 18 (x 178-220); the ∩∩ reads as folded knees or legs. Checked on a 5x crop (scratchpad/root/c47_o15.png). The （○） and ヽ|〃 at its left, formerly part of this object, are a flower and not a second face.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;(∩∩) as paws or a body rather than seated legs&quot;
+  ]
+}</pre></details></section><section><button data-select="o41" style="border-left:6px solid #b21a93">o41 · flower （○） on a ヽ|〃 stem with leaves</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o41&quot;,
+  &quot;label&quot;: &quot;flower （○） on a ヽ|〃 stem with leaves&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.flower&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    145,
+    314,
+    178,
+    350
+  ],
+  &quot;rows&quot;: [
+    17,
+    18
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;（○）&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;ヽ|〃&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 33
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A small flower just left of the seated figure o15. A round （○） bloom on row 17 (x 145-177) stands on a | stem on row 18, with a ヽ leaf at its left and a 〃 leaf at its right (x 146-178). On a 5x crop (scratchpad/root/c47_o15.png) the stem runs straight down from under the bloom. It is not a face.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o16" style="border-left:6px solid #1ab2a5">o16 · peeking face =（　・∀）</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o16&quot;,
+  &quot;label&quot;: &quot;peeking face =（　・∀）&quot;,
+  &quot;canonical&quot;: &quot;character&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    434,
+    332,
+    493,
+    350
+  ],
+  &quot;rows&quot;: [
+    18,
+    18
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;=（　・∀）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 59
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A one-row face =（　・∀） alone in the open paper above the field, right of centre.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o17" style="border-left:6px solid #b2781a">o17 · second peeking face =（　・∀）</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o17&quot;,
+  &quot;label&quot;: &quot;second peeking face =（　・∀）&quot;,
+  &quot;canonical&quot;: &quot;character&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    510,
+    350,
+    569,
+    368
+  ],
+  &quot;rows&quot;: [
+    19,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 71,
+      &quot;col1&quot;: 77,
+      &quot;text&quot;: &quot;=（　・∀）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 59
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A second one-row face =（　・∀） one row lower and further right, separate from the first.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o18" style="border-left:6px solid #4c1ab2">o18 · cat with ∧ ∧ ears and a ( ´ー｀) face (upper right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o18&quot;,
+  &quot;label&quot;: &quot;cat with ∧ ∧ ears and a ( ´ー｀) face (upper right)&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    598,
+    350,
+    644,
+    386
+  ],
+  &quot;rows&quot;: [
+    19,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 80,
+      &quot;col1&quot;: 83,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 84,
+      &quot;col1&quot;: 90,
+      &quot;text&quot;: &quot;( ´ー｀)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 46
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat head with ∧ ∧ ears at row 19 and a ( ´ー｀) face at row 20, the upper of the two cats at the right.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o19" style="border-left:6px solid #1ab220">o19 · cat with ∧ ∧ ears and a (´ー｀) face, paws ⊂</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o19&quot;,
+  &quot;label&quot;: &quot;cat with ∧ ∧ ears and a (´ー｀) face, paws ⊂&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    633,
+    368,
+    687,
+    440
+  ],
+  &quot;rows&quot;: [
+    20,
+    23
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 90,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 86,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;&lt; (´ー｀)&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 90,
+      &quot;col1&quot;: 92,
+      &quot;text&quot;: &quot;⊂ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 88,
+      &quot;col1&quot;: 89,
+      &quot;text&quot;: &quot;⊂&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 54
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;The second cat of the right pair: ∧ ∧ ears at row 20, a &lt; (´ー｀) face at row 21 and ⊂ ヽ / ⊂ paws at rows 22-23.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o20" style="border-left:6px solid #b21a41">o20 · slanted body strokes, tray edge and legs of the right pair</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o20&quot;,
+  &quot;label&quot;: &quot;slanted body strokes, tray edge and legs of the right pair&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    606,
+    386,
+    761,
+    458
+  ],
+  &quot;rows&quot;: [
+    21,
+    24
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 84,
+      &quot;col1&quot;: 85,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 103,
+      &quot;col1&quot;: 105,
+      &quot;text&quot;: &quot;/|&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 88,
+      &quot;col1&quot;: 90,
+      &quot;text&quot;: &quot;＼.&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 93,
+      &quot;col1&quot;: 102,
+      &quot;text&quot;: &quot;＼/|_＿__／/&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 86,
+      &quot;col1&quot;: 87,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 90,
+      &quot;col1&quot;: 93,
+      &quot;text&quot;: &quot;_,ノ&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 96,
+      &quot;col1&quot;: 97,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 81,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;∪∪￣∪∪&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 155
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Three ＼ strokes running down from the upper cat&#x27;s face, a ＼/|_＿__／/ run with ／ and /| strokes at its right, a _,ノ curve and ∪∪￣∪∪ legs: the long body, tray edge and legs under the two cats of the right pair. The glyphs do not say whether it is one long creature or a tray or sled they sit on.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;long body and legs of the two cats&quot;,
+    &quot;tray or sled under the cats&quot;
+  ]
+}</pre></details></section><section><button data-select="o21" style="border-left:6px solid #1a6db2">o21 · cat left of the platform with a （　・∀・） face</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o21&quot;,
+  &quot;label&quot;: &quot;cat left of the platform with a （　・∀・） face&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    203,
+    368,
+    266,
+    440
+  ],
+  &quot;rows&quot;: [
+    20,
+    23
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 39,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;（　・∀・）&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;（つ&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;つ.&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;（￣__）__）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 63
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat with ∧＿∧ ears, a （　・∀・） face, （つ つ. arms and a （￣__）__） foot row, standing left of the platform.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o22" style="border-left:6px solid #9ab21a">o22 · cat (ﾟДﾟ) on the platform top</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o22&quot;,
+  &quot;label&quot;: &quot;cat (ﾟДﾟ) on the platform top&quot;,
+  &quot;canonical&quot;: &quot;character&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    345,
+    386,
+    379,
+    404
+  ],
+  &quot;rows&quot;: [
+    21,
+    21
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;(ﾟДﾟ)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 34
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A (ﾟДﾟ) face at row 21 (x 345-379) set into the platform&#x27;s top edge, with ￣ on both sides. The word ウマー (o23) is above it. The 旦 cup on row 22 lies down-left of the face (x 307-323) and is the separate prop o38.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o23" style="border-left:6px solid #9e1ab2">o23 · speech word ウマー</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o23&quot;,
+  &quot;label&quot;: &quot;speech word ウマー&quot;,
+  &quot;canonical&quot;: &quot;lettering.caption&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    351,
+    368,
+    381,
+    386
+  ],
+  &quot;rows&quot;: [
+    20,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;ｳﾏｰ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 30
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;ｳﾏｰ (umaa, \&quot;yummy\&quot;) at row 20 above the (ﾟДﾟ) face: speech lettering, text and not drawn art.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o24" style="border-left:6px solid #1ab272">o24 · cat with ∧＿∧ ears and a （´∀｀　） face right of the platform</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o24&quot;,
+  &quot;label&quot;: &quot;cat with ∧＿∧ ears and a （´∀｀　） face right of the platform&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    382,
+    368,
+    454,
+    422
+  ],
+  &quot;rows&quot;: [
+    20,
+    22
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;（´∀｀　）&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 59,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;⊂&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;⊃&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 72
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat with ∧＿∧ ears and a （´∀｀　） face (x 395-454). On row 22 a pair of paws flanks its body below the face: ⊂ at the left (x 382-398) and ⊃ at the right (x 436-452). On a 4x crop (scratchpad/root/c47_paw.png) the ⊃ mirrors the ⊂ under this face&#x27;s right edge. It was formerly held by o25.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o25" style="border-left:6px solid #b2461a">o25 · cat with ∧＿∧ ears, a （＾∀＾ヽﾟ| face and a （＿（　￣） body</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o25&quot;,
+  &quot;label&quot;: &quot;cat with ∧＿∧ ears, a （＾∀＾ヽﾟ| face and a （＿（　￣） body&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    452,
+    368,
+    529,
+    458
+  ],
+  &quot;rows&quot;: [
+    20,
+    24
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 74,
+      &quot;text&quot;: &quot;&#x27;X ﾍ ﾊ ヽX&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;&#x27;（＾∀＾ヽﾟ|&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;⊂&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;§&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;（＿（　￣）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 77
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat to the right of o24, built as follows:\n- row 20: ∧＿∧ ears;\n- row 21: an &#x27;X ﾍ ﾊ ヽX fringe;\n- row 22: a &#x27;（＾∀＾ヽﾟ| face (x 452-515);\n- row 23: a ⊂ paw and a § mark;\n- row 24: a （＿（　￣） body.\nThe &#x27; before the face&#x27;s （ was decided by eye on a 4x crop (scratchpad/root/c47_paw.png). It sits directly against the （, like the &#x27; before the X on row 21, with no field marks near it, so it stays with this cat. The ⊃ at its left (x 436-452) is o24&#x27;s right paw.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o26" style="border-left:6px solid #1a1bb2">o26 · cat with ∧ ∧ ears and a (,,・Д・) face at the lower left</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o26&quot;,
+  &quot;label&quot;: &quot;cat with ∧ ∧ ears and a (,,・Д・) face at the lower left&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    185,
+    476,
+    249,
+    530
+  ],
+  &quot;rows&quot;: [
+    26,
+    28
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;(,,・Д・)&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;～（＿__ﾉ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 64
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat with ∧ ∧ ears, a (,,・Д・) face and a ～（＿__ﾉ body, left of the box.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o27" style="border-left:6px solid #47b21a">o27 · cat leaning over the box with a (*ﾟー＾)∬ face and arms</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o27&quot;,
+  &quot;label&quot;: &quot;cat leaning over the box with a (*ﾟー＾)∬ face and arms&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    286,
+    476,
+    347,
+    530
+  ],
+  &quot;rows&quot;: [
+    26,
+    28
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;(*ﾟー＾)∬&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;/つ つ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 61
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat with ∧ ∧ ears, a (*ﾟー＾) face with a ∬ mark after it, and /つ つ paws at row 28, leaning over the box lid (o8) rather than sitting in it: the box&#x27;s top edge is row 29, below the paws. The teacup 旦 after the paws is the prop o39, and the holding is inferred.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o28" style="border-left:6px solid #b21a74">o28 · cat with a (ﾟДﾟ,,) face, ⊂ paw, legs and a ～～′ tail</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o28&quot;,
+  &quot;label&quot;: &quot;cat with a (ﾟДﾟ,,) face, ⊂ paw, legs and a ～～′ tail&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    365,
+    476,
+    462,
+    584
+  ],
+  &quot;rows&quot;: [
+    26,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;∧ ∧&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;(ﾟДﾟ,,)&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;⊂|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot;⊂　〇)～～′&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;UU&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 6,
+    &quot;width_px&quot;: 97
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cat right of the box: ∧ ∧ ears, a (ﾟДﾟ,,) face, a ⊂| paw and body edge at row 28, | | legs ending in ⊂ and 〇), a ～～′ tail, and UU feet below. The steaming cup ~旦 before the paw is the prop o40, and the holding is inferred.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o29" style="border-left:6px solid #1aa0b2">o29 · tall standing cat with a （　´_ゝ`） face</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o29&quot;,
+  &quot;label&quot;: &quot;tall standing cat with a （　´_ゝ`） face&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    545,
+    458,
+    616,
+    548
+  ],
+  &quot;rows&quot;: [
+    25,
+    29
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;（　´_ゝ`）&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;（&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 77,
+      &quot;col1&quot;: 78,
+      &quot;text&quot;: &quot;）&quot;
+    },
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 72,
+      &quot;text&quot;: &quot;｜ ｜　|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 75,
+      &quot;col1&quot;: 81,
+      &quot;text&quot;: &quot;（_＿）＿）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 71
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A tall cat with ∧＿∧ ears, a （　´_ゝ`） face, an open （ ） body, three | legs and a （_＿）＿） foot row, standing right of centre.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o30" style="border-left:6px solid #b2981a">o30 · cat with ∧,,∧ ears and a ミ,,ﾟДﾟ彡 face</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o30&quot;,
+  &quot;label&quot;: &quot;cat with ∧,,∧ ears and a ミ,,ﾟДﾟ彡 face&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    491,
+    530,
+    548,
+    584
+  ],
+  &quot;rows&quot;: [
+    29,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 73,
+      &quot;text&quot;: &quot;∧,,∧&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;ミ,,ﾟДﾟ彡&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 57,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;U U&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 57
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A small cat at the lower right of centre: ∧,,∧ ears, a ミ,,ﾟДﾟ彡 face and U U feet.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o31" style="border-left:6px solid #6b1ab2">o31 · cat with raised arms ヽ(´ー｀)ノ on the cart</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o31&quot;,
+  &quot;label&quot;: &quot;cat with raised arms ヽ(´ー｀)ノ on the cart&quot;,
+  &quot;canonical&quot;: &quot;character&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    655,
+    512,
+    719,
+    530
+  ],
+  &quot;rows&quot;: [
+    28,
+    28
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 79,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;ヽ(´ー｀)ノ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 64
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A one-row character ヽ(´ー｀)ノ with raised arms sitting in the cart (o32).&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o32" style="border-left:6px solid #1ab23f">o32 · wheeled cart</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o32&quot;,
+  &quot;label&quot;: &quot;wheeled cart&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    651,
+    530,
+    752,
+    584
+  ],
+  &quot;rows&quot;: [
+    29,
+    31
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 87,
+      &quot;col1&quot;: 92,
+      &quot;text&quot;: &quot;（＿＿＿）&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 85,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;｜&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 89,
+      &quot;col1&quot;: 92,
+      &quot;text&quot;: &quot;｜～～&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 79,
+      &quot;col1&quot;: 83,
+      &quot;text&quot;: &quot;◎￣￣◎&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 101
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A cart: a （＿＿＿） tub at row 29, ｜ sides at row 30 and ◎￣￣◎ wheels on an axle at row 31, with a ～～ trail behind the right side; the word ころころ～ (o10) is its sound.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o33" style="border-left:6px solid #b21a22">o33 · slanted platform edges</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o33&quot;,
+  &quot;label&quot;: &quot;slanted platform edges&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    243,
+    386,
+    395,
+    476
+  ],
+  &quot;rows&quot;: [
+    21,
+    25
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;／￣￣&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 57,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;￣&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 51,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 44,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 44,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;￣￣／&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;￣￣￣￣￣￣￣&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 152
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;The outline of a slanted slab: a left edge of ／ strokes stepping down-left over rows 21-24, a ￣￣ top edge at row 21 on both sides of the (ﾟДﾟ) cat, a ￣￣／ corner at row 24 and a long ￣￣￣￣￣￣￣ bottom bar at row 25. Whether it is a platform, a ramp or a mat is not settled.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;raised platform or stage&quot;,
+    &quot;ramp&quot;,
+    &quot;mat or sheet&quot;
+  ]
+}</pre></details></section><section><button data-select="o34" style="border-left:6px solid #1a4eb2">o34 · slashes, bars and a 0 mark on the platform</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o34&quot;,
+  &quot;label&quot;: &quot;slashes, bars and a 0 mark on the platform&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    323,
+    404,
+    441,
+    440
+  ],
+  &quot;rows&quot;: [
+    22,
+    23
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;＿＿&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;/0/ /&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;／/&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 118
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A ＿＿ bar at row 22 over a /0/ / run at row 23, then ／/ and a single / further right: slanted strokes standing on the platform&#x27;s face between the cats. Not a character; whether they are painted marks, a small sign or legs is not settled.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;marks painted on the platform&quot;,
+    &quot;a small sign&quot;,
+    &quot;legs of the cats above&quot;
+  ]
+}</pre></details></section><section><button data-select="o35" style="border-left:6px solid #7ab21a">o35 · axle with two wheels 〇──〇</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o35&quot;,
+  &quot;label&quot;: &quot;axle with two wheels 〇──〇&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    376,
+    440,
+    440,
+    458
+  ],
+  &quot;rows&quot;: [
+    24,
+    24
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 48,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;〇──〇&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 64
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;〇──〇 at row 24 below the platform&#x27;s right corner: two round wheels on a bar.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;wheeled cart axle&quot;,
+    &quot;dumbbell&quot;
+  ]
+}</pre></details></section><section><button data-select="o36" style="border-left:6px solid #b21aa6">o36 · 8～ and ～8 marks in the open sky</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o36&quot;,
+  &quot;label&quot;: &quot;8～ and ～8 marks in the open sky&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    332,
+    278,
+    622,
+    332
+  ],
+  &quot;rows&quot;: [
+    15,
+    17
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 290
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. There are two small marks alone in the open paper above the field: 8～ on row 15 (o36a, x 332-356) and ～8 on row 17 (o36b, x 598-622). It is the same kind of mark twice, mirrored, 242 px apart. The group box spans both and is not the size of either.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;drifting small creatures&quot;,
+    &quot;sound or breeze marks&quot;
+  ]
+}</pre></details></section><section><button data-select="o36a" style="border-left:6px solid #1ab291">o36a · 8～ (row 15)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o36a&quot;,
+  &quot;label&quot;: &quot;8～ (row 15)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o36&quot;,
+  &quot;bbox_px&quot;: [
+    332,
+    278,
+    356,
+    296
+  ],
+  &quot;rows&quot;: [
+    15,
+    15
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;8～&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 24
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 15, x 332-356.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;drifting small creature&quot;,
+    &quot;sound or breeze mark&quot;
+  ]
+}</pre></details></section><section><button data-select="o36b" style="border-left:6px solid #b2651a">o36b · ～8 (row 17)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o36b&quot;,
+  &quot;label&quot;: &quot;～8 (row 17)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o36&quot;,
+  &quot;bbox_px&quot;: [
+    598,
+    314,
+    622,
+    332
+  ],
+  &quot;rows&quot;: [
+    17,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 71,
+      &quot;text&quot;: &quot;～8&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 24
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 17, x 598-622.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;drifting small creature&quot;,
+    &quot;sound or breeze mark&quot;
+  ]
+}</pre></details></section><section><button data-select="o37" style="border-left:6px solid #391ab2">o37 · isolated 丶 ticks above the field</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o37&quot;,
+  &quot;label&quot;: &quot;isolated 丶 ticks above the field&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    391,
+    350,
+    758,
+    386
+  ],
+  &quot;rows&quot;: [
+    19,
+    20
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 367
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only (T115 rule). There are four 丶 ticks just above the characters&#x27; ears, in three separate units:\n- o37a: the pair 丶丶 on row 19 (x 391-423);\n- o37b: a single 丶 on row 19 (x 439-455), with two field quote marks between it and the pair;\n- o37c: a single 丶 on row 20 far to the right (x 742-758).\nThe group box spans them all.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;falling specks&quot;,
+    &quot;small hair or sweat marks of the cats&quot;
+  ]
+}</pre></details></section><section><button data-select="o37a" style="border-left:6px solid #28b21a">o37a · 丶丶 (row 19)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o37a&quot;,
+  &quot;label&quot;: &quot;丶丶 (row 19)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o37&quot;,
+  &quot;bbox_px&quot;: [
+    391,
+    350,
+    423,
+    368
+  ],
+  &quot;rows&quot;: [
+    19,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;丶丶&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 32
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 19, x 391-423: a pair of ticks.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;falling specks&quot;,
+    &quot;sweat marks&quot;
+  ]
+}</pre></details></section><section><button data-select="o37b" style="border-left:6px solid #b21a54">o37b · 丶 (row 19)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o37b&quot;,
+  &quot;label&quot;: &quot;丶 (row 19)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o37&quot;,
+  &quot;bbox_px&quot;: [
+    439,
+    350,
+    455,
+    368
+  ],
+  &quot;rows&quot;: [
+    19,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;丶&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 19, x 439-455.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;falling speck&quot;,
+    &quot;sweat mark&quot;
+  ]
+}</pre></details></section><section><button data-select="o37c" style="border-left:6px solid #1a81b2">o37c · 丶 (row 20, right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o37c&quot;,
+  &quot;label&quot;: &quot;丶 (row 20, right)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o37&quot;,
+  &quot;bbox_px&quot;: [
+    742,
+    368,
+    758,
+    386
+  ],
+  &quot;rows&quot;: [
+    20,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 101,
+      &quot;col1&quot;: 102,
+      &quot;text&quot;: &quot;丶&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 20, x 742-758, above the right pair of cats.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;falling speck&quot;,
+    &quot;hair mark of the cat below&quot;
+  ]
+}</pre></details></section><section><button data-select="o38" style="border-left:6px solid #adb21a">o38 · cup 旦 on the platform</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o38&quot;,
+  &quot;label&quot;: &quot;cup 旦 on the platform&quot;,
+  &quot;canonical&quot;: &quot;prop.vessel&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    307,
+    404,
+    323,
+    422
+  ],
+  &quot;rows&quot;: [
+    22,
+    22
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;旦&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 22, x 307-323, on the platform&#x27;s face below its top edge. On a 3x crop of rows 20-31 (scratchpad/root/c47_mid.png) it sits 22 px left of the (ﾟДﾟ) face o22 (x 345-379), so it reads as a cup standing on the platform, not one held by the face. It was formerly held as part of o22.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;cup held by the (ﾟДﾟ) cat&quot;
+  ]
+}</pre></details></section><section><button data-select="o39" style="border-left:6px solid #8b1ab2">o39 · cup 旦 held by the cat leaning over the box</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o39&quot;,
+  &quot;label&quot;: &quot;cup 旦 held by the cat leaning over the box&quot;,
+  &quot;canonical&quot;: &quot;prop.vessel&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    331,
+    512,
+    347,
+    530
+  ],
+  &quot;rows&quot;: [
+    28,
+    28
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;旦&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 28, x 331-347, directly after o27&#x27;s paws /つ つ: a teacup held out over the box lid. The holding is inferred.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o40" style="border-left:6px solid #1ab25f">o40 · steaming cup ~旦 held by the (ﾟДﾟ,,) cat</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o40&quot;,
+  &quot;label&quot;: &quot;steaming cup ~旦 held by the (ﾟДﾟ,,) cat&quot;,
+  &quot;canonical&quot;: &quot;prop.vessel&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    368,
+    512,
+    391,
+    530
+  ],
+  &quot;rows&quot;: [
+    28,
+    28
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;~旦&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 23
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 28, x 368-391: a ~ steam mark (x 368-375) and a teacup 旦 (x 375-391), directly before o28&#x27;s paw ⊂. Read as one steaming cup held by the paw; the holding is inferred.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

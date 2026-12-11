@@ -1,0 +1,604 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:493</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>Water drops collected on a tilted leaf (the title says so: 葉っぱに溜まった水滴): a hatch-toned leaf slab carries several small drops and one large blank pocket read as a big drop, and curved strokes at its open lower-right corner (read as water running off) lead into a chain of falling drops that grow larger toward the bottom.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0493.json · SHA256 9d0169cf84b4e13f4806df7b587bc5dfb9c518a902458a3f6e007e185de0c644 · raw view · PNG 472×340</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:944px;max-width:100%" viewBox="0 0 472 340" xmlns="http://www.w3.org/2000/svg"><image width="472" height="340" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="19.0" y="26" width="445.0" height="270"/><text x="21.0" y="35">o1</text><g class="cells"><rect x="195.0" y="26" width="269.0" height="18"/><rect x="177.0" y="44" width="88.0" height="18"/><rect x="281.0" y="44" width="166.0" height="18"/><rect x="161.0" y="62" width="103.0" height="18"/><rect x="280.0" y="62" width="148.0" height="18"/><rect x="145.0" y="80" width="178.0" height="18"/><rect x="339.0" y="80" width="70.0" height="18"/><rect x="131.0" y="98" width="112.0" height="18"/><rect x="259.0" y="98" width="130.0" height="18"/><rect x="117.0" y="116" width="178.0" height="18"/><rect x="303.0" y="116" width="70.0" height="18"/><rect x="101.0" y="134" width="106.0" height="18"/><rect x="223.0" y="134" width="130.0" height="18"/><rect x="94.0" y="152" width="110.0" height="18"/><rect x="248.0" y="152" width="88.0" height="18"/><rect x="79.0" y="170" width="106.0" height="18"/><rect x="253.0" y="170" width="58.0" height="18"/><rect x="67.0" y="188" width="85.0" height="18"/><rect x="168.0" y="188" width="12.0" height="18"/><rect x="253.0" y="188" width="40.0" height="18"/><rect x="52.0" y="206" width="124.0" height="18"/><rect x="221.0" y="206" width="61.0" height="18"/><rect x="35.0" y="224" width="188.0" height="18"/><rect x="228.0" y="224" width="6.0" height="18"/><rect x="30.0" y="242" width="173.0" height="18"/><rect x="19.0" y="260" width="149.0" height="18"/><rect x="19.0" y="278" width="145.0" height="18"/></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="195.0" y="26" width="37.0" height="18"/><text x="197.0" y="35">o2</text><g class="cells"><rect x="195.0" y="26" width="37.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="264.0" y="44" width="17.0" height="36"/><text x="266.0" y="53">o3</text><g class="cells"><rect x="265.0" y="44" width="16.0" height="18"/><rect x="264.0" y="62" width="16.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="323.0" y="80" width="16.0" height="18"/><text x="325.0" y="89">o4</text><g class="cells"><rect x="323.0" y="80" width="16.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="243.0" y="98" width="16.0" height="18"/><text x="245.0" y="107">o5</text><g class="cells"><rect x="243.0" y="98" width="16.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="295.0" y="116" width="8.0" height="18"/><text x="297.0" y="125">o6</text><g class="cells"><rect x="295.0" y="116" width="8.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="207.0" y="134" width="16.0" height="18"/><text x="209.0" y="143">o7</text><g class="cells"><rect x="207.0" y="134" width="16.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#21b21a"><rect class="bounds" x="152.0" y="188" width="16.0" height="18"/><text x="154.0" y="197">o8</text><g class="cells"><rect x="152.0" y="188" width="16.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a4d"><rect class="bounds" x="176.0" y="152" width="77.0" height="72"/><text x="178.0" y="161">o9</text><g class="cells"><rect x="204.0" y="152" width="44.0" height="18"/><rect x="185.0" y="170" width="68.0" height="18"/><rect x="180.0" y="188" width="73.0" height="18"/><rect x="176.0" y="206" width="45.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1a79b2"><rect class="bounds" x="168.0" y="224" width="87.0" height="54"/><text x="170.0" y="233">o10</text><g class="cells"><rect x="223.0" y="224" width="5.0" height="18"/><rect x="239.0" y="224" width="16.0" height="18"/><rect x="203.0" y="242" width="21.0" height="18"/><rect x="229.0" y="242" width="8.0" height="18"/><rect x="168.0" y="260" width="39.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#a6b21a"><rect class="bounds" x="248.0" y="242" width="20.0" height="90"/><text x="250.0" y="251">o11</text><g class="cells"><rect x="248.0" y="242" width="3.0" height="18"/><rect x="251.0" y="260" width="15.0" height="18"/><rect x="252.0" y="278" width="16.0" height="18"/><rect x="250.0" y="314" width="16.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#921ab2"><rect class="bounds" x="8.0" y="8" width="150.0" height="18"/><text x="10.0" y="17">o12</text><g class="cells"><rect x="8.0" y="8" width="150.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · leaf, tilted slab filled with ;&#x27; tone</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;leaf, tilted slab filled with ;&#x27; tone&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.leaf&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    19,
+    26,
+    464,
+    296
+  ],
+  &quot;rows&quot;: [
+    1,
+    15
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 94,
+      &quot;text&quot;: &quot;人__ノ;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 94,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 91,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 68,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 69,
+      &quot;col1&quot;: 88,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 88,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 86,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 80,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;/;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 51,
+      &quot;col1&quot;: 76,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;;&#x27;;&#x27;;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;／;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 63,
+      &quot;text&quot;: &quot;;&#x27;‐&#x27;;&#x27;;&#x27;!;&#x27;;&#x27;／&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;../;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;/;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;/;&#x27;;&#x27;_;&#x27;_;&#x27;_;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;レ´　￣￣￣￣￣￣￣&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 15,
+    &quot;width_px&quot;: 445
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A parallelogram slab: left edge a run of ／ strokes stepping one glyph per row, right edge a matching ／ run, a top row from 人__ノ, a bottom edge of _;&#x27;_;&#x27; and ￣￣￣￣￣￣￣, and the interior filled with repeated ;&#x27; pairs. Leaf by the caption and by the blade shape; the fill is owned tone bounded by the edges. Spans exclude the droplet marks and the tail strokes.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · top-left curl at the start of the leaf&#x27;s top edge (curl, notch or hanging drop, undecided)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;top-left curl at the start of the leaf&#x27;s top edge (curl, notch or hanging drop, undecided)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    195,
+    26,
+    232,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;人__ノ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 37
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;人__ノ on row 1 (x=195-232): a small notch or curled tip where the top edge starts. Its glyphs are also the start of the leaf&#x27;s top-edge run (o1).&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;hanging drop&quot;,
+    &quot;leaf tip&quot;,
+    &quot;notch in the leaf edge&quot;
+  ]
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · capsule drop (∩ over ∪)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;capsule drop (∩ over ∪)&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    264,
+    44,
+    281,
+    80
+  ],
+  &quot;rows&quot;: [
+    2,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;∩&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;∪&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 17
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;∩ at row 2 and ∪ at row 3 stack to a vertical capsule outline; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · round drop ○</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;round drop ○&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    323,
+    80,
+    339,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;○&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;ring ○; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · small drop ο</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;small drop ο&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    243,
+    98,
+    259,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 48,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;ο&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;small ring ο; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · small drop o</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;small drop o&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    295,
+    116,
+    303,
+    134
+  ],
+  &quot;rows&quot;: [
+    6,
+    6
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 66,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;o&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;small ring o; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · small drop ο (left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;small drop ο (left)&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    207,
+    134,
+    223,
+    152
+  ],
+  &quot;rows&quot;: [
+    7,
+    7
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;ο&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;small ring ο; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #21b21a">o8 · small drop о (lower left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;small drop о (lower left)&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    152,
+    188,
+    168,
+    206
+  ],
+  &quot;rows&quot;: [
+    10,
+    10
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;о&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;small ring о; a drop resting on the leaf with blank interior.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a4d">o9 · large water drop with blank interior</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;large water drop with blank interior&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    176,
+    152,
+    253,
+    224
+  ],
+  &quot;rows&quot;: [
+    8,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;,,,&#x27;⌒丶&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;〃　　,&#x27;　 ）&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;/　　ι._,,イ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;人,,,...、&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 77
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 8-11: ,,,&#x27;⌒丶 cap, 〃 ,&#x27; ） sides, / ι._,,イ lower rim and 人,,,...、 base outline a rounded blank pocket in the tone: a big drop with a paper highlight, bulging at the centre of the leaf.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;hole in the leaf&quot;,
+    &quot;pooled water&quot;,
+    &quot;small creature&quot;
+  ]
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1a79b2">o10 · water running off the leaf tip</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;water running off the leaf tip&quot;,
+  &quot;canonical&quot;: &quot;water&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    168,
+    224,
+    255,
+    278
+  ],
+  &quot;rows&quot;: [
+    12,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 65,
+      &quot;text&quot;: &quot;_&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;彡&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;,&#x27;‐`&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;´&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 54,
+      &quot;text&quot;: &quot;,-&#x27;&#x27;``゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 87
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Curved strokes ,-&#x27;&#x27;``゛ and ,&#x27;‐` ´ at rows 12-14 right of the blob, thinning out toward the leaf&#x27;s open lower-right corner (the tone just ends there): read as water streaming to the corner; the 彡 (three curved lines) at row 12 is the clearest streak. Splash or edge texture are not ruled out.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;splash&quot;,
+    &quot;curled or torn leaf edge&quot;
+  ]
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #a6b21a">o11 · chain of falling drops of growing size</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;chain of falling drops of growing size&quot;,
+  &quot;canonical&quot;: &quot;water.droplet&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    248,
+    242,
+    268,
+    332
+  ],
+  &quot;rows&quot;: [
+    13,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;.&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;ﾟ。&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;о&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;○&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 20
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;. then ﾟ。 then о then ○ down the right of the sheet, each larger and farther apart: a drip falling from the leaf tip. Static still, no timing.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #921ab2">o12 · caption 葉っぱに溜まった水滴</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;caption 葉っぱに溜まった水滴&quot;,
+  &quot;canonical&quot;: &quot;lettering.caption&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    158,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;葉っぱに溜まった水滴&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 150
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0 lettering: \&quot;water drops collected on a leaf\&quot;. Text, not drawn art.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

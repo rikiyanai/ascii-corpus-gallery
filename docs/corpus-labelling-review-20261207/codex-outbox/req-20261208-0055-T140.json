@@ -1,0 +1,103 @@
+{
+  "request_id": "req-20261208-0055-T140",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:140",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0140.json",
+  "annotation_sha256": "f586b7360b49553582ef0f9f33214b7aada5f2e8e69ab66ef6579a21e28a4e92",
+  "reviewed_at": "2026-12-08T17:11:19.496607+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original mixed note retains line work and rejects dotted tone within its recorded glyph context; the specific scope assignment remains explicitly an interpretation. Rectangle selection is not an object boundary. Fortress subtype, low-sprawl divisions, thin-form identities, ridge/wall bracket ownership and ground dip remain qualified. Local sizes describe this sample, not measured scale transitions or temporal performance. Prior process claims remain history, not certified.",
+  "resolved": [
+    "T140-D1: o7 is a span-free group with two complete local tower instances, o7a (three rows, 15 pixels) and o7b (three rows, 42 pixels including its cap; stem 11–12 pixels). Group width 181 pixels is explicitly not either instance size. Whole stem/cap runs retained; children exactly partition the old o7 spans."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0140.png",
+    "native_image_sha256": "7b3c7d544adfca41d491493f5de411f951892369d8699083af73e72daf74633c",
+    "directly_viewed": "Personally opened full 734×556 native image, original mixed-note overlay and fresh exact-hash boxed screenshot. Read all 30 complete exact rows, all 13 objects and seven passages including every exact span and semantic field, all globals, links, relations, uncertainties and complete old/new history. Compared original swipe event 139 verbatim and complete selected rows 3–26. Also personally viewed independent nearest-neighbour crops of the slender forms at 4×, ridge/wall junction at 12× and slope/colonnade at 5×. For req-0055, read every changed field, both new children with complete spans and appended history; personally viewed the fresh exact-hash boxed screenshot. Confirmed unchanged native hash, all other objects, every passage, original operator links and mixed-note scope. Two local towers match the independently viewed native 4× crop, including intact stems and the right cap.",
+    "construction": "Title-supported fortress has cooperating tower cap/mast/body, gables, wall courses, repeated colonnade with braces and lintel, right blocks, ridge slopes with dotted faces and dense-to-open slope/ground patterns. Uncertain low-sprawl boundaries and terrain identities remain qualified. Removed ink-contact relations agree with visible paper gaps. Rect includes all o3/o5/o6/o7/o8/o9 ink, lacks the tallest mast and top crest, and only partly selects terrain. Glyph membership is distinguished from box containment. Mixed note retains line work and rejects dotted tone as an explicit interpretation without glyph-class cutting.",
+    "operator_scope": "Original event 139 has yes, empty note and rectangle [21,64,706,426] carrying exact trailing-space text bad dots, lines aamzing . Selected rows 3–26 remain verbatim and unchanged. All local slender-tower glyphs are selected; the tallest tower mast and top crest are outside. Partial cell-box overlap remains distinct from selected glyph membership. No source rationale or individual dot/line attribution is invented."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read at 17:03:29.915Z, complete rows at 17:03:30.966Z, record Read at 17:03:33.384Z plus 17:03:35.606Z before edits. Inspected all producing calls through 17:06:37.836Z. In-memory replay of 31 successful native Edits at 17:04:58.805Z–17:06:21.962Z exactly reproduces request bytes. Bash measures existing selection membership and named cells, prints native pixel grids, validates, renders/hashes or waits. No semantic script writer/generator, class-derived segmentation or new Agent/Task dispatch. All original object/passage spans and operator source fields are unchanged in this first pass.",
+    "correction": "Actual rejection Read at 17:08:55.079Z, full native Read at 17:08:59.089Z, affected complete rows and six existing span measurements at 17:09:01.146Z before five native hand Edits at 17:09:14.964Z–17:09:23.416Z. In-memory replay exactly reproduces the approved hash. Codex-generated 4× crop Read at 17:09:29.295Z confirmed the two forms after editing. Bash measures only the six existing intervals, validates, renders/hashes or waits. No semantic script writer/generator or new Agent/Task dispatch.",
+    "checks": "1,889 ink cells accounted for; no unrelated shared ink, child outside parent or own-span extent mismatch. o7 bounds equal its two-child union. Child spans concatenate exactly to the old o7 spans; all other original objects, every passage, source links and selection are unchanged. Only two child part_of relations were added. Consistency checks do not alone establish drawing correctness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1889,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "selected_ink_counts": {
+      "o1": [
+        0,
+        4
+      ],
+      "o2": [
+        1177,
+        1179
+      ],
+      "o3": [
+        169,
+        169
+      ],
+      "o4": [
+        237,
+        239
+      ],
+      "o5": [
+        109,
+        109
+      ],
+      "o6": [
+        183,
+        183
+      ],
+      "o7": [
+        16,
+        16
+      ],
+      "o8": [
+        223,
+        223
+      ],
+      "o9": [
+        240,
+        240
+      ],
+      "o10": [
+        182,
+        198
+      ],
+      "o11": [
+        94,
+        100
+      ],
+      "o12": [
+        104,
+        303
+      ],
+      "o13": [
+        98,
+        105
+      ]
+    },
+    "meaning": "Consistency only; a correct group extent does not provide either local tower size."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0055-T140/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0055-T140/boxed-view.html",
+    "boxed_view_sha256": "b545a62530d6aa61153be8965d2d0d9dca4737288fea9df9f03562ef8a4a6c3b",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0140.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T140-req0055.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0054-T140.json"
+  },
+  "next_action": "Read this decision, record exact-hash approval and run the standalone guarded merge. Continue the saved serial goal with T166; personally read its native image and complete exact rows, hand-label one piece, submit its inbox request and wait for Codex. A directory boundary does not complete the task. No agents, semantic scripts or guard changes."
+}

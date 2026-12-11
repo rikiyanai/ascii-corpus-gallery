@@ -1,0 +1,35 @@
+{
+ "request_id":"req-20261210-reaffirm-T77-codex-02",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:77",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/9636c240-0077.json",
+ "annotation_sha256":"24e18ecd1b4dfc1d0d315f270d77d96bce23e3ecf59a19a5bd78c65c79e28ca1",
+ "reviewed_at":"2026-12-10T18:15:35Z",
+ "author":"Codex parallel /root/author_e168","reviewer":"Codex independent reviewer /root/author_train_185",
+ "decision":"accept","status":"codex_review_approved","blocking_defects":[],
+ "administrative_reaffirmation":{
+  "prior_decision":"docs/corpus-labelling-review-20261207/codex-outbox/req-20261210-codex-parallel-9636c240-0077-02.json",
+  "prior_decision_sha256":"ab18b737b9197ff8e87339413f0579d168587c0cdbabb1f06194161147e14c0b",
+  "correction":"The prior independent acceptance used status approved. I directly read unchanged corpus_guard.py codex_piece: it requires decision accept and literal status codex_review_approved. This new request/decision supplies that required receipt status without changing the annotation, source art, guard, semantic finding or historical decision.",
+  "unchanged_review":"The complete independent02 review is reaffirmed for identical17601-byte annotation, native87b249ac… and boxed10a81263… bytes. Its full native/overlay/legacy/all17rows,8objects/2passages/61spans/10extents/4relations, original L76/page/full skill, actual Add4600 plus successful Update4841/replay and actual browser o8/p1/p2/all call/result/image/AX evidence remain preserved. It corrected the sole01 numerical description defect, not the original selections or source. No repeated unchanged-image or browser work is newly claimed by this administrative reaffirmation."
+ },
+ "independent_review":{"agent_id":"/root/author_train_185","thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","reviewer_log":"/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-15-18-01a2604e-f9d0-75e3-8c82-169db53dda26.jsonl","separate_from_author":true},
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0077.png",
+  "native_image_sha256":"87b249ac32f94c8730eb988ccbb685d8a7177de21c42c6dd2f2dc465bc98c769",
+  "fresh_boxed_view_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-T77-codex-02/boxed-view.html",
+  "fresh_boxed_view_sha256":"10a81263ad29d130eeea5db8f6b454bc8e51d38a379ad0262ac2dc03bd358a5d",
+  "annotation_hash_literal_present_in_snapshot_html":true,
+  "browser":"Exact original02 emitted images, saved AX and calls/results were personally inspected and byte-compared in the independent semantic review. Identical HTML/local assets copied here retain those findings and limits. Selected cards obscure right-side art; separate closed all view was unobscured. Physical pointer hover remains untested; no new browser test is claimed."
+ },
+ "evidence":{
+  "snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-T77-codex-02",
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-T77-codex-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-T77-codex-02/boxed-view.html",
+  "boxed_view_sha256":"10a81263ad29d130eeea5db8f6b454bc8e51d38a379ad0262ac2dc03bd358a5d",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-T77-codex-02/files.sha256.json",
+  "snapshot_manifest_sha256":"e4d678e5a5ce2567b023bae7e28593da76256c32cd5d6fe799043412abbe0948",
+  "files_verified":59,
+  "preservation":"Byte-equal semantic review evidence plus original02 request/acceptance and this new administrative request are frozen; source/native/boxed identity and local asset routes were checked. Historical01/0508 rejections and original02 acceptance remain immutable."
+ },
+ "limits":"Same-hash independent acceptance reaffirmation only. No source/canonical/guard/skill/staging/commit change, new authoring, new original approval, tmux delivery, application ACK, Claude hook receipt, physical hover or temporal/runtime result is invented. Parent owns guarded one-piece integration; changed source bytes require fresh review."
+}

@@ -1,0 +1,968 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:39813187550a6a2c814e7b4caa7fb874:441</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A head-and-shoulders portrait of a person with long, layered hair. A central fringe parts at the top, large lock bundles fall down both sides to the shoulders, and a double line runs down the right side of the face. The face is drawn in outline only. Two eye words with lid runs sit under the hair, sparse dots shade the left side of the nose bridge, a short nostril mark stands in for the nose, and a two-row mouth lies above the chin. Below are the neck and collar, between two shoulder fields of dense 三 and 圭 tone.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0441.json · SHA256 fc048a3caa79435ce2b80158702a525dc66669f6a0e852ea6e7ce76a736d829c · raw view · PNG 403×322</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:806px;max-width:100%" viewBox="0 0 403 322" xmlns="http://www.w3.org/2000/svg"><image width="403" height="322" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZMAAAFCCAAAAAARFW83AAAVWElEQVR4nO1d267kqA7N7C6p3y3VSPP/H9dSt+T3kaZ0jirkwh0DNji1s6TuXalKgLAAgy/w1/+WG8rwNbsANwLcnOjDzYk+3Jzow82JPtyc6MPNiT7cnOjDQzR1QAVJw/5BrjC8+Yly4tabIEEZwFk11kfV+QmOXTCHhOVsqAssgGchEEE6O5b8xDgBu3TrFyhSCQYQzQjQa6kijcSpeY78ZDiBgxGRlukBnHpxKImBvUiF7gA6OMG9jxQrqDMfGPVQB6rzk50LW5SMenEotwJ2UoIG2JcfNydvMXdUj0wvge60lPcU9rnwPgF8D/LmAwpOgxGwJfH3Y+zIpFmXHzsn6BAiTIl0Nc+BsIw3dLDWFuRT+/0MP4UY200q8xPWrQi8PHpXXl08XuGnEWDsppLzrmDZOFig4jhRTtJZwOx+YokUTjz/+N/suWAoWUbJGOJwQC3OXxK+RO8GIVQb4M3qrgUaKSKcyAGuyEQtLsbJt8BtZ9QH2bnwMMC+VsXIACc84DnJcxg1P2DsgqMGdkULMyn5aZWduG9kjDxJKAsrJ9ISGJwWub6z4cP8cPIxjhTnp4it23+UUpIryRPwKbGVOHtnMf95y7PU6pG4iksacZ1VsV/9WwHfmvL4K3wCJz+SFwEopLjmyTyQYExNlChsSCNlvPDQ9fyTXc/n18wCS3rPOBTLwO06VO3fheZdr+TF8vPfn22kNFC1dS1rzDIfo8k7Up+a1eMj1ti/InlL9RR/+pBv/IfeuiL3x5UlfB4FUmopCvqHb0xNFWO/AcePXRO6CeSzpPQUeu8JVxquMTWLzbQ3WMZLU/LE1EUaIsPX0V8CiRK5dfvhiWZOQivA4yq95JW8yLxshpTmAkf6SyqpQ8T/2ktMIuXrIq7Bz4ZuUrF4lDKmbqvNx5ExpQBfF7HxviIXdkNIvWuSlMA82YJz2ZiETwaBlIvoICE26XLXaslBXUhLLGdMvQgn3wpX0nd9F9yc6MPjYlaTRWsUIxnl1Xy/PAmqjJkjwAtEMbK+UW8/kX5jaErfmSWrc0CS7SexGmMNNVkoibFoTAbzlpvBf+kNWgRq+j9IqSU+b9eTwoSiTYFjfVKtRe9JPwQxR8e/JHRcGD7AvbWScWtpvTxJ2dmcXzsA2fQjIFamrf6LqAKHxxS9FUTxaIwHr50N+scAzKXflXCelNFASBXiwWpn63nTVjtePymT+Em2CzonBDtb18t12fEYoKDr9MuTsKGxvBSk0++FnYwWAiTkCfuyEYXTDyDZP5rS7tZ36VzIa0HTgNjHiRPCZk+2S26KLenH0Z8Ti8WRk5QHn53NTLbNV69hdrzXohs5Y724nTGzThYEXHlkS+C2/erDbWfUh5sTfbg52QD2zmPsWBOmJs/ISWTrTHEAW0rvuYLUfAGMuQSRxgojJ40qYZgx6wKO3Mk4ohzerqrHLoBDxq42UkhWQu5n8Vnrecy0zlrDUNavUa88gY51+LP92dewFefZUreRa20PucbAyknBczf3TBNeyxVwuo1v8iRtYVTST6ZWFLwjRNYP5pt2K2lu1mbt8mZk/XvL9rGcDFN3AIvxcR9JOh0lclEPFtVIUEx+136yvLlYB/XSSEJNj68lfl23mzz7MnoNlEcmUAZmcTJOUfviSaY0utcgW+vUJSN3fPxAq+CzMyd88pe1ICiIrsus/aQqsDGzI/OYbvJyYnGBZVFfmriRJnbz7Ce9e2rh8qmYxskH12kvbjujPnzb9ck34ERa5w3iefUJeU7jERMnOuNMdaK4SmFZn4z1hXxenJ/ifPhrxnYrdbZvcDcn7V+YWFnz2htzA1hFTv1xvy1WE7rxG7z0f/Rbze0juLZ9tQb0vYqcejk5cqigpEYrjm76DHLlncSpAxGyN0aULPSclO2pBuv/WLU5aUXCh8ZJTwAQrw+3tVFrlZDPdRM0qfEHNfoRXzspm7KLJ5opr4A8cio1iAfzSYzdgKDErOkfSQj3lFzygnt7+G26Ik49dyvgmKDGrdbesnfM7JqcE5uM5w06hP0zV/qRqOKNFDZ7Y7GA1JzYZDx5xCfNg7E9/fhTsaeZhy83sY6keTjhW8gDDlQUbIPXKNsoNSeOPdWEA5uhJf3nn3WGQ7lVzFMicNN80Rbyj/5xn5MQCOdcbem/6I+xNijI7kxNy6+zn3B3EOxPH6YuCa18m8tw2xn14YPtjP8uF8UHc/LPsiz/jcqMouufdS4230AOldIkmvPf9gp0RzxZps3uMskcUq4wtVd1TpDzLsgxyzbVEKjL9nMdheHrNw/FZ56VLr0w8Uvnl4JuDrxZI3m1mGqbFd+yY+UgOgfMeqkO6ydb0XKjww+eyfAB91iNGdNjnxT74zKIk9x7r8bPnF7UW/ZCFSGxjUIj689jTIz8Pg4j5Ul+YlEKvvF+wxpajgBno8KyL5xfbM0ATBu9CvKEcy5cGB3qAz0wedBuPGezNwA0irORyL4Y5z4SpdfNazziP2JNzukXhXI8Dqf5p+++S5/PGMk5YrQy47cZL+z5MIo5enQmw8dJZ0F86Q8tTc5bD7g3FEZxETx/7/9ZKBVDzZrRsy0gx5IxcErh0NpW4fXY/7My3RtHqghaONm6Cdrf7UvGqupzdQH2ldM8Y2nyD10pRyUziKbkK5eMF4pOxNrdHbzXPEW769U8ppf4lDhqlvSchMt+IhudCORlSkRwG7dKlH2F8+GyeqkEJk6UTPvngbMCbjujPnywTeuy0MOJ2bxp8b6QyAgS37RFNJ7Ppn4bx4n/aoQ3Ir009JvTTdH2aDAvKiwSVUZVq1WXA5sitdo5iefXjDN0Cszff37/t6KpaJnytKvVKgEJuV+cDmhZM1rA7e/f7mVdEmDcv+1/Y5C0udM101o4cXd4Rdfe0YC5c/NMlCdh0szkw81RBY7jAlx6wRNZQG6mb0pjUTLvWtU/eEpfODbPXNUTy0VhUbJdU5raF8vGud2N2hfwaKmqDuthYEPUwJU5kTJ6LqUl5KtqqCee0VP3lZ+otPwuJrbxUJ8GwQuaxzcnCtMyhBLKzCFPDnIIraGqwaDFhl5EVO5eFKbtQUSoAI69PThrDJ2VvLnK2X9m4/Ba2wu+bqF/SkbLD9OAsDzt50SutuB8U9VwKuBPadlYfqVeTuxcWYYu3CW5SZm80JoDy7kzrOvE5kCC+xJB05ZEZaMkQsosqHLe5cAqIaTrpkQKo/2E3k0KxnDwZPood5NMmELmiYjWpDPKc4ZNS/NABArKdtsZ9UGJbuWGBCc5c1vsTuqDMFaQw4hKKLzT2H4ChZKFpsG2iV1b4aDXxJBILrDIFuyaM8cuSm3jgHLIZGX517lO/UaHdwGblsEc06A8dnVqELYUxS3jxyB+LmO8t9ycyCN9LmN8CJvAySX0ipzInMsYrYsveXObfVN4QXrQQFrf1d1Y3HexTwBMnssYy3Pe2FVfAyhsZ2TWq7iRMOt/NNX914Q69u688liG/jXHu7CetVEwQqXVwVexXlH0w8G7FNaiKHp+/NLaUZbPAXacy8jLSdbc5t7U8ODVuknY6OrebY6M32yJlU+B7LwLeOcGTnJVpLDYTxLmtthNsUfo3s3yqC/DsW0/27vcNi0XGtrFzYk+3Pqu78IJMJolx6KjRGwvw7lXlL4arkNl+b3ozETwon1BzGDKmvEDAYyTA112xqsiGbyoh5PwTKxPBnB7Nd/9pBuRYKw+cu658IHeVu4HLwY/UDPg5GRX6hA07xXWRYWIHVfcGrwoPHZ9HyGyynQsBC9qkiebtrpQMnXTAKgojxMZlwxe9BImZzBHxlsWOWXMNMALVOt/IX4Zv9VyUVQoIwNQaNlYr71n5yTYX2i5hHURsPOhVKhcg0GFceza/OCP6yuNS9BX1PQeoC02Lmb7ScyYmLhJk3XxRE1pjshX5nH4tmm50NBCbk704datfAtOkrYtJVOsLJrKeGxqlUpqhs/dkF1IVZk4oZilLZnqakRkHT9aTgJpCyaejDbYR4HEdsfwDpHAy9lPqioUApOeCdocQIpRZ+05nadHbtPhc0NLnxFQw4lXkoT1sVfr9WOL7WhPoSIrD/tCa9M9HgsWZ+n1o7ZwkvMuGbmCns+we6qjJOwDJE95soVWnxHWx4ZqG0V/VM2FyaRUsYeud/QyDC/vmEJDy9ZLw866K2OVrU/s6uOL+0Edk+r86ZEdzkXCMr4sKVqKjuMPkIuXNFUKf0pWh2Hzrrz1sUrKgzLbi9VbInZHfZzgx6gJn2jNvhzlPGbtjnr7yWF97HcYxGUKDgn/nkdRTo9s7s6DOLGsj8kxWNeA5CM4Zf1cMnIPsMe8S3Qu41gfnV8OrjTMpp6kibC/PUQEmU1TtdhPSNZHBT0F0nqzdNk8WswuHl3FuG1aJ1gc5hhwc6IPt53xe3ISN/84EY3z5TsJY6IwR3BCMDwaN/uy8U4UXoCi/QuQv/T+6h27yoJzPZN83L61VUgsNar3trmUnfENnXS8kZ6KrVNnYC//UE7KE82fiz4E1sXc1nuXm3cV5Qr80ifsbeuiAzHhN3YurEB/Ug1vp9O8PGFxgh68PrHPdLQiGrcJl94tCBFiUZhCnmyjZXxcL5w9yDoGR7BySdlM/EjSFrd81rwrbktBUrdHoYrpjMLkid8Yrltx/WzswYoadDfNbOKWWW59O3N94rvk7V9DVyvj1ez6Et62+K5ryYMZ+3z1S+rq7VHaBDTz1SQg36P7RPhU4zvyJW4Y6n2XMXbGIoCup3iWiuoPftnTIGndBGgn4bp/L9ZP/IjGPfZ/A0mOVmbWdKcT2OuVeRHD5Wxa4A4Xzr5AgXfoxaKPr8rJN8BtZ9SHz+YEKmYuLVGYjohfPpYToL4b4b4aJ6tQTgV3hHt2yYiqqeuT+A9AedP9vkMdSM4hnlxqAeuWx/FHdZ9JqvSvI+NtXyp/6QhEUrp+p217Grp8HUcGuCGLnH1m1ti12t83N5DNIfqYyuL6beZh1i1OTj9SiNsYvbgwjDxTHbKo1x6P7w4fOEcb5NYVhDUHvdmey5vwkzMgWQOXdyezXJkm49fW55xYWHH0GQpogixKju9M2faz/Y4QRv8ZZlE/d94VO7GQhZR6BUykl0SydSyLnPuhK/Il2kah+MthefjiqZXUtqex1JElZPEa/l1NqilAjklXftvT2FfdIYs6OXn+Lt+Djb9V1ZPXLaxH3dmHvTbJd6XLcvKycmZ+MUAeD9SXL8iDEEaZCORZnHQYNQqjXVs9RZ4KJ+leCKNUTPgkTty6DKb9ZClzToOwqZ7MAiQewut2kyOb3ewr5+J8BfsJyFmljP9cNP2MRZF/q9TLcSIHnTbI782JTqizn9yYwwnVdLfMd3SCb8JJdhTHWC2I+Kuq8oGdy0lJc4fDSMlid9aHz+fE24gkZn3HMaTQPORnYCgngUkP8Oe/OnvKj0n5jo9ndHcUfePXP8scUiDbERg9HnTqVoI4qqLTLUYtF5zjCZBDHMY7t47gxHcKceKCEsF0IEuK6pMhRffhNn/iVoh3uFPmWRQlhdMR6Vqc0MxziYpGQVKqUhnPz1B5UmWeQzlSSmkk3Js+WgfpGTmqrOowYPgKQ4E+XbcS7F+Znn0txC95MbmbDI9nrNpRFEVIedbE+s6Q9iPHrgbzHAgMX1WTrk/nRAdApW3xe3OiH7edUR80+aZWAao9R85TfZQPdY+r1jHW15Z6QaKHE6NxqZ/iYl0G18FsTrL1BcWqJNxxMUJmc1IiBItVXtrjrJuQxKGSn8oJiws0ZqpM27lbV9h7sNyMsdxIM7cQMlCJ4esT+9AAJ2qzVY+FZkvTqA9MJCy0DlN2ch3eT7a9uqzwhq0xe+0dKjSV6+Pn5qt+HMXVesv4setdhU6FV5uAPZhbVtv+EkU7IRmPgc+SJ/sppNaY0PPSkHyYKYPhmMDJ3k94/BAhfWM3EXsk4+COMsFfuGnRnoJkdZ1CD+bo6ke1hT0c0NkOvXD+ZBrOBkLBj+fHmrTt/WuDfEbgtp9kWk345TU5KXVz9dIWUl40wwp/9xN9uO2Mn8PJcebd3OP7okgUSV9B2dcn20Zj1ucN2HKN7OsfcDYxVC/GGOQJ76Z7rJEluP1nRbm4OjaO0knaAb4+xEkKQu0XW9I48sBMvTIeah/AZ+Dr+/tJ3iis5XxGOVbaOBEXl1idwyvw9X28go3CWpAObZRiRWk/WfTEtiXPZxRjpbYRGT3Ve79Tc7mWLFQt1V1zRP9gKMfXr4QlnzlVK6qOaUZ1x97tee68yy9M3bV8mG87CqUw869Igxg5dr2jR1RUVkzKe9E8+BSO7zmCad5DLVsbmu1zlwFW3v8Kx/5XVhpQkOPUXqPsxtMP50QF0py6JHCe7PBBnOAzFFu9Q1fy+UiYLJsAZOEE8vPY4nVmLAbsatPmq9yu+NVJGsQcnxDWgypm6bts061KiR9BAy/Vj7B0FTon4+xsQuioL39hmOnVDNV02xn1Qatu5Tvj6wPsirJ4rwatz/5v2WvpeRevXdG9lrXIwK5ju4g4pMoTXrtiMgMZGDbacjgtyXWtrMOZn9hPdOgDKYiqM/vL73fm0nVPjMUHreNzVsFmSnp0Jq200Di5jlwHXR26ySfn8WF1iQsr/GOF/d25U9fH8xL9RMSumHB5Z+IF4tORrtRrbXYmR+fkwJO6409i3lSad63pHkHiciMDp5n2+T6xNlQGtiTviRM/icx12EPcOtxfOFKqL0V2RS6/iFfBs6ECb1MV9O05nqYkdYyrEnmiTDTnQ8itwTt5HY7WISUpk4sSTrbOzkMNMm7IgYBrYi3rk4hxzP2T2DnkoUalpL2ndGETb+6f1JYyjxl2Rf/6KNbPhQUJ156mzrN3lFq4Y9dr9ZP94/5JRd8T9V1XtCsyYZ161VuzO3DbtKYjsEzenOjDbWe8ICcwzag3P5lk4l3XRZDmXZZ457YwRiyOCsE0Uye+fFGeWFGBIwA8Pp6crqJrekEVtjRQnn7ycas5aHsZQ7HrjtqwuGeRJ4jWim4EsFnpR0jGWB0aU/QSEsQ979IHbfJkkZQobNFUmzVKaHH/IAfL7VtpepmIWBwXJtcl5p0V3I9Yb3ykvXyhn5zWssH95Bm3FXYlw8eQk0aF8ZFLxg8GmDGn11aYTkZPlHcKKuwn1wFgl/HxmpzAvqlqn60wlgzHoOUWas765MYyfuR7zLUwBteYdx+gFjOWzP6hr7v0lIo4Vy77d9l6G/ym6i4X7m5t/OuT26alD7c80YebE324OdGHmxN9uDnRh5sTfbg50YebE324OVnU4f+0VVX6pVn/GwAAAABJRU5ErkJggg=="/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="30" y="8" width="365" height="306"/><text x="32" y="17">o1</text><g class="cells"></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="41" y="8" width="349" height="234"/><text x="43" y="17">o2</text><g class="cells"></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="166.0" y="8" width="102.0" height="72"/><text x="168.0" y="17">o3</text><g class="cells"><rect x="174.0" y="8" width="77.0" height="18"/><rect x="166.0" y="26" width="92.0" height="18"/><rect x="191.0" y="44" width="77.0" height="18"/><rect x="184.0" y="62" width="8.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="41.0" y="8" width="128.0" height="234"/><text x="43.0" y="17">o4</text><g class="cells"><rect x="78.0" y="8" width="31.0" height="18"/><rect x="67.0" y="26" width="11.0" height="18"/><rect x="41.0" y="44" width="47.0" height="18"/><rect x="137.0" y="44" width="32.0" height="18"/><rect x="74.0" y="62" width="13.0" height="18"/><rect x="120.0" y="62" width="11.0" height="18"/><rect x="56.0" y="80" width="22.0" height="18"/><rect x="110.0" y="80" width="16.0" height="18"/><rect x="56.0" y="98" width="26.0" height="18"/><rect x="104.0" y="98" width="9.0" height="18"/><rect x="57.0" y="116" width="23.0" height="18"/><rect x="107.0" y="116" width="11.0" height="18"/><rect x="68.0" y="134" width="16.0" height="18"/><rect x="105.0" y="134" width="36.0" height="18"/><rect x="74.0" y="152" width="20.0" height="18"/><rect x="115.0" y="152" width="16.0" height="18"/><rect x="80.0" y="170" width="36.0" height="18"/><rect x="127.0" y="170" width="21.0" height="18"/><rect x="97.0" y="188" width="52.0" height="18"/><rect x="118.0" y="206" width="31.0" height="18"/><rect x="91.0" y="224" width="42.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="241.0" y="62" width="40.0" height="180"/><text x="243.0" y="71">o5</text><g class="cells"><rect x="246.0" y="62" width="26.0" height="18"/><rect x="254.0" y="80" width="18.0" height="18"/><rect x="264.0" y="98" width="8.0" height="18"/><rect x="258.0" y="116" width="16.0" height="18"/><rect x="266.0" y="134" width="8.0" height="18"/><rect x="262.0" y="152" width="12.0" height="18"/><rect x="267.0" y="170" width="7.0" height="18"/><rect x="266.0" y="188" width="8.0" height="18"/><rect x="253.0" y="206" width="28.0" height="18"/><rect x="241.0" y="224" width="12.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="274.0" y="8" width="116.0" height="234"/><text x="276.0" y="17">o6</text><g class="cells"><rect x="322.0" y="8" width="52.0" height="18"/><rect x="290.0" y="26" width="81.0" height="18"/><rect x="349.0" y="44" width="35.0" height="18"/><rect x="326.0" y="62" width="52.0" height="18"/><rect x="326.0" y="80" width="48.0" height="18"/><rect x="326.0" y="98" width="59.0" height="18"/><rect x="317.0" y="116" width="57.0" height="18"/><rect x="317.0" y="134" width="73.0" height="18"/><rect x="307.0" y="152" width="60.0" height="18"/><rect x="295.0" y="170" width="65.0" height="18"/><rect x="285.0" y="188" width="61.0" height="18"/><rect x="281.0" y="206" width="62.0" height="18"/><rect x="274.0" y="224" width="21.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="134" y="80" width="120" height="162"/><text x="136" y="89">o7</text><g class="cells"></g></g><g class="object" data-id="o8" style="--color:#21b21a"><rect class="bounds" x="134.0" y="98" width="40.0" height="54"/><text x="136.0" y="107">o8</text><g class="cells"><rect x="134.0" y="98" width="40.0" height="18"/><rect x="134.0" y="116" width="36.0" height="18"/><rect x="141.0" y="134" width="24.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a4d"><rect class="bounds" x="142.0" y="80" width="51.0" height="18"/><text x="144.0" y="89">o9</text><g class="cells"><rect x="142.0" y="80" width="51.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1a79b2"><rect class="bounds" x="195.0" y="80" width="59.0" height="54"/><text x="197.0" y="89">o10</text><g class="cells"><rect x="209.0" y="80" width="45.0" height="18"/><rect x="195.0" y="98" width="58.0" height="18"/><rect x="211.0" y="116" width="36.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#a6b21a"><rect class="bounds" x="170.0" y="116" width="20.0" height="36"/><text x="172.0" y="125">o11</text><g class="cells"><rect x="170.0" y="116" width="20.0" height="18"/><rect x="170.0" y="134" width="20.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#921ab2"><rect class="bounds" x="175.0" y="170" width="27.0" height="18"/><text x="177.0" y="179">o12</text><g class="cells"><rect x="175.0" y="170" width="27.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#1ab266"><rect class="bounds" x="176.0" y="188" width="52.0" height="36"/><text x="178.0" y="197">o13</text><g class="cells"><rect x="176.0" y="188" width="52.0" height="18"/><rect x="177.0" y="206" width="49.0" height="18"/></g></g><g class="object" data-id="o14" style="--color:#b23a1a"><rect class="bounds" x="144.0" y="206" width="37.0" height="36"/><text x="146.0" y="215">o14</text><g class="cells"><rect x="149.0" y="206" width="23.0" height="18"/><rect x="144.0" y="224" width="37.0" height="18"/></g></g><g class="object" data-id="o15" style="--color:#1a27b2"><rect class="bounds" x="147.0" y="242" width="97.0" height="72"/><text x="149.0" y="251">o15</text><g class="cells"><rect x="151.0" y="242" width="10.0" height="18"/><rect x="182.0" y="242" width="58.0" height="18"/><rect x="147.0" y="260" width="15.0" height="18"/><rect x="199.0" y="260" width="38.0" height="18"/><rect x="207.0" y="278" width="30.0" height="18"/><rect x="213.0" y="296" width="31.0" height="18"/></g></g><g class="object" data-id="o16" style="--color:#53b21a"><rect class="bounds" x="30" y="242" width="365" height="72"/><text x="32" y="251">o16</text><g class="cells"></g></g><g class="object" data-id="o17" style="--color:#b21a80"><rect class="bounds" x="30.0" y="242" width="128.0" height="72"/><text x="32.0" y="251">o17</text><g class="cells"><rect x="80.0" y="242" width="60.0" height="18"/><rect x="41.0" y="260" width="95.0" height="18"/><rect x="30.0" y="278" width="113.0" height="18"/><rect x="30.0" y="296" width="128.0" height="18"/></g></g><g class="object" data-id="o18" style="--color:#1aacb2"><rect class="bounds" x="273.0" y="242" width="122.0" height="72"/><text x="275.0" y="251">o18</text><g class="cells"><rect x="273.0" y="242" width="29.0" height="18"/><rect x="285.0" y="260" width="56.0" height="18"/><rect x="286.0" y="278" width="105.0" height="18"/><rect x="292.0" y="296" width="103.0" height="18"/></g></g><g class="object" data-id="o19" style="--color:#b28c1a"><rect class="bounds" x="8.0" y="170" width="3.0" height="90"/><text x="10.0" y="179">o19</text><g class="cells"><rect x="8.0" y="170" width="3.0" height="18"/><rect x="8.0" y="188" width="3.0" height="18"/><rect x="8.0" y="224" width="3.0" height="18"/><rect x="8.0" y="242" width="3.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · head-and-shoulders portrait bust</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;head-and-shoulders portrait bust&quot;,
+  &quot;canonical&quot;: &quot;human.figure&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    30,
+    8,
+    395,
+    314
+  ],
+  &quot;rows&quot;: [
+    0,
+    16
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 17,
+    &quot;width_px&quot;: 365
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. The whole bust is made of the hair (o2), the right-edge double line (o5), the face (o7), the neck and collar (o15) and the clothing (o16). The group box spans them and is not the size of any one. The four left-edge dots (o19) lie outside it.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · hair: fringe and two long lock masses</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;hair: fringe and two long lock masses&quot;,
+  &quot;canonical&quot;: &quot;human.hair&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    41,
+    8,
+    390,
+    242
+  ],
+  &quot;rows&quot;: [
+    0,
+    12
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 13,
+    &quot;width_px&quot;: 349
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. The hair is drawn as lock bundles with paper channels between them: the fringe at the top (o3), the left mass (o4) and the right mass (o6). It frames the face down to the jaw and falls to the shoulders.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · fringe parting at the top of the head</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;fringe parting at the top of the head&quot;,
+  &quot;canonical&quot;: &quot;human.hair&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    166,
+    8,
+    268,
+    80
+  ],
+  &quot;rows&quot;: [
+    0,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;,小ﾊ ( (⌒ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;/ /爪＾＼＼ ﾊ&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;,&#x27;　 ⌒ヽヽ ﾊ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;/&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 102
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-3, x 166-268: short locks (小ﾊ, 爪＾, ⌒ヽ) part at the crown and sweep left (/ /) and right (＼＼, ⌒ヽヽ) over the forehead. The forehead below them is open paper.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · left lock mass (viewer&#x27;s left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;left lock mass (viewer&#x27;s left)&quot;,
+  &quot;canonical&quot;: &quot;human.hair&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    41,
+    8,
+    169,
+    242
+  ],
+  &quot;rows&quot;: [
+    0,
+    12
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;r彡ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;ノ&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;-=彡,ｲ,&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;-=彡&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;ソ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;, &#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;r彡&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;〃&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;l　,ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;Y&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;}ノﾘ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;ﾘ,&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;从&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;八{从&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;}人&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;从&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;｀ヽ人&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;ﾊ、&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;｀ヽ从込&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;)Yﾊ^&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;-=彡ﾍ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 13,
+    &quot;width_px&quot;: 128
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-12, x 41-169: two lines of lock bundles down the viewer&#x27;s left side. The outer line runs r彡ｲ, -=彡,ｲ, r彡, }ノﾘ, 从 and }人 at x 41-109. The inner line runs -=彡, 〃, Y, ﾘ,, 八{从, ｀ヽ从込 and )Yﾊ^ at x 97-169, close to the face. Lock ends turn at 彡 and 从 marks. The inner line covers the left side of the face, so the left cheek contour is not drawn.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · double line down the face&#x27;s right side, ending at the jaw</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;double line down the face&#x27;s right side, ending at the jaw&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    241,
+    62,
+    281,
+    242
+  ],
+  &quot;rows&quot;: [
+    3,
+    12
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;Vv}}&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;V||&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;ﾘ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;｀||&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;}|&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;ﾉ|&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;,|&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;ﾘ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;,彡ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;,ｲ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 10,
+    &quot;width_px&quot;: 40
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 3-12, x 241-281: a double vertical line (Vv}}, V||, ｀||, }|, ﾉ|, ,|) runs down beside the right eye. At rows 11-12 it curves in through ,彡ｲ and ,ｲ toward the chin. On a 3x crop (scratchpad/root/p441_face.png) it reads either as a thin lock of hair hanging along the right cheek or as the cheek and jaw contour itself. The paper between it and the right hair mass (x 281-295) separates them.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;lock of hair hanging along the right cheek&quot;,
+    &quot;right cheek and jaw contour&quot;
+  ]
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · right lock mass (viewer&#x27;s right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;right lock mass (viewer&#x27;s right)&quot;,
+  &quot;canonical&quot;: &quot;human.hair&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    274,
+    8,
+    390,
+    242
+  ],
+  &quot;rows&quot;: [
+    0,
+    12
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;ソ⌒ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;`-=彡&#x27;⌒ﾐkく&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;､　｀Y&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;r､　ヾﾐY&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;|小,　V}&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;| ﾘ )) ）ﾐ､&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 39,
+      &quot;col1&quot;: 45,
+      &quot;text&quot;: &quot;从.!彡ｲく&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;リ从} ﾐY＾ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;rﾘ彡ｲ ﾉﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;/l!ミ竺彡&#x27;ﾞ&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;/}从ﾐﾆﾉﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;/〉ミ彡&#x27;′&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;/ 〉&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 13,
+    &quot;width_px&quot;: 116
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-12, x 274-390: a cap of hair (ソ⌒ヽ、, -=彡&#x27;⌒ﾐkく) over a column of lock bundles. These are | and リ stems with ﾐ, 彡, ﾉﾉ and く lock ends (rows 2-10), narrowing down-left to /〉ミ彡 and / 〉 lock tips that fall onto the right shoulder (rows 11-12). The lock bundles are separated by short paper channels.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · face</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;face&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    134,
+    80,
+    254,
+    242
+  ],
+  &quot;rows&quot;: [
+    4,
+    12
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 9,
+    &quot;width_px&quot;: 120
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. The face is open paper drawn by its features: the left eye (o8) with the brow-or-lock mark above it (o9), the right eye (o10), the dot shading beside the nose bridge (o11), the nostril mark (o12), the mouth (o13) and the left jaw lines (o14). There is no traced outline around it; the hair and the right-edge double line o5 frame it.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #21b21a">o8 · left eye (viewer&#x27;s left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;left eye (viewer&#x27;s left)&quot;,
+  &quot;canonical&quot;: &quot;human.face.eye&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    134,
+    98,
+    174,
+    152
+  ],
+  &quot;rows&quot;: [
+    5,
+    7
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;/ﾆミ、&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;代タｯ&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;¨¨´&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 40
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;An eye word on three rows. An upper-lid run /ﾆミ、 (x 134-174) sits over the eye word 代タｯ (x 134-170), whose dense kanji stands for the iris and lashes, with a lower-lid dot run ¨¨´ (x 141-165) below. It sits one row lower than the right eye.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a4d">o9 · mark above the left eye: ｧ=彡&#x27;′</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;mark above the left eye: ｧ=彡&#x27;′&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    142,
+    80,
+    193,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;ｧ=彡&#x27;′&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 51
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 142-193: ｧ=彡&#x27;′ sweeping over the left eye. It reads as the left eyebrow, or as the tip of a fringe lock falling across the brow, because the same 彡 lock end recurs in the hair.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;left eyebrow&quot;,
+    &quot;tip of a fringe lock over the brow&quot;
+  ]
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1a79b2">o10 · right eye (viewer&#x27;s right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;right eye (viewer&#x27;s right)&quot;,
+  &quot;canonical&quot;: &quot;human.face.eye&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    195,
+    80,
+    254,
+    134
+  ],
+  &quot;rows&quot;: [
+    4,
+    6
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;_,.．=ヘ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 23,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;ｲｯ弋歹ﾗ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;`¨¨ ´&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 59
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;An eye word on three rows. An upper-lid run _,.．=ヘ (x 209-254) sits over the eye word ｲｯ弋歹ﾗ (x 195-253), with a lower-lid dot run `¨¨ ´ (x 211-247) below. It is wider and one row higher than the left eye. No separate brow is drawn above it.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #a6b21a">o11 · colon dots beside the nose bridge</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;colon dots beside the nose bridge&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    170,
+    116,
+    190,
+    152
+  ],
+  &quot;rows&quot;: [
+    6,
+    7
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;::　:&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;::　:&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 20
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 6-7, x 170-190: two stacked pairs of colon dots between the left eye and the open centre of the face. They read as soft shadow along the left side of the nose bridge, drawn as sparse dots rather than a line.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;shadow beside the nose bridge&quot;,
+    &quot;under-eye shading of the left eye&quot;
+  ]
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #921ab2">o12 · nostril mark</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;nostril mark&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    175,
+    170,
+    202,
+    188
+  ],
+  &quot;rows&quot;: [
+    9,
+    9
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;ゝ &#x27;^&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 27
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 9, x 175-202: ゝ and &#x27;^ for the nose tip and nostrils. No bridge line is drawn above it.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #1ab266">o13 · mouth</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;mouth&quot;,
+  &quot;canonical&quot;: &quot;human.face.mouth&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    176,
+    188,
+    228,
+    224
+  ],
+  &quot;rows&quot;: [
+    10,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;,.-_-_､ _,&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;ヾこ ノ´&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 52
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 10-11, x 176-228: an upper-lip line ,.-_-_､ _, over a lower lip ヾこ ノ´, a closed or slightly parted mouth.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o14" style="border-left:6px solid #b23a1a">o14 · left jaw lines</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14&quot;,
+  &quot;label&quot;: &quot;left jaw lines&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    144,
+    206,
+    181,
+    242
+  ],
+  &quot;rows&quot;: [
+    11,
+    12
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;＼ ＼&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 37
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 11-12, x 144-181: ヽ、 and two parallel ＼ ＼ running down-right from under the left hair toward the chin. They read as the left jaw edge with a second line for the neck behind it.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;jaw edge and neck line&quot;,
+    &quot;edge of a hair lock&quot;
+  ]
+}</pre></details></section><section><button data-select="o15" style="border-left:6px solid #1a27b2">o15 · chin underside, neck and collar</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o15&quot;,
+  &quot;label&quot;: &quot;chin underside, neck and collar&quot;,
+  &quot;canonical&quot;: &quot;human.body&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    147,
+    242,
+    244,
+    314
+  ],
+  &quot;rows&quot;: [
+    13,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;ﾊ&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;｀&gt;r- ≦｢&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;ヽ.&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;V＾Ⅵ|&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;&#x27;v. `{&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;》v ﾊ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 97
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 13-16, x 147-244. ｀&gt;r- ≦｢ under the mouth marks the chin&#x27;s underside meeting the neck. Below it, V＾Ⅵ|, &#x27;v. `{ and 》v ﾊ draw the throat and a V-shaped collar opening. ﾊ and ヽ. at the left (x 147-162) mark the neck&#x27;s left side against the left shoulder field.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;neck with a V collar&quot;,
+    &quot;neck with a necklace or scarf knot&quot;
+  ]
+}</pre></details></section><section><button data-select="o16" style="border-left:6px solid #53b21a">o16 · clothing at the shoulders</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o16&quot;,
+  &quot;label&quot;: &quot;clothing at the shoulders&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    30,
+    242,
+    395,
+    314
+  ],
+  &quot;rows&quot;: [
+    13,
+    16
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 365
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only: the left shoulder field o17 and the right shoulder field o18 on either side of the neck. Both are dense bounded tone, so the garment reads dark.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o17" style="border-left:6px solid #b21a80">o17 · left shoulder field of 三 tone</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o17&quot;,
+  &quot;label&quot;: &quot;left shoulder field of 三 tone&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o16&quot;,
+  &quot;bbox_px&quot;: [
+    30,
+    242,
+    158,
+    314
+  ],
+  &quot;rows&quot;: [
+    13,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;＿＿ｘ≦}&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;_r任三三三三{&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;r任三三三三三ﾑ&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;抂三三三三三三》v&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 128
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 13-16, x 30-158: a ＿＿ｘ≦} shoulder top over three rows of 三 runs, bounded by r任 and 抂 at the left and {, ﾑ and 》v at the right. It reads as a dark garment&#x27;s left shoulder, widening down the rows.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o18" style="border-left:6px solid #1aacb2">o18 · right shoulder field of 圭 tone</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o18&quot;,
+  &quot;label&quot;: &quot;right shoulder field of 圭 tone&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o16&quot;,
+  &quot;bbox_px&quot;: [
+    273,
+    242,
+    395,
+    314
+  ],
+  &quot;rows&quot;: [
+    13,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;, 人_&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;/＿＞ｘ,_&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;《圭圭圭≧zzzx_&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;`守圭圭圭三三&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 122
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 13-16, x 273-395: a , 人_ and /＿＞ｘ,_ shoulder top over 《圭圭圭≧zzzx_ and `守圭圭圭三三 tone runs. It reads as the garment&#x27;s right shoulder; the zzzx run along its top edge could be a textured trim.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;right shoulder of a dark garment&quot;,
+    &quot;garment with a textured or fur trim&quot;
+  ]
+}</pre></details></section><section><button data-select="o19" style="border-left:6px solid #b28c1a">o19 · four dots at the far left edge</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o19&quot;,
+  &quot;label&quot;: &quot;four dots at the far left edge&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    170,
+    11,
+    260
+  ],
+  &quot;rows&quot;: [
+    9,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;.&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;.&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;.&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;.&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 3
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A short column of . at column 0 (x 8-11) on rows 9, 10, 12 and 13, separated from the left hair by more than 30 px of paper. They are not part of the bust; they may be margin marks from the source page.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;margin marks from the source page&quot;,
+    &quot;stray specks&quot;
+  ]
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

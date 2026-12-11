@@ -1,0 +1,1859 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:9636c2401facd04b90778f4bfea720c3:44</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A tree with a speckled crown carrying scattered * accent marks (fruit, stars or blossom, open) over a dense bark-column trunk, standing above a flat tick row at ground level (lawn strip, distant grass line or ground edge, open); below it a large trapezoid with a top edge and two slanted sides, open at the bottom (sheet, road or stage, open), holds three AA characters and a small stand. At the right, a cart (or food tray on wheels) loaded with a pile of five ■ items (rice balls or blocks), on two ring wheels, is pushed by a character in a matching ■ cap.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0044.json · SHA256 e2f36a2e0ba6ed562daf3ad80e7d071ac7c58a256523de2dd7a42af50e0e6fdb · raw view · PNG 650×394</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:1000px;max-width:100%" viewBox="0 0 650 394" xmlns="http://www.w3.org/2000/svg"><image width="650" height="394" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="8.0" y="8" width="309.0" height="288"/><text x="10.0" y="17">o1</text><g class="cells"><rect x="8.0" y="8" width="309.0" height="18"/><rect x="8.0" y="26" width="306.0" height="18"/><rect x="8.0" y="44" width="293.0" height="18"/><rect x="8.0" y="62" width="291.0" height="18"/><rect x="8.0" y="80" width="287.0" height="18"/><rect x="8.0" y="98" width="230.0" height="18"/><rect x="79.0" y="116" width="49.0" height="18"/><rect x="79.0" y="134" width="49.0" height="18"/><rect x="79.0" y="152" width="49.0" height="18"/><rect x="79.0" y="170" width="49.0" height="18"/><rect x="79.0" y="188" width="51.0" height="18"/><rect x="79.0" y="206" width="51.0" height="18"/><rect x="79.0" y="224" width="52.0" height="18"/><rect x="78.0" y="242" width="53.0" height="18"/><rect x="79.0" y="260" width="55.0" height="18"/><rect x="74.0" y="278" width="72.0" height="18"/></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="8.0" y="8" width="309.0" height="108"/><text x="10.0" y="17">o2</text><g class="cells"><rect x="8.0" y="8" width="309.0" height="18"/><rect x="8.0" y="26" width="306.0" height="18"/><rect x="8.0" y="44" width="293.0" height="18"/><rect x="8.0" y="62" width="64.0" height="18"/><rect x="135.0" y="62" width="164.0" height="18"/><rect x="8.0" y="80" width="63.0" height="18"/><rect x="140.0" y="80" width="155.0" height="18"/><rect x="8.0" y="98" width="73.0" height="18"/><rect x="128.0" y="98" width="110.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="8" y="8" width="298" height="108"/><text x="10" y="17">o3</text><g class="cells"></g></g><g class="object" data-id="o3s01" style="--color:#b21a9f"><rect class="bounds" x="77.0" y="8" width="8.0" height="18"/><text x="79.0" y="17">o3s01</text><g class="cells"><rect x="77.0" y="8" width="8.0" height="18"/></g></g><g class="object" data-id="o3s02" style="--color:#1ab299"><rect class="bounds" x="135.0" y="8" width="8.0" height="18"/><text x="137.0" y="17">o3s02</text><g class="cells"><rect x="135.0" y="8" width="8.0" height="18"/></g></g><g class="object" data-id="o3s03" style="--color:#b26c1a"><rect class="bounds" x="190.0" y="8" width="8.0" height="18"/><text x="192.0" y="17">o3s03</text><g class="cells"><rect x="190.0" y="8" width="8.0" height="18"/></g></g><g class="object" data-id="o3s04" style="--color:#401ab2"><rect class="bounds" x="298.0" y="8" width="8.0" height="18"/><text x="300.0" y="17">o3s04</text><g class="cells"><rect x="298.0" y="8" width="8.0" height="18"/></g></g><g class="object" data-id="o3s05" style="--color:#21b21a"><rect class="bounds" x="19.0" y="26" width="8.0" height="18"/><text x="21.0" y="35">o3s05</text><g class="cells"><rect x="19.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o3s06" style="--color:#b21a4d"><rect class="bounds" x="62.0" y="26" width="8.0" height="18"/><text x="64.0" y="35">o3s06</text><g class="cells"><rect x="62.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o3s07" style="--color:#1a79b2"><rect class="bounds" x="109.0" y="26" width="8.0" height="18"/><text x="111.0" y="35">o3s07</text><g class="cells"><rect x="109.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o3s08" style="--color:#a6b21a"><rect class="bounds" x="162.0" y="26" width="8.0" height="18"/><text x="164.0" y="35">o3s08</text><g class="cells"><rect x="162.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o3s09" style="--color:#921ab2"><rect class="bounds" x="259.0" y="26" width="8.0" height="18"/><text x="261.0" y="35">o3s09</text><g class="cells"><rect x="259.0" y="26" width="8.0" height="18"/></g></g><g class="object" data-id="o3s10" style="--color:#1ab266"><rect class="bounds" x="31.0" y="44" width="8.0" height="18"/><text x="33.0" y="53">o3s10</text><g class="cells"><rect x="31.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s11" style="--color:#b23a1a"><rect class="bounds" x="78.0" y="44" width="8.0" height="18"/><text x="80.0" y="53">o3s11</text><g class="cells"><rect x="78.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s12" style="--color:#1a27b2"><rect class="bounds" x="123.0" y="44" width="8.0" height="18"/><text x="125.0" y="53">o3s12</text><g class="cells"><rect x="123.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s13" style="--color:#53b21a"><rect class="bounds" x="172.0" y="44" width="8.0" height="18"/><text x="174.0" y="53">o3s13</text><g class="cells"><rect x="172.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s14" style="--color:#b21a80"><rect class="bounds" x="192.0" y="44" width="8.0" height="18"/><text x="194.0" y="53">o3s14</text><g class="cells"><rect x="192.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s15" style="--color:#1aacb2"><rect class="bounds" x="273.0" y="44" width="8.0" height="18"/><text x="275.0" y="53">o3s15</text><g class="cells"><rect x="273.0" y="44" width="8.0" height="18"/></g></g><g class="object" data-id="o3s16" style="--color:#b28c1a"><rect class="bounds" x="49.0" y="62" width="8.0" height="18"/><text x="51.0" y="71">o3s16</text><g class="cells"><rect x="49.0" y="62" width="8.0" height="18"/></g></g><g class="object" data-id="o3s17" style="--color:#5f1ab2"><rect class="bounds" x="178.0" y="62" width="8.0" height="18"/><text x="180.0" y="71">o3s17</text><g class="cells"><rect x="178.0" y="62" width="8.0" height="18"/></g></g><g class="object" data-id="o3s18" style="--color:#1ab233"><rect class="bounds" x="221.0" y="62" width="8.0" height="18"/><text x="223.0" y="71">o3s18</text><g class="cells"><rect x="221.0" y="62" width="8.0" height="18"/></g></g><g class="object" data-id="o3s19" style="--color:#b21a2e"><rect class="bounds" x="8.0" y="80" width="8.0" height="18"/><text x="10.0" y="89">o3s19</text><g class="cells"><rect x="8.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o3s20" style="--color:#1a5ab2"><rect class="bounds" x="63.0" y="80" width="8.0" height="18"/><text x="65.0" y="89">o3s20</text><g class="cells"><rect x="63.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o3s21" style="--color:#86b21a"><rect class="bounds" x="148.0" y="80" width="8.0" height="18"/><text x="150.0" y="89">o3s21</text><g class="cells"><rect x="148.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o3s22" style="--color:#b21ab2"><rect class="bounds" x="268.0" y="80" width="8.0" height="18"/><text x="270.0" y="89">o3s22</text><g class="cells"><rect x="268.0" y="80" width="8.0" height="18"/></g></g><g class="object" data-id="o3s23" style="--color:#1ab285"><rect class="bounds" x="28.0" y="98" width="8.0" height="18"/><text x="30.0" y="107">o3s23</text><g class="cells"><rect x="28.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o3s24" style="--color:#b2591a"><rect class="bounds" x="152.0" y="98" width="8.0" height="18"/><text x="154.0" y="107">o3s24</text><g class="cells"><rect x="152.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o3s25" style="--color:#2d1ab2"><rect class="bounds" x="195.0" y="98" width="8.0" height="18"/><text x="197.0" y="107">o3s25</text><g class="cells"><rect x="195.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o3s26" style="--color:#34b21a"><rect class="bounds" x="230.0" y="98" width="8.0" height="18"/><text x="232.0" y="107">o3s26</text><g class="cells"><rect x="230.0" y="98" width="8.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a60"><rect class="bounds" x="71.0" y="62" width="69.0" height="216"/><text x="73.0" y="71">o4</text><g class="cells"><rect x="72.0" y="62" width="63.0" height="18"/><rect x="71.0" y="80" width="69.0" height="18"/><rect x="81.0" y="98" width="47.0" height="18"/><rect x="79.0" y="116" width="49.0" height="18"/><rect x="79.0" y="134" width="49.0" height="18"/><rect x="79.0" y="152" width="49.0" height="18"/><rect x="79.0" y="170" width="49.0" height="18"/><rect x="79.0" y="188" width="51.0" height="18"/><rect x="79.0" y="206" width="51.0" height="18"/><rect x="79.0" y="224" width="52.0" height="18"/><rect x="78.0" y="242" width="53.0" height="18"/><rect x="79.0" y="260" width="55.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1a8db2"><rect class="bounds" x="74.0" y="278" width="72.0" height="18"/><text x="76.0" y="287">o5</text><g class="cells"><rect x="74.0" y="278" width="72.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b2ab1a"><rect class="bounds" x="8.0" y="242" width="579.0" height="18"/><text x="10.0" y="251">o6</text><g class="cells"><rect x="8.0" y="242" width="70.0" height="18"/><rect x="131.0" y="242" width="456.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#7f1ab2"><rect class="bounds" x="74.0" y="260" width="391.0" height="126"/><text x="76.0" y="269">o7</text><g class="cells"><rect x="172.0" y="260" width="64.0" height="18"/><rect x="300.0" y="260" width="69.0" height="18"/><rect x="157.0" y="278" width="16.0" height="18"/><rect x="369.0" y="278" width="16.0" height="18"/><rect x="140.0" y="296" width="16.0" height="18"/><rect x="384.0" y="296" width="16.0" height="18"/><rect x="123.0" y="314" width="16.0" height="18"/><rect x="400.0" y="314" width="16.0" height="18"/><rect x="107.0" y="332" width="16.0" height="18"/><rect x="418.0" y="332" width="16.0" height="18"/><rect x="90.0" y="350" width="16.0" height="18"/><rect x="434.0" y="350" width="16.0" height="18"/><rect x="74.0" y="368" width="16.0" height="18"/><rect x="449.0" y="368" width="16.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#1ab253"><rect class="bounds" x="450" y="278" width="114" height="90"/><text x="452" y="287">o8</text><g class="cells"></g></g><g class="object" data-id="o8a" style="--color:#b2261a"><rect class="bounds" x="460.0" y="278" width="86.0" height="54"/><text x="462.0" y="287">o8a</text><g class="cells"><rect x="494.0" y="278" width="47.0" height="18"/><rect x="466.0" y="296" width="80.0" height="18"/><rect x="460.0" y="314" width="86.0" height="18"/></g></g><g class="object" data-id="o8b" style="--color:#1a3bb2"><rect class="bounds" x="456.0" y="332" width="104.0" height="18"/><text x="458.0" y="341">o8b</text><g class="cells"><rect x="456.0" y="332" width="104.0" height="18"/></g></g><g class="object" data-id="o8c" style="--color:#67b21a"><rect class="bounds" x="546.0" y="314" width="16.0" height="18"/><text x="548.0" y="323">o8c</text><g class="cells"><rect x="546.0" y="314" width="16.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a93"><rect class="bounds" x="450.0" y="350" width="114.0" height="18"/><text x="452.0" y="359">o9</text><g class="cells"><rect x="450.0" y="350" width="114.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1ab2a5"><rect class="bounds" x="557.0" y="278" width="85.0" height="90"/><text x="559.0" y="287">o10</text><g class="cells"><rect x="563.0" y="278" width="40.0" height="18"/><rect x="557.0" y="296" width="53.0" height="18"/><rect x="562.0" y="314" width="12.0" height="18"/><rect x="601.0" y="314" width="16.0" height="18"/><rect x="571.0" y="332" width="64.0" height="18"/><rect x="569.0" y="350" width="73.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#b2781a"><rect class="bounds" x="150.0" y="260" width="240.0" height="126"/><text x="152.0" y="269">o11</text><g class="cells"><rect x="236.0" y="260" width="48.0" height="18"/><rect x="228.0" y="278" width="70.0" height="18"/><rect x="156.0" y="296" width="32.0" height="18"/><rect x="231.0" y="296" width="8.0" height="18"/><rect x="283.0" y="296" width="8.0" height="18"/><rect x="150.0" y="314" width="41.0" height="18"/><rect x="224.0" y="314" width="80.0" height="18"/><rect x="325.0" y="314" width="53.0" height="18"/><rect x="150.0" y="332" width="82.0" height="18"/><rect x="320.0" y="332" width="65.0" height="18"/><rect x="155.0" y="350" width="30.0" height="18"/><rect x="320.0" y="350" width="70.0" height="18"/><rect x="320.0" y="368" width="69.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#4c1ab2"><rect class="bounds" x="150.0" y="296" width="41.0" height="72"/><text x="152.0" y="305">o12</text><g class="cells"><rect x="156.0" y="296" width="32.0" height="18"/><rect x="150.0" y="314" width="41.0" height="18"/><rect x="150.0" y="332" width="34.0" height="18"/><rect x="155.0" y="350" width="30.0" height="18"/></g></g><g class="object" data-id="o16" style="--color:#1ab220"><rect class="bounds" x="184.0" y="332" width="48.0" height="18"/><text x="186.0" y="341">o16</text><g class="cells"><rect x="184.0" y="332" width="48.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#b21a41"><rect class="bounds" x="224.0" y="260" width="80.0" height="72"/><text x="226.0" y="269">o13</text><g class="cells"><rect x="236.0" y="260" width="48.0" height="18"/><rect x="228.0" y="278" width="70.0" height="18"/><rect x="231.0" y="296" width="8.0" height="18"/><rect x="283.0" y="296" width="8.0" height="18"/><rect x="224.0" y="314" width="80.0" height="18"/></g></g><g class="object" data-id="o14" style="--color:#1a6db2"><rect class="bounds" x="344.0" y="314" width="46.0" height="72"/><text x="346.0" y="323">o14</text><g class="cells"><rect x="346.0" y="314" width="32.0" height="18"/><rect x="344.0" y="332" width="41.0" height="18"/><rect x="344.0" y="350" width="46.0" height="18"/><rect x="355.0" y="368" width="34.0" height="18"/></g></g><g class="object" data-id="o15" style="--color:#9ab21a"><rect class="bounds" x="320.0" y="314" width="24.0" height="72"/><text x="322.0" y="323">o15</text><g class="cells"><rect x="325.0" y="314" width="16.0" height="18"/><rect x="320.0" y="332" width="24.0" height="18"/><rect x="320.0" y="350" width="24.0" height="18"/><rect x="320.0" y="368" width="24.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · tree with a speckled crown (with * accents), bark-column trunk and open root base</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;tree with a speckled crown (with * accents), bark-column trunk and open root base&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    317,
+    296
+  ],
+  &quot;rows&quot;: [
+    0,
+    15
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;;　; ヾ \&quot;　;\&quot;* ; ;ヾ\&quot;;　* ;\&quot; ; ;ヾ;*ヾ ;　;\&quot;;ヾ; ;\&quot; ; 　*; ;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;; ;*ヾ;ヾ ;*;ヾ; \&quot;; *; ;ヾ\&quot;;　*ヾ\&quot; ;;ヾ; ; \&quot;; 　;*\&quot;ヾ; ; \&quot;;&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;ヾ\&quot;;*　ヾ\&quot; ;*;　; ;ヾ*; ヾ \&quot;; *ヾ*;\&quot;ヾ; ; ;\&quot; ;ヾ;*; ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;ヾ\&quot; ; ; *ヾ;ヽi;i; i;; i;;iﾉヾ\&quot;ヾ; ;* ;\&quot; ;　*ヾ\&quot; ;;ヾ; ; \&quot;;&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;* ;\&quot; ; ;ヾ;*ヽ|l;; |!ll|il|ノ\&quot;*ヾ;;\&quot;ヾ ; ;　\&quot;ヾ; ; \&quot;;*　\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;ヾ\&quot;*　;\&quot; ;ヾ;|;|!|!i|;l!l|; \&quot;; *ヾ;\&quot;ヾ*; ; ;\&quot;*&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|!lli ;;|!i;;|&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|;|l!|ill|!il|&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|il;; |i|lil!|&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|!!l!|lil|i;;|&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|i !il;;|llil;|&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|l!il|;;|;;|ll|&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|l;; il!|!ii;;|&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;|!ll|!il|!l|il|&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;|!i;;|!l!i|l;;;|&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;/i!l;; !il il;!iヽ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 16,
+    &quot;width_px&quot;: 309
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;One tree: a crown of ヾ \&quot; ; and * marks over a dense column of | ! l i ; marks with a flared base. Spans are its own glyphs only; the AA characters and the row-13 band are separate objects. Holds the spans of its parts.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · crown of leaf marks and * accents</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;crown of leaf marks and * accents&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.crown&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    317,
+    116
+  ],
+  &quot;rows&quot;: [
+    0,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;;　; ヾ \&quot;　;\&quot;* ; ;ヾ\&quot;;　* ;\&quot; ; ;ヾ;*ヾ ;　;\&quot;;ヾ; ;\&quot; ; 　*; ;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;; ;*ヾ;ヾ ;*;ヾ; \&quot;; *; ;ヾ\&quot;;　*ヾ\&quot; ;;ヾ; ; \&quot;; 　;*\&quot;ヾ; ; \&quot;;&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;ヾ\&quot;;*　ヾ\&quot; ;*;　; ;ヾ*; ヾ \&quot;; *ヾ*;\&quot;ヾ; ; ;\&quot; ;ヾ;*; ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;ヾ\&quot; ; ; *ヾ;&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;ヾ\&quot;ヾ; ;* ;\&quot; ;　*ヾ\&quot; ;;ヾ; ; \&quot;;&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;* ;\&quot; ; ;ヾ;*&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;\&quot;*ヾ;;\&quot;ヾ ; ;　\&quot;ヾ; ; \&quot;;*　\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;ヾ\&quot;*　;\&quot; ;ヾ;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 23,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;; \&quot;; *ヾ;\&quot;ヾ*; ; ;\&quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 6,
+    &quot;width_px&quot;: 309
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-5: ヾ \&quot; ; marks with * accents scattered among them and paper between; the crown is the field of marks and its ragged edge, with no outline. The field is held whole here, * cells included.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · fruit-like * marks in the crown</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;fruit-like * marks in the crown&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    306,
+    116
+  ],
+  &quot;rows&quot;: [
+    0,
+    5
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 6,
+    &quot;width_px&quot;: 298
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only (T115 rule). There are 26 isolated * marks set among the leaf marks on rows 0-5, each its own 1-glyph 8 px child (o3s01-o3s26). The group box spans them all and is not the size of any one. The * is a different mark shape from ヾ \&quot; ;, so the marks stand out. Fruit is the operator&#x27;s wording for the * contrast (\&quot;NICE CONTRACT FOR FRUIT\&quot;); the glyph could also be a star or flower.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;fruit (the operator&#x27;s wording)&quot;,
+    &quot;stars&quot;,
+    &quot;blossom&quot;
+  ]
+}</pre></details></section><section><button data-select="o3s01" style="border-left:6px solid #b21a9f">o3s01 · * (row 0)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s01&quot;,
+  &quot;label&quot;: &quot;* (row 0)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    77,
+    8,
+    85,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0, x 77-85.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s02" style="border-left:6px solid #1ab299">o3s02 · * (row 0)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s02&quot;,
+  &quot;label&quot;: &quot;* (row 0)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    135,
+    8,
+    143,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0, x 135-143.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s03" style="border-left:6px solid #b26c1a">o3s03 · * (row 0)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s03&quot;,
+  &quot;label&quot;: &quot;* (row 0)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    190,
+    8,
+    198,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0, x 190-198.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s04" style="border-left:6px solid #401ab2">o3s04 · * (row 0)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s04&quot;,
+  &quot;label&quot;: &quot;* (row 0)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    298,
+    8,
+    306,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 0, x 298-306.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s05" style="border-left:6px solid #21b21a">o3s05 · * (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s05&quot;,
+  &quot;label&quot;: &quot;* (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    19,
+    26,
+    27,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 19-27.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s06" style="border-left:6px solid #b21a4d">o3s06 · * (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s06&quot;,
+  &quot;label&quot;: &quot;* (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    62,
+    26,
+    70,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 62-70.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s07" style="border-left:6px solid #1a79b2">o3s07 · * (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s07&quot;,
+  &quot;label&quot;: &quot;* (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    109,
+    26,
+    117,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 109-117.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s08" style="border-left:6px solid #a6b21a">o3s08 · * (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s08&quot;,
+  &quot;label&quot;: &quot;* (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    162,
+    26,
+    170,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 162-170.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s09" style="border-left:6px solid #921ab2">o3s09 · * (row 1)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s09&quot;,
+  &quot;label&quot;: &quot;* (row 1)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    259,
+    26,
+    267,
+    44
+  ],
+  &quot;rows&quot;: [
+    1,
+    1
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 1, x 259-267.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s10" style="border-left:6px solid #1ab266">o3s10 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s10&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    31,
+    44,
+    39,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 31-39.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s11" style="border-left:6px solid #b23a1a">o3s11 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s11&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    78,
+    44,
+    86,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 78-86.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s12" style="border-left:6px solid #1a27b2">o3s12 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s12&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    123,
+    44,
+    131,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 123-131.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s13" style="border-left:6px solid #53b21a">o3s13 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s13&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    172,
+    44,
+    180,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 172-180.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s14" style="border-left:6px solid #b21a80">o3s14 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s14&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    192,
+    44,
+    200,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 192-200, with one ヾ glyph between it and o3s13.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s15" style="border-left:6px solid #1aacb2">o3s15 · * (row 2)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s15&quot;,
+  &quot;label&quot;: &quot;* (row 2)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    273,
+    44,
+    281,
+    62
+  ],
+  &quot;rows&quot;: [
+    2,
+    2
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 2, x 273-281.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s16" style="border-left:6px solid #b28c1a">o3s16 · * (row 3)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s16&quot;,
+  &quot;label&quot;: &quot;* (row 3)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    49,
+    62,
+    57,
+    80
+  ],
+  &quot;rows&quot;: [
+    3,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 3, x 49-57.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s17" style="border-left:6px solid #5f1ab2">o3s17 · * (row 3)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s17&quot;,
+  &quot;label&quot;: &quot;* (row 3)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    178,
+    62,
+    186,
+    80
+  ],
+  &quot;rows&quot;: [
+    3,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 3, x 178-186.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s18" style="border-left:6px solid #1ab233">o3s18 · * (row 3)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s18&quot;,
+  &quot;label&quot;: &quot;* (row 3)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    221,
+    62,
+    229,
+    80
+  ],
+  &quot;rows&quot;: [
+    3,
+    3
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 3, x 221-229.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s19" style="border-left:6px solid #b21a2e">o3s19 · * (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s19&quot;,
+  &quot;label&quot;: &quot;* (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    8,
+    80,
+    16,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 1,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 8-16, at the left edge.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s20" style="border-left:6px solid #1a5ab2">o3s20 · * (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s20&quot;,
+  &quot;label&quot;: &quot;* (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    63,
+    80,
+    71,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 63-71, directly before the trunk&#x27;s ヽ entry stroke.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s21" style="border-left:6px solid #86b21a">o3s21 · * (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s21&quot;,
+  &quot;label&quot;: &quot;* (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    148,
+    80,
+    156,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 148-156, right of the trunk&#x27;s ノ entry stroke, with one \&quot; between them.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s22" style="border-left:6px solid #b21ab2">o3s22 · * (row 4)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s22&quot;,
+  &quot;label&quot;: &quot;* (row 4)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    268,
+    80,
+    276,
+    98
+  ],
+  &quot;rows&quot;: [
+    4,
+    4
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 4, x 268-276.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s23" style="border-left:6px solid #1ab285">o3s23 · * (row 5)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s23&quot;,
+  &quot;label&quot;: &quot;* (row 5)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    28,
+    98,
+    36,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 28-36.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s24" style="border-left:6px solid #b2591a">o3s24 · * (row 5)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s24&quot;,
+  &quot;label&quot;: &quot;* (row 5)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    152,
+    98,
+    160,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 152-160.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s25" style="border-left:6px solid #2d1ab2">o3s25 · * (row 5)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s25&quot;,
+  &quot;label&quot;: &quot;* (row 5)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    195,
+    98,
+    203,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 195-203.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o3s26" style="border-left:6px solid #34b21a">o3s26 · * (row 5)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3s26&quot;,
+  &quot;label&quot;: &quot;* (row 5)&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    230,
+    98,
+    238,
+    116
+  ],
+  &quot;rows&quot;: [
+    5,
+    5
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;*&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 8
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 5, x 230-238, at the crown&#x27;s lower right end.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a60">o4 · trunk, dense bark column</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;trunk, dense bark column&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.trunk&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    71,
+    62,
+    140,
+    278
+  ],
+  &quot;rows&quot;: [
+    3,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;ヽi;i; i;; i;;iﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;ヽ|l;; |!ll|il|ノ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;|;|!|!i|;l!l|&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|!lli ;;|!i;;|&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|;|l!|ill|!il|&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|il;; |i|lil!|&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;|!!l!|lil|i;;|&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|i !il;;|llil;|&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|l!il|;;|;;|ll|&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;|l;; il!|!ii;;|&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;|!ll|!il|!l|il|&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;|!i;;|!l!i|l;;;|&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 12,
+    &quot;width_px&quot;: 69
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 3-14, x 71-140: each row a different shuffle of | ! l i ; marks between two | edges, so the column reads as rough bark with vertical grain. Measured from the spans, rows 5-14 stand upright at x 78-134 (47-56 px wide). The top rows 3-4 widen to 63-69 px with ヽ and ノ strokes where the column enters the crown. On row 13 the trunk&#x27;s marks sit after the narrow lawn ticks, at the same x as the rows above (x 78-131).&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1a8db2">o5 · trunk base flare</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;trunk base flare&quot;,
+  &quot;canonical&quot;: &quot;nature.vegetation.tree.root&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    74,
+    278,
+    146,
+    296
+  ],
+  &quot;rows&quot;: [
+    15,
+    15
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;/i!l;; !il il;!iヽ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 72
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 15: /i!l;; !il il;!iヽ, a slanted / at the left and a ヽ at the right widening the base of the column to the ground.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b2ab1a">o6 · row-13 tick band across the sheet</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;row-13 tick band across the sheet&quot;,
+  &quot;canonical&quot;: &quot;terrain.ground&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    242,
+    587,
+    260
+  ],
+  &quot;rows&quot;: [
+    13,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;,,,,.,.,. ;,;.;,, .,,.&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 175,
+      &quot;text&quot;: &quot;,,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;.,.,.,,,,_ ;;,;;_,,.,..,;; ,.;,._,.;.,.;.;.;.__ ,,,,.;._ ,,;.;;.,,,,,, _,,;.;.&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 579
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 13: a continuous line of , . ; _ tick runs the full width with a gap for the trunk; reads as a flat strip at the foot of the tree, a lawn or ground edge.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;lawn strip&quot;,
+    &quot;distant grass line&quot;,
+    &quot;ground edge&quot;
+  ]
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #7f1ab2">o7 · slanted-edge trapezoid under the tree</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;slanted-edge trapezoid under the tree&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    74,
+    260,
+    465,
+    386
+  ],
+  &quot;rows&quot;: [
+    14,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;＿＿＿＿&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;_＿＿＿＿&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 45,
+      &quot;col1&quot;: 46,
+      &quot;text&quot;: &quot;＼&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 391
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 14-20, x 74-465: a trapezoid drawn with three edges and an open bottom. The top edge is ＿ in two runs on row 14 (x 172-236 and x 300-369), with o13&#x27;s ears ∧＿∧ between them. The ／ left edge steps out 16-17 px per row from x 157 (row 15) to x 74 (row 20), and the ＼ right edge 15-18 px per row from x 369 to x 465. No bottom edge is drawn; row 20 is the last row. It reads as a flat area seen from above at a slant, with the AA characters inside it.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;picnic sheet&quot;,
+    &quot;road or path in perspective&quot;,
+    &quot;stage or floor&quot;
+  ]
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #1ab253">o8 · cart with a load of ■ rice-ball-like items (group of o8a, o8b, o8c, o9)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;cart with a load of ■ rice-ball-like items (group of o8a, o8b, o8c, o9)&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    450,
+    278,
+    564,
+    368
+  ],
+  &quot;rows&quot;: [
+    15,
+    19
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 114
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. Rows 15-19, x 450-564, seen on a 3x crop of rows 14-20 (scratchpad/root/c44_low.png). It has a load o8a (a pile of five ■ items in (,,■) rounded shapes with ,.-､ tops, rows 15-17), a bed edge o8b (|￣￣￣￣￣￣|, row 18), a handle o8c (┏ on row 17 at the bed&#x27;s right end, gripped by the pusher&#x27;s と) and wheels o9 (row 19). Together they read as a pushcart with its load. The group box spans its children.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;food tray on wheels&quot;
+  ]
+}</pre></details></section><section><button data-select="o8a" style="border-left:6px solid #b2261a">o8a · load: pile of five ■ items</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8a&quot;,
+  &quot;label&quot;: &quot;load: pile of five ■ items&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o8&quot;,
+  &quot;bbox_px&quot;: [
+    460,
+    278,
+    546,
+    332
+  ],
+  &quot;rows&quot;: [
+    15,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 57,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;,.-､ ,.-､&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;,.-､(,,■),,■)&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;(,,■(,,■),,■)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 86
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 15-17, x 460-546: three ■ items in (,,■) shapes on row 17 and two on row 16, each topped by a ,.-､ cap on the row above. It is a pyramid of five black-wrapped items; the pusher&#x27;s /■＼ cap repeats the shape.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;rice balls (onigiri)&quot;,
+    &quot;black blocks&quot;
+  ]
+}</pre></details></section><section><button data-select="o8b" style="border-left:6px solid #1a3bb2">o8b · cart bed |￣￣￣￣￣￣|</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8b&quot;,
+  &quot;label&quot;: &quot;cart bed |￣￣￣￣￣￣|&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: &quot;o8&quot;,
+  &quot;bbox_px&quot;: [
+    456,
+    332,
+    560,
+    350
+  ],
+  &quot;rows&quot;: [
+    18,
+    18
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 51,
+      &quot;text&quot;: &quot;|￣￣￣￣￣￣|&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 104
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 18, x 456-560: a flat bed edge with | ends, under the load and over the wheels.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o8c" style="border-left:6px solid #67b21a">o8c · cart handle ┏</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8c&quot;,
+  &quot;label&quot;: &quot;cart handle ┏&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: &quot;o8&quot;,
+  &quot;bbox_px&quot;: [
+    546,
+    314,
+    562,
+    332
+  ],
+  &quot;rows&quot;: [
+    17,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;┏&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 17, x 546-562: a heavy corner ┏ rising over the bed&#x27;s right end (x 556-560). Directly right of it is the pusher&#x27;s paw と (x 562-574; text glyphs with no blank character between them, no ink contact claimed). It reads by eye as the cart&#x27;s handle in the pusher&#x27;s grip; it was formerly held as part of the pusher.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;part of the pusher&#x27;s hand&quot;
+  ]
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a93">o9 · cart wheels</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;cart wheels&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: &quot;o8&quot;,
+  &quot;bbox_px&quot;: [
+    450,
+    350,
+    564,
+    368
+  ],
+  &quot;rows&quot;: [
+    19,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;└（Ｏ）―‐（Ｏ）┘&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 114
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 19: （Ｏ） and （Ｏ） rings joined by ―‐ with └ and ┘ corners; each wheel is a closed ring.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1ab2a5">o10 · character pushing the cart</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;character pushing the cart&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    557,
+    278,
+    642,
+    368
+  ],
+  &quot;rows&quot;: [
+    15,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 68,
+      &quot;col1&quot;: 71,
+      &quot;text&quot;: &quot;/■＼&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;（Д｀； ）&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;と&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 66,
+      &quot;text&quot;: &quot;＼&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;〈　〈＼ ＼&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 58,
+      &quot;col1&quot;: 68,
+      &quot;text&quot;: &quot;（_＿）（____）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 85
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;At the right, rows 15-19, x 557-642: a /■＼ cap shaped like the load&#x27;s items, a （Д｀；） sweating face, a と paw gripping the cart handle o8c, a ＼ back line, 〈 〈＼ ＼ legs in a leaning stride and （_＿）（____） feet. An AA mascot overlay, not a plant. Pushing the cart is an inferred reading, not a recorded contact.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #b2781a">o11 · AA characters inside the trapezoid (group)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;AA characters inside the trapezoid (group)&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    150,
+    260,
+    390,
+    386
+  ],
+  &quot;rows&quot;: [
+    14,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;（　´∀｀）&#x27;）&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;∧∧&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;ﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;(=ﾟーﾟ)&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;（,（⌒）_,,_⌒)&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;日 ∩∩&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;（　つ（⊂⊃）&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;{≡}(&#x27;∀` )&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;(/~U&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;||-||⊂　　）&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;||-||　U~ヽ)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 240
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Three overlay AA characters standing and sitting inside the trapezoid, and a small stand: a cat-like ∧＿∧ with （´∀｀） at the top centre (o13), a (=ﾟーﾟ) with a paw つ at left (o12) holding out a closed oval （⊂⊃） of unsettled identity (o16), a ∩∩ (&#x27;∀` ) at right (o14), and the stand 日 {≡} ||-|| directly left of o14 (o15). They are not individually identified further; they are cut from other pages and are not terrain. The members are separated as o12-o16, so the group is not uncertain.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #4c1ab2">o12 · left character (cat-like)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;left character (cat-like)&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    150,
+    296,
+    191,
+    368
+  ],
+  &quot;rows&quot;: [
+    16,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;∧∧&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;(=ﾟーﾟ)&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;（　つ&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;(/~U&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 41
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 16-19, x 150-191: ∧∧ ears, a (=ﾟーﾟ) face, a （ body side with a projecting paw つ (row 18, x 169-184) and (/~U legs. The closed oval （⊂⊃） directly right of the paw is a separate held form, o16. Holding it is an inferred reading.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o16" style="border-left:6px solid #1ab220">o16 · closed oval （⊂⊃） at o12&#x27;s paw</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o16&quot;,
+  &quot;label&quot;: &quot;closed oval （⊂⊃） at o12&#x27;s paw&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    184,
+    332,
+    232,
+    350
+  ],
+  &quot;rows&quot;: [
+    18,
+    18
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;（⊂⊃）&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 48
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 18, x 184-232: a closed horizontal oval （ ） with ⊂⊃ inside, directly right of o12&#x27;s paw つ (text glyphs with no blank between; no ink contact claimed). Seen on the 3x crop (scratchpad/root/c44_low.png, re-read for req-0083), it is a distinct form beside the paw, not established anatomy. By eye it is held out by the paw; that, and what it is, are not settled.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;held ring or hoop&quot;,
+    &quot;dish or plate&quot;,
+    &quot;the character&#x27;s other paws folded together (⊂⊃)&quot;
+  ]
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #b21a41">o13 · top-centre character</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;top-centre character&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    224,
+    260,
+    304,
+    332
+  ],
+  &quot;rows&quot;: [
+    14,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;∧＿∧&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;（　´∀｀）&#x27;）&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;ﾉ&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;（,（⌒）_,,_⌒)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 80
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 14-17, x 224-304, stacked: ∧＿∧ ears (x 236-284) set into the trapezoid&#x27;s top edge, a （　´∀｀）&#x27;） face (x 228-298), a / (x 231-239) and a ﾉ (x 283-291) under the face&#x27;s left and right edges as the body&#x27;s sides, and a （,（⌒）_,,_⌒) seated lower body (x 224-304). Seen on the 3x crop, the / and ﾉ stand inside this figure&#x27;s x range, between face and lower body.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o14" style="border-left:6px solid #1a6db2">o14 · right character (&#x27;∀` ) with ∩∩ ears</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14&quot;,
+  &quot;label&quot;: &quot;right character (&#x27;∀` ) with ∩∩ ears&quot;,
+  &quot;canonical&quot;: &quot;character.aa_mascot&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    344,
+    314,
+    390,
+    386
+  ],
+  &quot;rows&quot;: [
+    17,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;∩∩&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;(&#x27;∀` )&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 38,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;⊂　　）&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 35,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;U~ヽ)&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 46
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 17-20, x 344-390, stacked: ∩∩ ears (x 346-378) over a (&#x27;∀` ) face (x 344-385), a ⊂ arm and ） body side (x 344-390) and U~ヽ) feet (x 355-389). On a 3x crop the stand o15 stands directly at its left (x 320-344). The face&#x27;s ( follows the stand&#x27;s {≡} directly (text glyphs; no join claimed).&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o15" style="border-left:6px solid #9ab21a">o15 · stand: 日 over {≡} on two ||-|| legs</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o15&quot;,
+  &quot;label&quot;: &quot;stand: 日 over {≡} on two ||-|| legs&quot;,
+  &quot;canonical&quot;: &quot;prop&quot;,
+  &quot;part_of&quot;: &quot;o11&quot;,
+  &quot;bbox_px&quot;: [
+    320,
+    314,
+    344,
+    386
+  ],
+  &quot;rows&quot;: [
+    17,
+    20
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 36,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;日&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;{≡}&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;||-||&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;||-||&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 24
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 17-20, x 320-344, stacked in one narrow column left of the character o14: a 日 (row 17), a {≡} box (row 18) and two ||-|| ladder-like rows (rows 19-20). Split out of o14, which held it as part of the character. What it is is not settled.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;stool or small stand with a cup 日 on it&quot;,
+    &quot;stone lantern&quot;,
+    &quot;box or shelf&quot;
+  ]
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

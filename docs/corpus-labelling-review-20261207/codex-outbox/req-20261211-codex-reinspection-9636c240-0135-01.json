@@ -1,0 +1,49 @@
+{
+ "request_id":"req-20261211-codex-reinspection-9636c240-0135-01",
+ "reinspects":"req-20261210-0524-T135",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:135",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0135.json",
+ "annotation_sha256":"d47c6c0e40775aa9a3758a7dfcd07d2521e4a11f2f5d2718c168085bd2486e4f",
+ "annotation_bytes":24732,
+ "author":"Codex parallel /root/author_train_185",
+ "author_agent_id":"/root/author_train_185",
+ "author_thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26",
+ "reviewer":"Codex independent /root/author_e168",
+ "reviewed_at":"2026-12-11T13:38:35Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "independent_review":{"agent_id":"/root/author_e168","thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","source_author_agent_id":"/root/author_train_185","separate_from_author":true},
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0135.png",
+  "native_image_sha256":"1222c30c82e62ba1802f87aea46e60ae3e96a750f4b3ed0b8c59951f2d0f88b8",
+  "full_native_legacy_overlay_personally_opened":true,
+  "complete_drawing_rows_personally_read":26,
+  "LF_entries_including_terminal":27,
+  "all_spans_personally_reviewed":61,
+  "all_extents_personally_reviewed":8,
+  "browser_operator":"Parent root operated tab40; reviewer independently recovered actual calls/results, reopened all four returned screenshots and read all four complete AX states.",
+  "browser_scope":"Actual p1,p3,p4 selector/pin and Close/Showall/outside-image scroll. P1 top-clipped with lower fork clear; p3 central-left visible/right fixed card occlusion; p4 left low courses clear/right occlusion. Final entire native/eight extents/literal hash/heading unobscured, no card. Stale p4 pinned AX text without popover. No controlled physical-hover/everyselector claim."
+ },
+ "findings":[
+  "Full current655x484/legacy655x458/complete2xoverlay/leftforknearest4/all26rows+terminalLF/everyfield and all8freshindividualpanels personally inspected. Row3 right V is separated from left trunk; actual later branch entries/colon packets, right paired slants, central ridge high-low courses/spurs/paper and low ground turns are supported. Context bands remain mixed, not exclusive physical masks. Stream/path stays unresolved under genericground; no water/material/light/process commitment. All61manualstrings/addresses/eight extents and registered subjects/functions/tones/views check independently.",
+  "Original physical134 YES exact trailing-space note amazing terees , and mountain lines /rects[] preserved, not confused with separate preceding aa134 composition. New passages are annotator selections, no invented human rectangles/foreground approval or dot-removal rule. Current original/source/legacy and reconciliation rebound. Full vegetation/art/repair/corpusgoal readings plus unchanged complete personal continuity/current16owner bindings and exact citation passages disclosed in REVIEW; copies/truncated executor displays are not fresh full reading claims.",
+  "Actual Add29191→FC29192ordinal29191→29194, glyphsummaryUpdate29204→FC29207ordinal29206→29208, relation/historyUpdate29290→FC29292ordinal29291→29294 literal/completed/current replay24732Bexact. Nativehandnote29169/29170 precedes samecall CommandExecution29172/result29173 and Add, all61tuple choices explicit before supplied-onlymeasurement. All124selectedactualrecords and19payloads verified, eight completedpreAdd. One old-hash board from29247 preserved as historical; other18carriers match currentfiles. Helper actual genuineE168 passes29292 as eligibility only, no semantic approval.",
+  "Prior0524 source and immutable return remain unchanged. Actual historical68895 segment display/emptyrectangle loop and68909 automatic lowerfirst-last choices versus literalupper tuples personally examined; oldnativeWrite+4Edits replay preserved c3c67f5…. Newmanualadoption openly remediates currentselection provenance, not retroactive historicalhandwriting. Beforeformal reviewer/currentregistry challenge and parentconfirmation led to native removal of allunregistered left_of/above relations plus withdrawal of unsupported exception claim. Supported pageorder remains prose, no invented physical relation replacement. Provisionalglyphwidth grouping also corrected natively, spans unchanged.",
+  "Fresh reviewer root60db8dbb… binds literald47c6c0e…/localnative/all8savedregions/correctGallery. Actual parentnav95392/95395, selectorloop95397/95400, Close/Showall/scroll95402/95405 recovered intact. FouractualJPEGs byteequal saved.png and fullAX verbatim in actualresults; all personally reopened/read. Selectedocclusion/topclipping and staleAXpin/no finalcard retained honestly. No author source/sharedfile edit by reviewer."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0135-01/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0135-01/boxed-view.html",
+  "boxed_view_sha256":"60db8dbbfaafda67bb0170e7665b7b3fac8b50a6daebf6e347603ccac3331084",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0135-01/REVIEW.md",
+  "review_sha256":"85ed97b0c6c8e125bcb3e572620243ee9186edb73e225504e8a854155d1379ab",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0135-01/files-sha256.json",
+  "snapshot_manifest_sha256":"45267e84883a175638abe5eb59748b95ab1e7eee1228c1dd13622a6cc671f0a2",
+  "files_verified":152,
+  "checks":"independent-checks.json;independent-source-check.json;regions.json;eight *-context-nearest2x.png panels",
+  "production":"independent-production-audit.json;independently-recovered-author-records.json;actual-source-{29191,29204,29290}.patch;actual-handnote.patch;independently-decoded-author-images/;author-submitted/",
+  "browser":"actual-browser-calls-results.json;browser-byte-audit.json;browser-{p1,p3,p4,all}.{png,ax.txt}"
+ },
+ "limits":"Acceptance of exact new annotation only. Original tree/mountain praise remains scoped; no foreground/human-rectangle approval, uniquealias resolution, material/light/process/physicalmotion/removal/tolerance/animation/LOD/training/runtime/FPS claim. Old0524/0487/source/history preserved. Parent alone owns canonical/metadata/gallery/guarded integration; no shared files, skills, guards, staging or other author drafts changed by reviewer."
+}

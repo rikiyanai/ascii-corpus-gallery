@@ -1,0 +1,53 @@
+{
+  "request_id": "req-20261208-0080-T42",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:42",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0042.json",
+  "annotation_sha256": "146cef171d554ba858ec0e51ff265bed882fc09d1414662b894ebd7e679bd367",
+  "reviewed_at": "2026-12-08T19:14:40.492723+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only. ROOT EX retains original selected root/trunk-meeting scope; it is not praise for neighboring mat/face/comma marks or whole tree/crown. Long stroke branch/leaf identity, mat type, pose, cup/box, pipe/cigarette, low-line/table/shadow, comma/quote identity and gradual fringe boundary remain qualified. Asterisk eye/cheek/sparkle reading is explicitly uncertain. Static sizes and depicted sleep/holding establish no animated behavior or LOD transition.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0042.png",
+    "native_image_sha256": "0f683e6ccf2b744ddc46856394a0a45184e5694ecd28462d256252d59e11a91d",
+    "directly_viewed": "Personally viewed full553x538 native, original ROOT EX overlay, first0079 boxed screenshot, crown-strokes3x crop, independently produced genuine figure4x crop and fresh0080 exact-hash boxed screenshot. Read all29 complete exact rows, all64 objects/full spans, all7 complete passages, globals, links/relations/uncertainties and entire history. Final two changed object fields and appended history read explicitly; no spans, boxes, IDs or selections changed. Original event42 read verbatim.",
+    "construction": "Large field-defined crown, four local diagonal constructions with coherent pairs/multirow continuations, open straight trunk strokes with paper between, qualified root flare at23-24, slanted mat enclosing four one-row faces and independent props.19 local comma runs and13 quotes have local sizes and correct seven-right/six-left summary. Upper-left asterisk is an unsettled accent, not an asserted eye. Depicted junction/holding relationships are inferred by eye rather than mask contact.",
+    "operator_scope": "ROOT EX applies to selected root exemplar and trunk meeting, not blanket praise for mat/face/comma neighbors. Exact stored selection includes partial glyph cells in rows22-26; full11 root cells, full comma runs t11/t13 and partial trunk/mat/closing face bracket/t04/t05 distinguished from box containment."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:04:50.128Z, complete rows19:04:51.281Z, Muse hypothesis19:04:51.836Z, fullJSON19:04:53.557Z; native crop Reads19:05:28.902Z/29.704Z precede29 native literal Edits19:06:30.040Z..19:09:29.972Z. In-memory replay from HEAD exactly matches9d3a14f8. Every producing Bash inspected: crops, existing/manual intervals and row-cell positions, existing selected-cell counts, validators/bbox/duplicate/stale wording checks, renderer/hash and wait. No semantic generator/writer script or new Claude Agent/Task. One alleged mat crop had wrong image content; full native was actually read and no annotation is accepted on that crop claim. Correction: native reject Read19:12:32.625Z and genuine figure-crop Read19:12:38.450Z precede four native literal Edits19:12:47.306Z..19:12:57.008Z. In-memory replay from frozen0079 exactly matches final146cef17. Read-only validators/bbox/duplicate/stale-wording check/render/hash19:13:01.110Z. No semantic script writer/generator or Agent/Task. Initial faulty mat crop was not treated as valid detail evidence and its limitation is explicit in final history."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1011,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; not semantic acceptance.",
+    "duplicate_keys": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0080-T42/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0080-T42/boxed-view.html",
+    "boxed_view_sha256": "69ae88eb1872a94d6793a4595d37c8817b13b795e35ec2a40c137c29a20b6177",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0042.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T42-req0080.png",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0079-T42/native-figures-4x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0079-T42/native-crown-strokes-3x.png"
+    ]
+  },
+  "next_action": "Read exact approval, record ROOT EX scope and standalone guarded merge. Continue existing serial /goal with T43 then T44 onward in saved rect10 order. Full native/rows/current JSON, Muse report as hypothesis, personal literal hand Edits, one final hash request and wait for Codex. T43 Muse column-offset claims require actual proportional pixel/native verification. T46/T47 candidates complete; T47 claimed crop use is unsupported by its two full-image attachments and zero tool results. No Claude fan-out or semantic generation scripts. Codex saves stableT42; activeT43 stays unstaged.",
+  "resolved": [
+    "T42-D1: local summary now correctly names seven quotes right of the trunk and six left; existing child spans/positions unchanged.",
+    "T42-D2: genuine figure crop actually Read19:12:38.450Z; the asterisk is now described neutrally with qualified alternatives, and the failed first crop is honestly recorded in history. Face span unchanged.",
+    "Four local crown-stroke units,19 local comma runs,13 local quotes, four character instances with face/hand/arm/sleep parts, separate cup/pipe/two teacups/low line, measured open trunk and root flare are independently checked."
+  ]
+}

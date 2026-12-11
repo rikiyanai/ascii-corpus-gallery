@@ -1,0 +1,60 @@
+{
+  "request_id": "req-20261208-0109-R05",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:507",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0507.json",
+  "annotation_sha256": "02451545a57be00fee6c58f63576b772d91e2b02706304269930fb55bcc9f6a6",
+  "reviewed_at": "2026-12-08T22:36:55.451922+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personally opened full 23-row native, original no-selection overlay, full R01–R06 approval sheet/R05 panel, four enlarged regions and fresh hash-bound boxed screenshot. Read complete exact rows, all 23 objects, six passages/spans, whole-picture fields, relations, source evidence and uncertainties; inspected producing calls.",
+  "resolved": [
+    "Curl courses, central crossing seam, hanging fringe and unequal open/dense sides are described as cooperating multi-row constructions, with real applicable skill comparisons. No stamped-motif or artist-process claim is needed.",
+    "Two differently framed ぞ eye words, lined versus dotted nose sides, cheek periods-to-colons/paper contrast, broken mouth/chin runs, hand junction, loop jewellery and scalloped/hatched panels receive specific glyph/row explanations. The single-slash pattern is distinguished from the skill two-glyph recipe.",
+    "Hand/cheek ownership, exact hand pose/contact, mouth opening, garment identity and ornament readings remain qualified. The ┴ visibly joins its own upright and horizontal ink; the record does not establish contact with the face. Archive Madonna caption is attribution only, photo unresolved. Approval is static reference approval, not a motion, tracing or runtime result.",
+    "Exact successful native Write replay equals submitted bytes. Full iv507.py and bbox helper inspect manually typed interval lists and only print measurements/coverage; no script semantic label/span construction or editing found. Source-aware operator references validate against actual reconciliation IDs."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0507.png",
+    "native_image_sha256": "128479a2804058dd456561787720e2a24a40c2cbe4332f7a9dc7d0c2d4b3521a",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r05_face.png",
+      "scratchpad/root/r05_hair.png",
+      "scratchpad/root/r05_low.png",
+      "scratchpad/root/r05_hand.png",
+      "scratchpad/root/r05_sheetpanel.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01Bthm2zZd6PL2phcko8L7Kp"
+    ],
+    "checks": [
+      "Native/overlay Reads22:27:52Z, complete rows/cmp/hash/captions/reconciliation22:27:56Z, four region/approval panel Reads22:28:11–15Z precede source Write22:33:24.148Z.",
+      "Full actual Bash inputs toolu_01SNhRpgXtVVWPrbMeV9FF7f and toolu_01KESwPjfKWTkwMjKJ4qsVLy inspected. They measure supplied intervals and do not select or serialize semantic labels.",
+      "One successful native Write replays in memory to exact SHA02451545; subsequent validators/render are read-only with respect to semantic source. No Muse R05 candidate used."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "553 ink cells, 0 unowned/nonancestor sharing/child outside parent. Mechanical integrity is not visual correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0109-R05/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0109-R05/boxed-view.html",
+    "boxed_view_sha256": "a48d995c947bcd153d5e19896c351754b48ca6fe64c02c00e1c30b143c818819",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R05-507-req0109.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R05-507.html"
+  },
+  "next_action": "Read this decision and perform standalone guarded merge-reviewed at this exact hash. Continue existing serial /goal to the next skill-priority piece, independently inspect native/overlay/approval/complete rows and applicable skill, hand-write one record, submit exact hash and wait. Retired Claude workers stay retired; no guard change or batch stopping."
+}

@@ -1,0 +1,61 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:51",
+ "aliases": ["T #51", "aa[51]", "地形 【木】 aa[51]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 5, "width_px": 153, "height_px": 106, "occupied_rows": [0, 4], "ink_bbox_px": [8, 10, 144, 97]},
+ "whole_picture": {
+  "caption": "A tiny tree: a two-row crown of ; ゞ ヾ marks over a short trunk drawn as |ii ::| (with a ﾟ knot on the bottom row). To its right a few ` and , marks are scattered, and a single λ stands on the bottom row.",
+  "view": {"projection": "uncertain", "framing": "single object", "orientation": "frontal", "setting": "none", "notes": "The λ may be a tiny figure, sprout or bird track; uncertain."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Crown x 8-87 (rows 0-1), trunk x 19-44 (rows 2-4), scattered marks x 55-145 (rows 0-4), λ x 65-81 (row 4).",
+  "tone": "A broken run of separate ; ゞ ヾ marks in the crown, not a solid mass; a | i : trunk.",
+  "negative_space": "Open paper right of the tree around the scattered marks.",
+  "lod": "5 rows, 153 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【木】",
+  "page_callout": "grass",
+  "subjects": ["landscape > small tree"],
+  "subjects_canonical": ["nature.vegetation"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "crown", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [8, 8, 87, 44], "rows": [0, 1],
+   "spans": [{"row": 0, "col0": 0, "col1": 9, "text": ";ゞヾ;ヾヾヾゞ;"}, {"row": 1, "col0": 0, "col1": 7, "text": ";ゞ;ヾヾ;ゞ"}],
+   "size": {"rows": 2, "width_px": 79}, "view": "raw", "description": "Two rows of ; ゞ ヾ marks forming a small crown, slightly shorter on the second row.", "uncertain": false},
+  {"oid": "o2", "label": "trunk", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [19, 44, 44, 98], "rows": [2, 4],
+   "spans": [{"row": 2, "col0": 1, "col1": 8, "text": "|ii ::|"}, {"row": 3, "col0": 1, "col1": 8, "text": "|ii ::|"}, {"row": 4, "col0": 1, "col1": 8, "text": "|iiﾟ::|"}],
+   "size": {"rows": 3, "width_px": 25}, "view": "raw", "description": "A short trunk between | edges, with ii on the left and :: on the right, and a ﾟ knot on the bottom row.", "uncertain": false},
+  {"oid": "o3", "label": "scattered marks", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [55, 8, 145, 98], "rows": [0, 4],
+   "spans": [{"row": 0, "col0": 14, "col1": 15, "text": ","}, {"row": 1, "col0": 10, "col1": 11, "text": "`"}, {"row": 1, "col0": 12, "col1": 13, "text": ","}, {"row": 2, "col0": 11, "col1": 12, "text": "`"}, {"row": 3, "col0": 9, "col1": 10, "text": "`"}, {"row": 3, "col0": 14, "col1": 15, "text": "`"}, {"row": 3, "col0": 17, "col1": 18, "text": ","}, {"row": 4, "col0": 13, "col1": 14, "text": ","}],
+   "size": {"rows": 5, "width_px": 90}, "view": "raw", "description": "Single ` and , marks scattered right of the tree, read as falling leaves or ground marks; uncertain.", "uncertain": true},
+  {"oid": "o4", "label": "λ mark", "canonical": "unknown", "part_of": null, "bbox_px": [65, 80, 81, 98], "rows": [4, 4],
+   "spans": [{"row": 4, "col0": 10, "col1": 11, "text": "λ"}],
+   "size": {"rows": 1, "width_px": 16}, "view": "raw", "description": "A single λ standing on the bottom row right of the trunk; a tiny figure, sprout or bird track drawn with one glyph; uncertain.", "uncertain": true}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o4"], "roles": [], "plan_functions": ["refers_to_previous_point"], "field_tone": [],
+   "spans": [{"row": 4, "col0": 9, "col1": 13, "text": "　λ　　"}],
+   "bbox_px": [54, 80, 103, 98], "size": {"rows": 1, "width_px": 49}, "glyphs": "λ U+3000",
+   "description": "Selection of r1 ('SAME AS PREV POINT '), restored to the original rect's stored text '4: 　λ　　', which is row 4 [9,13): one U+3000 paper cell, the λ, and two more U+3000 paper cells (advance extent x54-103; row 5 is empty). The paper around the λ is part of what the operator selected: the λ stands alone with open paper on both sides. What the λ depicts is uncertain, and it is not a flank of anything. 'Previous point' is not named. If it refers to the previous entry's (T #50 r2) point about glyph economy, the λ would be a one-glyph figure in the same spirit. That reading is an inference from event order and is not confirmed; the transfer index says to resolve it before transfer. Original note index: annotation-transfer-index.md L137.", "operator_rect": "L51:r1", "uncertain": true},
+  {"pid": "p2", "depicts": ["o1", "o2"], "roles": [], "plan_functions": ["lateletter_use"], "field_tone": [],
+   "spans": [{"row": 1, "col0": 0, "col1": 6, "text": ";ゞ;ヾヾ;"}, {"row": 2, "col0": 0, "col1": 9, "text": "　|ii ::|　"}, {"row": 3, "col0": 0, "col1": 9, "text": "　|ii ::|　"}, {"row": 4, "col0": 0, "col1": 9, "text": "　|iiﾟ::|　"}],
+   "bbox_px": [8, 26, 55, 98], "size": {"rows": 4, "width_px": 47}, "glyphs": ";ゞヾ |ii ::| ﾟ U+3000",
+   "description": "Selection of r2 ('ALSO GOOD FOR  LATELETERR '), restored to the original rect's stored text: row 1 [0,6) ';ゞ;ヾヾ;' and rows 2-4 [0,9) each '　|...|　', so the U+3000 paper cell on both sides of the trunk is included (advance extent x8-55). Construction as observed: the lower crown row is a broken run of ; ゞ ヾ marks whose glyphs change along the row, so its lower edge is a ragged envelope of separate marks, not a solid filled mass. Below it the crown narrows to a pair of upright | sides (row columns 1 and 7) set in from the crown's left end: each trunk row is a seven-character word, |ii ::| or |iiﾟ::|, whose two | sides enclose five interior characters. Between them each row has two courses: ii on the left and :: on the right with a plain space between them on rows 2-3, and a ﾟ in that gap on row 4. The U+3000 cells on both sides keep the trunk standing in open paper. The operator says only that this is also good for Lateletter; that names a Lateletter use and is not a blanket admission for Shallot. The construction account is mine, not the operator's wording. Skill: vegetation-and-ground.md L20-23 (trunk, branch entry and canopy gaps compared together); vegetation-and-ground.md L25-30 (bushy does not mean internally filled); glyphs-materials-tone.md L56-66 (contour-fit articulation, including protected negative shape, item 3 at L64); art-construction.md L66-69 (select protected negative shapes; emptiness is constructed); proportional-sjis.md L274 (U+3000 as a full-width spacer). Original note index: annotation-transfer-index.md L137.", "operator_rect": "L51:r2", "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L51:note", "event_line": 51, "verbatim": "", "verdict": "yes", "scope": "Verdict yes with an empty note, recorded as given. It gives no reason and does not approve any construction, scattered mark or selection in detail.", "covered_objects": ["o1", "o2", "o3", "o4"], "covered_passages": [], "interpretation": "Bare whole-entry yes, with no stated rationale. The objects are listed only as context. The two rects carry their own separate, qualified scopes: r1 points to an unresolved previous point and r2 names a Lateletter use. This yes does not extend either of them.", "kind": "limited"},
+  {"ref": "L51:r1", "event_line": 51, "verbatim": "SAME AS PREV POINT ", "verdict": "yes", "rect_px": {"x": 57, "y": 80, "w": 44, "h": 20}, "rect_text_rows": "4-5", "scope": "rect r1 on the λ.", "covered_objects": [], "covered_passages": ["p1"], "interpretation": "Refers to an unnamed previous point; the referent is unresolved (possibly T #50's glyph-economy point, inferred from event order only). Applies to p1's selected cell only.", "kind": "limited"},
+  {"ref": "L51:r2", "event_line": 51, "verbatim": "ALSO GOOD FOR  LATELETERR ", "verdict": "yes", "rect_px": {"x": 1, "y": 35, "w": 49, "h": 66}, "rect_text_rows": "1-4", "scope": "rect r2 on the lower crown and trunk.", "covered_objects": [], "covered_passages": ["p2"], "interpretation": "Good for Lateletter; not a blanket admission for Shallot. Applies to p2's selected cells only.", "kind": "limited"}
+ ],
+ "relations": [{"a": "o1", "rel": "above", "b": "o2"}, {"a": "o4", "rel": "right_of", "b": "o2"}, {"a": "o3", "rel": "right_of", "b": "o1"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["the referent of 'SAME AS PREV POINT'", "what the λ depicts"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "root hand record; worker drafts exist in rect-11, review-rect-11, review-batch6-d and visual-batch6-d with no Codex decision, and are not overwritten",
+   "changes": [
+    "Root hand record of T #51. Before drafting, root checked CODEX_APPROVALS.md and the codex outbox: no approved record or decision exists for T #51. Root read the native PNG, every row's cells with columns and x, operator event L51 with its two labelled rects and transfer-index L137. Root typed every interval and the rect selections by hand (scratchpad/root/L51.txt); a read-only script printed only the listed intervals' text with escapes (scratchpad/root/i51.txt). ink_bbox_px is the raster ink bounds from a read-only stdlib PNG decode. No script assigns ownership.",
+    "Correction for CODEX-0408 (reject of d25a3b4b): root read the full 0408 outbox, the original rects' stored text and the complete rows. Native Edits only. (1) p1 is restored to row 4 [9,13) '　λ　　' and p2's rows 2-4 to [0,9) '　|...|　', matching the original selected paper; their bboxes and widths are set to the measured advance extents [54,80,103,98] and [8,26,55,98]. (2) The empty-note yes is now kind limited: it is recorded as given, with no detailed approval and no passage coverage, and it does not extend r1 or r2. (3) p1 no longer has the flank role, and the λ's identity and the previous-point referent stay unresolved. p2's role is also cleared. p2 now gives the observed crown and trunk construction and the protected paper, linked to the skill passages read, and keeps the Lateletter qualification separate. The whole-picture tone no longer calls the crown solid.",
+    "Correction for CODEX-0433 (reject of 4b1cee63): root read the full 0433 outbox. One literal native prose Edit to p2: 'upright | strokes about seven cells apart' is replaced with the | sides at row columns 1 and 7 forming a seven-character bounded word (|ii ::| or |iiﾟ::|) whose sides enclose five interior characters. No cell-distance estimate is given. Spans, boxes and paper are unchanged."
+   ]}
+ }
+}

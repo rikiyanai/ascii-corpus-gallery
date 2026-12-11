@@ -1,0 +1,62 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:3",
+ "aliases": ["T #3", "aa[3]", "地形 【木】 aa[3]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 17, "width_px": 498, "height_px": 314, "occupied_rows": [0, 15], "ink_bbox_px": [8, 8, 490, 296]},
+ "whole_picture": {
+  "caption": "A bare tree standing in an open meadow. The trunk is a thin column of paired | l strokes with 〉 / ﾉ kinks. Branches rise into a small crown whose ends are open curls ((､､, ゞ, ）), ノ) rather than points, and the base splits into separate ノ し､ し ヽ root hooks. There is no ground line: the meadow is only staggered patches of ﾞ\" tufts at several heights, in short runs on the left and longer runs beside the tree, with broad paper between.",
+  "view": {"projection": "uncertain", "framing": "landscape", "orientation": "frontal", "setting": "open meadow", "notes": "The operator's note names 'distnace grass'; which patches read as distant is an interpretation (patch length, lateral separation and vertical placement all vary), not a measured near/far ordering."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Crown x 250-444 (rows 0-5), trunk x 321-386 (rows 5-11), roots x 310-391 (row 12), grass patches x 8-490 (rows 7-15).",
+  "tone": "None: line strokes and tuft pairs only.",
+  "negative_space": "Almost the whole picture is paper; there is no sky or ground fill.",
+  "lod": "17 rows, 498 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【木】",
+  "page_callout": "grass",
+  "subjects": ["landscape > bare tree in a meadow"],
+  "subjects_canonical": ["nature.vegetation"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "crown and branches", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [250, 8, 444, 116], "rows": [0, 5],
+   "spans": [{"row": 0, "col0": 22, "col1": 23, "text": "（"}, {"row": 1, "col0": 24, "col1": 42, "text": "（､､　　　　　　　　　　　　 ）)"}, {"row": 2, "col0": 26, "col1": 40, "text": "＼_ヾ　　　　　　　＿ゞ　）"}, {"row": 3, "col0": 23, "col1": 44, "text": "ゞ 　,(､､ゝll　;l　/／ノ　　　ノ"}, {"row": 4, "col0": 24, "col1": 43, "text": "（､､ 　　,）　ll　　ﾉ　　　）)"}, {"row": 5, "col0": 26, "col1": 31, "text": "ゞ　 ,r"}, {"row": 5, "col0": 42, "col1": 46, "text": ",,ﾉ~"}],
+   "size": {"rows": 6, "width_px": 194}, "view": "raw", "description": "A small open crown. Branches leave the top of the trunk (ll ;l / ／ ノ) and end in open curls ((､､, ゞ, ）), ノ, ,,ﾉ~). The upper and outer curls are spaced apart with paper between them, so the crown is a few loose ends rather than a mass.", "uncertain": false},
+  {"oid": "o2", "label": "trunk", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [321, 98, 386, 224], "rows": [5, 11],
+   "spans": [{"row": 5, "col0": 33, "col1": 40, "text": "|ll　lll"}, {"row": 6, "col0": 29, "col1": 36, "text": "〉 /ヾ　l|"}, {"row": 7, "col0": 36, "col1": 45, "text": "|l ゝﾉ/l |"}, {"row": 8, "col0": 30, "col1": 39, "text": "|l　ll　〉 |"}, {"row": 9, "col0": 39, "col1": 48, "text": "|,|　　ﾉll|"}, {"row": 10, "col0": 41, "col1": 49, "text": "ﾉ l　 ∧ |"}, {"row": 11, "col0": 42, "col1": 51, "text": "〉ﾉ　 |ll　ヾ"}],
+   "size": {"rows": 7, "width_px": 65}, "view": "raw", "description": "A thin trunk drawn as two edge columns of | l strokes with paper between, wobbling through 〉 / ゝﾉ/ / ∧ kinks, and splitting slightly at the base (〉ﾉ … ヾ).", "uncertain": false},
+  {"oid": "o3", "label": "roots", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [310, 224, 391, 242], "rows": [12, 12],
+   "spans": [{"row": 12, "col0": 32, "col1": 40, "text": "ノ し､　し　ヽ"}],
+   "size": {"rows": 1, "width_px": 81}, "view": "raw", "description": "The base splits into separate root hooks, ノ し､ し ヽ, curving out with paper between them.", "uncertain": false},
+  {"oid": "o4", "label": "grass patches", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [8, 134, 490, 296], "rows": [7, 15],
+   "spans": [{"row": 7, "col0": 0, "col1": 1, "text": "."}, {"row": 7, "col0": 13, "col1": 24, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 9, "col0": 2, "col1": 16, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ \""}, {"row": 9, "col0": 25, "col1": 34, "text": "ﾞ\"ﾞ \"ﾞ　ﾞ\""}, {"row": 9, "col0": 52, "col1": 63, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 10, "col0": 12, "col1": 38, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ \"ﾞ\"ﾞ \"ﾞ　ﾞ\" ﾞ'"}, {"row": 11, "col0": 6, "col1": 31, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ \"ﾞ\"　ﾞ\"ﾞ　ﾞ\"ﾞ'"}, {"row": 11, "col0": 36, "col1": 41, "text": "ﾞ\"ﾞ\"\""}, {"row": 11, "col0": 51, "col1": 53, "text": "ﾞ\""}, {"row": 12, "col0": 23, "col1": 32, "text": "ﾞ\" ﾞ\" ﾞ'\""}, {"row": 12, "col0": 40, "col1": 51, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 13, "col0": 22, "col1": 51, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ \"ﾞ\"ﾞ \"ﾞ　ﾞ\" ﾞﾞ\" ﾞ"}, {"row": 14, "col0": 0, "col1": 11, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 14, "col0": 24, "col1": 35, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 14, "col0": 37, "col1": 48, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 15, "col0": 22, "col1": 37, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ\" ﾞ"}],
+   "size": {"rows": 9, "width_px": 482}, "view": "raw", "description": "Grass as separate patches of ﾞ\" tuft pairs on staggered rows, with paper between patches and no ground line. Some patches are short runs of two to five tufts (rows 7, 9 left, 14 left, and others beside the roots); the runs on rows 10-13 are longer and reach the roots. The same tuft construction appears at several heights, including row 14 below the roots. A single . on row 7 sits far to the left.", "uncertain": false}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o4"], "roles": ["periodic_band"], "plan_functions": ["distant_grass_patches"], "field_tone": [],
+   "spans": [{"row": 7, "col0": 13, "col1": 24, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}, {"row": 9, "col0": 2, "col1": 16, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\"ﾞ \""}, {"row": 14, "col0": 0, "col1": 11, "text": "ﾞ\" ﾞ\"　ﾞ\" ﾞ\""}],
+   "bbox_px": [8, 134, 212, 278], "size": {"rows": 8, "width_px": 204}, "glyphs": "ﾞ\" ﾞ\"",
+   "description": "Short patches of ﾞ\" tuft pairs (one word, repeated two to five times) on separate rows with broad paper between, and no ground line. The operator's note names 'the patches of distnace grass' but selects no rows; taking these three left patches (rows 7, 9 and 14) as the distant ones is my interpretation, not a measured near/far ordering, and row 14 sits below the roots. Skill: vegetation-and-ground.md L8-11 (plan patch envelopes and empty intervals; distant fields may read through edge rhythm and sparse accents, as alternatives, not mandatory layers); annotation-transfer-index.md L103 (T #3 note).", "operator_rect": null, "uncertain": true},
+  {"pid": "p2", "depicts": ["o2", "o3"], "roles": ["return_base", "contact_junction"], "plan_functions": ["structural_roots"], "field_tone": [],
+   "spans": [{"row": 11, "col0": 42, "col1": 51, "text": "〉ﾉ　 |ll　ヾ"}, {"row": 12, "col0": 32, "col1": 40, "text": "ノ し､　し　ヽ"}],
+   "bbox_px": [310, 206, 391, 242], "size": {"rows": 2, "width_px": 81}, "glyphs": "〉ﾉ |ll ヾ ノ し､ し ヽ",
+   "description": "The trunk base opens (〉ﾉ … ヾ) on row 11 into four separate root hooks on row 12, ノ, し､ (a curved glyph with an attached comma), し and ヽ, with paper between them, sitting among the tuft patches. The operator's note names 'the structural roots'. Skill: vegetation-and-ground.md L20 (for trees, compare root flare/ground contact): here the flare is separate hooks spreading into the grass rather than a drawn ground line.", "operator_rect": null, "uncertain": false},
+  {"pid": "p3", "depicts": ["o1", "o2"], "roles": ["flank"], "plan_functions": ["structural_branches"], "field_tone": [],
+   "spans": [{"row": 1, "col0": 24, "col1": 42, "text": "（､､　　　　　　　　　　　　 ）)"}, {"row": 3, "col0": 23, "col1": 44, "text": "ゞ 　,(､､ゝll　;l　/／ノ　　　ノ"}, {"row": 4, "col0": 24, "col1": 43, "text": "（､､ 　　,）　ll　　ﾉ　　　）)"}],
+   "bbox_px": [261, 26, 444, 98], "size": {"rows": 4, "width_px": 183}, "glyphs": "（､､ ゞ ll ;l /／ノ ）) ﾉ",
+   "description": "Branches as a few structural strokes (ll ;l / ／ノ) leaving the trunk top, each ending in an open curl ((､､, ゞ, ）), ノ) with paper around it. The operator's note names 'the structural roots and brancehs' and 'the minimalism'. Skill: vegetation-and-ground.md L20-21 (compare branch entry and canopy gaps; a few fitted lines can explain a form without filling it): the branches enter as ll ;l / ／ノ strokes and the crown keeps paper between its curls; annotation-transfer-index.md L103 (the note itself).", "operator_rect": null, "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L3:note", "event_line": 3, "verbatim": "yes look at the minimalism the patches of distnace grass, the structural roots and brancehs \n", "verdict": "yes", "scope": "Verdict yes with a note and no rectangles: the whole piece, with the note naming minimalism, the distant grass patches, and the structural roots and branches.", "covered_objects": ["o1", "o2", "o3", "o4"], "covered_passages": ["p1", "p2", "p3"], "interpretation": "The note's three named features map to p1 (distant grass patches), p2 (structural roots) and p3 (structural branches); 'minimalism' applies to the whole piece. The note names features, not rows; the row choices for each passage are mine.", "kind": "retained"}
+ ],
+ "relations": [{"a": "o2", "rel": "above", "b": "o3"}, {"a": "o1", "rel": "above", "b": "o2"}, {"a": "o3", "rel": "on", "b": "o4"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["the trunk/crown boundary on row 5", "the far-left . on row 7 is given to the grass"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "hand rewrite of earlier batch records",
+   "changes": [
+    "First root hand record for T #3; earlier batch records exist in visual-batch5-a and review-batch5-a and were not submitted. Root read the native PNG, the full row cells with x, the operator event L3 and the reconciliation evidence, and chose each interval by hand. A read-only script printed only the listed intervals' text with escapes. No script assigns ownership.",
+    "Correction for CODEX-0311 (reject of 96e4c8c4): root read the full 0311 outbox and the full vegetation-and-ground.md natively. Six native Edits, no span changed: caption and view note no longer assign definite distant depth or exclude other depth cues; o4 notes the same tuft construction at several heights including row 14; p1 marks its distant-row choice as interpretation (uncertain true) and keeps 'distnace' verbatim; p2 counts し､ as a glyph with an attached comma and adds vegetation-and-ground.md L20 (root flare/ground contact); p3 adds L20-21 (branch entry, canopy gaps) separately from the note index."
+   ]}
+ }
+}

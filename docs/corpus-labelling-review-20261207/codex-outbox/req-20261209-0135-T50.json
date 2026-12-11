@@ -1,0 +1,65 @@
+{
+  "request_id": "req-20261209-0135-T50",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:50",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-11/9636c240-0050.json",
+  "annotation_sha256": "aebd9ca61a3a3f8931e754f669e9e0162138994d5ba9588812f0b35a62a3612f",
+  "reviewed_at": "2026-12-09T01:22:42.837770+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete23-row native, original operator rectangle overlay and exact original verdict line50, all48objects/13passages/global fields/complete exact rows/spans/relations/operator links, enlarged kana/third-bottle/crown/large-dancer/lower views, new top-right crop and fresh0134/0135boxed screenshots personally inspected. Historical0097 acceptance did not supply correctness.",
+  "resolved": [
+    "The full-width three-row canopy overclaim is corrected in o1/o2 labels/descriptions, global caption/composition/tone/paper and p1. Actual row ends x454/x637/x613 and open upper-right paper are distinguished; the crown remains field-owned rather than an added traced outline.",
+    "The n/ﾊ/|_| stack is explained across neighbouring rows, with wider shoulders/base, internal paper and separate bottle walls. Adjacent とと hooks are linked to the operator hand reading, face/body context and no ink-contact claim. Cat-side と_ is contextually different. Exact applicable skill and original r2 note are connected.",
+    "Third-bottle p13 reuses existing selected glyphs as a comparison outside r2, without extending operator praise. Dot functions and nonperiodic-band/no-role limitations remain qualified. Flower/root selection and mixed r2 scope are preserved.",
+    "Thirteen literal revised Edits change only prose/review. Selected spans/bboxes/rows/relations/operator evidence and p9/p13 are conserved. Three original enrichment Edits plus13revision Edits replay exactly from immutable0097snapshot. No photo/process/runtime/motion/LOD approval is inferred."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0050.png",
+    "native_image_sha256": "d8cc40c18c28deb46ee6148048e7c95b2bc8adb6d37a0434dc928c0924916b86",
+    "full_native_and_original_operator_overlay_personally_viewed": true,
+    "original_verdict_record": "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl physical line50",
+    "crops_personally_viewed": [
+      "scratchpad/root/t50_kana.png",
+      "scratchpad/root/t50_b3.png",
+      "scratchpad/root/c50_crown.png",
+      "scratchpad/root/c50_giant.png",
+      "scratchpad/root/c50_low.png",
+      "scratchpad/root/t50_top.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "notes": [
+      "Native upper-right blank area and staggered ends compared to revised exact descriptions and top-right3x crop.",
+      "All48objects/13passages and complete23rows/selected intervals inspected for0134; revised fields/delta and fresh0135boxed render inspected again. All selected glyph groups remain unchanged.",
+      "Actual operator praise belongs to flower reference and kana hand/bottle economy at its selected groups, not every glyph enclosed by either rectangle or the separate third bottle."
+    ]
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "checks": [
+      "All3enrichment and13revision native Edit bodies and successful actual results inspected. Current16Edits replay exactly in memory from0097historical snapshot to0135requested bytes; no invented source Write claimed.",
+      "Actual full rejection Read01:20:01.607Z toolu_01FHHVagYtetDrRMXw9UjMCj and top-right crop Read01:20:08.792Z toolu_01Vo3eBnVfCfAsbdwmZqceeT establish reinspection before revision.",
+      "Full actual skill lookup, row/cell extent, crop, grep, validators/bbox/duplicate-key and render calls/results inspected. These display/measure existing/manual intervals only; no semantic script selection or annotation editing found in this enrichment.",
+      "Independent source-aware annotation/operator-link checks use actual reconciliation source_record IDs; mechanical checks do not establish correctness."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "1289ink,0unowned per actual checks; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0135-T50/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0135-T50/boxed-view.html",
+    "boxed_view_sha256": "7bb60a7e447ad6668779f96fae046d3e5aa68f511d0b1cf5fa973548b2883b86",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T50-req0135.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T50.html"
+  },
+  "next_action": "Read decision; standalone guarded merge exactly0135. Preserve historical0097 and rejected0134 evidence. Continue existing serial /goal through remaining operator-priority corpus, one manually labelled piece/exact-hash review at a time. Guards stay enabled; retired Claude workers stay retired."
+}

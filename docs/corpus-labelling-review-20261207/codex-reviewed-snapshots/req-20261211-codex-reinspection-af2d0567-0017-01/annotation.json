@@ -1,0 +1,87 @@
+{
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:17",
+  "aliases": ["V #17", "V#17", "aa-0017", "af2d0567 #17", "野菜・果物"],
+  "inspected": {"media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs_json", "legacy_png", "legacy_txt"], "crops": []},
+  "native_size": {"rows": 4, "width_px": 87, "height_px": 88, "occupied_rows": [0, 3]},
+  "whole_picture": {
+    "caption": "A tiny strawberry-like fruit: a separate Mr, sprig-like packet above adjacent calyx-like ヾ/ﾚ marks and a rounded, punctuation-bearing body. The original strawberry heading supports this qualified recognition without authenticating botanical species.",
+    "view": {"projection": "uncertain", "framing": "small isolated fruit", "orientation": "uncertain", "notes": "No setting is drawn. The upright arrangement is visible, but no calibrated camera or botanical attachment model is established."},
+    "medium": "proportional Japanese AA (Saitamaar)",
+    "composition": "Four occupied rows. Mr, is above the row with the left ,r'\" course and right ヾ/ﾚ cluster. The wider middle body course sits above the low, uneven return; the contextual group spans x19-79.",
+    "tone": "Low periods and middle-height colons are separated by paper inside the body course. They plausibly accent the fruit surface; no seed count, uniform shade, lighting rule or physical material is established.",
+    "negative_space": "Paper separates the upper packet from the following row, and spaces among the interior punctuation keep individual marks distinct. Unequal side strokes and the low return cooperate through neighboring rows rather than closing a continuous polygon.",
+    "lod": "One static four-row exemplar, 87px native image width and 60px contextual group advance width. The operator explicitly praises LOD tiers, but corresponding same-entity tiers, transition behavior and a measured smallest tier have not been established here.",
+    "page_heading_or_caption_text": "イチゴ（苺）\n",
+    "page_section": "Original aa[14] strawberry heading precedes aa[15], aa[16] and this aa[17]. This is source identification context; the original operator event's section field remains empty.",
+    "page_callout": "grass (稲穂 rice)",
+    "subjects": ["strawberry-like fruit, exact species uncertain"],
+    "subjects_canonical": ["nature.vegetation.fruit", "uncertain"]
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "strawberry-like fruit grouping", "canonical": "nature.vegetation.fruit", "part_of": null,
+      "bbox_px": [19, 8, 79, 80], "rows": [0, 3], "spans": [], "size": {"rows": 4, "width_px": 60}, "view": "raw",
+      "description": "Context-only grouping of the upper sprig/calyx-like packet and fruit-body courses, not an exhaustive mask. The original strawberry heading and observed upper marks over a rounded punctuation-bearing body support a strawberry-like reading. Exact species and botanical organ boundaries are not authenticated.",
+      "uncertain": true, "alternatives": ["strawberry-like fruit without established botanical species"]
+    },
+    {
+      "oid": "o2", "label": "sprig and calyx-like upper marks", "canonical": "nature.vegetation", "part_of": "o1",
+      "bbox_px": [46, 8, 79, 44], "rows": [0, 1],
+      "spans": [
+        {"row": 0, "col0": 4, "col1": 7, "text": "Mr,"},
+        {"row": 1, "col0": 6, "col1": 9, "text": "ヾ/ﾚ"}
+      ],
+      "size": {"rows": 2, "width_px": 33}, "view": "raw",
+      "description": "The Latin Mr, packet occupies row0. On row1, ヾ/ﾚ makes a different small cluster just right of the body's ,r'\" upper course. Their sprig/calyx-like reading is contextual; Mr, and ヾ/ﾚ are not on the same row and no physical contact or exact organ anatomy is asserted.",
+      "uncertain": true, "alternatives": ["sprig-like and calyx-like upper accents"]
+    },
+    {
+      "oid": "o3", "label": "rounded fruit-body courses", "canonical": "nature.vegetation.fruit", "part_of": "o1",
+      "bbox_px": [19, 26, 76, 80], "rows": [1, 3],
+      "spans": [
+        {"row": 1, "col0": 2, "col1": 6, "text": ",r'\""},
+        {"row": 2, "col0": 2, "col1": 14, "text": "/.: : :. :i´"},
+        {"row": 3, "col0": 1, "col1": 10, "text": "ｔ.,___,.シ"}
+      ],
+      "size": {"rows": 3, "width_px": 57}, "view": "raw",
+      "description": "The rising ,r'\" upper-left course, longer left slash opposite a narrow i and high acute accent, and lower ｔ.,___,.シ return together suggest the rounded body. Period/colon accents occupy its middle course with intervening paper. These neighboring courses support recognition without asserting an uninterrupted closed contour or a particular seed/shadow process.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 2, "col0": 2, "col1": 14, "text": "/.: : :. :i´"},
+        {"row": 3, "col0": 1, "col1": 10, "text": "ｔ.,___,.シ"}
+      ],
+      "bbox_px": [19, 44, 76, 80], "size": {"rows": 2, "width_px": 57}, "glyphs": "/ . : i ´ ｔ , _ シ",
+      "description": "Two lower selected rows contribute to the fruit through the unselected upper ,r'\" course. The longer left slash contrasts with the right narrow i plus high acute accent. Between them low periods, colons with separated upper/lower ink and intervening spaces make a sparse bounded surface packet, rather than token filler. On the following row fullwidth ｔ leads through low period/comma and three underscores to comma/period and rising シ. This is a multi-glyph, uneven return; neither a single return mark nor a whole body closed within these two rows. Skill: glyphs-materials-tone.md §4.4 relates intact sequence ink heights, turns, neighboring rows and negative shapes; §8's mark-purpose test supports inspecting these bounded accents without assigning a seed count or shade rule. Proportional-sjis.md §15 requires native advances and in-box ink, not character-cell symmetry. Rounded-constructions.md Transfer calls for the particular feature and context without forcing every curve closed; its pufferfish spots are a qualified analogy for separate accents, not a fruit recipe. The original LOD praise is retained separately from unobserved tier transitions.",
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o2", "o3"], "roles": [], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 4, "col1": 7, "text": "Mr,"},
+        {"row": 1, "col0": 2, "col1": 9, "text": ",r'\"ヾ/ﾚ"}
+      ],
+      "bbox_px": [30, 8, 79, 44], "size": {"rows": 2, "width_px": 49}, "glyphs": "Mr, ,r'\" ヾ/ﾚ",
+      "description": "Mr, is a separate row0 upper packet. Row1 begins with the comma and r rising toward apostrophe/quote at the body's upper left, alongside the different ヾ/ﾚ cluster on its right. This actual adjacent-row arrangement and its clear paper support the sprig/calyx-like top over the wider body below; Mr, does not share row1 and no physical join is proved. Skill: art-construction.md §2.1 observes anchors, neighboring continuations and protected voids, while §3 judges the parts together in composition; construction-examples.md compares local meetings in their surrounding rows without transferring an example's anatomy. Glyphs-materials-tone.md §4.4 and proportional-sjis.md §15 explain preserving the distinct Latin, fullwidth kana and halfwidth ﾚ ink and advances. These are observed construction relationships, not a recovered artist algorithm or universal stem/cap rule.",
+      "operator_rect": null, "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {"ref": "L211:note", "event_line": 211, "verbatim": "NOTICE PERFECT EXMAPLE OF LOD TIERS ", "verdict": "yes", "scope": "Original event211 has whole-entry yes, this exact trailing-space note, an empty section field and no rectangles. Its grass (稲穂 rice) callout is historical metadata, separately from the preceding strawberry heading.", "covered_objects": ["o1"], "covered_passages": [], "interpretation": "Explicit static LOD-exemplar praise. Annotation-evidence.md and annotation-transfer-index.md retain the note's scope without supplying correspondences or a region-specific rationale. No inspected counterpart tier or transition is established here, and no separate V21 dot rejection is imported.", "kind": "retained"}
+  ],
+  "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}],
+  "temporal_candidates": [],
+  "vocabulary_gaps": [],
+  "uncertain": ["Strawberry-like identification is qualified by the original heading and observed construction; exact botanical species and organ boundaries are unresolved.", "The original LOD note supplies static exemplar praise, not demonstrated same-entity tiers or temporal correspondence.", "The punctuation's surface-accent reading does not establish seed count, lighting, physical material or a removal experiment."],
+  "review": {
+    "codex_hand": {
+      "date": "2026-12-11", "worker": "Codex /root/author_e168, thread01a2602c-593e-7022-9d91-a8126661a6d4", "result": "separate manual revision awaiting different-author exact-hash review",
+      "source_history": "Old Claude priority-01-skill/af2d0567-0017.json exact6307d72e86d037a74146cf97fd04d29bc7012db8dbd8e6931aa7a5ca22ecd8c3 and immutable req-20261210-1047-af2d0567-0017 RETURN remain unchanged. Its root_hand account is historical, not this revision's current approval.",
+      "changes": ["Personally inspected complete current native/unmarked overlay/all4rows, actual distinct legacy87x84/text, original aa14 heading and event211, old1047 decision/fullREVIEW and applicable full skills/current context.", "Native MANUAL-CHOICES deliberately adopted all nine existing valid occurrences and five contextual extents before supplied-only measurement. The whole-fruit context group has no span mask; two part_of relations record depictive grouping.", "Restored strawberry source context separately from the grass/rice callout; corrected the row0/row1 top relationship and the lower passage's incomplete-boundary scope; explained actual multi-glyph return, punctuation heights and paper; qualified the static LOD note.", "The annotation and interval choices are handwritten through native apply_patch. No script selected semantic groups, labels or endpoints. Original source/event/legacy records and prior decisions remain preserved; no author self-approval."]
+    }
+  }
+}

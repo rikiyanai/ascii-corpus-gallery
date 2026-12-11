@@ -1,0 +1,74 @@
+{
+  "request_id": "req-20261208-0117-W57",
+  "piece_id": "aahub-mlt:8d64d3d4fe1d643a0e995af21d6941bc:57",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/8d64d3d4-0057.json",
+  "annotation_sha256": "1c8119dcf66168b48aee436182011528b8c958effe1202e7a44ec04bbba9a9b0",
+  "reviewed_at": "2026-12-08T23:27:27.807443+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full personal0116 review: complete21-row native, original no-selection overlay, original November17 front approval board, complete exact rows, all19objects/sixpassages/spans/global fields/relations/operator evidence, four enlarged regions and boxed screenshot. Fresh0117 review: complete changed p1/p5/view/uncertainty/review fields, unchanged object/span/relation/evidence comparison, successful literal Edit replay and fresh hash-bound0117 boxed screenshot personally viewed.",
+  "resolved": [
+    "W57-upper-eye-role-overclaim resolved: r6 upper runs remain structurally described over r7 words; brow, lid/lash or combined reading explicitly unresolved. Skill citation is not treated as per-glyph anatomical proof. Level native rows no longer prove absence of head tilt.",
+    "W57-one-glyph-claim resolved: cheek edges described as changing short runs of one or two glyphs; （_, comma+apostrophe and 个ｭ explicitly counted. Existing exact spans and shared hair/face boundary qualification preserved.",
+    "All19objects, exact spans/bboxes, operator links and relations conserved. Six passages explain eye grouping, sparse nose/broken lip, crown/parting/outer courses, bounded inner hatches, jaw-paper-neck and chest 三 fields with exact applicable skill comparisons; uncertain chest/hand/clasp and dot roles remain qualified.",
+    "Original yellow selection scoped to liked trace-conversion reference only; source records and original board inspected. Archive Kristen Stewart attribution remains contextual, photograph unresolved. No new tracing/process/motion claim.",
+    "One native source Write plus14 successful literal Edits replay exactly to1c8119dc. Full iv57.py and subsequent codepoint/bbox/check/render calls inspected: hand-supplied intervals measured only; no scripted semantic label/span selection or edits. Source-aware operator links pass actual reconciliation source_record IDs."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/8d64d3d4/0057.png",
+    "native_image_sha256": "76f4b81252d0f9bb50fbe13bee143d469e9d395eccbec530060fb648755c6900",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/w57_face.png",
+      "scratchpad/root/w57_top.png",
+      "scratchpad/root/w57_left.png",
+      "scratchpad/root/w57_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_013keeJZ9mQcRWeL8EJKEdB2",
+      "toolu_019T1YQdroj5BUnVkHYTPLg6",
+      "toolu_01666M562gBYhQzS9YSMh2iX",
+      "toolu_01UVoUFADirowwAaHjWFDsFF",
+      "toolu_01HMvm1KcKtYpQkFRAWVXf5i",
+      "toolu_018eqNHRW9kxFMkkkzbtHRNK",
+      "toolu_01Uv6kZwp8XswkmcQQf1KUWt",
+      "toolu_01H2bHYYxHd4sxW4fCTzm8cK",
+      "toolu_012XLPZhb8QojgZUaANPoSAn",
+      "toolu_011XYBuZrrurNazuZWhgcARD",
+      "toolu_01XJjkffqgm3yRyq61ArpPGZ",
+      "toolu_019JgWcVbLBTAgXvxF7bCfJD",
+      "toolu_01B2xE4NqZYaBsWbCECmRR1c",
+      "toolu_015Zit7jra9yFKAQx4WvUvCU",
+      "toolu_01NLCafZydtA7uuy5M93Srnc"
+    ],
+    "checks": [
+      "Actual successful four crop Reads23:14:11–13Z precede manual interval helper23:18:12Z and native source Write23:22:10Z. Source Write and all6 successful literal Edits replay exactly to1cbfecb5.",
+      "Full helper toolu_01WjSxgDunph13f3bHbUJgQG and later producing calls expanded/read. No Muse report read or claimed.",
+      "Actual rejection Read23:25:00.716Z toolu_01L6p2aVMzuN8aGEPKSKn6YV and face crop native Read23:25:07.247Z toolu_01BoWESWQL9uqMptfNAV7CkU succeeded before8 literal hand Edits23:25:15–30Z. Full subsequent validator/render call expanded/read. No object/span/bbox/link/relation changed."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "329ink,0unowned/nonancestor shared ink/child outside parent; mechanical integrity is not visual correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0117-W57/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0117-W57/boxed-view.html",
+    "boxed_view_sha256": "67ee01c799057ab089ca4a3c3683609319081afd131e38c2adabe8f8b2484dcf",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/W57-57-req0117.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/W57-57.html"
+  },
+  "next_action": "Read decision; standalone guarded merge of exactly0117 source, then continue existing serial /goal in operator priority order. One manual piece, exact hash, Codex review before advancing. Retired workers remain retired; Muse candidate warnings remain binding limitations."
+}

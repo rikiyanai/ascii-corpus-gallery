@@ -1,0 +1,35 @@
+{
+  "request_id": "req-20261208-0008-P474",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:474",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0474.json",
+  "annotation_sha256": "27df86ef67f4d1a648d381996d9e1d29e35b9b3806128823a81699fb58bb606f",
+  "reviewed_at": "2026-12-08T12:44:33.471510+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision; interpretation only, no motion or LOD-transition acceptance.",
+  "resolved": [
+    "Measurement amendment: p15 bbox ends175 and width10, retaining the entire selected ﾊ glyph. The operator rectangle may partially overlap a glyph; its whole cell is preserved."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0474.png",
+    "native_image_sha256": "035f89dfe202366a43846cf3d9d3e661ea0f0cb38d9829258e1e66cc7b846482",
+    "directly_viewed": "Full native image and original boxed view personally read in req0001/0003 review. Verified unchanged native hash; personally opened exact-hash req0008 boxed view. Complete prior record and exact rows were read, and compared current parsed fields against preserved approved snapshot: only p15 bbox endpoint173->175, width8->10, and amendment note changed.",
+    "operator_scope": "L1206 verbatim preserved; empty rectangle label is not invented approval. p14+p15 preserve the selected glyph group including the first sound-effect ﾊ. Lettering remains excluded from the intended tween transfer.",
+    "content": "All previous semantic/grouping and source findings remain bounded; no new glyph ownership or interpretation introduced. Selected sound-effect glyph remains lettering, outside depicted body semantics."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Read actual root commands12:43:03..12:43:42Z: outbox Read, native P474 image Read, readonly glyph metric print, two native hand Edits, readonly validators and boxed renderer. No script wrote labels or chose spans. Root accurately recorded the amendment and prior versions as historical."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0008-P474/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0008-P474/boxed-view.html",
+    "boxed_view_sha256": "40799d0e5997231f2bf8bb09100a01eafab077ff77a4d40f8296cf9d14d67865",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P474.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P474-req0008.png",
+    "amends": "req-20261208-0003-P474"
+  },
+  "next_action": "Merge this amended P474 only via merge-reviewed; next manually amend P459 dimensions in the separate followup, submit fresh request and wait. Preserve spans. No agents."
+}

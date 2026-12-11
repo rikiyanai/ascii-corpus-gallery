@@ -1,0 +1,77 @@
+{
+  "request_id": "req-20261208-0111-R06",
+  "piece_id": "aahub-mlt:6d913673944b1c3b0a109e87d24c69bb:102",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/6d913673-0102.json",
+  "annotation_sha256": "f7a38e84956a0157fe03a84426c2c1fde7621ae0776c3bf7ddc757afd8d93ffe",
+  "reviewed_at": "2026-12-08T22:48:11.477770+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personal full review of R06 under req0110 (complete22-row native/original overlay/approval full sheet+panel/four crops/all21objects/fivepassages/rows/spans/relations) plus fresh full-image/lower-face review and complete0111 changed fields, new o22 and relations. Exact unchanged fields verified; personally opened fresh hash-bound0111 boxed screenshot.",
+  "resolved": [
+    "R06-lower-face-map: nose now spans dot column, ! and hooked ＿j, base. Separate r14 ー‐≠ reads as the mouth with a qualified lower-lip/chin-crease alternative. The former right half of the claimed mouth is a separate under-eye/cheek curve o22; a glasses alternative is explicitly weak. Cheek/jaw and hand relationship prose, global caption, measurements and view were updated consistently. No claim that the alternative is photograph-verified.",
+    "R06-unsupported-STATUS-claim: withdrawn explicitly. Actual successful STATUS Reads22:44:39.760Z(offset280 onward) and22:44:46.185Z(lines1–279) cover the current complete file, followed by new lower-face crop Read22:44:47.233Z. No R06 Muse worker/candidate exists; no invented freshness receipt retained.",
+    "Hair texture-supported envelope/parting notch, differentiated eye words, repeated doubled-stroke courses, shoulder/crease construction and bounded 三 fabric block preserve specific glyph/row/skill explanations. Hand pose/contact, cuff/fabric identity and tie/placket remain qualified.",
+    "One native Write plus15 successful literal Edits replay exactly to f7a38e84. Actual iv102.py Bash inspected fully; hand-supplied interval measurements/coverage only. Subsequent crop/check/render calls do not generate/edit semantics. Source-aware operator refs validate against actual reconciliation source-record IDs."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6d913673/0102.png",
+    "native_image_sha256": "1cc9cd96a7ba420e7ffd4b00f408deab129c476d874b5d9c6bc64ebc8c9e65a4",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r06_face.png",
+      "scratchpad/root/r06_hair.png",
+      "scratchpad/root/r06_lowleft.png",
+      "scratchpad/root/r06_lowright.png",
+      "scratchpad/root/r06_sheetpanel.png",
+      "scratchpad/root/r06_lowerface.png",
+      "/private/tmp/codex-R06-full-2x.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01DATfS2HaJJnbmyBJVdZMF8",
+      "toolu_01BfY7A2meU33w6s3dyAmLoN",
+      "toolu_01Cftd5QLeNGbYLFLrh9MZBM",
+      "toolu_011ML8x29LmQMo5RnFCkjEpi",
+      "toolu_01EgJMigxcb4mMMgbXyhv3Je",
+      "toolu_012vyrWKdLD2eBZ2ZrLEjnvg",
+      "toolu_01QPVn5yUmcD58tgGvbsvWr7",
+      "toolu_01KuEUQcMSfqafr2eL7Mog9c",
+      "toolu_01A8qXLQYQvQ3eosi5UxEXRq",
+      "toolu_01WpdVKMxrHjWDhERrmu4sNc",
+      "toolu_01NcXgXVPygZEtEpkqm5NiCY",
+      "toolu_01MNifrKhS5CaM6nu8uxR2qm",
+      "toolu_0128ATaLYj6W7g3weQD3AhC2",
+      "toolu_01PdBjGqJuJ9jdBJHE6CKCRE",
+      "toolu_01JJhdMzvajL5UgKxkxyFBgE",
+      "toolu_019LwzBiX2rsifxUhf6M1H2s"
+    ],
+    "checks": [
+      "Full successful native replay16calls: initial Write22:42:16.690Z, span typo Edit22:42:30.435Z,14 semantic/provenance literal Edits22:45:41–22:46:25Z after actual image/STATUS reinspection.",
+      "Actual iv102.py call toolu_018DyeinhqUK2bskCnsY3dqJ contains manually typed intervals; measurements/checks only.",
+      "17 original objects unchanged byte-for-byte; hair and garment passages p3/p5 and original operator evidence unchanged. Changes are lower-face map, related prose/view and actual review history."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "359 ink,0 unowned/nonancestor sharing/child outside parent per existing read-only check. Mechanical integrity does not establish semantic correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0111-R06/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0111-R06/boxed-view.html",
+    "boxed_view_sha256": "2f436ed2d193571be7688f998d52e3d67c49590f55d3405023a553865e6f0018",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R06-102-req0111.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R06-102.html"
+  },
+  "next_action": "Read this decision, perform standalone guarded merge-reviewed at this exact hash, and continue serial /goal to next skill-priority work. Current Muse R09/musician390 candidate reports and specific limitations are in current STATUS; independently inspect actual art/rows/skill, do not import candidate claims. Hand-edit one, submit hash and wait; no guard changes or retired worker relaunch."
+}

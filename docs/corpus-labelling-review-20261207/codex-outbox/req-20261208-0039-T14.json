@@ -1,0 +1,60 @@
+{
+  "request_id": "req-20261208-0039-T14",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:14",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0014.json",
+  "annotation_sha256": "70a7d74ea0e49cfa645b9a5d9d576d55a678f94e7e6fd0e953807cf344a8bdd8",
+  "reviewed_at": "2026-12-08T15:51:56.887271+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation revision only. The two flower sizes are a static operator-labelled example, not a verified zoom/motion transition. Root/tuft, twig/leaf-tip, single crown-underside post/dot and faint-star/dust/snow alternatives remain unsettled as recorded. Trunk interior may convey roundness; no measured or established light direction is claimed. Crown tone is a visible field, not newly operator-approved fill. Part/attachment/support relations describe the depicted tree construction, not independently measured physical geometry. Field/group boxes are not the size of individual marks; each fruit/star/speck/foot child retains its local size. Earlier provisional review/process history is not certified.",
+  "resolved": [
+    "Early trunk check: both halves contain ink; o5/p3 and current tone/negative-space wording now distinguish sparse colon/semicolon/upright marks at left from denser i/l marks at right, retaining paper between strokes.",
+    "T14-D1: o6a identifies only leading ,/ as r1-selected and keeps the rest of its full foot run outside r1. o9d/r6, o16h/r7 and o17m/r7 explicitly describe partial overlap, not whole containment; original selections unchanged.",
+    "T14-D2: composition coordinates now match current crown, trunk and both flower positions. No spans or boxes were changed to fit stale prose."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0014.png",
+    "native_image_sha256": "bc68bf4857c1856fe4de3aff7cf01429b1de1a3ef794efa8ddc533fdefe3482d",
+    "directly_viewed": "Personally opened full661x430 native image, original7rectangle overlay, dedicated4x trunk/fork/foot crop and fresh exact-hash boxed screenshot. Read all23complete exact rows, all56objects and every span/semantic field, all15passages and every span, original event14 and all7verbatim labels/selected glyph texts, operator links, relations, uncertainties, global fields and complete review history. Verified all15passage spans and operator links unchanged from pre-pass source; read all changed passage fields separately. For req0039 read all changed fields and compared unchanged objects/spans/passages/links/relations, checked unchanged native hash and personally opened fresh exact-hash boxed screenshot.",
+    "construction": "Outline caps, shoulder, paired/sloping flank turns and underside returns cooperate around the crown tone patches and paper gaps. Trunk striped interiors, fork attachment and end fruit are kept as connected construction. Four separate fruits and the left/right foot marks have local children. Nine star glyphs and21smaller marks have local glyph sizes and positions under group containers; the sky pattern preserves wide paper intervals. Left ring-bloom/stem/leaves and single-glyph Ψ express two static flower sizes, with ground marks separate.",
+    "operator_scope": "All seven verbatim labels, original rects and exact stored selected glyph groups remain unchanged. r1/r2 name the flower examples; extra trunk/foot/ground cells are context. r3/r4/r5 name outline/junction examples and do not create blanket tone approval. r6 branch referent retains fork/L-turn uncertainty. r7 names night speckle within its selection, including partial-cell overlaps. No complete-object containment is inferred from a selected group."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Root native image Read15:43:32.550Z, complete rows15:43:34.590Z and record Reads15:43:38.683Z/15:43:41.417Z precede native Edits. Actual trunk crop Read15:46:14.241Z precedes prose correction. Inspected every actual Bash command through submission15:46:57.611Z: validators/extent checks, positions of explicitly enumerated existing star/speck cells, source display/lookup, render/hash or wait. No class/regex semantic selector, semantic script writer or new agent dispatch. In-memory replay of25successful native Edits against committed pre-pass source exactly reproduces requested a5fd167a...; no failed Edits in this pass.",
+    "correction": "Actual rejection Read15:49:40.386Z and original overlay Read15:49:51.312Z precede the7native hand Edits. In-memory replay of these7successful Edits against req0038 exactly reproduces70a7d74e... . Actual Bash calls only locate overlay, validate extents/source, render/hash and wait; Grep locates existing containment wording. No semantic script/generator or new agent dispatch. All56objects/15passages and every original selected cell remain unchanged except the four descriptions, composition and correction-history fields.",
+    "checks": "642ink cells accounted for; no source/operator/rect errors, unrelated ink sharing or child outside parent. Every own-span extent matches; span-free o6/o9/o16/o17 bounds independently equal child unions. These checks establish consistency, not visual truth."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 642,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "span_free_group_unions": [
+      "o6",
+      "o9",
+      "o16",
+      "o17"
+    ],
+    "meaning": "Source consistency only; does not establish semantic or scope correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0039-T14/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0039-T14/boxed-view.html",
+    "boxed_view_sha256": "9fc48d225b15a11ef4bd7c5cecffb43dfacb986cc815ee3ac61719aa7ead4b62",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T14.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T14-req0039.png",
+    "native_crops": [
+      "docs/corpus-labelling-review-20261207/visible-annotations/T14-trunk-pre0038.png"
+    ],
+    "previous_decision": "req-20261208-0038-T14"
+  },
+  "next_action": "Merge only this exact source/decision through standalone merge-reviewed. Continue saved serial /goal to T15 with native image/full rows, hand labels, exact hash/boxed request and wait for Codex. No agents, semantic scripts, class/regex span proposals, guard disabling or next-piece acceptance by mechanical checks."
+}

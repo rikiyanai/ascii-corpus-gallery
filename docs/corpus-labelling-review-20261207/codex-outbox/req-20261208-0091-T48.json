@@ -1,0 +1,48 @@
+{
+  "request_id": "req-20261208-0091-T48",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:48",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0048.json",
+  "annotation_sha256": "ff51b99c4306aa800c4bf34aa8b27e3b01caa755f92f5038c4579dabbf2c9194",
+  "reviewed_at": "2026-12-08T20:14:19.177788+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only. Six characters with qualified body/raised-arc readings, separately held or set-down ambiguous box/cup props, local ring/kana/tick groups, oblique plane and lettering. Original underbranch approval remains local; SAME HERE remains unresolved candidate with no inherited approval. No temporal or LOD transition acceptance.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0048.png",
+    "native_image_sha256": "2857f9f228cc9f2b84fd5f58e63121641c19dd8395594e8946cefbe058f791c9",
+    "directly_viewed": "Personally viewed full592x376 native and original selection overlay; genuine root4x right/table crops and5x wall crop. Read all20 complete rows, original event48, original24objects/full spans and10passages/full spans/history; read final49objects with explicit parent deltas/new children/final changes and entire root history. Fresh0090 exact-hash boxed screenshot viewed in separate completed image call before this decision. Correction: personally viewed fresh genuine6xしー crop before review; read final complete changed fields in globals,o7,o10,o12,o23/o25 and newo29, plus history delta. All passages,relations,operator links unchanged verified. Fresh0091 exact-hash boxed screenshot viewed in separate completed image call BEFORE this acceptance. Overall object count50;749inkcells.",
+    "construction": "Field crown with11local ring/bubble units and4kana units, kana underbranch into tonal trunk, enclosed horizontal/receding plane with2hatch strips and kanji-filled box, six distinct character constructions. Parent/child and uncertain alternatives track the actual pixel positions rather than cross-row columns. D1/D2 affect semantic training labels, despite valid spans. D1/D2 resolved: oblique receding plane described accurately and readable lettering no longer inflates cat construction width. Ambiguous arcs/body parts stay qualified, not hard material rules.",
+    "operator_scope": "r1 GOOD USE OF KANA UNDERBRANCH trailing space preserved; branch fully selected by overlapping glyph cells although its bbox crosses selection edges. r2 SAME HERE trailing space preserved; only0。pair wholly selected, ring/foliage partial, candidate predecessors not inherited."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:59:26.593Z; complete rows19:59:28.145Z; three fullJSON Reads19:59:30.888Z/31.839Z/32.739Z. Native crops Reads20:00:23.126Z/23.873Z and20:02:03.199Z before45literalEdits20:03:31.324Z..20:08:13.526Z replayed in memory from HEAD exactly to e43906ed. All producing Bash checked: existing/explicit manually selected cell measurements, native crop, validators/bbox/duplicate/stale checks, render/hash and wait. No script generating semantic groups/spans/labels and no Agent/Task. Muse column-offset claims rejected after actual native/pixel inspection. Correction: rejection native Read20:10:44.320Z; fresh6xしー crop native Read20:11:20.500Z;18 successful literal native Edits20:11:30.280Z..20:12:35.103Z replayed from immutable0090 to exactff51b99c. One failed nonmatching Edit made no change; a temporary stray quote introduced by literal Edit was fixed by a further literal Edit before validation. Bash20:11:19.698Z crop/explicit cell positions and wording search,20:12:21.129Z validation (failed JSON),20:12:38.654Z successful read-only validation/bbox/duplicate/stale/render/hash; no semantic generator or Agent/Task. Request claim of complete-row re-read during correction not independently established: actual correction evidence is native crop and explicit existing row12-14/19 cell positions; original complete rows were read19:59:28.145Z."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 749,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only. Does not establish projection or lettering ownership."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0091-T48/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0091-T48/boxed-view.html",
+    "boxed_view_sha256": "d65029e1654eeb00eb25b97f26a91e49a5afcebbf52cbd94a124d4d211364f3b",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T48-req0091.png",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0048.operator-rects.png"
+  },
+  "next_action": "Read exact approval, record scopes, standalone guarded merge. Continue serial /goal T49 then saved rect-11 file order beginning T5,T50. Native/fullrows/currentJSON before handEdits, new exact hash then wait; no Claude agents. T5/T50 Muse candidates saved in muse-parallel-20261208 with actual session IDs/logs and STATUS limitations; no acceptance. Reject unsupported premises in candidates: style rejection does not erase depicted subject, uncertain subject may carry observed tone, and ink gaps do not decide structural attachment. Next active draft unstaged; Codex saves stableT48.",
+  "resolved": [
+    "T48-D1: projection now parallel oblique, plane described by horizontal far/front edges and receding parallel sides, no invented far corner. Drawing and plane spans preserved.",
+    "T48-D2: readable しー split into qualified lettering o29. o12 and group no longer own it; cat local width49px, independent dot decision preserved. Lettering metadata updated.",
+    "Arc identity remains qualified; steam-wisp alternative added without moving spans."
+  ]
+}

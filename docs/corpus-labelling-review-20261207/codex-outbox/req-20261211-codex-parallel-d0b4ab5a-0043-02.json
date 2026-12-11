@@ -1,0 +1,55 @@
+{
+  "request_id": "req-20261211-codex-parallel-d0b4ab5a-0043-02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:43",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0043.json",
+  "annotation_sha256": "bf584d753113c92d33f2da1e9e8f23f605301a9003cceba7a246fc46e4157a46",
+  "annotation_bytes": 21212,
+  "author": "Codex parallel /root/author_hands_004",
+  "author_agent_id": "/root/author_hands_004",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Codex independent reviewer /root/author_e168",
+  "reviewed_at": "2026-12-11T02:39:03Z",
+  "time_source": "Actual clock.curr_time returned immediately before native decision Add; actual successful Add timestamp remains in reviewer log.",
+  "independent_review": {"agent_id": "/root/author_e168", "thread_id": "01a2602c-593e-7022-9d91-a8126661a6d4", "author_agent_id": "/root/author_hands_004", "different_author": true},
+  "supersedes": "req-20261211-codex-parallel-d0b4ab5a-0043-01 for changed annotation bytes only; original return, source and metadata proposal preserved immutable",
+  "findings": [
+    "Personally reviewed full current native/legacy/unmarked overlay/original source/all19rows/5objects5passages74spans10extents/emptyrelations, fresh exact-hash object/passage boards and current full applicable skill bindings. Arm and dominant rounded gripping hand, qualified inner digit-like cue, local layered bar band and lower garment-like context are supported with exact digits/second-form/material/contact ownership uncertainty retained.",
+    "Sole parsed annotation delta is p2 first sentence. It now correctly states low leading comma/dot, high ASCII quotes and low terminal Japanese comma in actualrow5[15,27). Full native and manually chosen cap crop support this; cited glyphs-materials-tone §4.4 in-box altitude/endpoint/paper requirement is now accurately applied. Allotherfields74spans10extents unchanged. No new group, named anatomy, forced closure or exhaustive partition was required.",
+    "Retained neighboring arm kana/slash turns, unequal cap/side/return courses, inner f二ﾕ and low hook, three-layer 二/三 hatch-like band and angled lower paper wedges link to actual current proportional/rounded/construction/glyphs/drapery/structural passages. Context selections are not complete object masks or physical-contact evidence. No tone_mid, universal glyph recipe, source-process, removal/motion/LOD/runtime proof is invented.",
+    "Original MLT43/current/legacy text match; original gzip matches inspected source-owner savedorigin. Exact operator event/notes/rectangles absent from inspected stores, no human approval transferred from page category or old agent caption. Candidate legacy comparison and unresolved global duplicates retained. New separate metadata proposal e7bcc0dbfcde96e1dc1a68671996750909effe7fbf833a9877cd590b565d019d changes only native.codepoints414to413 under newline-stripped convention; original proposal preserved. This review does not install metadata.",
+    "Actual complete01decision+REVIEW Read14328→14333 and two byte-equal native/crop image payloads precede literal nativeUpdate14339→completedFileChange14342/ordinal14341→success14344. InitialAdd13967 plus this Update replay21212bytes exact; actual completed diff matches native input. Author17-event revision archive matches actual log; broader20 revision events and previously independent initial production evidence frozen. Current72 author-supportfiles verified; helper actual distinct child routing preserved without guard changes or fabricated receipts.",
+    "Fresh literal-hash/local-asset reviewer projection and actual p2,p1,p4,p5 selection/pinning, Close then Showall/upscroll audited through five JPEGpayloads/five fullAX exact-returned strings, all personally opened/read. Selected views clipuppernative/hash and cardsocclude right portions; finalclosedall shows complete native/literalhash/alltenextents unobscured. FinalAX pinnedstatus stale while cardcontainerabsent, disclosed. No deliberate physical-pointer-hover or individualp3selector claim."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0043.png",
+    "native_image_sha256": "fd597b65e1c4ebaee799673f11757b4cf45a9ab9c90daa7d8e847b9819d2e963",
+    "complete_rows": 19, "objects": 5, "passages": 5, "spans": 74, "extents": 10, "relations": 0,
+    "fresh_boxed_view_sha256": "3bc0b64789ca4a7c2da1945eec00608ff78563b5972a4d202d982dcb7a686ef6",
+    "review_scope": "One static original hand/arm construction with qualified contextual parts; annotation correctness acceptance, not operator whole-art approval, physical contact or tested runtime behavior."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0043-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0043-02/boxed-view.html",
+    "boxed_view_sha256": "3bc0b64789ca4a7c2da1945eec00608ff78563b5972a4d202d982dcb7a686ef6",
+    "snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0043-02",
+    "review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0043-02/REVIEW.md",
+    "review_sha256": "09ac1a9a62415477a1f43d24ead649340d21bb15cb636279077963ddfb3e3f6f",
+    "production": "actual-producing-calls-results.json",
+    "production_replay": "independent-production-audit.json",
+    "actual_revision_chain": "actual-complete-revision-calls-results.json",
+    "revision_check": "independent-revision-checks.json",
+    "initial_actual_chain": "actual-prior01-broader-production-calls-results.json",
+    "original_context": "independent-original-context.json",
+    "browser": "actual-browser-calls-results.json",
+    "browser_payloads": "browser-byte-audit.json",
+    "browser_full_AX_equality": "browser-full-ax-equality.json",
+    "current_skill_bindings": "skill-owner-comparison.json"
+  },
+  "limits": [
+    "Exact anatomy/digit names, second hand or held form, clothing/lower-band ownership, material/light, handedness/palm-back and physical contact remain uncertain. No unrelated AA159 digit map or old caption renderer recipe is adopted.",
+    "No exact event in inspected store is not exhaustive all-session absence. Title/category and metadata proposal are not operator approval or resolved global alias mapping. Root separately owns any intake installation.",
+    "Selected browser screenshots cropuppernative and cardsocclude portions; closedall separately showscomplete native. No deliberate physical-hover test or every-control claim.",
+    "Acceptance binds exactbf584d75 bytes only; changed semantics require new independent review. Parent alone owns guarded canonical integration/staging. No semantic source, reconciliation or canonical edits by reviewer."
+  ]
+}

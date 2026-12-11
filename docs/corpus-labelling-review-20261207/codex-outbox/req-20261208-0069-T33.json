@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0069-T33",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:33",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0033.json",
+  "annotation_sha256": "7ed915a6ce955c95f08ba204ad9544927dec89e2e6d7fef39c4b9b301f7947a6",
+  "reviewed_at": "2026-12-08T18:20:07.033666+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Lateletter-only r1 selection remains limited and explicitly not a pattern source for this project. Event yes/empty note is retention without stated reason, not approval of unselected construction. r2 underside back-reference remains unresolved. Lower-limb/tail and inferred joins remain qualified interpretations. Static sizes establish no temporal or scale-transition behavior. Earlier worker process assertions are historical only.",
+  "resolved": [
+    "T33-D1: paired vertical columns descend from shoulders to row13 hands, now arms. o12 is a span-free parent of left hand o12a, right hand o12b and seated bent lower limbs o12c. No current tail-only classification; lower-turn ambiguity is explicit. Caption, o8/o11/o12, p5, ground and selection prose agree.",
+    "T33-D2: p4.depicts includes selected ground o13e/o13h; all original passage spans unchanged. r1 selected hand o12a explicitly located without broadening operator approval."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0033.png",
+    "native_image_sha256": "94a99121657f75936279bc494e8877b6293eafc3670c1c18b3fef5f19b5be275",
+    "directly_viewed": "Personally viewed full264x304 native, original operator boxes and fresh0069 exact-hash boxed screenshot. Read all16 complete rows, all27 final objects/exact spans/semantic fields, all5 passages and globals, original event33, links, relations and review history. Previous0068 personal review included enlarged native mascot6x crop. Corrected hands/arms and bent legs agree with visible construction.",
+    "construction": "Speckle crown field closes over two trunk bands; underside hooks are inferred crown/trunk entry. Bottle cap/neck/shoulder/framed label/base cooperate; glass bowl and foot form17px/2row unit. Mascot ears/face/shoulders/arms terminate in separate21px and32px hands, seated bent lower construction112px/3rows. Broken ground line and local tuft/isolated marks separately sized; no whitespace-driven object splitting.",
+    "operator_scope": "Original event33 exact verbatims including trailing spaces checked. r1 [82,258,94,46], stored rows13-15 including partial cells, retains Lateletter-only/no-transfer limit. r2 [65,74,50,55], stored rows3-6 including blankrow6, retains underside reference without inventing linked example. Rectangle means selected glyph group, not whole-object boundary."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Native full image Read18:10:09.289Z, complete rows18:10:10.395Z and whole record18:10:13.408Z precede19 native literal Edits18:11:22.222Z..18:12:24.198Z producing0068. Producing commands inspected in prior0068 review: existing-span/named-cell measurements, crop, validators, rendering/hash and wait; no semantic script writer/generator or Agent/Task.",
+    "correction": "Full rejection Read18:14:50.927Z and native mascot6x Read18:14:51.574Z precede15 native literal Edits18:15:46.765Z..18:16:27.271Z. In-memory read-only replay from frozen0068 exactly reproduces approved7ed915a6 SHA. All correction Bash commands personally inspected: canonical-ID lookup, explicitly named interval measurements, existing selection membership counts, stale prose search, validators, rendering/hash and wait. No semantic groups/spans/labels generated or written by scripts; no agents. All5 passage span arrays unchanged."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 322,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; direct image and exact-row interpretation establishes acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0069-T33/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0069-T33/boxed-view.html",
+    "boxed_view_sha256": "fbe616d5be43e2a0b9dbb10f8b30b2ccdfb97824c8802c6199bd9657950d02ac",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0033.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T33-req0069.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0068-T33.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0068-T33/native-mascot-6x.png"
+    ]
+  },
+  "next_action": "Read exact-hash decision; record approval and Lateletter-only scope in CODEX_APPROVALS.md; standalone guarded merge. Continue existing serial /goal with T35 (review-rect-09/9636c240-0035.json): personally Read full native and complete rows before native literal hand Edits; one submission then wait for Codex. No agents or semantic scripts. Codex saves stable T33; leave active T35 unstaged. Batch boundary is not completion."
+}

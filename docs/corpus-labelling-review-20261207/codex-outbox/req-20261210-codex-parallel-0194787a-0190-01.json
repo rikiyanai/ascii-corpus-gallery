@@ -1,0 +1,94 @@
+{
+  "request_id": "req-20261210-codex-parallel-0194787a-0190-01",
+  "piece_id": "aahub-mlt:0194787ad9856a5563330257cee35e94:190",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/0194787a-0190.json",
+  "annotation_sha256": "16082feeba45a668128b6053f2f75effadf8e3ebca4f640b4c437c219d06b564",
+  "reviewed_at": "2026-12-10T15:32:28Z",
+  "author": "Codex parallel /root/author_train_185",
+  "reviewer": "Codex independent reviewer /root/author_e168",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "findings": [
+    "I personally opened the complete 539x376 native image, original no-rectangle overlay and 539x356 legacy image, read all twenty complete source rows, every field of the ten objects and six passages, all 98 spans and seven relations, and inspected separate fresh object and passage boards. The native drawing is a head-on train with crossed raised roof equipment, two outer windows, a narrow central opening, round lamp marks, lower bars/fittings and an external caption. The preceding original heading names Shin-Keisei 800; it supports identification without acting as visual approval.",
+    "The roof description follows the different-width upper bar, crossed marks and lower bent courses across neighboring rows. It keeps their paper intervals and qualifies the pantograph-like reading; it does not assert a specific electrical contact or working joint. The windows are genuinely rectangular, so their continued upright jambs are appropriate. The right window's short internal cues are described separately rather than falsely mirroring the left window's strings.",
+    "The destination and central door passages distinguish the double outer uprights, inner rectangular opening and lower continued courses. Their cap, side, return and opening-paper roles correspond to the actual rows. The skill links to art-construction, sparse-line-rules, construction-examples and proportional-sjis explain these construction relationships rather than merely identifying a train.",
+    "There are four upper circle glyphs arranged in two lamp-like pairs, while the lower fittings contain two Phi glyphs at left and three at right. Passage p4 correctly distinguishes intact single-glyph rounds from a multirow cap/flank/return construction. It preserves the different grouping and paper openings and does not label these as spheres, cylinder ends, exposed wheels, illuminated lamps or Greek lettering. The rounded-constructions and contextual occurrence-role references apply to this distinction.",
+    "The lower body changes from four three-stroke bar glyphs on each side around four two-stroke center members to compact Phi groups, brackets and other fittings. A shorter overbar and stepped return precede separated bottom slants. Passage p5 describes their different weights, bounded organization, paper and changing scale. I inspected the enlarged manually chosen underbody crop: fullwidth yen and raw U+005C are distinct characters/advances with yen-like native appearances. The annotation preserves that font-bound distinction and leaves hardware, money, motion, lighting and literal ground contact unproved.",
+    "Destination text, vehicle number and external caption are distinguished using the available lettering and lettering.caption categories. The caption remains outside the train, with its framing slashes. Its reference to this week's television program is explicitly original wording, not a current broadcast claim. It is not a rendered person, sound event or trajectory. The seven stored spatial relations agree with the native arrangement.",
+    "The original reconciliation has no human decision and the overlay has no operator-selected rectangles. The historical railway review and catalog are contextual prior interpretations, not operator approval. Original archive aa189-191, raw text, legacy source and the current owner's matching archive bytes were inspected; no missing operator rationale or region-specific hand note was fabricated.",
+    "I independently inspected actual producing calls/results and replayed the literal native source Add to the submitted 27659 bytes. Full native/overlay/legacy observation completed before the Add. Manual interval selection preceded read-only measurement; scripts rendered, sliced supplied addresses, validated and replayed stored bytes rather than choosing semantic groups or generating labels. The disclosed earlier wrong render offset produced a different piece's media, not evidence of observing this train; the correct exact-ID render and subsequent observations are separately recorded.",
+    "I personally opened all four actual parent browser captures and read their complete AX texts. The p4 and p5 selections show exact amber saved-row highlights and context including glyph distinctions, skill links and uncertainty; o9 shows lettering.caption and its source limits. Closing the card and showing all boxes exposes the entire native image and all sixteen stored extents. Those extents are context bounds, not exclusive physical-object masks. The displayed source hash matches this decision. Browser-emitted JPEG bytes match the preserved screenshot files exactly."
+  ],
+  "independent_review": {
+    "agent_id": "/root/author_e168",
+    "thread_id": "01a2602c-593e-7022-9d91-a8126661a6d4",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T08-37-28-01a2602c-593e-7022-9d91-a8126661a6d4.jsonl",
+    "separate_from_author": true,
+    "method": "Direct complete native/overlay/legacy and fresh projection inspection, complete row/field review, original evidence and full applicable skill reading, actual production replay, and personal inspection of actual parent browser outputs. Mechanical validation supports storage integrity but did not determine visual correctness."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/0194787a/0190.png",
+    "native_image_sha256": "458f96d25faf1f6ffe7d7bad0a89dafa22c9543dc19bec7f9ed7cf422451578c",
+    "full_native_personally_viewed": true,
+    "original_overlay_personally_viewed": true,
+    "full_legacy_native_personally_viewed": true,
+    "all_complete_rows_personally_read": true,
+    "fresh_saved_span_projection_personally_viewed": true,
+    "actual_parent_browser_screenshots_personally_viewed": true,
+    "original_boxed_view_sha256": "97dfa9a57f810b47df9ed918d7e2d091262b438739d08a0b67e30ac96b196285",
+    "fresh_boxed_view_sha256": "111926f60c1ff0f01e4614f00c54c086649724e0d6c60f309423f80e58d01e84",
+    "browser_proof": {
+      "operator": "Codex root; reviewer inspected its actual calls, returned images/AX and preserved files",
+      "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+      "calls": [
+        {"region":"p4","call_id":"call_e65e3bf61b5f4bef9818492e9e444174","call_ordinal":53713,"result_ordinal":53716,"screenshot_sha256":"7e02c2e9cfea6e62c5856a46df6ad438b421f4082983e99c447cf8ac7828474f"},
+        {"region":"p5","call_id":"call_261b3076d5f341abbc6d3820577e4bee","call_ordinal":53728,"result_ordinal":53731,"screenshot_sha256":"28b0c2ede22571332e1610f3bdbe6162c9e0b7c2e5b84def9b78efe68d9c2713"},
+        {"region":"o9","call_id":"call_cb6436b25ffb42a4a0be911d04ebd105","call_ordinal":53733,"result_ordinal":53736,"screenshot_sha256":"ebcbc67fa2fe83f54700b0dd7ee592f33acbfd8a026e0635a2e414e52eaf70ce"},
+        {"region":"all","call_id":"call_d5cb3db2dc194e5f873665330ec043c5","call_ordinal":53738,"result_ordinal":53741,"screenshot_sha256":"33a4c8d184e874789a7747e1dd1c61ba3cf6f2ed38be392b9eb8dcd1032cab97"}
+      ],
+      "qualification": "Selection, pinning, context display, closing and showing all boxes were demonstrated. Physical pointer-hover was not tested. Files retain their original .png names but contain the tool's JPEG bytes. Cards partly occlude the art in selected views; the separate all-extents view is unobscured. The submitted manual view still displays provisional/not-started status; this decision does not claim that canonical/gallery integration has occurred."
+    }
+  },
+  "production_review": {
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-15-18-01a2604e-f9d0-75e3-8c82-169db53dda26.jsonl",
+    "author_thread_id": "01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "author_turn_id": "01a26085-d6d7-7fc1-90e0-f72b3345db43",
+    "native_observation": {"call_id":"call_bed28c26191b4843ac01a3271dc546e4","call_ordinal":1169,"successful_result_ordinal":1174,"images":3},
+    "manual_interval_add": {"call_id":"call_0dae328754e84a44800aa7cf63a56d24","call_ordinal":1182,"completed_ordinal":1183,"successful_result_ordinal":1185},
+    "read_only_measurement": {"call_id":"call_d53a176a64134feea5de7fe4b6fd6d17","call_ordinal":1189,"successful_result_ordinal":1192},
+    "native_source_add": {"call_id":"call_81f58630396d4de6bc71844434e50c80","call_ordinal":1212,"completed_ordinal":1213,"completed_line":1214,"event_id":"exec-efd8a6d0-b62a-437f-a925-fefa66a3901f","successful_result_ordinal":1215},
+    "literal_replay_bytes": 27659,
+    "literal_replay_sha256": "16082feeba45a668128b6053f2f75effadf8e3ebca4f640b4c437c219d06b564",
+    "verify_codex_authorship": {"passed":true,"line":1214,"ordinal":1213},
+    "disclosed_render_offset_error": {"wrong_call_id":"call_d1a583278df744669bb9ed15592a0ef5","wrong_call_ordinal":1136,"wrong_result_ordinal":1139,"wrong_piece_id":"aahub-mlt:a3dc54eb083b5bd37c423775a4329377:174","correct_call_id":"call_59f66d5233b645ed8a018ddac0a278af","correct_call_ordinal":1162,"correct_result_ordinal":1165,"qualification":"Wrong media generation is retained as an audit limit, not counted as this piece's observation or semantic authoring. Correct render preceded the three-image observation and literal source Add."},
+    "qualification": "No author self-approval or invented Claude hook receipt/ACK. One literal native Add is the inspected semantic production."
+  },
+  "mechanical_validation": {
+    "objects": 10,
+    "passages": 6,
+    "exact_spans": 98,
+    "stored_extents": 16,
+    "relations": 7,
+    "all_span_strings_match_complete_rows": true,
+    "all_extents_and_sizes_match_saved_advance_unions": true,
+    "annotation_validation_errors": [],
+    "operator_link_errors": [],
+    "boxed_view_warnings": [],
+    "qualification": "Integrity checks only; direct visual and evidential review above determines acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/boxed-view.html",
+    "boxed_view_sha256": "111926f60c1ff0f01e4614f00c54c086649724e0d6c60f309423f80e58d01e84",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/browser-p4.png",
+    "browser_machinery_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/browser-p5.png",
+    "browser_caption_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/browser-o9.png",
+    "browser_unobscured_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/browser-all.png",
+    "independent_objects_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/independent-objects-boxes.png",
+    "independent_passages_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/independent-passages-boxes.png",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-0194787a-0190-01/files.sha256.json",
+    "preservation": "49 snapshot files including exact source/request/native/overlay/legacy/complete rows/glyph advances/original context and review/pinned vocabulary/full applicable references/actual producing events/fresh projections/browser images, AX texts and actual parent calls/results. Relocated boxed HTML changes asset/gallery references and binding metadata only; original submitted HTML is retained."
+  },
+  "limits": "Acceptance binds only the exact annotation hash above. It does not supply original operator approval, artist process, physical hover proof, performance, motion, light, exact hardware engineering, deletion tests or runtime contact. New annotation bytes require fresh independent review. This reviewer did not alter the author's source, canonical corpus, guards, staging or commits."
+}

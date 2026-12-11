@@ -1,0 +1,67 @@
+{
+  "request_id": "req-20261209-codex-R009-01",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:9",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R009.json",
+  "annotation_sha256": "6c4b84a4fd0365e71e459ec15e78839b8c1b7346bf278681799f028a2d4d23c1",
+  "reviewed_at": "2026-12-09T23:52:24Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact R009 submitted bytes: complete17 native rows, full native and original no-rectangle overlay, all3 objects/3 passages and their full exact spans, global fields,2relations and original operator note. This is a static corpus annotation approval; the operator's requested animated grass is an outstanding transfer requirement, not motion shown by this source.",
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "method": "Reviewer personally opened full native0009.png and original operator overlay, read all17 rows, complete candidate and original physical verdict1244. Personally inspected author's actual browser p2/p3 captures and independently rendered/opened a hash-labelled comparison containing all6 stored extents plus p2 exact paper spans. Own browser attachment remains unavailable; no direct reviewer-operated R009 browser interaction or pointer-hover proof is claimed. Semantic source, guards and canonical records were not edited by reviewer.",
+    "findings": [
+      "The organized upper courses and central paper opening support a sunset-like reading, while exact physical sun/glow interpretation remains uncertain. No outlined closed sun disc is invented.",
+      "The sea/shore source-page title remains context. The operator's exact written sunset-over-grassy-field note supplies the grass interpretation; generic page category does not override that source note or manufacture individual stems.",
+      "Sky uses two semicolon courses, seven contiguous colon courses, a spaced-colon course and a spaced-period course. The central unprinted intervals expand then contract, and their neighboring run endpoints make the paper shape readable without a separate outline.",
+      "The paper selection preserves the literal row7 ASCII space among its fullwidth spaces. The annotated intervals, their measured x positions and the uncertainty about a physically closed sun agree with the native rows.",
+      "Lower quote/tilde courses and deeper semicolon/comma/period/underscore groups cooperate across rows11-16 with gaps. The description explains those actual courses and neighboring-row differences rather than inventing overlapping tufts, a physical support relation, or an observed sway cycle.",
+      "The exact whole-entry yes note and empty original rects are preserved. The note requests animation, probably by a static glyph cycle; no frames, timing, phase, demonstrated animation or multi-size correspondence is inferred.",
+      "Technique passages connect these observed sky/field/paper arrangements to the exact art-construction2.1, glyphs-materials-tone mark-purpose test, vegetation-and-ground landscape guidance and annotation-transfer-index R9 qualification. The T73 cloud rejection is correctly not imported into this source."
+    ]
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0009.png",
+    "native_image_sha256": "62b83600d6571cf7de4f7ae3374a4f3143d3577b26927efdac92728af0242606",
+    "original_overlay_sha256": "2e27bfbc20436ce20e5045db14e7305ec6fa7a1fcd54528c12c066170ae1c098",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "original_fresh_boxed_view_sha256": "790923b9a8f36e8e424d5a22404b99faf367d9116d3732014bb2bf853d8a7e33",
+    "browser_capture_production": "Author session line30391/ordinal30390/call_6c834b0a126740bda827fc7fbd51847f selected p2 and saved actual browser screenshot; line30398/ordinal30397/call_ae718c6345f242eeb98b6886c8d9f1fa selected p3 and saved actual browser screenshot. Both PNGs were independently opened by reviewer. These are region-picker/pinned-card captures, not proof of physical pointer hover.",
+    "hash_binding": "Fresh viewer regions.json contains exact annotation hash6c4b84a4fd0365e71e459ec15e78839b8c1b7346bf278681799f028a2d4d23c1 and all6 submitted regions. The approved relocated HTML adds only a visible hash paragraph and co-located asset references; exact original HTML is separately retained."
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_observation_call": "1-based line30220/ordinal30219/call_3fb2a31d4a5249ca82b3ee50a9254535; native and original overlay view_image plus all17 rows and physical verdict1244 read",
+    "native_observation_result": "1-based line30226/ordinal30225; actual successful native and overlay input_image blocks and row/operator text output",
+    "native_add_call": "1-based line30324/ordinal30323/call_3976927cc35c4514b7c7c3c0a6f0861e; literal tools.apply_patch source addition",
+    "native_add_result": "1-based line30325/ordinal30324/FileChange exec-46148275-8266-4f7e-8c97-0ba0173cfa79 completed with successful stdout; exact full content hashes to the submitted annotation hash",
+    "replay_exact": true,
+    "replay_check": "Independently ran verify_codex_authorship against actual author log, source bytes, native image and authorized root thread; returned line30325/ordinal30324. Personally read source-producing calls and actual completed result. Selected central intervals were literal authored choices before scripts printed their measurements; no script chose semantic groups, labels or spans.",
+    "limits": "Scripts measured manually supplied intervals, read source rows, validated and rendered saved labels. Initial legacy object-only render was at an incorrect output filename; it is not counted as the successful universal viewer. Actual later write_view output and browser p2/p3 captures supplied the fresh6-region view. No Claude receipt, motion test or fabricated review acknowledgement is asserted."
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "all_exact_span_text_matches": true,
+    "all_six_span_extent_unions_match": true,
+    "geometry_warnings": [],
+    "qualification": "Mechanical hashes, row-text matches and bbox unions are integrity checks; the personal visual/source/technique review above establishes this annotation decision."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R009-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R009-01/boxed-view.html",
+    "boxed_view_sha256": "2af2fdd7b97038d7bfdca03d2e363b8cecae2fadef439676e2a046534acb8370",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R009-01/browser-p2.png",
+    "field_screenshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R009-01/browser-p3.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-codex-R009-01/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "regions.json", "native-rows.txt", "operator-event.json", "boxed-view-original.html"]
+  },
+  "next_action": "Integrate only this exact approved hash through the guarded single-piece path, preserve original source/category/note and explicit motion limitation, then refresh the gallery. Continue serial manual annotation; do not replace remaining reinspection with source-recovery counts."
+}

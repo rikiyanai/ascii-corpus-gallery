@@ -1,0 +1,47 @@
+{
+  "request_id": "req-20261208-0020-P493",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:493",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0493.json",
+  "annotation_sha256": "9d0169cf84b4e13f4806df7b587bc5dfb9c518a902458a3f6e007e185de0c644",
+  "reviewed_at": "2026-12-08T13:41:32.799793+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only. Leaf/drop identity is informed by the source title; large blank-pocket, curled-tip and run-off/splash/edge readings retain their alternatives. This still establishes no temporal timing, lifecycle or LOD-transition behavior.",
+  "resolved": [
+    "P493-D1: five glyphs (. ﾟ 。 о ○) distinguished from four occupied rows13/14/15/17 and one fully blank row16; p7/p6 no longer claim blank rows between every stage. Visible increasing ink spacing is distinguished from timing."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0493.png",
+    "native_image_sha256": "b4cc86c62857eb2ac846e80ea0fbd18619513e5d13424dd4c7a86d3926da7a0c",
+    "directly_viewed": "Personally opened full native P493, original L1225 rectangle overlay, full exact-hash boxed req0019 screenshot and native-source4x blob/tail/drip crop; read all18 exact rows, all12 objects and7 passages with every stored span, relations, uncertainties and operator links. For req0020 verified native hash unchanged, checked every changed phrase and exact4-Edit byte reproduction, and opened updated boxed screenshot. Unchanged visual findings carried forward explicitly.",
+    "construction": "Long oblique leaf plane is bounded by stepped slashes and lower return, with repeated semicolon/quote tone interrupted around separate ring/capsule droplets and a larger uncertain paper pocket. Tail strokes at the open corner remain an uncertain composite with explicit alternatives. Below it the five glyphs grow from a point to rings with increasing visible separation. These are retained as a cooperating static construction, not asserted animation frames.",
+    "operator_scope": "Original L1225 whole-entry yes/empty note and exact special effect cobination useful label including trailing space preserved. The rectangle selects ´ plus the drip glyphs, including both ﾟ and 。 on row14; p6 preserves this mixed glyph group, not a whole-object boundary. No approval extends to the other leaf/droplet regions by inference."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected every actual root call from native image Read13:35:36.403Z through first submission13:37:32.405Z and the correction after decision Read13:39:23.650Z. Native image/rows/full-record/crop Reads precede native hand Edits. Shell commands only read/crop/check/render/hash; no script selected semantic groups or wrote labels/spans and no agent dispatch in this serial pass.",
+    "revision_integrity": "Applied the four successful actual native correction Edits in memory to preserved req0019 bytes; reproduced final req0020 SHA 9d0169cf84b4e13f4806df7b587bc5dfb9c518a902458a3f6e007e185de0c644 exactly. Objects, relations, original operator links and every passage span are unchanged. Only LOD wording, p7/p6 descriptions and correction-history metadata changed.",
+    "specific_checks": "All stored own-span bboxes/widths matched the native glyph map; source spans and operator selection validated read-only. Semantic judgement came from direct native/crop/boxed inspection, not validation cleanliness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 947,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0020-P493/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0020-P493/boxed-view.html",
+    "boxed_view_sha256": "2d1469dd63c2bde7f578a2c077919c272dee2d0b9a36053916da4b4856571737",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P493.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P493-req0020.png",
+    "previous_decision": "req-20261208-0019-P493"
+  },
+  "next_action": "Merge only this exact source/decision via merge-reviewed. Folder boundary is not completion: continue next pending piece in the existing saved serial plan with native image/rows and hand Edits, submit boxed/hash request and wait. No agents or script semantic generation/writes."
+}

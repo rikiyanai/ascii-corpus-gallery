@@ -1,0 +1,54 @@
+{
+  "request_id":"req-20261211-codex-parallel-d0b4ab5a-0060-02",
+  "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:60",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0060.json",
+  "annotation_sha256":"27140fd48b1d8df2959a7151e548c3c15c0681dc56bfa93873cf44092edc3f0e",
+  "annotation_bytes":21769,
+  "author":"Codex parallel /root/author_hands_004",
+  "author_agent_id":"/root/author_hands_004",
+  "author_thread_id":"01a2604e-753e-7b11-90e5-04d551306d78",
+  "decision":"accept",
+  "status":"codex_review_approved",
+  "reviewer":"Codex independent reviewer /root/author_e168",
+  "reviewed_at":"2026-12-11T10:10:29Z",
+  "time_source":"Actual clock.curr_time returned UTC immediately before this native immutable decision Add.",
+  "independent_review":{"agent_id":"/root/author_e168","thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","author_agent_id":"/root/author_hands_004","different_author":true,"full_source_and_visual_review":true},
+  "supersedes":{"request_id":"req-20261211-codex-parallel-d0b4ab5a-0060-01","decision_sha256":"e4d14ddcc920cec5ecbc77c8f1b7bc3d640a1c6a442bd4b07d33b122bd50f23e","old_annotation_sha256":"37db82fb7e1c68000b810d1fa4089e9558517cd29cc8e68bd0b55e4703bccfdd","scope":"New source hash corrects sole established p2 direction defect. Historical01 rejection and all evidence remain immutable; no acceptance of old bytes."},
+  "findings":[
+    "P2 now correctly says steps right: selected r2[31,32) fullwidth slant begins x329, r3[29,30) begins x346 followed by low underscore x362. Full current native, decoded fresh author image, all11 rows and complete seven-object/five-passage independent boards personally reopened; full current annotation reread. Only p2.description changes from steps left to steps right, with all57spans/12extents/2part_of and every other field exact unchanged.",
+    "Qualified extended hand and digit-like courses, upper entry/arc/ellipsis/inner cue/right return, protected paper and unresolved lower fragments remain supported. Central caption-supported constructed 貫手 and right 四本/reading marks are lettering; adjacent accents are not forced fingers/creases. Named digits/count/handedness/palm-back/action/contact/material/shadow remain unresolved. AA159 pinky correction is source-specific. No substantive blocker remains established.",
+    "Retained01 complete original/native/legacy/overlay/neighbor/source/operator/current-reference review is carried honestly, not falsely repeated. Exact original60/current/legacy text matches d8241f3a…; original event scan empty and q7206nullhuman do not confer approval. Legacy agent thumb/thrust/no-cap/runtime recipes remain unadopted. Current15 routed skill copies match installed owner; actual fresh versus continuing read limits preserved.",
+    "Actual original nativeAdd23223/FC23224/success23226 exactly reconstructs old bytes; hand endpoint note23132/23133 precedes same-call supplied measurement23136. All281 original raw events/13 original payloads remain verified. Actual02 Read23860/result23864 contains full01 decision and REVIEW; native23868/result23872 byteequal. LiteralUpdate23876/FC23877ordinal23876/success23879 replays exact current bytes from old snapshot, and parsed delta is sole wording field. Full72author manifest and105old reviewer files verified. Failed notes replacement23904/23907 was nonmutating, separate current note23911/23915 retained. No script semantic source editing or selection established; helper eligibility is not visual acceptance.",
+    "Fresh reviewer b7a5a9a8… root contains literal current hash, valid local native/regions/correct Gallery and all12 exact saved records. Actual parent navigation88629/88632, p2 selection88634/88637, p4 selection88639/88642 and Close/Showall/heading88644/88647 independently archived. Three actual JPEG payloads equal saved images and each fullAX saved string occurs verbatim in corresponding result. Personally opened/read all three. Selected right cards occlude the right slant/lettering; final closed-all whole native/all12extents unobscured. Stale p4 pin AX text after Close is disclosed; no visible card or controlled physical-hover/everyselector claim."
+  ],
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0060.png",
+    "native_image_sha256":"231f653b3976d82fe2e1d894d4a26f18bd39d254e2278ba5374a715c29657ac0",
+    "complete_rows":11,"objects":7,"passages":5,"spans":57,"extents":12,"relations":2,
+    "fresh_boxed_view_sha256":"b7a5a9a800113adccee953a749e390d22a6af5ce697e3f269f74d092ee2890a8",
+    "review_scope":"Independent exact revised annotation acceptance; original operator/physical technique/LOD/runtime approval not supplied.",
+    "browser_operator":"Parent /root using actual iab3/tab40; reviewer independently audited returned bytes/fullAX and personally opened captures.",
+    "browser_selectors":["p2","p4","closed-all"],
+    "browser_limits":"Selected cards occlude right slant and lettering. Final closed-all exposes entire native/all12extents; stale pinned AX text remains without card. No controlled physical hover or everyselector test."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0060-02/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0060-02/boxed-view.html",
+    "boxed_view_sha256":"b7a5a9a800113adccee953a749e390d22a6af5ce697e3f269f74d092ee2890a8",
+    "snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0060-02",
+    "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0060-02/REVIEW.md",
+    "review_sha256":"1da0b4f6a03f4fe34ddef62738c2b34a602773b5d2dbb395ffe5423ac498d072",
+    "revision_audit":"independent-revision-audit.json",
+    "actual_original_production":"actual-production-calls-results.json",
+    "actual_revision_production":"actual-revision-lifecycle-calls-results.json",
+    "actual_browser":"actual-browser-calls-results.json",
+    "browser_byte_audit":"browser-byte-audit.json",
+    "checks":"independent-checks.json",
+    "original_context":"independent-original-context.json"
+  },
+  "limits":[
+    "This decision binds only exact27140fd4…source. Original01/source/request/decision/snapshots remain preserved, with no retroactive acceptance.",
+    "No new original human approval, named-digit map, physical action/contact/force/material/shadow/source-photo/process/removal/LOD/animation/renderer/FPS result.",
+    "Reviewer changed only isolated evidence and immutable decision, not source/canonical/sharedmetadata/queue/gallery/skills/guards/staging/commits. Parent alone integrates."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "request_id": "req-20261208-0113-R09",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:513",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0513.json",
+  "annotation_sha256": "d1b6b340c18d2bc882d1cdc92265c603f250b03ae888e4c2a130b6501ac7d4e6",
+  "reviewed_at": "2026-12-08T22:58:45.250272+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personal full0112 review: complete24-row native/original overlay/approval close-up, full exact rows, all17objects/sixpassages/spans/global fields/relations/operator evidence, three region crops and boxed screenshot. Fresh0113 review: new eye6x crop, full changed eye/whole-caption/uncertainty/history fields, exact conserved object/span/other-passage/evidence comparison and fresh hash-bound0113 boxed screenshot.",
+  "resolved": [
+    "R09-eye-word-iris-overclaim resolved. Eye words now described as upper marks over bracketed horizontal =/== bars; no resolved iris opening claimed. Narrowed/closed-lid versus dark eye-band role remains explicit uncertainty. Skill eye-word comparison retained without importing the skill example iris anatomy.",
+    "Six passages give actual cooperating hair courses/turns/paper, differentiated eye bands, dotted nose/base and mouth, shared hair/cheek boundary, uniform bounded garment hatch/neckline paper and tapering colon strap/hardware. The single-slash hatch is distinguished from the skill two-glyph recipe.",
+    "Approval image scope is limited to the visible head/upper garment; lower garment and buckle not shown. Native/bundle/index identity preserved with manifest limits. Archive Richie Kotzen caption is attribution only; photo unresolved; no tracing/motion/LOD-series claim.",
+    "All17objects, exact spans, passages p2–p6, relations and original operator links conserved from personally reviewed0112. One native Write+six successful literal Edits replay exactly to d1b6b340; failed caption Edit skipped, later successful literal replacement verified. No scripted semantic label/span construction or edits found."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0513.png",
+    "native_image_sha256": "03f1c2bca6e99bc05a4cf3902c4237240e2b3c255752d285f1c8d468bd33841f",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r09_face.png",
+      "scratchpad/root/r09_body.png",
+      "scratchpad/root/r09_strap.png",
+      "scratchpad/root/r09_eyes.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_018HZRK1oZ4BwwX5QDKJFcb4",
+      "toolu_01J2kDJuUEq4qcrT6Q52BLTF",
+      "toolu_01GJcqEAsCr95zJUvaLXGxMu",
+      "toolu_01LQTmVyKDx15mKEvvrvXKd8",
+      "toolu_014cyciZGT8MdJLRr8ALgB9T",
+      "toolu_01LwXrgnxRc5pCSVWV3RnHc6",
+      "toolu_01Bws5mDsduXiHNCG4Pi1kU3"
+    ],
+    "checks": [
+      "Actual rejection Read22:56:15.788Z, eye crop made22:56:20.577Z and native Read22:56:21.726Z precede the hand revision.",
+      "Full actual iv513.py and bbox helper inputs inspected: manually typed intervals measured/checked only; no semantic output serialized.",
+      "Source native Write22:53:38.846Z and six successful literal Edits through22:56:54.828Z replay exactly. Failed caption Edit toolu_01WkZPACyf9hVYjyTSF8afSh changed nothing, read-only Grep located text before successful replacement.",
+      "Subsequent validator/render calls do not modify semantic source; final boxed render follows successful caption edit."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "925 ink,0 unowned/nonancestor sharing/child outside parent per existing read-only checks; mechanical integrity is not visual proof."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0113-R09/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0113-R09/boxed-view.html",
+    "boxed_view_sha256": "7e31ab823b2ef701c2567591dde8e4b545beb370d027533346f6ae0099b2d3bf",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R09-513-req0113.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R09-513.html"
+  },
+  "next_action": "Read this decision, standalone guarded merge-reviewed at exact approved hash, continue serial /goal to next skill-priority work. If using musician390 Muse candidate, heed STATUS: eye sides reversed, brow claims contradictory, no measured removal/continuation test. Independently inspect actual images/full rows/skill and hand-label one; submit exact hash and wait. No retired workers or guard changes."
+}

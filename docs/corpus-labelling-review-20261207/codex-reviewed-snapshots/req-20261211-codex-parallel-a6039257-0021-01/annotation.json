@@ -1,0 +1,125 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:21",
+ "aliases":["E21","resK-21","res21"],
+ "inspected":{"media_viewed":["complete859x430current native","complete859x407legacy","unmarked native-equal overlay","all23complete rows","originalaa21/reconciliation/originaloperator1639/directhistoricalcaption"],"overlay_observation":"Original event1639 has empty rectangles. Identity overlay retains the full native drawing; no operator selection is inferred from annotation extents."},
+ "native_size":{"rows":23,"width_px":859,"height_px":430},
+ "whole_picture":{
+  "caption":"A smoke-like lobed effect field spreads across the lower left and center beside interrupted rectilinear architectural framing on the right. Diagonal slash and angular accent courses enter the field from the open upper area. Several separate polygonal forms remain in surrounding paper. An explosion/breach reading is supported by the whole graphic and source context, while precise physical flow, materials and event sequence remain unresolved.",
+  "subjects":["lobed smoke-like graphic field","diagonal streak and angular accent courses","hooked horizontal effect edges","interrupted architectural frames","detached angular forms"],
+  "subjects_canonical":["effect.explosion","effect.smoke","architecture.wall","uncertain"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"Static23row effect/composition. The architectural frames are page-aligned while the effects include oblique courses; no calibrated perspective, camera, physical blast direction or event timing is established."},
+  "composition":"Long sparse diagonals descend toward a broad low dotted field. Its scalloped lower turns and angular internal interruptions contrast with the right-hand frames, repeated straight uprights and isolated polygonal forms. The selected groups document useful cooperating constructions without assigning every speck to an exclusive owner.",
+  "tone":"Spaced low dots organize the center-left effect field, with occasional colons, commas and taller angular marks interrupting it. Tone stops or changes against scalloped boundaries, bracket-like interior turns and long horizontal hooks. It is not uniformly all dots, a material-density measurement or proof of physical airborne debris.",
+  "negative_space":"Preserve the broad upper paper, intervals between diagonal courses, pale interiors of the detached forms, gaps between architectural parallel strokes, and the open pockets beneath the scalloped lower contour. Contextual extents do not fill those intervals or define complete silhouettes.",
+  "source_section":"Original 爆発・煙 / 汎用AA/エフェクト/爆発・煙; original operator eventsection【爆発】. Source context aids recognition, not automatic glyph classification.",
+  "source_notes":"Original operator physicalL1639 at2026-10-09T15:13:43.793Z gives whole-entryYES, empty note and empty rects. No specific reason, selected technique or region approval is supplied. Historical resK21 render-caption describes leftward blast/debris, universal same-way lean and renderer streamer/dot-density prescriptions; those are agent commentary, not adopted physical/process/runtime evidence. Actual V/W/Ⅳ and slash relationships are read from original rows rather than that universal caption.",
+  "lod":"One original static drawing. Current18px and legacy17px row-pitch views preserve the same text; they are not observed temporal or LOD variants. No tested removal, motion trajectory, material substitution, physical simulation, tracing/photo/artist-process or renderer acceptance is claimed."
+ },
+ "objects":[
+  {"oid":"o1","label":"center-left lobed dotted effect field and lower scalloped turns","canonical":"effect.smoke","part_of":null,"view":"raw","bbox_px":[8,170,531,350],"rows":[9,18],"size":{"rows":10,"width_px":523},"uncertain":true,"spans":[
+   {"row":9,"col0":27,"col1":29,"text":"／("},
+   {"row":10,"col0":24,"col1":44,"text":"７(　／.　.　. ､ 　 ’ 　 ／("},
+   {"row":11,"col0":11,"col1":52,"text":"／(　 　/　Ⅳ　　 ７.　.　.　.　.　.　＼_　／.　. :.　 ,　　 ／"},
+   {"row":12,"col0":5,"col1":50,"text":"/　’／. .　ⅥV　 ⅣW　,　 .　「.　.　.　.　.　.　.　.　.　.　し　 ／"},
+   {"row":13,"col0":0,"col1":62,"text":". 　.　/:.　.　.　.　.　.　Ｗ..　.　V:..　.　」 .　.　.　.　.　.　.　.　.　.　.　く＿＿＿＿＿"},
+   {"row":14,"col0":0,"col1":58,"text":":.　.　.　,　⌒7.　.　.　.　.　.　.　.　.　「.　.　.　.　,　.　.　.　／.　.　.　て￣￣￣￣"},
+   {"row":15,"col0":2,"col1":62,"text":": .／　　く　　 〃　.　.　.　.　.　「. .　,　. _ ./ .　.　.:／:.　.　.　r'⌒､　て＿＿＿＿"},
+   {"row":16,"col0":0,"col1":61,"text":". ／　　　　､　 /'　　　　 ’　　　「　　　r ' ./ ￣￣｀ヽ_ .　 ．　!_ ／}.　.　.　r ⌒　　　￣"},
+   {"row":17,"col0":7,"col1":49,"text":"Ｙ 　 ⌒　-､　　 　,⌒ヽ_ノ　 　 　 　 　 　 ｀ヽ　.　￣.　.　.　／"},
+   {"row":18,"col0":16,"col1":50,"text":"＼_ノ　　　　　　　 , -､ 　　　 　 　),　⌒ヽ_r <⌒ヽ"}
+  ],"description":"A broad low-dot field faces pointed slash/parenthesis shoulders, internal bracket-like changes and unequal rounded lower turns. Paper remains between the lower scallops and inside the pale field. Smoke-like graphic identity is supported, while precise substance, physical volume and emission sequence remain qualified; selection includes neighboring accents for context."},
+  {"oid":"o2","label":"oblique slash, seven and Roman-letter accent courses","canonical":"effect.motion","part_of":null,"view":"raw","bbox_px":[115,80,313,242],"rows":[4,12],"size":{"rows":9,"width_px":198},"uncertain":true,"spans":[
+   {"row":4,"col0":24,"col1":25,"text":"/"},
+   {"row":5,"col0":24,"col1":25,"text":"/"},
+   {"row":6,"col0":22,"col1":23,"text":"7"},
+   {"row":7,"col0":23,"col1":36,"text":"/ 　 ' ７　　　　 ／"},
+   {"row":8,"col0":23,"col1":35,"text":"/　 '　７ 　 ’　／"},
+   {"row":9,"col0":18,"col1":29,"text":"V　 ’　７　　 ／("},
+   {"row":10,"col0":19,"col1":28,"text":"Ⅳ　 ,　７(　／"},
+   {"row":11,"col0":16,"col1":23,"text":"/　Ⅳ　　 ７"},
+   {"row":12,"col0":13,"col1":19,"text":"ⅥV　 ⅣW"}
+  ],"description":"Separated narrow / and7 strokes approach wider ／ and７, then V/Ⅳ/ⅥV/ⅣW create angular forks and notches near the dotted field. The whole arrangement suggests a directional effect gesture; not every arm leans the same way, and no measured physical vector, projectile track or frame sequence is established."},
+  {"oid":"o3","label":"right-side horizontal hook edges beside curled punctuation","canonical":null,"part_of":null,"view":"raw","bbox_px":[379,242,500,314],"rows":[13,16],"size":{"rows":4,"width_px":121},"uncertain":true,"spans":[
+   {"row":13,"col0":56,"col1":62,"text":"く＿＿＿＿＿"},
+   {"row":14,"col0":53,"col1":58,"text":"て￣￣￣￣"},
+   {"row":15,"col0":52,"col1":62,"text":"r'⌒､　て＿＿＿＿"},
+   {"row":16,"col0":43,"col1":57,"text":"!_ ／}.　.　.　r ⌒"}
+  ],"description":"A low underscore course, a separate high overline course and another low course start from unequal hooked glyphs; adjacent r'⌒､ and r ⌒ curl away from dotted interiors. Their page-long relation reads as stretched effect edges, not an identified nozzle, tested opening normal or physical attachment to one architectural edge."},
+  {"oid":"o4","label":"selected upper-right architectural frame packet and parallel strokes","canonical":"architecture.wall","part_of":null,"view":"raw","bbox_px":[626,8,742,134],"rows":[0,6],"size":{"rows":7,"width_px":116},"uncertain":true,"spans":[
+   {"row":0,"col0":73,"col1":77,"text":"_＿l|"},
+   {"row":1,"col0":70,"col1":78,"text":"i|￣|!￣|!"},
+   {"row":2,"col0":73,"col1":81,"text":"ｉ|＿|!＿|!"},
+   {"row":3,"col0":59,"col1":66,"text":"i|　　　|!"},
+   {"row":4,"col0":63,"col1":75,"text":"l|　　　i|＿＿|＿_"},
+   {"row":5,"col0":64,"col1":76,"text":"i|　　 　 ￣￣￣|!"},
+   {"row":6,"col0":60,"col1":74,"text":"i|　　|┌‐ | ― ┴‐"}
+  ],"description":"Thin parallel i/l/|/! strokes and short high/low rules form rectangular framing packets, with open paper between repeated boundaries. They support a built wall/frame reading in the scene; exact building layout, window function, material and structural damage mechanism remain uncertain. Context selection jumps among related frame fragments rather than bounding a whole building."},
+  {"oid":"o5","label":"separate upper-left and lower-center angular forms with pale interiors","canonical":"effect.particle","part_of":null,"view":"raw","bbox_px":[129,8,298,386],"rows":[0,20],"size":{"rows":21,"width_px":169},"uncertain":true,"spans":[
+   {"row":0,"col0":17,"col1":21,"text":",⌒>、"},
+   {"row":1,"col0":11,"col1":17,"text":"/_／ r'"},
+   {"row":2,"col0":13,"col1":15,"text":"￣￣"},
+   {"row":19,"col0":23,"col1":27,"text":"/￣ 7"},
+   {"row":20,"col0":25,"col1":28,"text":"L_／"}
+  ],"description":"Two spatially separate compact forms combine angled sides with distinct caps and lower returns around pale paper. They are particle/debris-like graphic accents in the effect scene; exact material, source object, rotation and flight path are unresolved. One shared contextual extent does not make them one object."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots","bounded_tone"],"bbox_px":[8,170,531,350],"size":{"rows":10,"width_px":523},"operator_rect":null,"uncertain":true,"spans":[
+   {"row":9,"col0":27,"col1":29,"text":"／("},
+   {"row":10,"col0":24,"col1":44,"text":"７(　／.　.　. ､ 　 ’ 　 ／("},
+   {"row":11,"col0":11,"col1":52,"text":"／(　 　/　Ⅳ　　 ７.　.　.　.　.　.　＼_　／.　. :.　 ,　　 ／"},
+   {"row":12,"col0":5,"col1":50,"text":"/　’／. .　ⅥV　 ⅣW　,　 .　「.　.　.　.　.　.　.　.　.　.　し　 ／"},
+   {"row":13,"col0":0,"col1":62,"text":". 　.　/:.　.　.　.　.　.　Ｗ..　.　V:..　.　」 .　.　.　.　.　.　.　.　.　.　.　く＿＿＿＿＿"},
+   {"row":14,"col0":0,"col1":58,"text":":.　.　.　,　⌒7.　.　.　.　.　.　.　.　.　「.　.　.　.　,　.　.　.　／.　.　.　て￣￣￣￣"},
+   {"row":15,"col0":2,"col1":62,"text":": .／　　く　　 〃　.　.　.　.　.　「. .　,　. _ ./ .　.　.:／:.　.　.　r'⌒､　て＿＿＿＿"},
+   {"row":16,"col0":0,"col1":61,"text":". ／　　　　､　 /'　　　　 ’　　　「　　　r ' ./ ￣￣｀ヽ_ .　 ．　!_ ／}.　.　.　r ⌒　　　￣"},
+   {"row":17,"col0":7,"col1":49,"text":"Ｙ 　 ⌒　-､　　 　,⌒ヽ_ノ　 　 　 　 　 　 ｀ヽ　.　￣.　.　.　／"},
+   {"row":18,"col0":16,"col1":50,"text":"＼_ノ　　　　　　　 , -､ 　　　 　 　),　⌒ヽ_r <⌒ヽ"}
+  ],"glyphs":"／( and７( into spaced low dots; 「/」 interruptions; ⌒7, r'⌒､, ￣￣｀ヽ_, Ｙ/⌒-､/,⌒ヽ_ノ and ＼_ノ",
+   "description":"The upper ／( and７( shoulders face spaced low dots and separate high ’ accents. Neighboring ＼_ and ／ turns create a notch before further dotted paper; row12's 「 andし articulate interior and boundary changes without enclosing every dot individually. Lower rows shift the bracket-like cue 「 leftward while ⌒7, く and r'⌒､ interrupt the field. The long ￣￣｀ヽ_ course faces the next row's ,⌒ヽ_ノ and later ＼_ノ, producing unequal scalloped pockets with open paper between them. The field is mostly low dots but includes colons, commas, V/W marks and boundary strokes; it is not a uniform density swatch. Compare proportional-sjis§15.7items1–3 specifically for contour-led lobes and bounded fields, glyphs-materials-tone§4.4 endpoints/altitude/paper and §8 mark-purpose. Bare wholeYES is preserved with no local rationale; no removal test, physical density, emission process or speed is inferred.",
+   "skill_references":["proportional-sjis.md — §15.7items1–3: contour-led lobes and field organization; boundaries/transitions may be open and purposeful tone need not be stripped.","glyphs-materials-tone.md — §4.4items1–4 and §8 Mark-purpose test: adjacent turns, low dot versus taller marks and protected paper carry this field, not a universal dot-density rule.","rounded-constructions.md — Transfer/chained scallops: compare unequal caps, returns and neighboring paper rather than forcing every lobe into an independent closed circle."]},
+  {"pid":"p2","depicts":["o2","o1"],"roles":[],"plan_functions":["gesture","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[115,80,313,242],"size":{"rows":9,"width_px":198},"operator_rect":null,"uncertain":true,"spans":[
+   {"row":4,"col0":24,"col1":25,"text":"/"},
+   {"row":5,"col0":24,"col1":25,"text":"/"},
+   {"row":6,"col0":22,"col1":23,"text":"7"},
+   {"row":7,"col0":23,"col1":36,"text":"/ 　 ' ７　　　　 ／"},
+   {"row":8,"col0":23,"col1":35,"text":"/　 '　７ 　 ’　／"},
+   {"row":9,"col0":18,"col1":29,"text":"V　 ’　７　　 ／("},
+   {"row":10,"col0":19,"col1":28,"text":"Ⅳ　 ,　７(　／"},
+   {"row":11,"col0":16,"col1":23,"text":"/　Ⅳ　　 ７"},
+   {"row":12,"col0":13,"col1":19,"text":"ⅥV　 ⅣW"}
+  ],"glyphs":"separated / and ASCII7; /, high apostrophe, fullwidth７ and／; V,Ⅳ,ⅥV andⅣW near the field",
+   "description":"Two narrow / strokes in successive rows sit above a separate ASCII7; subsequent rows place /, high apostrophe and wider７ beside a farther ／. Lower V and Roman numeralⅣ add branching angular ink, ending nearⅥV andⅣW as the field becomes dotted. The different codepoints, advances, row shifts and paper between courses organize a slanting graphic gesture. They do not all form one straight parallel line: V/W have opposed arms, and the historical universal same-way-lean claim is not adopted. Compare proportional-sjis§15.3–6 native spacing/contextual drawing-symbol use and glyphs-materials-tone§4.4 in-place neighboring combinations; sparse-line-rules§2 describes a run's relationship but does not prove these distinct accents are one repeated unit or a physical motion trajectory.",
+   "skill_references":["proportional-sjis.md — §15.3–6: intact narrow/fullwidth advances and symbols used as drawing marks, not normalized glyph names.","glyphs-materials-tone.md — §4.4items1–4: compare actual endpoints, arm directions, ink altitude and intervening paper.","sparse-line-rules.md — §2 Spell a line as a run: inspect the real repeated/shifted relationship; this example contains distinct branching accents, not one universal repeated stroke or proven temporal sequence."]},
+  {"pid":"p3","depicts":["o3","o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[379,242,500,314],"size":{"rows":4,"width_px":121},"operator_rect":null,"uncertain":true,"spans":[
+   {"row":13,"col0":56,"col1":62,"text":"く＿＿＿＿＿"},
+   {"row":14,"col0":53,"col1":58,"text":"て￣￣￣￣"},
+   {"row":15,"col0":52,"col1":62,"text":"r'⌒､　て＿＿＿＿"},
+   {"row":16,"col0":43,"col1":57,"text":"!_ ／}.　.　.　r ⌒"}
+  ],"glyphs":"く＿＿＿＿＿ / て￣￣￣￣ / r'⌒､ beside て＿＿＿＿ / !_ ／} and r ⌒",
+   "description":"Row13 starts five low fullwidth underscores fromく; the next row'sて carries four high￣ marks, followed by anotherて with four low＿ marks one row below. The low/high/low altitude change and unequal hook positions must be read at native size, not collapsed to three copies of one horizontal rule. Adjacent r'⌒､ turns from a short upright/quote into a high arch and low comma; below it !_ ／} changes the opposite local end while dots and r ⌒ remain separated by paper. Compare glyphs-materials-tone§4.2 underscore/overscore and §4.4 local combinations with proportional-sjis§15.5 intact stroke idioms. These are stretched effect boundaries, not proof of an opening normal, wall contact, nozzle, within-glyph split or original artist workflow.",
+   "skill_references":["glyphs-materials-tone.md — §4.2 and §4.4items1–4: low underscore/high overline and adjacent hook/curl endpoints are different drawing relations.","proportional-sjis.md — §15.3–5: native advances, paper and intact multi-glyph stroke idioms; do not silently normalize high/low runs.","construction-examples.md — Cooperating joins and caps/Split-stroke ownership: adjacent contexts distinguish a turn from a physical attachment; this occurrence does not prove shared ownership or artist process."]},
+  {"pid":"p4","depicts":["o4"],"roles":[],"plan_functions":["contour","opening","protected_negative_space"],"field_tone":[],"bbox_px":[626,8,742,134],"size":{"rows":7,"width_px":116},"operator_rect":null,"uncertain":true,"spans":[
+   {"row":0,"col0":73,"col1":77,"text":"_＿l|"},
+   {"row":1,"col0":70,"col1":78,"text":"i|￣|!￣|!"},
+   {"row":2,"col0":73,"col1":81,"text":"ｉ|＿|!＿|!"},
+   {"row":3,"col0":59,"col1":66,"text":"i|　　　|!"},
+   {"row":4,"col0":63,"col1":75,"text":"l|　　　i|＿＿|＿_"},
+   {"row":5,"col0":64,"col1":76,"text":"i|　　 　 ￣￣￣|!"},
+   {"row":6,"col0":60,"col1":74,"text":"i|　　|┌‐ | ― ┴‐"}
+  ],"glyphs":"_＿l|; i|￣|!￣|! above ｉ|＿|!＿|!; i| and|!; l|/i| beside low＿ and high￣ rules; ┌‐ and┴‐",
+   "description":"The compact upper packet puts high￣ rails between paired upright/! boundaries and low＿ rails beneath. Narrow i/l and fullwidthｉ contribute visibly different placements beside |, while the larger packet leaves broad paper between its sides. Subsequent low＿＿|＿_ and high￣￣￣|! ends make broken offsets; row6 retains┌‐ and a separate┴‐ across an open interval. These real straight framed features can keep repeated uprights; they are not rounded smoke flanks described with verticals. Compare sparse-line-rules§3 straight-wall/jamb scope, proportional-sjis§15.3–4 native spacing and art-construction§2.1 protected openings. No continuous structural load path, window-glass material, cutting event or physical collapse is established by these context fragments.",
+   "skill_references":["sparse-line-rules.md — §3 Uprights, slants and rounds: straight built-frame features differ from curved/oblique effect boundaries.","proportional-sjis.md — §15.3–4: native advances and fullwidth/halfwidth paper preserve the paired frame relations.","art-construction.md — §2.1: interior supports/openings and negative shapes may carry identity; context selectors are not an exhaustive wall mask."]},
+  {"pid":"p5","depicts":["o5"],"roles":[],"plan_functions":["contour","protected_negative_space"],"field_tone":[],"bbox_px":[129,8,298,386],"size":{"rows":21,"width_px":169},"operator_rect":null,"uncertain":true,"spans":[
+   {"row":0,"col0":17,"col1":21,"text":",⌒>、"},
+   {"row":1,"col0":11,"col1":17,"text":"/_／ r'"},
+   {"row":2,"col0":13,"col1":15,"text":"￣￣"},
+   {"row":19,"col0":23,"col1":27,"text":"/￣ 7"},
+   {"row":20,"col0":25,"col1":28,"text":"L_／"}
+  ],"glyphs":",⌒>、 above /_／ r' and￣￣; separately /￣ 7 above L_／",
+   "description":"The upper-left form combines a high⌒ cap with > and low punctuation, then unequal /_／ and r' sides and a high two￣ lower course. The separated low form places / and7 around a top￣, then turns through L_／ below. The native offsets and differing cap/return spellings retain pale interiors without identical stamped silhouettes. Compare rounded-constructions Transfer for cap/flank/return relationships without forcing a round classification, and glyphs-materials-tone§4.4 endpoints/altitude/paper. They remain separate angular accents, not an established same-object rotation, debris material, physical flight or measured shape correspondence.",
+   "skill_references":["glyphs-materials-tone.md — §4.4items1–4: compare the actual cap, unequal sides, return and interior paper across rows.","rounded-constructions.md — Transfer: cooperating caps/flanks/returns and paper matter; this comparison does not force an angular form into a sphere or closed-round template.","art-construction.md — §2.1: isolated accents and their negative space contribute to the complete scene without implying physical identity or motion."]}
+ ],
+ "relations":[],"operator_links":[],"temporal_candidates":[],"vocabulary_gaps":[],
+ "uncertain":["physical smoke/debris substance, flow and blast event sequence","architectural layout, window function, frame material or structural failure mechanism","physical ownership and trajectory of detached angular forms","shared-glyph ownership or physical wall/effect contact","artist process, removal/LOD/motion/tracing/photo/renderer result"],
+ "review":{"codex_hand":{"date":"2026-12-11","worker":"Codex parallel /root/author_e168","result":"manual source candidate awaiting a different exact-hash independent reviewer","changes":["Fresh exactcanonical/continuation/inbox/outbox and8218actualClaudeWriteEditMultiEdit scan clear beforeclaim;8219 immediatelypreAdd stillclear. Root/hands/train informed of exclusiveE21reservation; other authors untouched.","Personally opened full859x430native/859x407legacy/unmarkedoverlay and read all23rows/originalaa21/reconciliation/originaloperator1639/historicalcaption/currentfullskillbindings. A later repeated direct native preview was header-like; initial full native/legacy/overlay views were complete and actual image payloads remain auditable.","OriginalwholeYES/no notes/no rectangles retained without local rationale. Historical universallean, physicalemission/density/renderer prescriptions are not adopted.","Manually selected all35intervals through a native handwritten endpoint note before read-only supplied-interval measurement; source semantic groups/labels/spans/descriptions typed literally via nativeapply_patch. Scripts render original/measure supplied endpoints/project saved fields/validate/replay only.","Actual neighboring slash/angular courses, bracket/notch transitions, scalloped returns, low/high horizontal hooks, straight framed openings and detached angular paper constructions linked to specific applicable passages. No scripted semantic classification or forced physical identification.","No canonical/sharedmetadata/gallery/guards/live skills/staging/commit change. Changed semantic bytes require a different independent exact-hash review; no selfapproval."]}}
+}

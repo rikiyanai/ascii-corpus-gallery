@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0045-T17",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:17",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0017.json",
+  "annotation_sha256": "33013ee3208128833ab35abce2f0aa12c720891296da35a1ecc806da2918e4a0",
+  "reviewed_at": "2026-12-08T16:15:50.783955+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. r1 is location-only; r2 operator-named distant falling leaf does not establish observed motion or approve all sky accents; r3 TOO STRUCUTRAL remains limited alongside retained bushy texture; r4 approves underside look within selected glyphs, not the entire trunk. Tick/mascot/foot identities keep recorded alternatives; class tags are uncertain readings, not verified identities. No temporal or cross-scale behavior established. Earlier process claims remain history, not certified.",
+  "resolved": [
+    "T17-D1: r3 scopes name lone dot and four backticks (five accents); r4 scopes name hooks/trunk/blank cells with no invented tick. Original selections intact.",
+    "T17-D2: local accent LOD distinguishes single glyphs3-12px and three two-glyph units19/24px; ear-adjacent and ground-band contexts are explicit exceptions to paper separation.",
+    "T17-D3: crown described as repeated related passage variants and a dominant rhythm, not identical units or universal glyph direction. Observed field-owned envelope and mixed operator words distinguished.",
+    "T17-D4: appended truthful history correction: selected row2blank; row9backtick occupied. Seven occupied rows3-9; p8spans/box/size unchanged."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0017.png",
+    "native_image_sha256": "16af283a234cd43e1d964e33410de71509d091b2a0cd07e2eb893faff769ec3e",
+    "directly_viewed": "Personally viewed full768x502native, original4rectangle overlay and fresh exact-hash boxed screenshot. Read all27complete exact rows, all79objects (8parents/groups plus71localchildren) with every span/semantic field, all11passages and exactspans, original event17 including4verbatim labels and selected texts, all links/relations/globals/uncertainties and full review history. Supported underside hooks, ladder trunk, interleaved foot row, dotted ground field and mascot context may stay. For req0045 read all changed fields and truthful history amendments, compared every unchanged span/child/relationship/source field, verified unchanged native hash and personally opened fresh exact-hash boxed screenshot.",
+    "construction": "Field-owned dome envelope formed by dense related 彡/У/y/hook/punctuation passages, not an added outline; underside hooks turn over trunk top. Ladder hatch trunk continues to an interleaved claw/hatch foot; ground remains a dotted field with paper intervals and mascot separate.71accents have individual one-row bounds;3two-glyph units stay intact. o8group is span-free and its bound exactly equals child union, not a single leaf LOD.",
+    "operator_scope": "Original event17 yes, empty top note and unlabelled r1, all4verbatim rect labels, coordinates and exact selected cells preserved including blank/partial/context cells. r2ground dots are context to distant falling leaf; r3retained texture and limited structure remain split; r4trunk cells remain context to hooks. No whole-object approval inferred from selection rectangles."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full native Read16:07:17.280Z, complete rows16:07:18.331Z, whole annotation16:07:20.644Z precede native edits. In-memory replay of17successful native Edits16:09:58.372Z..16:10:46.054Z against committed source exactly reproduces request. Inspected every Bash command through16:10:58.681Z: existing o8span measurement/rect-overlap only, searches for existing text/schema, validators, renderer/hash and wait. No semantic script writer/generator, class-derived new candidates or new Agent/Task dispatch observed.",
+    "correction": "Actual rejection Read16:13:01.531Z and native operator overlay Read16:13:05.201Z; complete targeted rows read16:13:06.304Z before13native hand Edits16:13:25.305Z..16:14:04.725Z. In-memory replay exactly reproduces33013ee3... . Full native and complete rows read at piece start; no fresh full-native Read claimed in correction. Grep only locates existing prose; Bash only reads, validates, renders/hashes or waits. No semantic script generator/writer or new Agent/Task dispatch in current root pass.",
+    "checks": "All79object/11passage spans unchanged by correction; original operator source fields unchanged.71children retain same chosen cells and sizes; span-free group bound matches child union. Consistency checks are distinct from visual review."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1075,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency checks only; not descriptive or visual correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0045-T17/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0045-T17/boxed-view.html",
+    "boxed_view_sha256": "122e897793d509078104e1375b3f9f08f1af55d9e2c3457ef1c9b8f70d962b27",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0017.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T17-req0045.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0044-T17.json"
+  },
+  "next_action": "Read exact decision, record exact approval and standalone guarded merge, then saved next serial T21. No new agents, semantic scripts or guard disabling; each piece submits exact-hash review and waits."
+}

@@ -1,0 +1,57 @@
+{
+  "purpose": "Reference-priority work, including unresolved mappings; no 472-record ceiling.",
+  "record_counts": {
+    "mapped_queue_work": 13633,
+    "unresolved_reference": 16,
+    "unreconciled_source_package": 1
+  },
+  "priority_group_counts": {
+    "0": 355,
+    "1": 12007,
+    "2": 1054,
+    "6": 234
+  },
+  "excluded_source_headings": 865,
+  "known_source_linked_records": 2583,
+  "known_source_linked_records_missing_from_this_queue": 0,
+  "authored_rotation_records_deferred_to_end": 234,
+  "unresolved_reference_ids": [
+    "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:120",
+    "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:145",
+    "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:204",
+    "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:369",
+    "aahub-mlt:b685f3a6d5138cc70aced415d448b373:261",
+    "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:34",
+    "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:36",
+    "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:37",
+    "aahub-mlt:e904ef092330a9da6b080c4d69b070df:43",
+    "aahub-mlt:f2c6919c2b6efd385116f35e107987b9:26",
+    "aahub-render:shingu-butsugu-mingeihin-zou/res435",
+    "aahub-render:shingu-butsugu-mingeihin-zou/res442",
+    "aahub-render:shingu-butsugu-mingeihin-zou/res452",
+    "aahub-render:te-ude-03/resK-09",
+    "aahub-render:te-ude-03/resK-154",
+    "aahub-render:te-ude-03/resK-22"
+  ],
+  "priority_order": [
+    "direct skill citations",
+    "skill source pages",
+    "historical sessions, artifacts, critiques and selected glyph groups",
+    "authored rotation GIFs and their revision/package records last"
+  ],
+  "limitations": [
+    "Records include source-package tasks and unresolved aliases; not a distinct-artwork count.",
+    "Every historical transcript and critique has not yet been recovered.",
+    "Approval, rejection and annotation status remain in original source records.",
+    "The original full queue and its 146-record unmapped supplement are preserved.",
+    "This tool authors no semantic labels, spans, boxes or review decisions."
+  ],
+  "inputs_sha256": {
+    "/Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/browse/source-headings.json": "8369b47ed0dad4dc84bb5b63d129fa79222a66ce65847f98b27aaf2f2b40240f",
+    "/Users/rikihernandez/ascii-art-archive/collections/aahub-analyses/corpus-labelling/reconciliation.jsonl": "aff7a222a23bccb184261037ad9670b4ad395b8282753b5276a235cade86200a",
+    "/Users/rikihernandez/ascii-art-archive/collections/aahub-analyses/corpus-labelling/annotations.jsonl": "5cbc83b8e6e9da9fee00dd8856faec807ceefd96d89dae1e47fd4cb8ec98fe06",
+    "/Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/browse/priority-order.jsonl.gz": "e25b3865d07d80cd1369bc5319bb8d69facfe442ada38a3624ad8c9df784d78d",
+    "/Users/rikihernandez/trueff-shallot/assets/animations/effects/musket-fire/v20261112turn01/README.md": "33e0bcb42dbba71b3c014d06cb12eb1908f841f517be498fa994f4e9dc6c0490",
+    "/Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/browse/operator-priority-overrides.json": "2746fc8ed04141a9d93a527c85d4198b5bcd52227014d9e2b802c824f80ffa4f"
+  }
+}

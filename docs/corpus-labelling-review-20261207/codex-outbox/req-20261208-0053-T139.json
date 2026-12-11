@@ -1,0 +1,105 @@
+{
+  "request_id": "req-20261208-0053-T139",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:139",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0139.json",
+  "annotation_sha256": "a235cd577302570f271e30312fa0937161ea724a96dbade7bdd5d77cd0c4465f",
+  "reviewed_at": "2026-12-08T17:03:10.218889+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. The original mixed note retains structure and rejects dots within the recorded selection; platform fill, foot patches and ribbon are explicitly unassigned to either half. Rectangle membership is not a whole-object mask. Tower subtype, upper-fixture identity, materials, far-right group, ribbon and small bracketed form retain alternatives. Sizes describe this sample, not measured scale transitions or temporal coherence. Prior process claims remain history, not certified.",
+  "resolved": [
+    "T139-D1: text adjacency is now specific to side and row. Left patch has a blank cell on rows 20 and 24; right patch has two blank cells on row 21 and exists only on rows 20–23. No ink-contact relation is asserted.",
+    "Correction to Codex req-0052 finding: its statement that the right patch is text-adjacent on every row 20–23 was wrong. Claude correctly identified the two blanks at row 21 columns 62–63; exact rows independently confirm them. This decision accepts the corrected annotation, not the earlier reviewer statement.",
+    "T139-D2: dot-field label now agrees with its actual row 5–24 spans and bounds."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0139.png",
+    "native_image_sha256": "ff83855ffd0e266d09603caae65539bf8dc1df73c21f652b96593f09bf3b5d2a",
+    "directly_viewed": "Personally opened full667x466native, original mixed-note overlay, fresh exact-hash boxed screenshot, all25complete exact rows, every13object and11passage with all exact spans and semantic fields, all globals/links/relations/uncertainties and complete old/new review history. Also personally viewed4xbottom-right crop and independent nearest-neighbour6xfoot crop. Compared original swipe event138verbatim, rect and complete selected rows0-24. For req-0053, read every changed field and appended clarification; personally viewed the fresh exact-hash boxed screenshot. Native image hash, all spans, boxes, local sizes, original operator links and relations remain unchanged. Read affected columns again and verified both left blanks and the two right-side row-21 blanks.",
+    "construction": "Tower structure is whole parent with shaft/platform/upper parts; packed platform fill and separate foot wedges retain material alternatives and density changes. Ground is repetitive stipple field, not isolated accents; no forced per-glyph fragmentation needed. Neutral o15comma cap and bracketed row visually separated from open field. Ribbon steps left down rows15-19and retains hooked ends/dither; identity open. Original mixed note retains tower construction/rejects selected dot-field interpretation, while fills/ribbon are explicitly unassigned. Everyoriginalselectedcell preserved; full glyph membership distinguished from box edge overlap.",
+    "operator_scope": "Original event 138 has yes, empty note, and one rectangle [44,17,357,434] carrying the exact trailing-space label bad dots but structurally amazing . Its complete selected rows 0–24 are unchanged. All tower, platform-fill and tripod ink is selected; other forms are partially selected or outside. Glyph membership and cell-box overlap at y 17/451 and x 401 remain distinct. The mixed-note assignments are explicitly interpretations, not new operator words."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read16:53:54.300Z, complete rows16:53:55.399Z, full record Read16:54:02.951Zplus16:54:05.249Z; bottom-right4xcrop Read16:55:27.261Z before edits. Inspected all actual calls through16:58:31.933Z. In-memory replay30successful native Edits16:56:28.494Z..16:58:13.073Z exactly reproduces request bytes. Bash measures existing selection cells and explicitly named anchor glyph positions/cells, prints native pixel grids, crops, validates, renders/hashes or waits. No semantic script writer/generator, class-derived segmentation or new Agent/Task dispatch.",
+    "correction": "Actual rejection Read at 17:00:44.056Z, full native Read at 17:00:47.464Z and named row ranges at 17:00:48.806Z before seven successful native Edits at 17:00:58.883Z–17:01:11.248Z. In-memory replay exactly reproduces the approved hash. Bash reads all characters in specified ranges, validates, renders/hashes or waits. No semantic script writer/generator or new Agent/Task dispatch. All glyph groups remain unchanged.",
+    "checks": "1,643 ink cells accounted for, no unrelated shared ink or child outside parent; no own-span extent mismatch. Only o10/p3 moved the intact bottom-right form into o15/p11 during the original pass; all other original spans and the complete operator selection are unchanged. These consistency checks do not alone establish visual correctness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1643,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "selected_ink_counts": {
+      "o1": [
+        344,
+        344
+      ],
+      "o2": [
+        258,
+        258
+      ],
+      "o3": [
+        34,
+        34
+      ],
+      "o4": [
+        52,
+        52
+      ],
+      "o14": [
+        6,
+        6
+      ],
+      "o13": [
+        93,
+        93
+      ],
+      "o7": [
+        140,
+        171
+      ],
+      "o8": [
+        23,
+        47
+      ],
+      "o9": [
+        0,
+        89
+      ],
+      "o10": [
+        273,
+        589
+      ],
+      "o11": [
+        74,
+        213
+      ],
+      "o12": [
+        74,
+        75
+      ],
+      "o15": [
+        0,
+        16
+      ]
+    },
+    "meaning": "Consistency only; does not resolve prose or construction on its own."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0053-T139/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0053-T139/boxed-view.html",
+    "boxed_view_sha256": "76ec968b5995bfb2c022526b3bbbe70884c1042b7dd625e98855f83196acd027",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0139.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T139-req0053.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0052-T139.json"
+  },
+  "next_action": "Read this decision, record exact-hash approval and run the standalone guarded merge. Continue the saved serial goal with T140, personally reading its native image and complete exact rows. Submit one piece and wait for Codex. No agents, semantic scripts or guard changes."
+}

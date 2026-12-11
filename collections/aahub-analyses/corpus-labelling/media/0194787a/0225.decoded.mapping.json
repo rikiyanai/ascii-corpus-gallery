@@ -1,0 +1,56 @@
+{
+  "schema": "aa.corpus_labelling.decoded_mapping.v1",
+  "piece_id": "aahub-mlt:0194787ad9856a5563330257cee35e94:225",
+  "raw_text_sha256_of_value": "37463f703821347ec182781911b691827dbca74fec3fec84c29602dbb4021726",
+  "decoded_rows_sha256": "9c08cb369f13240489c7d14ece7e751cd6e68f1a8de56fc84e0e005cbd53b7e5",
+  "rows_total": 17,
+  "policy": "numeric references decoded (decimal and hex); named entities and malformed '&x2665;' left literal; references decoding to a line break, nothing or U+FFFD left literal",
+  "columns": "codepoint indices; raw columns strictly inside a reference have no decoded column",
+  "rows": [
+    {
+      "row": 3,
+      "raw_len": 120,
+      "dec_len": 113,
+      "entities": [
+        {
+          "raw0": 24,
+          "raw1": 32,
+          "dec0": 24,
+          "ref": "&#65293;",
+          "ref_value": 65293,
+          "codepoint": 65293
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "raw_len": 104,
+      "dec_len": 97,
+      "entities": [
+        {
+          "raw0": 11,
+          "raw1": 19,
+          "dec0": 11,
+          "ref": "&#65293;",
+          "ref_value": 65293,
+          "codepoint": 65293
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "raw_len": 68,
+      "dec_len": 61,
+      "entities": [
+        {
+          "raw0": 60,
+          "raw1": 68,
+          "dec0": 60,
+          "ref": "&#65282;",
+          "ref_value": 65282,
+          "codepoint": 65282
+        }
+      ]
+    }
+  ]
+}

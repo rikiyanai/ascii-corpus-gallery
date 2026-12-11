@@ -1,0 +1,76 @@
+{
+  "request_id": "req-20261210-codex-R023-02",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:23",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R023.json",
+  "annotation_sha256": "744620b971227614937ee7340e4ef0b20bd58f5b3282a92abaf31c2468f79281",
+  "reviewed_at": "2026-12-10T02:10:01Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact descriptive annotation of the20-row native image, all eight objects/four passages,65 selected spans, global descriptions/relations and original physical1258. Revision02 corrects operator-selection binding; it is independently reviewed as new bytes. No motion, scale sequence, artist workflow, physical cloud count, certain shore material or universal glyph-material recipe is accepted.",
+  "revision_history": "Preserve01 decision and snapshot unchanged. Its visual acceptance did not result in integration: the guarded merge failed without canonical mutation because contextual p1 omitted112 original selected ink cells while declaring operator_rect L1258:r1. Revision02 makes p1 contextual and adds a separate complete p4. This decision applies only to02, not a retrospective claim that01 merged or had complete selection coverage.",
+  "findings": [
+    "Full native717x376 and original overlay show the left bank fragments, central pointed bank, level horizon, first shore course and upper water course inside the original selection; the separate upper-right envelope lies outside it. The original rectangle selects a mixed glyph group, not one whole cloud or an object boundary.",
+    "New p4's eleven manually authored intervals reproduce all191 original selected ink cells: row1=5, row2=21, row3=11, row4=19, row5=24, row6=60 and row7=51. There are zero missing ink cells and zero ink cells outside the original selection. Paper gaps remain in exact original covered_text. Whole glyph advances at the selection edge explain extent [29,26,533,152] versus original rectangle [36,30,486,115]; these are different quantities, both preserved.",
+    "New p4 correctly describes the selected partial left caps/lower shelf, central ,'´｀ヽ cap, broken comma/bracket flank, broad '::::,、＿ and '.:::､ shoulders, inner strokes and two ':...､ returns. These cooperate across neighboring rows and paper. No new certainty about cloud-versus-peak identity or a separate approval doctrine for included horizon/water is introduced. p1 remains the narrower central-bank construction context and now explicitly points to p4 for complete selection scope.",
+    "All unchanged object and passage descriptions were checked again against full native/rows and original evidence. The diagonal shore's ticks and changing bar words, paired :, water texture, broader-spaced foreground :/::/.. and actual broad paper strip remain correctly distinguished. Heavy left 戈江ﾆ戈/弋/＼ identity, beach-versus-shallows and separate upper-right-envelope interpretation stay qualified. Attribute samples are not falsely presented as an exhaustive object partition.",
+    "Applicable annotation-scope, rounded-envelope, neighboring-row ink-position, mark-purpose, scene-composition and landscape passages are connected to the actual observed constructions. Bare group cloud-shape praise is not expanded into a universal shading rule. Preceding physical1257 remains a contextual candidate for same, with no inherited labels or rectangle membership.",
+    "Comparison with preserved01 confirms the only semantic differences are p1's operator_rect/context sentence, new p4 and r1 covered_passages/context_passages binding. Original selection coordinates, label, covered_text, all eight objects, p1 existing spans, p2/p3, global fields and relations remain unchanged. All65 exact strings and all12 saved bbox unions independently match the native source geometry."
+  ],
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "method": "Personally opened full native0023.png, original overlay and actual fresh02 browserp4 screenshot; read complete02 candidate, all20 rows, originalpage aa23, physical1258 and preceding1257. Reviewed every object/passage, selected span, relation, global description and unchanged uncertainty against the image. Applicable full skill originals read in this serial review, including annotation-evidence, rounded-constructions, glyphs-materials-tone, vegetation-and-ground, art-construction and transfer-index limits. Independently rendered and personally opened a fresh exact-hash12-extent view with existing p4 spans highlighted. Audited actual native authoring calls/results, replayed successful source changes and independently checked original selected-ink coverage. Reviewer changed no semantic source, helper, guard or canonical bytes.",
+    "browser_limit": "Reviewer browser attachment remains unavailable. Personally opened the actual root browser's fresh02 p4 PNG and inspected its producing call. No reviewer-operated browser interaction or physical pointer-hover proof is claimed. Root's actual saved-region selection/pinned card is the browser interaction evidence."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0023.png",
+    "native_image_sha256": "d053360f92f8937784cf0bf1ce613392bef5ae3de3d70252bbbc925d0099b6e3",
+    "original_overlay_sha256": "5b36b3c199de1d5ca82dbe9bd62fc1f3eb6723cbf184e2d5b5f366c08269a9db",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "original_fresh_boxed_view_sha256": "a58e8cdd180de5956a4268e77462ef2844be61a552caa703b73dfb5e69f3790d",
+    "fresh_binding": "Fresh02 region data binds exact744620b9 annotation hash and d053360f native hash,12 groups and zero geometry warnings. Generic original HTML is unchanged in content but resolves fresh02 region data; relocated snapshot visibly embeds exact annotation/native hashes and co-locates exact data/image assets. Actual p4 card shows its new description, roles, skill references, original scope and precise highlights.",
+    "browser_capture_production": "Root log line33292/ordinal33291 opens actual fresh02 URL. Line33297/ordinal33296/call_11d693ba26d843569a9334f48bdc8912 selects p4, reads AX, saves/emits /tmp/R023-02-browser-p4.png; successful function output33300/ordinal33299. Personally opened that PNG. No pointer-hover action was performed.",
+    "source_identity": "Original immutablepage aa23 equals native.txt including terminal newline. Terminal-newline-stripped source SHA6a2549567998a8c4967a0569e475c883d3f69ae12d48accc006528c7b019aabb matches original1258. Exact original covered_text, rect, label and verdict preserved. Shore/bank enlargements copied from01 remain unchanged-native comparison crops, not new browser captures."
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_observation": "Original native call32878/ordinal32877/call_e83ffdd4845345ce8e687aed8d6776e8 has successful two-image output32884/ordinal32883. Fresh02 root call33238/ordinal33237/call_e4a3420b2a26458288e2237775120c91 reopens native+overlay and complete rows; successful output33244/ordinal33243 contains two actual image blocks. Helper uses the original literal-path observation; fresh variable-path call is separately inspected and not falsely claimed to match its literal-path recognizer.",
+    "original_native_add_and_updates": "Initial literal Add call32916/32915, successful FileChange32917/32916/exec-20b5801d-0e0c-480a-82c3-0990c66fa24b. Failed exact-match calls32932 and32959 made no mutation. Successful literal shorter-span update32971 -> FileChange32973/32972/exec-b10ec37c-5b63-45f0-b335-a6a3615889d9; bbox update32989 ->32992/32991/exec-97bba01f-2cbb-4170-b317-63c3ad68f0d3; explicit citation update33020 ->33022/33021/exec-3925c33d-e992-4123-a009-e13e556d1259. These actual bodies/results were personally audited in the continuing review; preserved01 decision has full locators and details.",
+    "revision02_context_and_complete_passage": "Native literal apply_patch call33256/ordinal33255/call_ff885eb216684156a8b38bbb6c0fe06c makes p1 contextual and adds full literal p4 labels, description, citations and eleven hand-chosen row intervals. Successful FileChange33258/ordinal33257/exec-5725ea52-ff60-45c8-bfe1-6a214add47a9 has the complete actual diff and success result. All new intervals and semantic values are explicit author literals, not computed from rectangle geometry.",
+    "revision02_operator_binding": "Native literal apply_patch call33273/ordinal33272/call_254c15cf01484268b2c019c299c35f9e changes covered_passages p1->p4 and adds context_passages p1; successful FileChange33274/ordinal33273/exec-2ca803f7-ef4e-4c82-b802-531fb4617400. Exact original operator text/coordinates are unchanged.",
+    "replay_exact": true,
+    "checks": "Independent verify_codex_authorship with absolute source/native paths returns line33274/ordinal33273, authorized root thread/turn01a25d53-511c-7262-9d61-eeb3cbd20883, for exact744620b9 bytes. Initial reviewer invocation used relative paths and failed path matching; corrected invocation passes without changing helper/source/guards. Scripts in author calls printed codepoint addresses and measured explicitly supplied intervals, then checked authored text/bboxes; no semantic grouping/span generator found. No fabricated Claude receipt or guard override."
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "all_exact_span_text_matches": true,
+    "objects": 8,
+    "passages": 4,
+    "spans": 65,
+    "all_twelve_span_extent_unions_match": true,
+    "original_operator_covered_text_matches": true,
+    "original_selected_ink_cells": 191,
+    "p4_selected_ink_cells": 191,
+    "missing_selected_ink_cells": 0,
+    "outside_selected_ink_cells": 0,
+    "geometry_warnings": [],
+    "qualification": "Read-only validation compares existing hand-authored spans against original selection and geometry. It neither chooses semantic groups nor establishes visual correctness by itself. Visual and evidence review preceded acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R023-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R023-02/boxed-view.html",
+    "boxed_view_sha256": "50b8a79456f2b515990b51cb5c59af01cfcf9f63397606223a32010766c7fc59",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R023-02/browser-p4.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R023-02/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "native.txt", "native-rows.txt", "regions.json", "operator-event.json", "preceding-context-event1257.json", "boxed-view-original.html", "shore-crop.png", "banks-crop.png"],
+    "relocation": "Only Gallery/image/data paths and visible hash metadata differ in relocated HTML. Original HTML, exact annotation and region data preserved. Original event and preceding-context copy are unchanged."
+  },
+  "next_action": "Guarded integration of only exact744620b9 revision02. Preserve01 immutable acceptance and failed-integration history, original selection scope, uncertain physical readings and concurrent work. Refresh actual gallery only after successful integration and continue serial annotation."
+}

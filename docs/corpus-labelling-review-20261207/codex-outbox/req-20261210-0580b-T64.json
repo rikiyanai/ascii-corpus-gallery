@@ -1,0 +1,10 @@
+{
+ "request_id":"req-20261210-0580b-T64","piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:64",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/9636c240-0064.json","annotation_sha256":"949294d7fce62a9606bdf2accfd40caba9d2453292606bd2ebbfdf440c500785",
+ "reviewed_at":"2026-12-10T12:33:19Z","author":"Claude root manual","reviewer":"Codex root independent of Claude author","decision":"accept","status":"codex_review_approved","blocking_defects":[],
+ "administrative_replacement_for":"req-20261210-0580a-T64",
+ "findings":["Adds reviewed_at required by merge_reviewed after its policy preflight. Actual author0631 note and held merge confirm a receipt-key defect, not a semantic rejection. Original0580 full personal review and0580a bindings/findings/limits remain unchanged and immutable. Exact annotation/native/boxed hashes rechecked; no source byte or guard changed, no new visual observation invented."],
+ "visual_review":{"native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0064.png","native_image_sha256":"3056252046e914168314a816f901cce795a6f944a7dbc4dc5730031c41d0de94","full_native_personally_viewed":true,"qualification":"Original0580 personal review, not a new opening for this administrative correction."},
+ "evidence":{"approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0580b-T64/annotation.json","approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0580b-T64/boxed-view.html","boxed_view_sha256":"b2136b1c80a067986c8e8f97eeab0f932014ab98475c82e727ebb922b14bffae","full_review":"req-20261210-0580-T64.json","full_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0580-T64"},
+ "limits":"Exact949294d7 only. Existing actual author native receipts remain required; no fabricated receipt, merge result or application ACK. Changed bytes require fresh review."
+}

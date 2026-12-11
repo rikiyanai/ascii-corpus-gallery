@@ -1,0 +1,110 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:5",
+ "aliases":["E #5","resK-05","res5"],
+ "inspected":{"media_viewed":["full309x250 native","full no-rectangle operator overlay","full309x237 legacy","all13 complete rows and glyph addresses","compressed aa5 and aa0 heading","original physical L1623","complete legacy caption"],"crops":[]},
+ "native_size":{"rows":13,"width_px":309,"height_px":250},
+ "whole_picture":{
+  "caption":"An irregular explosion-effect burst with broad paper in its center, short punctuation patches around the rim, outward linear strokes, lower curled lobes and several detached compact accents. The left streaks combine upper/lower rules with turning marks; diagonal and near-upright strokes extend above and below the main burst.",
+  "subjects":["irregular explosion burst","rim punctuation patches","outward linear effect strokes","lower curled lobes","detached compact accents"],
+  "subjects_canonical":["effect.explosion","effect.motion","uncertain"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"An isolated stylized effect without a calibrated camera, ground plane or physical velocity. The open burst is readable in the picture, but face-on/airborne state and exact physical smoke/fire/debris identities are not established. No interior/exterior setting is shown."},
+  "composition":"A broad irregular opening occupies the middle. Its boundary alternates dense punctuation and turning stroke groups rather than one closed smooth circle. Left horizontal and outer diagonal courses spread from its neighborhood; lower arcs and cusps continue beneath it. The angular 【》 and small ・ sit within the broad paper, with 《〉 separately to the right. Context boxes are not complete object masks or a particle segmentation.",
+  "tone":"Short semicolon/colon/dot fields sit beside contour cues at selected rim portions. Their density, length and direction change around the effect; the central paper is not a continuous fill. Lower Ｙ⌒ヾ;;;;´ also contains punctuation, so the lower continuation is not literally contour-only. No skin/cloth/stone material, calibrated lighting, heat or physical emission model is inferred.",
+  "negative_space":"Broad paper keeps the main burst interior distinct from rim fields, while small open gaps separate streaks and compact accents. The center is not literally blank: 【》 and ・ are visible there. Paper remains between the lower lobe cues and adjoining diagonal strokes.",
+  "lod":"One13-row static drawing. No outward fragment translation, streak growth, glyph re-roll, pose variation or temporal coherence has been tested.",
+  "source_section":"Original page 爆発・煙, heading aa0 【爆発】. Page and heading are source clues, not substitutes for the actual depiction.",
+  "source_notes":"Original physical L1623 at2026-10-09T15:13:15.448Z is whole-entry yes, empty note, rects[]. The reason and regional preferences are unstated. The legacy resK-05.render.json is agent commentary: its fixed rim break interval, fragment trajectory, speed-line growth and glyph re-roll prescriptions are not operator instructions or observed production. Its smoke/debris identities remain qualified here rather than becoming physical facts."
+ },
+ "objects":[
+  {"oid":"o1","label":"main irregular burst with rim and lower-return context","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[52,44,260,206],"rows":[2,10],"size":{"rows":9,"width_px":208},"uncertain":false,
+   "spans":[
+    {"row":2,"col0":11,"col1":34,"text":"＼＼;;;;;;;;;;;;;;;;从;;,,"},
+    {"row":3,"col0":8,"col1":37,"text":",;;;;, ´...::::　　　　　　 ｀ﾞＹ;;,,"},
+    {"row":4,"col0":4,"col1":30,"text":"＿_,..;;,;;;〃‘　　　　　　　　’　　=ｰ"},
+    {"row":5,"col0":6,"col1":28,"text":";;;;;ｊ{　　　　　【》　　　　 };;"},
+    {"row":6,"col0":7,"col1":22,"text":"彡　　　　　　 ・　　　ﾉ;;"},
+    {"row":7,"col0":5,"col1":19,"text":"ー=≦　　　　　　　　　彡'"},
+    {"row":8,"col0":8,"col1":34,"text":";;;ﾉ_::::::....　　　　　　　 ＿,ノ"},
+    {"row":9,"col0":8,"col1":23,"text":"／´⌒ヽ　 　 　 　 ノ 人"},
+    {"row":10,"col0":13,"col1":25,"text":"Ｙ⌒ヾ;;;;´'''\""}
+   ],"description":"The open central effect is carried by irregular rim patches and changing bends, with lower curling context included. Several interior accents share these contextual row spans but are separately identified below. The union is not a complete envelope mask, literal circular shock wave, physical material boundary or complete emitted volume."},
+  {"oid":"o2","label":"selected outward linear streak courses","canonical":"effect.motion","part_of":null,"view":"raw","bbox_px":[8,8,219,242],"rows":[0,12],"size":{"rows":13,"width_px":211},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":9,"col1":20,"text":"＼　　　　　　 　 |"},
+    {"row":2,"col0":11,"col1":13,"text":"＼＼"},
+    {"row":4,"col0":4,"col1":16,"text":"＿_,..;;,;;;〃"},
+    {"row":5,"col0":0,"col1":2,"text":"￣￣"},
+    {"row":6,"col0":4,"col1":8,"text":"＿＿＿彡"},
+    {"row":7,"col0":0,"col1":8,"text":"´　￣￣　ー=≦"},
+    {"row":10,"col0":7,"col1":8,"text":"／"},
+    {"row":11,"col0":6,"col1":7,"text":"／"},
+    {"row":11,"col0":21,"col1":22,"text":"＼"},
+    {"row":12,"col0":21,"col1":22,"text":"＼"}
+   ],"description":"Representative outward horizontal, oblique and near-upright cues around the burst. Some selected rows include shared rim/lobe context; they are not a precise all-streak mask, proof of a physical ray origin, trajectory, speed or simulated expansion."},
+  {"oid":"o3","label":"lower curved lobes and short descending context","canonical":"effect.explosion","part_of":"o1","view":"raw","bbox_px":[90,152,238,224],"rows":[8,11],"size":{"rows":4,"width_px":148},"uncertain":true,
+   "spans":[
+    {"row":8,"col0":8,"col1":24,"text":";;;ﾉ_::::::....　"},
+    {"row":9,"col0":8,"col1":23,"text":"／´⌒ヽ　 　 　 　 ノ 人"},
+    {"row":10,"col0":13,"col1":25,"text":"Ｙ⌒ヾ;;;;´'''\""},
+    {"row":11,"col0":16,"col1":18,"text":"|´"}
+   ],"description":"Rounded lower turns and cusps beneath the main burst. These may suggest a smoky continuation, but exact smoke/fire material is unresolved; the context remains an explosion part. The semicolon strip on row10 means this selected lower context is not entirely outline-only. No complete closed puff or hidden connection is invented."},
+  {"oid":"o4","label":"three detached compact accents of uncertain physical identity","canonical":"uncertain","part_of":null,"view":"raw","bbox_px":[162,98,301,152],"rows":[5,7],"size":{"rows":3,"width_px":139},"uncertain":true,
+   "spans":[{"row":5,"col0":18,"col1":20,"text":"【》"},{"row":6,"col0":15,"col1":16,"text":"・"},{"row":7,"col0":26,"col1":28,"text":"《〉"}],
+   "description":"Three visible compact accent groups: two angular pairs and a small dot-like mark. They are separated from most rim ink by paper. A debris/fragment reading is possible in the effect context, but individual physical objects, materials, trajectories and timing are not established."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","bounded_tone","protected_negative_space"],"field_tone":["bounded_tone"],"bbox_px":[70,44,260,170],"size":{"rows":7,"width_px":190},"uncertain":true,
+   "spans":[
+    {"row":2,"col0":13,"col1":34,"text":";;;;;;;;;;;;;;;;从;;,,"},
+    {"row":3,"col0":8,"col1":23,"text":",;;;;, ´...::::"},
+    {"row":3,"col0":30,"col1":37,"text":"｀ﾞＹ;;,,"},
+    {"row":4,"col0":8,"col1":17,"text":".;;,;;;〃‘"},
+    {"row":4,"col0":25,"col1":30,"text":"’　　=ｰ"},
+    {"row":5,"col0":6,"col1":13,"text":";;;;;ｊ{"},
+    {"row":5,"col0":25,"col1":28,"text":"};;"},
+    {"row":6,"col0":7,"col1":8,"text":"彡"},
+    {"row":6,"col0":19,"col1":22,"text":"ﾉ;;"},
+    {"row":7,"col0":5,"col1":8,"text":"ー=≦"},
+    {"row":7,"col0":17,"col1":19,"text":"彡'"},
+    {"row":8,"col0":8,"col1":24,"text":";;;ﾉ_::::::....　"},
+    {"row":8,"col0":31,"col1":34,"text":"＿,ノ"}
+   ],"glyphs":"semicolon rim + 从;;,, / ,;;;;, ´...:::: / ｀ﾞＹ;;,, / .;;,;;;〃‘ / ;;;;;ｊ{ / };; / 彡 / ﾉ;; / ー=≦ / ;;;ﾉ_::::::.... / ＿,ノ",
+   "description":"Row2's semicolon band ends through 从;;,, rather than a uniform pure-dot edge. Row3 places a separate ,;;;;, and ´...:::: patch on the left, with ｀ﾞＹ;;,, on the right. Their lower neighbors change to .;;,;;;〃‘ and a separated ’…=ｰ cue, then ;;;;;ｊ{ opposite };;. Further down, 彡/ー=≦ on the left and ﾉ;;/彡' on the right provide different turns, before the left ;;;ﾉ_::::::.... and right ＿,ノ form low context. The tone patches are localized and differently directed; they are not a single constant-width rim texture or a filler field across the center. Reading=irregular burst boundary and local rim weight; organization=short punctuation patches beside changing turning glyphs, with large central paper; owner=burst context, exact physical surface/material unresolved. Compare glyphs-materials-tone.md §8 Mark-purpose test and §4.4 items1–4, and art-construction.md §2.1 positive/negative shape and regional contribution. Original L1623 yes has no note praising a particular patch. No tested removal, original stroke order or calibrated edge-light model is supplied.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose test, localized reading/organization/owner; §4.4 items1–4, turn, position, separation and weight.","art-construction.md — §2.1 constructed positive/negative relationships and contribution of regional tone."]},
+  {"pid":"p2","depicts":["o1","o2"],"roles":[],"plan_functions":["gesture","emphasis","continuation"],"field_tone":[],"bbox_px":[8,8,219,242],"size":{"rows":13,"width_px":211},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":9,"col1":20,"text":"＼　　　　　　 　 |"},
+    {"row":2,"col0":11,"col1":13,"text":"＼＼"},
+    {"row":4,"col0":4,"col1":16,"text":"＿_,..;;,;;;〃"},
+    {"row":5,"col0":0,"col1":2,"text":"￣￣"},
+    {"row":6,"col0":4,"col1":8,"text":"＿＿＿彡"},
+    {"row":7,"col0":0,"col1":8,"text":"´　￣￣　ー=≦"},
+    {"row":10,"col0":7,"col1":8,"text":"／"},
+    {"row":11,"col0":6,"col1":7,"text":"／"},
+    {"row":11,"col0":21,"col1":22,"text":"＼"},
+    {"row":12,"col0":21,"col1":22,"text":"＼"}
+   ],"glyphs":"upper ＼/| and ＼＼; left ＿_,..;;,;;;〃 / ￣￣ / ＿＿＿彡 / ´ ￣￣ ー=≦; lower ／ / ／ and ＼ / ＼",
+   "description":"The upper selected row0 has a left oblique and a separate near-upright course; row2's paired ＼ moves toward the semicolon boundary context. On the left, row4's low ＿_ links by neighboring placement into punctuation/〃, row5 has high ￣￣ farther out, and row6's low ＿＿＿ ends at 彡. Row7 combines a separate high rule with ー=≦ near the rim. Their vertical ink positions and intervening paper matter: they do not make one solid wall or one physically continuous ray. At the bottom, left ／ starts move x73→56 on rows10/11 while right ＼ starts move x186→203 on rows11/12, spreading apart in the picture. Compare structural-line-selection.md Vocabulary gesture/continuation/grouping, glyphs-materials-tone.md §4.4 neighboring course and protected paper, and proportional-sjis.md §15.3–4. These still-image directions support effect emphasis but do not prove per-frame extension, common radial origin, fragment transport or exact touching at every apparent meeting. L1623 supplies no local reason.",
+   "skill_references":["structural-line-selection.md — Vocabulary gesture, continuation and grouping, applied to actual neighboring courses.","glyphs-materials-tone.md — §4.4 items1–4, connection/separation, endpoint direction, ink position and paper.","proportional-sjis.md — §15.3–4, advances and spacing carry the actual placement."]},
+  {"pid":"p3","depicts":["o1","o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[90,152,238,224],"size":{"rows":4,"width_px":148},"uncertain":true,
+   "spans":[
+    {"row":8,"col0":8,"col1":24,"text":";;;ﾉ_::::::....　"},
+    {"row":9,"col0":8,"col1":23,"text":"／´⌒ヽ　 　 　 　 ノ 人"},
+    {"row":10,"col0":13,"col1":25,"text":"Ｙ⌒ヾ;;;;´'''\""},
+    {"row":11,"col0":16,"col1":18,"text":"|´"}
+   ],"glyphs":";;;ﾉ_::::::.... above ／´⌒ヽ … ノ 人 / Ｙ⌒ヾ;;;;´'''\" / |´",
+   "description":"The left low ;;;ﾉ_::::::.... rim context is followed by ／´⌒ヽ, while farther right row9 has separate ノ and 人 turns. Row10 introduces Ｙ⌒ヾ with a semicolon/accent strip, and row11 keeps a short |´ below that cusp. These differently placed cap/return/cusp cues and the paper between them suggest lower curled lobes rather than a closed circle pasted under the burst. Their complete glyph strokes are not divided into independently owned contours, and not every endpoint is proved connected. Compare rounded-constructions.md chained/shared rounded contexts and open/occluded round distinctions, construction-examples.md Cooperating joins and caps, and glyphs-materials-tone.md §4.4 continuation/turn and negative shape. The lower semicolons contradict a literal contour-only claim in the old caption. A smoke-like reading remains possible but uncalibrated; no physical material, simulation, fixed lobe stamp, removal comparison or temporal behavior follows.",
+   "skill_references":["rounded-constructions.md — Chained scallops/shared returns and open/interrupted round distinctions; inspect neighboring turns and paper.","construction-examples.md — Cooperating joins and caps, contextual features rather than isolated glyph names.","glyphs-materials-tone.md — §4.4 items1–3, exact connection/separation, turn and protected shape."]},
+  {"pid":"p4","depicts":["o4"],"roles":[],"plan_functions":["emphasis"],"field_tone":[],"bbox_px":[162,98,301,152],"size":{"rows":3,"width_px":139},"uncertain":true,
+   "spans":[{"row":5,"col0":18,"col1":20,"text":"【》"},{"row":6,"col0":15,"col1":16,"text":"・"},{"row":7,"col0":26,"col1":28,"text":"《〉"}],
+   "glyphs":"【》 / ・ / 《〉",
+   "description":"The row5 angular pair occupies x162–178 and row6 ・ x181–189 within the broad central paper. The other angular pair sits farther right at x285–301 on row7. Their separation and different compact shapes make discrete composition accents; the dot is not part of a uniform tone field filling the interior. Reading=detached effect accents; organization=two short angular pairs and one small mark at distinct positions; owner=surrounding explosion composition, exact physical debris/fragment identity unresolved. Compare glyphs-materials-tone.md §8 Mark-purpose test and art-construction.md §2.1 characteristic features/negative shape. This records the actual occurrences without an automatic one-glyph-one-particle taxonomy or measured trajectory, and without turning whole-entry yes into regional approval.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose test, discrete accent versus field and explicit owner.","art-construction.md — §2.1 observed characteristic marks, hierarchy and surrounding negative space."]}
+ ],
+ "relations":[{"a":"o3","rel":"part_of","b":"o1"},{"a":"o2","rel":"overlaps","b":"o1"}],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["exact physical smoke/fire/debris identities","whether every apparent rim/streak/lobe meeting shares literal ink","camera, ground plane, light, heat and emission physics","purpose of individual detached accents beyond picture emphasis","whole-entry yes rationale and any unstated local preferences","original artist procedure, fixed intervals, stroke splitting, tested removal and animation/LOD"],
+ "review":{"codex_hand":{"date":"2026-12-10","worker":"Codex parallel /root/author_e168","result":"manual candidate requiring different independent exact-hash review","changes":["Fresh exact canonical/all continuations/inbox and complete actual Claude Write/Edit ownership scans found no E5 claim/source. E5 exclusively reserved; E3/E4 frozen and other authors' sources preserved.","Personally opened full309x250 current native/no-rectangle overlay and309x237 legacy via literal absolute calls; read all13 complete original rows/codepoint addresses, compressed aa5/header, exact L1623 and entire old render caption. Whole-entry yes/empty note/no rectangles remains original evidence, not invented patch-specific praise.","All groups/endpoints natively written before read-only supplied-address measurements. All semantic source labels/spans/prose/relations/skill links hand-typed through native apply_patch after native observation. Scripts render, measure already specified intervals and validate/project saved fields only.","Applicable full current-owner art/source, construction, rounded, sparse/structural, glyph/material/tone, proportional, annotation evidence/transfer and falsifier references read in this continuing lane; full glyph/material/tone reread for these rim/accent occurrences. No automatic smoke/cloud/material identity, artist method, fragment dynamics, fixed glyph break interval or temporal/runtime proof."]}}
+}

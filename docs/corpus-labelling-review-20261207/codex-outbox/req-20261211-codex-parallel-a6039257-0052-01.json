@@ -1,0 +1,38 @@
+{
+ "request_id":"req-20261211-codex-parallel-a6039257-0052-01",
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:52",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/a6039257-0052.json",
+ "annotation_sha256":"870078bbcbf1e66194214775c3184fb798378544ebbf5672c49b61a143fc5f1c",
+ "annotation_bytes":28479,
+ "author":"Codex parallel /root/author_e168",
+ "author_agent_id":"/root/author_e168",
+ "reviewer":"Codex independent /root/author_train_185",
+ "reviewed_at":"2026-12-11T16:28:06Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "independent_review":{"agent_id":"/root/author_train_185","thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","author_agent_id":"/root/author_e168","author_thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","scope":"Different-author full exact source/native/legacy/identityoverlay/all26rows/all117spans/twelveextents/everyfield/original1671/current applicable full reference readings and qualified continuity/actual handwritten Add+manualnote/results/supplied-only measurement/replay/29payloads/135raw+29lifecycle+30refrecords. Twelve fresh individual panels and independent exacthash view; five actual parent JPEG/fullAX pairs byte-audited and personally inspected before immutable decision. No helper-only acceptance."},
+ "approved":{"piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:52","annotation_sha256":"870078bbcbf1e66194214775c3184fb798378544ebbf5672c49b61a143fc5f1c"},
+ "visual_review":{"native_image_path":"collections/aahub-analyses/corpus-labelling/media/a6039257/0052.png","native_image_sha256":"9ad612272eaff8033e28b9e2229042c4d89ca2412d792df9c80ea97451659bc7","complete_drawing_rows_personally_read":26,"all_spans_personally_reviewed":117,"all_extents_personally_reviewed":12,"actual_browser":"Actual root CUA navigation100702/100705; p1 100707/100710, p3 100712/100715, p4 100717/100720; Close34 100722/100725, Showall22 100727/100730, scroll9 up1 100732/100735. Five returned viewport JPEG/fullAX pairs independently byteequal and personally opened/read. P1/p3 right portions card-occluded; p4 top/lowerrefs clip. First closed-all upper source/header clips; final header capture shows exact full source hash and entire native/all12extents unobscured. Stale p4pinAX without annotation-popover. No controlled physical hover, fullPage, phone or exhaustive-selector proof."},
+ "findings":[
+  "Native supports qualified paired burst-like masses with narrow lead-ins, unequal pointed shoulders and stripe/punctuation courses around broad paper, separate constructed striped SFX, nine detached faceted rock-like packets, grass-like tufts and low ground punctuation. The two lettering constructions are contextual SFX, not geological slab labels inferred from the old agent caption. Phonetic/size-form, physical cause/flight/material/light/contact/depth and artist-process uncertainty remain. Useful cross-category form/ground constructions and protected paper are explained with actual neighboring glyphs and applicable occurrence links.",
+  "Every117handwritten-note address/native string/twelveextent/size/savedfield exact. Registered subject/view/function/tone/role values checked; structured relations empty. P1 unequal shoulders/paper, p2 separate upright/cap/return context, p3 inner/outer foreground planes, p4/p5 lettering and p6 high-tuft/low-punctuation rhythm fit their complete source. No universal empty-lobe, closed-band, same-unit, material or size-to-distance recipe is inferred. Twelve fresh independent contextual panels personally inspected; fresh root21150211… carries current exact source and12regions.",
+  "Original/current-origin gzip and original52/currentTXT/legacyTXT exact. Complete original page/heading/legacycaption/original1671 read. Bare whole-entry YES has empty note/rects[] and no local rationale. Acceptance neither manufactures region endorsements nor adopts the old beam-impact/flying-slabs/scorched-ground/Y8/runtime recipe. Source identity is definite within the scanned owners; no global publication/alias authority is invented.",
+  "Actual sole source Add34634→FC34635ordinal34634→success34637 literal/completed/current replay exact28479B. Note34553/FC34554 before SAMEcall supplied-only measurement34557 and Add. Standalone canonical native34628/result34631 preAdd. Actual measurement code parses handwritten note bounds, reports slices/extents and does not choose semantic intervals or source labels. All135raw+29lifecycle+30reference records equal original log;29actualimagepayloads byteequal, fivepreAdd/24postAdd. No source Update, semantic failed patch, deletion/reaffirmation or semantic selector found in bounded producing chain. Genuine helper34635 eligibility only.",
+  "All127authorfiles verified and preserved. Author setup/PIL/slug/set/title/range-extraction and preliminary reading-scope failures honestly retained. Fresh full applicable R1 readings and unchanged prior continuity are distinguished from copying; router preAdd two-line display gap/later reopening, repair priorV9 scope and split index/transfer/falsifier returns remain explicit. Reviewer combined-output sparse/construction truncations cured; no invented fresh full reference-index/renderer council claim. Reviewer initial manifest-shape TypeError and zero-record browser extraction assumption were nonmutating and corrected using actual observed dict.files and function_call arguments. Source/request/support unchanged; no shared/canonical/guard/staging edits or Claude sends."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0052-01/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0052-01/boxed-view.html",
+  "boxed_view_sha256":"2115021155c0adb8a06f0a7497a44baf9af658f7db6b645f4ccd2d72bc26d41b",
+  "review_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0052-01",
+  "review":"REVIEW.md",
+  "review_sha256":"a4661c02204472c9d644667855a046342e8d1fd92e9db895c2fdc26157bf33b8",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0052-01/files-sha256.json",
+  "snapshot_manifest_sha256":"e859d0d2fc93172d725e56653db2128fb387f1f5d577b445f2cb54ac26413e2c",
+  "files_verified":228,
+  "production":"independent-production-audit.json;actual-critical-native-records.json;actual-native-source.patch;actual-manual-note-call-input.txt;actual-manual-note-call-result.json;independently-recovered-image-payloads/;submitted-author-support/author-support/actual-producing-calls-results.json;submitted-author-support/author-support/actual-later-audit-freeze-lifecycle.json",
+  "browser":"actual-browser-calls-results.json;independent-browser-audit.json;browser-*.png;browser-*.ax.txt;actual-browser-image-payloads/",
+  "checks":"independent-projection-checks.json;independent-project.py;independent-panels/;current-reference-bindings.json;reviewer-reading-scope.json;current-R1/;current-FULL-CORPUS-GOAL.md;original-event.json;reconciliation.json;pinned-labels.v1.json;submitted-author-support/"
+ },
+ "limits":"Exact static descriptive annotation approval with retained uncertainty and original bare YES scope; not a new operator explanation, whole-page target, physical model, artist-process, training, motion, LOD, renderer or FPS acceptance. Actual UI selector/cardocclusion/header/staleAX limits retained. Parent alone integrates through unchanged guard; changed semantic bytes need a fresh independent exact-hash review."
+}

@@ -1,0 +1,123 @@
+{
+  "piece_id": "aahub-mlt:0bd77d32b9d0101dd0eb6a3104ae4e15:69",
+  "aliases": ["和室 aa[69]", "profile-circle-38"],
+  "inspected": {"media_viewed": ["png", "operator_rects_png", "rows_txt", "glyphs_json", "original profile38 comparison PNG"], "crops": []},
+  "native_size": {"rows": 27, "width_px": 792, "height_px": 502, "occupied_rows": [0, 26]},
+  "whole_picture": {
+    "caption": "A Japanese-style room with a reclining person and broad bedding in the foreground. Repeated left screen uprights, ceiling bands and right posts frame a rear hanging scroll and shelved alcove. Two compact rounded props sit below the scroll and on the alcove ledge.",
+    "view": {"projection": "perspective", "framing": "scene", "orientation": "oblique interior view", "setting": "Japanese-style room", "notes": "Converging ceiling/side courses and foreground floor seams supply the recession. No calibrated camera, handedness or exact room dimensions are established."},
+    "medium": "proportional Japanese AA, Saitamaar 16px with 18px rows",
+    "composition": "Original instruction/caption occupies row0. Built room context extends through rows1-26; the scroll and two small rounds are behind the much wider reclining figure/bedding at rows20-23.",
+    "subjects": ["room interior", "reclining person", "bedding", "hanging scroll", "shelves and small props"],
+    "subjects_canonical": ["architecture.building", "human.figure", "prop", "prop.vessel", "lettering.caption"],
+    "tone": "Bounded i/: courses on posts, repeated ceiling units, a locally colon-marked head area, sparse bedding marks and open room planes. The front floor carries a thick repeating border above widely spaced punctuation.",
+    "negative_space": "Large wall/alcove planes, blank scroll center, the interiors of the compact rounds and the long paper area over the bedding are purposeful separations.",
+    "lod": "One static size only; current27-row raster and older17px-row comparison are different typesettings of the same text, not LOD or motion variants.",
+    "page_heading_or_caption_text": "和室と和室で寝ている人　掛け軸には漢字を縦五文字×横二文字で書けます　お好きな熟語を書いてご利用ください",
+    "page_section": "和室",
+    "source_scope": "The title identifies a room and sleeping person and invites writing into the empty scroll. Profile38 membership is a recorded operator like, without a region note or rectangle; morphology's vessel readings are later agent interpretations."
+  },
+  "objects": [
+    {"oid":"o0","label":"original room/person caption and scroll-use instruction","canonical":"lettering.caption","part_of":null,"bbox_px":[8,8,784,26],"rows":[0,0],"spans":[
+      {"row":0,"col0":0,"col1":52,"text":"和室と和室で寝ている人\u3000掛け軸には漢字を縦五文字×横二文字で書けます\u3000お好きな熟語を書いてご利用ください"}
+    ],"size":{"rows":1,"width_px":776},"view":"raw","description":"Original linguistic caption/instruction; its kana/kanji are lettering, unlike the drawing glyphs below. It remains part of the source rather than an invented operator critique.","uncertain":false},
+    {"oid":"o1","label":"room scene and built architectural context","canonical":"architecture.building","part_of":null,"bbox_px":[8,26,647,494],"rows":[1,26],"spans":[
+      {"row":1,"col0":0,"col1":83,"text":"＼: :::::＼\u3000 :|i:ｉ:|\u3000 寸ﾍ三三三三三三三＞' ~\u3000 \u3000 \u3000|l\u3000 \u3000 \u3000 \u3000 |:\u3000 //i:i:/\u3000\u3000\u3000|\u3000\u3000\u3000／／\u3000 \u3000 |i:i|\u3000 ,ィi:"},
+      {"row":4,"col0":0,"col1":89,"text":"\u3000 || \u3000 || )h､:::::＼\u3000\u3000 \u3000寸ＺＺＺＺＺＺＺＺＺＺＺZ||\u3000|.:.:.:.:.:.:.:.|\u3000 |ZＺ//i:i:/ＺＺZZZＺ|／\u3000\u3000\u3000\u3000\u3000 ,ィ㌻i|:|"},
+      {"row":8,"col0":0,"col1":97,"text":"\u3000 || \u3000 ||\u3000 |||\u3000|\u3000|\u3000|| 〕ｈ､|i|\u3000|\u3000\u3000\u3000 |: : : : : : | \u3000 \u3000 |i:|＿＿＿＿___＿____________|,.ィ㌻||\u3000\u3000\u3000 \u3000 |ｉ:i|:|"},
+      {"row":10,"col0":0,"col1":88,"text":"\u3000 || \u3000 ||\u3000 |||\u3000|\u3000|\u3000|| | | |:|i|\u3000| \u3000\u3000\u3000| |\u3000 \u3000 |:| \u3000 \u3000 |i:|───────ｰ イ\u3000||\u3000 \u3000 ||\u3000\u3000\u3000 \u3000 |ｉ:i|:|"},
+      {"row":17,"col0":0,"col1":86,"text":"¨¨¨¨¨¨~~ﾞ||||¨¨¨¨¨ﾞ|¨￣..|i|\u3000|\u3000\u3000\u3000_|＿＿＿|_\u3000 \u3000 |i:|＿＿＿＿_(__)____｢乂ｿ__||\u3000 \u3000 ||\u3000\u3000\u3000 \u3000 |ｉ:i|:|"},
+      {"row":20,"col0":0,"col1":105,"text":":::::::::::::::::: :: ||:::::::::__ ┴ｧ'⌒k_¨¨¨¨¨¨¨¨¨¨¨¨¨¨二二二二__¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨≧s｡.,_||\u3000\u3000\u3000 \u3000 |ｉ:i|:|:::::::"},
+      {"row":24,"col0":0,"col1":41,"text":"ΞΞΞΞΞΞΞΞΞΞ辷辷辷辷辷辷辷辷辷辷辷i|辷辷辷辷辷辷辷辷辷辷ΞΞΞΞΞΞΞΞ"},
+      {"row":26,"col0":0,"col1":23,"text":":\u3000:\u3000:\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000."},
+      {"row":26,"col0":40,"col1":41,"text":"|"},
+      {"row":26,"col0":46,"col1":79,"text":".\u3000.\u3000.\u3000.\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:"}
+    ],"size":{"rows":26,"width_px":639},"view":"raw","description":"Selected contextual courses across the whole room, including foreground overlap. Paired true uprights carry screens/posts; )h､/〕ｈ､ and ,ィ㌻ courses turn the ceiling-side rails toward the rear. These selectors are contextual samples, not an exhaustive ink partition or an exclusive architectural mask.","uncertain":false},
+    {"oid":"o2","label":"blank hanging-scroll panel and its surrounding border","canonical":"prop","part_of":"o1","bbox_px":[227,152,293,332],"rows":[8,17],"spans":[
+      {"row":8,"col0":34,"col1":48,"text":"|: : : : : : |"},
+      {"row":9,"col0":37,"col1":45,"text":"| |￣￣|:|"},
+      {"row":15,"col0":37,"col1":45,"text":"| |＿＿|:|"},
+      {"row":16,"col0":36,"col1":50,"text":"|: : : : : : |"},
+      {"row":17,"col0":32,"col1":39,"text":"_|＿＿＿|_"}
+    ],"size":{"rows":10,"width_px":66},"view":"raw","description":"Caption-identified scroll: tall nested straight borders surround an intentionally empty inner writing panel. Sparse colon courses occupy the surrounding mounting, and a wider low _|＿＿＿|_ return ends it. Unselected middle rows continue the same inner/outer uprights; no lettering has been inserted.","uncertain":false},
+    {"oid":"o3","label":"small two-row rounded prop below the scroll","canonical":"prop","part_of":"o1","bbox_px":[238,332,277,368],"rows":[18,19],"spans":[
+      {"row":18,"col0":30,"col1":33,"text":"γ＾ヽ"},
+      {"row":19,"col0":54,"col1":57,"text":"乂_乂"}
+    ],"size":{"rows":2,"width_px":39},"view":"raw","description":"A compact paper-centered round: γ and ヽ turn the high ＾ cap into opposed lower 乂 returns around one underscore. It sits immediately over the room's rear low course. Vessel versus another rounded furnishing remains unresolved; profile's vessel title is an attributed agent reading.","uncertain":true},
+    {"oid":"o4","label":"small rounded vessel-like ornament on alcove ledge","canonical":"prop.vessel","part_of":"o1","bbox_px":[408,296,428,332],"rows":[16,17],"spans":[
+      {"row":16,"col0":66,"col1":67,"text":"ゑ"},
+      {"row":17,"col0":52,"col1":56,"text":"(__)"}
+    ],"size":{"rows":2,"width_px":20},"view":"raw","description":"A small ゑ flourish stands above the (__)-shaped rounded body on the ledge. Parentheses and the low doubled underscore preserve a paper pocket. Vessel/ornament is a qualified contextual reading; flower species, neck anatomy and ritual function are not established.","uncertain":true},
+    {"oid":"o5","label":"alcove shelf courses and neighboring angular ornament","canonical":"prop","part_of":"o1","bbox_px":[339,242,498,332],"rows":[13,17],"spans":[
+      {"row":13,"col0":58,"col1":68,"text":"＿\u3000\u3000に二二二二二|"},
+      {"row":14,"col0":56,"col1":63,"text":"─┴┴‐┴┴┐"},
+      {"row":15,"col0":54,"col1":60,"text":"￣￣￣￣￣￣"},
+      {"row":16,"col0":70,"col1":72,"text":"<>"},
+      {"row":17,"col0":60,"col1":65,"text":"｢乂ｿ__"}
+    ],"size":{"rows":5,"width_px":159},"view":"raw","description":"Two short shelf-like horizontal constructions step across the alcove above its low ledge. ┴ joins mark local supports/meetings; the separate <> and ｢乂ｿ__ form an angular small decoration beside the round vessel. This contextual group contains more than one item; exact furnishing/decoration function is uncertain.","uncertain":true},
+    {"oid":"o6","label":"reclining person with pillow and covering bedding context","canonical":"human.figure","part_of":"o1","bbox_px":[89,368,508,440],"rows":[20,23],"spans":[
+      {"row":20,"col0":37,"col1":42,"text":"ｧ'⌒k_"},
+      {"row":21,"col0":22,"col1":59,"text":"^~ﾍ.:.:乂 Yｼ´￣｀｀｀｀￣⌒\u3000\u3000\u3000\u3000\u3000. : : :￣￣￣｀ヽ､"},
+      {"row":22,"col0":8,"col1":42,"text":"＞く⌒ヽ＞'7′ﾆ=-----=彡\u3000\u3000\u3000ｰ──==彡\u3000\u3000\u3000\u3000\u3000｀丶､"},
+      {"row":23,"col0":12,"col1":96,"text":"／\u3000\u3000\u3000￣\u3000 /: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : \u3000｀ヽ、"}
+    ],"size":{"rows":4,"width_px":419},"view":"raw","description":"The caption's sleeping-person reading agrees with a small rounded head at left and an extended covered body to the right. The low pillow/near-head course turns through ＞く⌒ヽ＞'7′; the covering continues through long changing upper/lower runs and sparse interior creases. Exact face, named fingers, limb positions and sleep physiology cannot be resolved at this size.","uncertain":false},
+    {"oid":"o7","label":"broad covering bedding with sparse folds and lower colon band","canonical":"prop","part_of":"o6","bbox_px":[170,386,508,440],"rows":[21,23],"spans":[
+      {"row":21,"col0":33,"col1":59,"text":"´￣｀｀｀｀￣⌒\u3000\u3000\u3000\u3000\u3000. : : :￣￣￣｀ヽ､"},
+      {"row":22,"col0":16,"col1":42,"text":"ﾆ=-----=彡\u3000\u3000\u3000ｰ──==彡\u3000\u3000\u3000\u3000\u3000｀丶､"},
+      {"row":23,"col0":19,"col1":96,"text":"/: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : \u3000｀ヽ、"}
+    ],"size":{"rows":3,"width_px":338},"view":"raw","description":"Covering cloth/bedding is selected with its person context. A long mostly open top bends down at ｀ヽ､, two short heavy-to-light fold courses end in 彡, and a low colon band stays between the opening slash and right return. It is not a row of arms or a smoke field.","uncertain":false}
+  ],
+  "passages": [
+    {"pid":"p1","depicts":["o1"],"roles":["side","contact_junction","periodic_band"],"plan_functions":["continuation","junction","bounded_tone","protected_negative_space"],"field_tone":["hatching","bounded_tone"],"spans":[
+      {"row":4,"col0":23,"col1":75,"text":"寸ＺＺＺＺＺＺＺＺＺＺＺZ||\u3000|.:.:.:.:.:.:.:.|\u3000 |ZＺ//i:i:/ＺＺZZZＺ|"},
+      {"row":8,"col0":22,"col1":31,"text":"〕ｈ､|i|\u3000|\u3000"},
+      {"row":8,"col0":53,"col1":84,"text":"|i:|＿＿＿＿___＿____________|,.ィ㌻||"},
+      {"row":9,"col0":50,"col1":73,"text":"|了¨¨¨¨¨¨¨¨¨¨¨¨¨¨¨~¨ア|'´"}
+    ],"bbox_px":[143,80,538,188],"size":{"rows":6,"width_px":395},"glyphs":"寸Ｚ...Z / //i:i:/; 〕ｈ､ / |i|; ,ィ㌻ / 了 / ア","description":"The ceiling carries a long horizontal mixed Ｚ/Z band interrupted by the suspended rectangular detail and the oblique //i:i:/ member. On successive complete rows1-8, the left )h､ rail shifts inward/down until 〕ｈ､ meets the back post; the right ,ィ㌻ course slopes toward the alcove's top return. The selected row8 long underscores meet the right post and are followed below by 了/¨/ア, distinguishing a horizontal rim from its shallow underside return. Paired | and i/: marks remain on actual straight architectural members; broad wall paper remains clear. Compare art-construction.md §5 perspective/foreshortening and §2.1 constructed relationships, sparse-line-rules.md §2 run-plus-shift and §3 legal built uprights, glyphs-materials-tone.md §4.4 adjacent-row endpoints and §8 reading+organization+owner. These observations do not prove calibrated perspective or the original artist's procedure.","operator_rect":null,"uncertain":false},
+    {"pid":"p2","depicts":["o2"],"roles":["side","return_base","opening_paper_gap"],"plan_functions":["contour","bounded_tone","protected_negative_space"],"field_tone":["bounded_tone","stipple_dots"],"spans":[
+      {"row":8,"col0":34,"col1":48,"text":"|: : : : : : |"},
+      {"row":9,"col0":37,"col1":45,"text":"| |￣￣|:|"},
+      {"row":15,"col0":37,"col1":45,"text":"| |＿＿|:|"},
+      {"row":16,"col0":36,"col1":50,"text":"|: : : : : : |"},
+      {"row":17,"col0":32,"col1":39,"text":"_|＿＿＿|_"}
+    ],"bbox_px":[227,152,293,332],"size":{"rows":10,"width_px":66},"glyphs":"outer | : courses; inner |￣￣| through |＿＿|; _|＿＿＿|_","description":"The scroll has an outer dotted mounting and a second, empty inner panel: high ￣ cap, unchanged upright side courses on the intervening rows, low ＿ base. The mounting's sparse : marks appear around that protected center rather than filling it. The wider underscore/fullwidth-underscore return below completes the hanging construction. The caption explicitly offers the blank panel for future characters, but no characters are authored here. Compare art-construction.md §2.1 protected negative shapes, glyphs-materials-tone.md §8 owner/boundary of a mark group and proportional-sjis.md §15.1.3 drawing versus lettering. Straight uprights carry a straight panel, not a generic curved flank.","operator_rect":null,"uncertain":false},
+    {"pid":"p3","depicts":["o3"],"roles":["rim_cap","flank","return_base","opening_paper_gap"],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"spans":[
+      {"row":18,"col0":30,"col1":33,"text":"γ＾ヽ"},
+      {"row":19,"col0":54,"col1":57,"text":"乂_乂"}
+    ],"bbox_px":[238,332,277,368],"size":{"rows":2,"width_px":39},"glyphs":"γ＾ヽ → 乂_乂","description":"This actual cap uses fullwidth ＾, not ⌒. γ rises/turns at the left, ヽ descends at the right, and the lower pair of 乂 closes inward around a short underscore while leaving the round center paper. Neighboring hyphens on row19 continue the rear floor/threshold course outside the selected return; the round is not an isolated floating glyph stamp. Compare rounded-constructions.md cap/flank/return/open paper distinctions and proportional-sjis.md §15.3-5 actual advances rather than matching scalar columns across rows. Profile38 names these focus forms but supplies no operator region explanation. Physical vessel/cushion identity is left uncertain and no new component or closure measurement is claimed.","operator_rect":null,"uncertain":true},
+    {"pid":"p4","depicts":["o4","o5"],"roles":["rim_cap","return_base","opening_paper_gap"],"plan_functions":["contour","contact","protected_negative_space"],"field_tone":[],"spans":[
+      {"row":16,"col0":66,"col1":72,"text":"ゑ\u3000\u3000\u3000<>"},
+      {"row":17,"col0":52,"col1":65,"text":"(__)____｢乂ｿ__"}
+    ],"bbox_px":[408,296,490,332],"size":{"rows":2,"width_px":82},"glyphs":"ゑ / (__) ; <> / ｢乂ｿ__ with ledge _ runs","description":"Two small rounded/angular props share one ledge context. The left ゑ above (__) gives a small upper flourish and rounded paper-centered body with a flat low return. The right <> sits above the differently turning 乂ｿ inside a short ｢-bounded base. The intervening underscores continue the ledge and keep the two props separate; they are not one repeated circle. Compare rounded-constructions.md neighboring flattened/round returns and art-construction.md §3 contact versus false merging; glyphs-materials-tone.md §4.4 requires the complete contextual turns. The vessel/decoration interpretation remains qualified; no flower, incense, ritual or exact contact physics is inferred.","operator_rect":null,"uncertain":true},
+    {"pid":"p5","depicts":["o6","o7"],"roles":["rim_cap","return_base","fold_crease","opening_paper_gap"],"plan_functions":["gesture","contour","crease_fold","bounded_tone","occlusion"],"field_tone":["cloth","bounded_tone"],"spans":[
+      {"row":20,"col0":37,"col1":42,"text":"ｧ'⌒k_"},
+      {"row":21,"col0":22,"col1":59,"text":"^~ﾍ.:.:乂 Yｼ´￣｀｀｀｀￣⌒\u3000\u3000\u3000\u3000\u3000. : : :￣￣￣｀ヽ､"},
+      {"row":22,"col0":8,"col1":42,"text":"＞く⌒ヽ＞'7′ﾆ=-----=彡\u3000\u3000\u3000ｰ──==彡\u3000\u3000\u3000\u3000\u3000｀丶､"},
+      {"row":23,"col0":12,"col1":96,"text":"／\u3000\u3000\u3000￣\u3000 /: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : \u3000｀ヽ、"}
+    ],"bbox_px":[89,368,508,440],"size":{"rows":4,"width_px":419},"glyphs":"ｧ'⌒k_ / ^~ﾍ.:.:乂 Yｼ; ＞く⌒ヽ＞'7′; ﾆ=-----=彡 and ｰ──==彡; ｀丶､ / ｀ヽ、","description":"A compact high head cap changes into a lower left-facing contour with bounded .: marks; Yｼ leads into the broad covered body to the right. The pillow/near-head turn below is distinct from the two long, open-ended fold courses, each changing horizontal weight before a 彡 return. The covering's far-right top bends through ｀ヽ､, then ｀丶､ and ｀ヽ、 on the following rows. Paper between those contours and the short creases carries the broad soft form; the lower colon course occupies a bounded cloth strip rather than all the room. Compare art-construction.md §2.1 gesture/occlusion/selected interior cues, drapery-and-folds.md Apply and falsify steps1-4 (trace actual supports, turns, open planes; do not stamp unrelated bands), and glyphs-materials-tone.md §4.4/§8 exact neighboring marks and bounded tone. That is an annotator comparison, not approval inherited from hooded figures. Exact face/finger/limb anatomy and depth within the bedding remain unresolved.","operator_rect":null,"uncertain":true},
+    {"pid":"p6","depicts":["o1"],"roles":["periodic_band","opening_paper_gap"],"plan_functions":["material_boundary","continuation","bounded_tone","protected_negative_space"],"field_tone":["hatching","stipple_dots"],"spans":[
+      {"row":24,"col0":0,"col1":41,"text":"ΞΞΞΞΞΞΞΞΞΞ辷辷辷辷辷辷辷辷辷辷辷i|辷辷辷辷辷辷辷辷辷辷ΞΞΞΞΞΞΞΞ"},
+      {"row":25,"col0":0,"col1":25,"text":":\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000.\u3000.\u3000.\u3000.\u3000."},
+      {"row":25,"col0":40,"col1":41,"text":"｜"},
+      {"row":25,"col0":51,"col1":76,"text":". . :\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:"},
+      {"row":26,"col0":0,"col1":23,"text":":\u3000:\u3000:\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000.\u3000."},
+      {"row":26,"col0":40,"col1":41,"text":"|"},
+      {"row":26,"col0":46,"col1":79,"text":".\u3000.\u3000.\u3000.\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000:"}
+    ],"bbox_px":[8,440,639,494],"size":{"rows":3,"width_px":631},"glyphs":"Ξ courses → repeated 辷 around i|; lower widely spaced :/. with central ｜ / |","description":"The lowest thick border changes from left Ξ units into repeated 辷, is interrupted by central i|, then returns to Ξ on the right. Below it, widely spaced colons/dots leave a broad central paper lane beside the continuing floor seam ｜ then |. These different codepoints and horizontal spacings are original construction, not normalized monospaced cells. Compare glyphs-materials-tone.md §4.4 material vocabulary and §8 field owner/organization, proportional-sjis.md §15.3-6 advances/whitespace and letters as drawing. A mat/floor border is the contextual reading; exact weave, illumination or a procedural density law is not established.","operator_rect":null,"uncertain":true}
+  ],
+  "operator_links": [],
+  "relations": [
+    {"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"},{"a":"o5","rel":"part_of","b":"o1"},{"a":"o6","rel":"part_of","b":"o1"},{"a":"o7","rel":"part_of","b":"o6"}
+  ],
+  "temporal_candidates": [],
+  "vocabulary_gaps": ["No dedicated room-interior, hanging-scroll, shelving or bedding subject id; architecture.building/prop are broad existing ids with specific free-text labels."],
+  "uncertain": ["Two-row γ＾ヽ/乂_乂 furnishing identity", "Small ゑ/(__) vessel/ornament identity and adjacent angular decoration", "Exact reclining anatomy, face and pillow/covering overlap", "Exact shelf function, floor material and light direction"],
+  "review": {
+    "root_hand": {
+      "date":"2026-12-10","worker":"Codex root, native hand Add","result":"unreviewed manual candidate",
+      "method":"Personally opened complete current792x502 native and no-rectangle overlay plus original profile38 792x475 comparison, read all27 complete rows and original aa69, full profile38/current owner4c422b06 evidence and applicable full skill references. Hand-selected interval record was native apply_patch before read-only explicit-address measurement. This source is hand-written; scripts did not choose groups or generate/edit labels/spans.",
+      "source_scope":"Profile38 private-list membership is recorded from the historical registry; live private profile registration was not reverified. No swipe event, original region rectangle or written operator reason belongs to this source. Morphology's vessel readings are attributed interpretation, not operator labels.",
+      "selector_limit":"Contextual row groups are selected for construction discussion, not an all-ink ownership partition or whole-object boundary masks. Intervening original rows were read in full and remain unchanged."
+    }
+  }
+}

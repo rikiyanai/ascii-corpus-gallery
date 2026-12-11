@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261210-codex-parallel-d0b4ab5a-0031-02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:31",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0031.json",
+  "annotation_sha256": "d4f5100afc2e8ec46e7de99601318782c9c29ce8157abe85c42fb0ea74f02936",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Codex independent reviewer /root/author_e168",
+  "reviewed_at": "2026-12-10T21:39:26Z",
+  "independent_review": {"agent_id": "/root/author_e168", "author_agent_id": "/root/author_hands_004", "different_author": true},
+  "revises_decision": "req-20261210-codex-parallel-d0b4ab5a-0031-01",
+  "findings": [
+    "The sole01 blocker is resolved: definite original MLT31 retained, unqualified legacy aliases removed, both unscoped unique-match claims withdrawn and all four legacy candidate originals explicitly preserved. No global mapping or queue dedup resolution is granted.",
+    "Recursive changed-field inspection finds only aliases, whole_picture.source_notes and review.codex_hand.changes[2]. All5objects/4passages/85spans/9extents/0relations and construction/taxonomy/paper/uncertainties remain identical and supported by the complete personally inspected original/current visual evidence.",
+    "Exact original page/heading/entry and complete24rows, native/legacy/no-event overlay, all labels/relations, applicable skills and producing calls/results inspected. No operator approval, named digits, hidden physical grip/continuation, lower impact/material/word identity or original process is invented.",
+    "Actual author full01 Read8338/result8343 verified; fresh full native8345/result8350 byte-equal. Sole native Update8361/completed8362/ordinal8361/success8364 and original Add7932 cumulatively replay current22376bytes; unchanged helper passes with real distinct identities. No script semantic selection/editing found.",
+    "Fresh exact-hash reviewer boxes and actual02browser64304/result64307 audited. Selectedp1 construction/card and closed Showall fullpage supplied2byte-exactJPEGs, both viewed. Right-card occlusion and AXdiff scope disclosed; complete closed native/all9extents visible. No physical pointer-hover proof."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0031.png",
+    "native_image_sha256": "512bef4b5cd8c0f8855df7a555929f7c78bc46ac1f3d2822b5b7447aeb3805ed",
+    "complete_rows": 24,
+    "objects": 5, "passages": 4, "spans": 85, "extents": 9, "relations": 0,
+    "fresh_boxed_view_sha256": "244ed0be0865b28170e6927a73ec3477c527bbf6a4852c8c3323ff69ea00b9b8",
+    "review_scope": "Qualified overlapping hand/arm-like constructions and lower layered-turn/point/horizontal/graphic context, not whole-object masks or exhaustive anatomical segmentation."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0031-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0031-02/boxed-view.html",
+    "boxed_view_sha256": "244ed0be0865b28170e6927a73ec3477c527bbf6a4852c8c3323ff69ea00b9b8",
+    "review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0031-02/REVIEW.md",
+    "snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0031-02",
+    "revision_audit": "revision02-delta-and-consumption.json",
+    "production": "actual-revision02-calls-results.json",
+    "browser": "actual-browser-calls-results.json",
+    "qualified_intake": "proposed-source-intake.json"
+  },
+  "limits": [
+    "Acceptance is exact-hash visually inspected interpretation, not original operator endorsement.",
+    "Existing four-candidate legacy record8514 and original01 proposal/rejection remain unchanged. Parent must inspect qualified direct-original intake before guarded integration.",
+    "No global alias resolution, queue deduplication, physical masking/attachment/process, motion/LOD/runtime or physical-hover proof."
+  ]
+}

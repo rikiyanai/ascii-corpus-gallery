@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261208-0087-T46",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:46",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0046.json",
+  "annotation_sha256": "ac18621b333f70ed0e0158baf52dd4353a2aa08899d6bbbf87430f9408d6047f",
+  "reviewed_at": "2026-12-08T19:48:50.735699+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only. Empty-note yes is retention; r1 is unlabelled selection. r2 is an unresolved back-reference with no identified predecessor or transferred approval. Depicted support/contact and held-cup readings remain qualified. Static sizes do not establish motion or LOD transition behavior.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0046.png",
+    "native_image_sha256": "44315ccd0e023a606cfeadd573f4469929032c3bcab55e329bdbfe9078aa74a3",
+    "directly_viewed": "Personally opened full653x484 native and original selection overlay, genuine root3x foot crop, and fresh0087 exact-hash boxed screenshot in completed image calls before writing this decision. Read all26 complete exact rows, all30 objects and full spans, all10 passages/full spans, whole-picture fields, relationships, operator links, uncertainties and entire review history; original event46 read verbatim.",
+    "construction": "Broad field-owned speckled crown, local upper diagonal units22px/two rows and32px/one row, lower rising50px/three rows separated from single8px slash, four-row68px bracketed trunk,102px root flare and two-row tiled lawn. Three distinct characters64/109/64px,16px teacup and14px uncertain ~~ mark;11 local quote marks six right/five left. Crown gaps, open trunk and character separations preserved. Periodic lawn band and trunk support reading fit the native art; no mask-gap test substitutes for this reading.",
+    "operator_scope": "r1 selects last trunk strokes, root flare, two isolated marks and partial lawn; r2 selects crown/trunk-top cells and both backslashes. Full selected-glyph membership and partial object-box containment explicitly distinguished; no object-sized rectangle assumption."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:42:38.385Z; complete rows19:42:39.401Z; full JSON Reads19:42:42.156Z and19:42:48.052Z; genuine3x crop Read19:43:08.846Z.32 successful literal native Edits19:43:24.866Z..19:45:26.853Z replayed entirely in memory from HEAD to exact ac18621b hash. All producing Bash inspected through request19:45:43.412Z: locating/read-only validation, crop, existing/manual interval measurements, selection membership counts, duplicate/stale wording checks, render/hash, then wait. No semantic generator/writer script and no Agent/Task. Muse46 report used as candidate hypotheses; Codex acceptance independent."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1020,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Read-only consistency checks; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0087-T46/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0087-T46/boxed-view.html",
+    "boxed_view_sha256": "bb2b6edfbccd733d9f81d04347c311b4b045eb2e352f4bb660488086323261f9",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T46-req0087.png",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0046.operator-rects.png"
+  },
+  "next_action": "Read exact approval, record operator scopes, standalone guarded merge. Continue serial /goal with T47 then saved order. Full native/full rows/current JSON before literal hand edits, Muse hypotheses only; submit exact hash then wait. No Claude fan-out. Stable T46 checkpoint belongs to Codex; leave next active draft unstaged."
+}

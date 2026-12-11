@@ -1,0 +1,100 @@
+{
+  "request_id": "req-20261210-codex-parallel-164a5056-0025-02",
+  "piece_id": "aahub-mlt:164a505650e3aa1027a18dbefaa112e6:25",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/164a5056-0025.json",
+  "annotation_sha256": "f6da0367689a09f3717f83b6be36c1a673ed100b5ce833ff301f5f9963c82b21",
+  "reviewed_at": "2026-12-10T16:00:55Z",
+  "review_time_source": "clock.curr_time returned 2026-12-10 16:00:55 UTC immediately before native reaffirmation",
+  "author": "Codex parallel /root/author_hands_004",
+  "reviewer": "Codex independent reviewer /root/author_e168",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "administrative_reaffirmation": {
+    "prior_request_id": "req-20261210-codex-parallel-164a5056-0025-01",
+    "prior_immutable_decision_sha256": "e7d77c19174a05f276103b67ce2eae0c501406146745e35de3fdb12de44a5f5b",
+    "prior_correction_sha256": "b4f50d1163ed7f4e3d710aa6cdae3de63bf7635de01cd76cc1a426b113d294bd",
+    "reason": "Acceptance01 incorrectly claimed that its HTML embedded the annotation hash. The separate region JSON contained the hash, but the HTML did not. Final verification caught that error before integration; parent held01 and no merge was attempted. The immutable decision01 and append-only correction remain preserved.",
+    "actual_change": "The new gun25-02 submitted HTML differs from01 only by one visible exact-annotation-SHA256 paragraph immediately after body start. Region JSON, native media and all semantic annotation bytes are unchanged. Exact single-banner comparison and hashes were verified before this decision. Fresh p2/all browser outputs verify the new displayed binding and interaction.",
+    "independence": "The semantic author remains /root/author_hands_004. This reviewer wrote administrative request02 and repaired display metadata only at parent's instruction. No semantic labels, groups, spans or relations were authored/edited by the reviewer."
+  },
+  "findings": [
+    "This reaffirms the complete independent native/row/evidence review already performed in this same continuing session on exact unchanged source hash f6da0367… and preserved in the prior decision/snapshot. I personally inspected full native/overlay/generic/original highlight/Photo1, both source-bound V grids/full context, twenty complete rows, six objects/four passages/66 spans/ten extents/three relations and all applicable full skill passages. No semantic byte changed; those images and semantic review were not needlessly repeated for a one-paragraph display repair. The prior HTML-binding claim is explicitly excluded and corrected here.",
+    "The upright pistol and holding hand are supported by complete native structure and original gun+hand/upward headings. Long parallel gun planes, the small ０ aperture, bounded repeated ｒ face and adjacent paper are correctly described. The source has no colon tone; no calibrated finish, mechanical model, operation or artist process is established. Narrow repeated marks are related to exact material/line/occurrence passages without mistaking their categories for proof.",
+    "The two V occurrences at zero-based row9 scalar11 and row10 scalar8 support qualified intact-glyph contour ownership: descending arc ends meet continuations of the neighboring column/upper apex, then the lower apex leads into down-left slashes. Original yellow marks, exact source-bound G2-25 worker notes and neighboring paper are preserved separately from agent assignments and empty operator-note lines. The annotation does not infer named fingers, physical fusion, calibrated depth or permission to cut and move glyph parts.",
+    "The partial forearm, rounded inset and lower rectangular detail are correctly separated. Opening paper and turns/returns remain visible; exact trigger/guard/magazine/cartridge identities stay uncertain. The part-of, attachment and hand/gun-contact relations agree with the drawing. Boxes retain contextual glyph groups rather than exclusive object masks. Original source text/heading linefeeds, highlight scope and Photo1's unpunctuated logging request remain exact.",
+    "I inspected the actual completed author Add1506 and Update1530 and their literal calls/successful results. Replay remains exactly23024 bytes and the submitted hash. Full native observations precede semantic production. The Update only restores two original heading linefeeds and removes an unpictured final period from the screenshot quotation. Measurement used literal manually chosen intervals; no script generated labels/spans and no fictitious Claude receipt or author self-approval is supplied.",
+    "I personally opened the new p2 and all screenshots, read their complete AX outputs and inspected actual parent CUA calls/results. The full annotation hash is now visibly present at the top, matching the source and both submitted/snapshot HTML. The p2 card preserves descriptions, uncertainty, skill context and exact row highlights beside both V turns. Closing the card and showing all boxes exposes the complete native with ten extents. Actual emitted JPEG bytes match preserved files. These are actual selection/pinning/context/close/show-all demonstrations; physical pointer-hover remains untested."
+  ],
+  "independent_review": {
+    "agent_id": "/root/author_e168",
+    "thread_id": "01a2602c-593e-7022-9d91-a8126661a6d4",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T08-37-28-01a2602c-593e-7022-9d91-a8126661a6d4.jsonl",
+    "separate_from_author": true,
+    "method": "Carry complete personally inspected same-hash semantic/source/skill/production evidence, independently verify administrative display-only diff and new literal binding, then inspect fresh actual browser outputs. Prior erroneous binding statement remains corrected, not silently adopted."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/164a5056/0025.png",
+    "native_image_sha256": "dc0ca24610258439c286b600ffdc4b7bdf9615c29299ec12fd405e688349f1cc",
+    "full_native_personally_viewed": true,
+    "original_overlay_personally_viewed": true,
+    "original_generic_render_personally_viewed": true,
+    "original_operator_highlight_and_whole_photo_personally_viewed": true,
+    "all_complete_rows_personally_read": true,
+    "fresh_saved_span_projection_personally_viewed": true,
+    "actual_parent_browser_screenshots_personally_viewed": true,
+    "same_hash_prior_visual_inspection_carried": true,
+    "original_boxed_view_sha256": "98a0a2d258534a98bbdbed40bea039d948edc93596b82a093cdc007f64440f07",
+    "fresh_boxed_view_sha256": "32345f8a7d51497c7fc763f0cc6b94a5f8cf800800193e333feb5eb9526d490b",
+    "annotation_hash_literal_present_in_submitted_html": true,
+    "annotation_hash_literal_present_in_snapshot_html": true,
+    "browser_proof": {
+      "operator": "Codex root; reviewer personally inspected actual calls/results, images/AX and exact emitted-byte equality",
+      "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+      "calls": [
+        {"region":"p2","call_id":"call_bfaca166deb740a28d1be4491d8ecdb8","call_ordinal":54627,"result_ordinal":54630,"screenshot_sha256":"8bf3ed9b320513c5249015c456f8f6319752ff64b2cf725ca4a9333653aa8d55"},
+        {"region":"all","call_id":"call_7b02ea3cee7f46fb94c4191235383d22","call_ordinal":54632,"result_ordinal":54635,"screenshot_sha256":"d2f5a8e962d2cfdaac0fb6e5100e2da0d5b90a42dd607f0e5d3d28e861ed4c5a"}
+      ],
+      "qualification": "Visible exact hash and fresh02 selected/all-box views verified. Actual parent interactions, not reviewer browser operation or physical-hover proof. PNG-named screenshot files preserve tool JPEG bytes. The manual view's provisional/not-started label precedes canonical integration; it is not a new semantic rejection. Author's browser attachment failure remains a separate limitation."
+    }
+  },
+  "production_review": {
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-14-44-01a2604e-753e-7b11-90e5-04d551306d78.jsonl",
+    "author_thread_id": "01a2604e-753e-7b11-90e5-04d551306d78",
+    "author_turn_id": "01a2609b-cfe7-7bb3-826e-db24966f693f",
+    "native_observation": {"call_id":"call_5100e9073d32485aa2a32d6a3f0b9798","call_ordinal":1410,"result_ordinal":1413,"images":1},
+    "native_source_events": [{"completed_line":1507,"completed_ordinal":1506,"event_id":"exec-6c293dda-0506-4527-8763-ed6a6ed57ee9","type":"add"},{"completed_line":1531,"completed_ordinal":1530,"event_id":"exec-2aaab79e-fc47-44a2-95a5-4dda84c1c11d","type":"update"}],
+    "literal_replay_bytes": 23024,
+    "literal_replay_sha256": "f6da0367689a09f3717f83b6be36c1a673ed100b5ce833ff301f5f9963c82b21",
+    "verify_codex_authorship": {"passed":true,"line":1531,"ordinal":1530},
+    "qualification": "Original semantic production is unchanged and fully inspected in request01 review. Administrative02 adds no annotation event and does not impersonate the author's source writes."
+  },
+  "mechanical_validation": {
+    "objects": 6,
+    "passages": 4,
+    "exact_spans": 66,
+    "stored_extents": 10,
+    "relations": 3,
+    "same_annotation_and_regions_bytes_as_personally_reviewed_01": true,
+    "exact_single_hash_paragraph_is_only_submitted_html_change": true,
+    "all_snapshot_manifest_hashes_match": true,
+    "all_span_strings_extents_and_sizes_match": true,
+    "annotation_validation_errors": [],
+    "operator_link_errors": [],
+    "qualification": "Same-hash integrity and new display-binding checks, not a substitute for the complete earlier personal semantic/visual review or fresh browser inspection."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/boxed-view.html",
+    "boxed_view_sha256": "32345f8a7d51497c7fc763f0cc6b94a5f8cf800800193e333feb5eb9526d490b",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/browser-p2.png",
+    "browser_unobscured_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/browser-all.png",
+    "independent_objects_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/independent-objects-boxes.png",
+    "independent_passages_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/independent-passages-boxes.png",
+    "prior_full_review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/prior-immutable-decision01.json",
+    "prior_binding_correction": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/boxed-binding-correction.json",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-164a5056-0025-02/files.sha256.json",
+    "preservation": "71 files include unchanged complete semantic/source/skill/actual-production/native/projection evidence, prior01request/immutable decision/correction/HTML/browser outputs, plus administrative02request/fresh literal-hash submitted and relocated HTML/new browser screenshots-AX and actual CUA events. Original01 files are preserved; no evidence or annotation bytes were silently repaired."
+  },
+  "limits": "Only this exact annotation hash with the newly bound02 evidence is approved. Original operator scope, uncertain anatomy/components, absent whole-art approval and all physical-depth/process/material/removal/font-tolerance/motion/LOD/runtime limits remain. Changed annotation bytes require new independent review. No semantic source/canonical/guard/staging/commit mutation by reviewer."
+}

@@ -1,0 +1,59 @@
+{
+  "request_id": "req-20261208-0031-T118",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:118",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0118.json",
+  "annotation_sha256": "34140f7aa3fbeebb7702ad22afac4a3131b86e328df968f793c0f2826710ea21",
+  "reviewed_at": "2026-12-08T14:49:33.893230+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only, after direct review and targeted corrections. Sizes describe the single drawing shown, not demonstrated temporal coherence or LOD transitions. Far hills/cloud edges, the flat-topped form, animal species and small marks retain explicit alternatives. Approval does not excuse the earlier prohibited range generators or certify their lack of influence.",
+  "resolved": [
+    "T118-D1: o11 now describes wall-level lines hidden by the ger; separate row24 base retained, relation changed to ger occludes lines.",
+    "T118-D2: row5 _,,.. is separately held as neutral o37 with contextual alternatives; o16 left flank includes the rising comma/full-width-dot strokes into the ticks on rows4/5; plain preceding tone remains in o8. Extents and field wording updated.",
+    "T118-D3: o30 is placed at x417-427 relative to the actual neighboring ticks; no claim it sits beneath the distant x293 dash. o14 isolated underscore correctly row3, tick run row4.",
+    "T118-D4: both14:23:58.649Z and14:24:31.933Z range generators and14:26:17.465Z filtered index aid are explicitly preserved, as are subsequent full-row/crop reads, intervention and rejection. No unprovable claim that prior generated proposals had no influence."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0118.png",
+    "native_image_sha256": "9bd539c56286ecc05910973264d1b9ad8ed7bc3f6e0130fef8e96eeb3f565fb0",
+    "directly_viewed": "Personally opened full826x574 native image, original L117 operator overlay, all5 native2-3x crops and req0030 exact-hash boxed screenshot. Read all31 complete rows, all43 original objects and7 passages with every span/semantic field, relations, uncertainties and full review metadata; compared original event117 and exact selected glyph groups. For req0031 verified unchanged native hash, read every changed field and new o37, verified all other objects plus all7 passages/operator links unchanged, and opened the updated exact-hash boxed screenshot. Current44objects/7passages.",
+    "construction": "The short tick/punctuation hill crests carry turns over neighboring rows; long ridge o7 steps across rows14-18 instead of being split at a glyph class. The ger has cooperating cone/eave, repeated brace/base wall units, dotted doorway and independent base; animal body, lowered head, legs and enclosed dots are held apart from ambient stipple. The newly restored punctuation is part of the contour rather than silently assigned to tone. Ambiguous small strokes retain neutral local descriptions and alternatives.",
+    "operator_scope": "Original event117 yes with empty note and3unlabelled rectangles is location-only evidence. Each passage holds exactly overlapping glyph cells: r1 animal plus surrounding terrain, r2 part of flat form and ridge, r3 only left ger roof/eave with neighboring slashes/line/tone. No whole-object endorsement inferred from the rectangles."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "flagged_history": "Both root class-run generators and filtered index aid were actually inspected, flagged and retained in req0030 rejection and current provenance. They generated candidate ranges read-only; no script wrote semantic labels. Acceptance rests on direct complete visual/span review and corrections, not on a clean mechanical audit or a claim that those proposals were uninfluential.",
+    "first_revision": "Inspected every root Bash command14:23:36.301Z..14:42:10.110Z. Native image/rows and corrective complete unfiltered-row/crop reads precede first semantic Edit14:31:14.672Z. In-memory replay of148 successful native Edits exactly reproduces req0030 hash;2failed calls were excluded using actual results. No new agents.",
+    "correction": "Inspected actual root decision Read14:45:17.764Z, right/sky crop Reads14:45:20.481Z/14:45:33.545Z and complete rows3-6 before edits. All correction shell commands only read exact cells/positions, validate or render/hash; no class-run generator or semantic writer. In-memory replay of24 successful native Edits exactly reproduces34140f7a...; changed objects o8/o11/o14/o16/o30, addedo37, dependent uncertainty/relation/review metadata; every other object and all passages/operator links unchanged.",
+    "checks": "3460ink accounting and matching own-span bboxes establish source consistency only; not visual quality. Native source and original operator text preserved."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 3460,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0031-T118/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0031-T118/boxed-view.html",
+    "boxed_view_sha256": "e80c0862ac9cdb7829b730fcc437d9aaac832d3d5d30b4769c8366fcbda8f336",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T118.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T118-req0031.png",
+    "native_crops": [
+      "docs/corpus-labelling-review-20261207/visible-annotations/T118-sky-req0030.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T118-ul-req0030.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T118-ur-req0030.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T118-mid-req0030.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T118-low-req0030.png"
+    ],
+    "previous_decision": "req-20261208-0030-T118"
+  },
+  "next_action": "Merge only this exact source/decision with merge-reviewed, preserve intervention/rejection/provenance. Continue the next saved serial piece with native image/complete rows, native hand edits, boxed/hash request and wait for Codex. No agents, no class/regex range proposals, semantic script writes or guard disabling."
+}

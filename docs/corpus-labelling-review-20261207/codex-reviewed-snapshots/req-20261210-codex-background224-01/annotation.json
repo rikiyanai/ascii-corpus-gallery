@@ -1,0 +1,211 @@
+{
+ "piece_id":"aahub-mlt:29bbdb9128e7655193cb54559cd127cf:224",
+ "aliases":["background224","haikei resK-224"],
+ "inspected":{"media_viewed":["complete native561x556 and identity operator overlay","all30 complete native rows and raw addresses","complete original legacy render and preceding aa223 heading","original Y9 source at effe5e1f12 resK-224 complete quoted drawing and its agent statistics"],"view":"raw"},
+ "native_size":{"rows":30,"width_px":561,"height_px":556},
+ "whole_picture":{
+  "caption":"A storybook beanstalk rises from a splayed root base through a broad cloud bank to a small turreted castle. Distant pointed hills and a narrow treeline cross behind it. Sparse grass-like quote groups dot the pale foreground. A house with a patterned roof and striped walls stands at right. At lower left a small person extends an arm and long implement toward the stalk, beside a bird. A star and small round/c-shaped accents punctuate the action context.",
+  "medium":"proportional Japanese AA, Saitamaar16px with18px row step and8px padding",
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"Complete30row illustrative composition. The small foreground person faces right; the house front and right side are visible. Layering, size contrast and the house's receding roof/side give depth cues; no calibrated camera or common vanishing point is asserted."},
+  "composition":"The tall winding stalk connects low roots to the high clouds/castle. A narrow distant ridge and treeline sit above the much larger foreground house and person. Broad paper separates sparse ground accents. Samples locate objects without assigning every glyph inside their rectangles to them; neighboring context and shared courses are explicit.",
+  "tone":"Clouds and stalk are predominantly pale, articulated by changing turns and local crosscourses. The house contrasts horizontal ﾆ/二 wall courses, repeated ゝ roof marks and a narrow colon side face. Sparse quote/dakuten groups suggest grass rather than a continuous field fill. These visible weights do not prove physical materials, illumination or an artist's process.",
+  "negative_space":"Large pale cloud lobes, broad meadow paper, the stalk's twisting internal strips, the roof/front separation and paired framed window slots remain important. Broad extents spanning scattered marks are not filled regions or object silhouettes.",
+  "page_heading_or_caption_text":"ジャックと豆の木",
+  "page_section":"汎用AA/背景・風景/背景; original aa223 is the preceding heading, aa224 the drawing",
+  "subjects":["beanstalk with leaves and exposed root-like base","cloud bank and small castle","distant hill/treeline and open grassy ground","house and framed opening","small human figure, implement and bird","uncertain graphic accents"],
+  "subjects_canonical":["nature.vegetation.plant","atmosphere.cloud","architecture.building","terrain.mountain","nature.vegetation.grass","human.figure","animal.bird"],
+  "source_notes":"Reconciliation has human_decisions:null and no exact224 event in the inspected original swipe stream. The Y9 source preserves this drawing under trees/plants/landscape as an agent citation, with glyph statistics, not an operator critique. The old agent caption's door, log-wall and renderer-recipe claims are not adopted: the low framed feature reads more like a window with an unresolved (ひ)っ form. AA004 cloud-scan membership is heuristic discovery only. The operator's171-only scope reduction does not apply here.",
+  "lod":"One still only; no transition, animation, growth/chopping test, physical contact experiment, LOD or runtime result established."
+ },
+ "objects":[
+  {"oid":"o1","label":"small turreted castle above cloud bank","canonical":"architecture.building","part_of":null,"view":"raw","bbox_px":[232,8,315,62],"size":{"rows":3,"width_px":83},"uncertain":false,"description":"Three pointed caps, two q-like flags and a compact gate/window-like vertical course identify the castle-like structure. The cloud course shares the lowest row; these samples are not a closed building mask.","spans":[
+   {"row":0,"col0":21,"col1":27,"view":"raw","text":" ｑ　∧ ｑ"},
+   {"row":1,"col0":22,"col1":33,"view":"raw","text":" _△_|lﾖ|_△_"},
+   {"row":2,"col0":23,"col1":33,"view":"raw","text":"∩lｌ冊ll∩ |,"}
+  ]},
+  {"oid":"o2","label":"broad pale cloud bank with unequal lobes","canonical":"atmosphere.cloud","part_of":null,"view":"raw","bbox_px":[63,44,505,152],"size":{"rows":6,"width_px":442},"uncertain":false,"description":"Separated high caps expand to broad open parentheses and close below in changing ～/つ/と/ッ returns. The stalk crosses the low middle. Selected intervals include its local ミ） context, not exclusive cloud ownership.","spans":[
+   {"row":2,"col0":15,"col1":23,"view":"raw","text":"　⌒'～⌒ヾ⌒ "},
+   {"row":2,"col0":33,"col1":38,"view":"raw","text":" ⌒´⌒ヽ"},
+   {"row":5,"col0":9,"col1":45,"view":"raw","text":"（　 (　　　　　　　　　　　　　　　　　　 　　　 ）　　　　　　｀)"},
+   {"row":7,"col0":5,"col1":51,"view":"raw","text":" (⌒　,ゝ　～'つ　' ～´ゝ,　ノ´⌒)ミ）～'⌒ゝつ　,　～´と ,　ッ´ ～ ´⌒)"}
+  ]},
+  {"oid":"o3","label":"twisting beanstalk and protruding leaf context","canonical":"nature.vegetation.plant","part_of":null,"view":"raw","bbox_px":[147,152,342,458],"size":{"rows":17,"width_px":195},"uncertain":false,"description":"Narrow （こ(/)彡） courses widen downward into alternating slants, rounded sides and leaf-like ⊂づ/てつ protrusions. The name is supported by the whole drawing and original heading; the samples include ridge and nearby accents. P3 follows the actual neighboring courses.","spans":[
+   {"row":8,"col0":25,"col1":29,"view":"raw","text":" （こ("},
+   {"row":13,"col0":16,"col1":33,"view":"raw","text":"｀ ｙ'ン´丶 cっ'（　 ノ　）"},
+   {"row":19,"col0":26,"col1":35,"view":"raw","text":"（　　／ 　 ）　"},
+   {"row":24,"col0":26,"col1":41,"view":"raw","text":" /´＿__ ヾヾ　　 ﾉ ）"}
+  ]},
+  {"oid":"o4","label":"splayed roots and low beanstalk return context","canonical":null,"part_of":"o3","view":"raw","bbox_px":[180,476,387,530],"size":{"rows":3,"width_px":207},"uncertain":false,"description":"The stalk opens into a low fan of unequal ノ/乂/し/介/J returns with narrow paper slots. Upper samples also include the implement-adjacent low crosscourse. It is a plant root base, not a tree-specific canonical root claim.","spans":[
+   {"row":26,"col0":21,"col1":38,"view":"raw","text":"　　 人ノ￣￣彡' ／八（｀⌒ヽ、"},
+   {"row":27,"col0":22,"col1":42,"view":"raw","text":"(, イ ）ハヾ ﾉノ /ﾊ ヾ⌒ヽヾゝ"},
+   {"row":28,"col0":19,"col1":36,"view":"raw","text":"ﾉノ乂ﾉヽ)（,ｲし介J ヽ）＼）"}
+  ]},
+  {"oid":"o5","label":"distant pointed ridge and narrow treeline context","canonical":"terrain.mountain","part_of":null,"view":"raw","bbox_px":[52,224,538,296],"size":{"rows":4,"width_px":486},"uncertain":false,"description":"Small へ/＾ヽ peaks and longer ／/｀丶 courses rise above a low repeated 从 band. Broken high/low horizontal strokes below it separate this distant strip from open foreground paper. The shared sample contains the central stalk interruption.","spans":[
+   {"row":12,"col0":10,"col1":16,"view":"raw","text":" , へ　　"},
+   {"row":12,"col0":32,"col1":54,"view":"raw","text":"　 ,　＾ヽ　　　, へ　　　 　 , へ."},
+   {"row":14,"col0":4,"col1":21,"view":"raw","text":"＼ 从　从从 从 ＿从_从从＿Y　"},
+   {"row":14,"col0":28,"col1":45,"view":"raw","text":"从_从从　从　从 　 从从　_从＿"},
+   {"row":15,"col0":33,"col1":46,"view":"raw","text":"　　　￣｀ ＜´￣￣￣￣￣"}
+  ]},
+  {"oid":"o6","label":"scattered grass-like quote groups across pale ground","canonical":"nature.vegetation.grass","part_of":null,"view":"raw","bbox_px":[57,296,361,548],"size":{"rows":14,"width_px":304},"uncertain":false,"description":"Several tiny multi-tick packets, from ﾞ\"ﾞ to longer single/double-quote groups, occur across the ground with extensive intervening paper. These are representative disjoint grass samples; their combined box is not a field boundary or continuous tone owner.","spans":[
+   {"row":16,"col0":31,"col1":39,"view":"raw","text":"'''\"\"'''"},
+   {"row":18,"col0":12,"col1":15,"view":"raw","text":"ﾞ\"ﾞ"},
+   {"row":24,"col0":5,"col1":12,"view":"raw","text":"'''\"\"''"},
+   {"row":29,"col0":28,"col1":36,"view":"raw","text":"'''\"\"'''"}
+  ]},
+  {"oid":"o7","label":"small house with receding patterned roof and striped front","canonical":"architecture.building.hut","part_of":null,"view":"raw","bbox_px":[347,296,543,476],"size":{"rows":10,"width_px":196},"uncertain":false,"description":"A ridge-like 同二二ニコ cap leads to a pitched roof with repeated ゝ marks. Horizontal ﾆ/二 courses fill the front around openings; a narrow colon face recedes at right. The image supports a house; exact timber, roof tile material and lighting remain unresolved.","spans":[
+   {"row":16,"col0":46,"col1":53,"view":"raw","text":"｀同二二ニコ､"},
+   {"row":20,"col0":42,"col1":61,"view":"raw","text":"／ ｨ´ﾆﾆﾆﾆﾆﾆﾆﾆﾆ ＼＼ゝ ／"},
+   {"row":22,"col0":41,"col1":66,"view":"raw","text":"|ﾆﾆﾆ||ニｌｌニ|| ﾆﾆﾆl::::::ﾚ/"},
+   {"row":25,"col0":42,"col1":57,"view":"raw","text":"lﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾚ′"}
+  ]},
+  {"oid":"o8","label":"lower framed window-like opening with unresolved inner form","canonical":"architecture.opening","part_of":"o7","view":"raw","bbox_px":[404,404,458,458],"size":{"rows":3,"width_px":54},"uncertain":true,"alternatives":["framed window with a small figure-like form","window and unresolved internal glyph construction"],"description":"Paired || sides surround ニｌｌニ above (ひ)っ, and 二二二 supplies a short low course. It reads as a framed opening rather than the door asserted in the old caption. The inner form's anatomy and identity are unresolved.","spans":[
+   {"row":22,"col0":45,"col1":53,"view":"raw","text":"||ニｌｌニ||"},
+   {"row":23,"col0":42,"col1":50,"view":"raw","text":"||(ひ)っ||"},
+   {"row":24,"col0":47,"col1":50,"view":"raw","text":"二二二"}
+  ]},
+  {"oid":"o9","label":"small right-facing person with broad lower garment and boots","canonical":"human.figure","part_of":null,"view":"raw","bbox_px":[112,422,212,548],"size":{"rows":7,"width_px":100},"uncertain":false,"description":"A short multi-stroke hair cap, compact profile, outlined torso and broad lower garment end in two unequal boot-like returns. The original Jack-and-the-Beanstalk heading gives story context; precise character identity, age and lower garment type are not established by these strokes.","spans":[
+   {"row":23,"col0":13,"col1":17,"view":"raw","text":"〃ﾊヾ彡"},
+   {"row":24,"col0":17,"col1":23,"view":"raw","text":"ﾘﾙ6ﾘ‘っ"},
+   {"row":26,"col0":16,"col1":21,"view":"raw","text":"〉＿__｝"},
+   {"row":28,"col0":10,"col1":18,"view":"raw","text":"〈^ｒ＝=＝ﾃ〉"},
+   {"row":29,"col0":11,"col1":23,"view":"raw","text":"(⌒_〉　　 〈__⌒)"}
+  ]},
+  {"oid":"o10","label":"extended arm and small terminal hand-like return","canonical":"human.arm","part_of":"o9","view":"raw","bbox_px":[131,458,210,476],"size":{"rows":1,"width_px":79},"uncertain":false,"description":"The rounded （⌒( shoulder leads through low 二ﾆｺ toward つ and the implement's equal signs. The terminal つ is a compact hand-like cue in this arm context, not evidence for individually named fingers, a digit count or measured grip mechanics.","spans":[
+   {"row":25,"col0":15,"col1":22,"view":"raw","text":"（⌒(二ﾆｺつ"}
+  ]},
+  {"oid":"o11","label":"long axe-like implement at the stalk with adjacent accent context","canonical":"prop","part_of":null,"view":"raw","bbox_px":[195,440,298,494],"size":{"rows":3,"width_px":103},"uncertain":true,"alternatives":["axe-like chopping implement","unresolved tool-like construction directed toward stalk"],"description":"A narrow === shaft extends from つ toward the broader ）二（ｺ shape, with /´＿__ above and 人ノ￣￣彡' below. Nearby repeated closing curves and a star suggest action pictorially. The three-row region includes stalk context; it does not prove every glyph belongs to the tool or a physical contact/animation result.","spans":[
+   {"row":24,"col0":27,"col1":35,"view":"raw","text":"/´＿__ ヾヾ"},
+   {"row":25,"col0":21,"col1":33,"view":"raw","text":"つ===）二（ｺ ))）"},
+   {"row":26,"col0":24,"col1":30,"view":"raw","text":"人ノ￣￣彡'"}
+  ]},
+  {"oid":"o12","label":"small bird beside foreground person","canonical":"animal.bird","part_of":null,"view":"raw","bbox_px":[63,476,117,530],"size":{"rows":3,"width_px":54},"uncertain":false,"description":"The (‘∋ head/beak sits above a rounded (⌒ヽ） body and narrow l neck course, closing with ￣￣´. It reads as a bird, plausibly goose-like in this story context; no golden material or exact species is established.","spans":[
+   {"row":26,"col0":10,"col1":13,"view":"raw","text":"(‘∋"},
+   {"row":27,"col0":5,"col1":10,"view":"raw","text":"(⌒ヽ）l"},
+   {"row":28,"col0":6,"col1":9,"view":"raw","text":"￣￣´"}
+  ]},
+  {"oid":"o13","label":"detached c-shaped round and star accents","canonical":"uncertain","part_of":null,"view":"raw","bbox_px":[104,422,282,458],"size":{"rows":2,"width_px":178},"uncertain":true,"alternatives":["effort/sweat and action accents","unresolved isolated graphic marks"],"description":"Separate c, ﾟ and ｃ marks sit beside the head while ☆ lies near the stalk. They are separately surrounded by paper and not a shared physical object, falling trajectory or lighting source.","spans":[
+   {"row":23,"col0":10,"col1":11,"view":"raw","text":"c"},
+   {"row":23,"col0":12,"col1":13,"view":"raw","text":"ﾟ"},
+   {"row":24,"col0":14,"col1":15,"view":"raw","text":"ｃ"},
+   {"row":23,"col0":26,"col1":27,"view":"raw","text":"☆"}
+  ]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1","o2"],"roles":[],"plan_functions":["contour","continuation","opening","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[232,8,315,62],"size":{"rows":3,"width_px":83},"glyphs":"ｑ ∧ ｑ / _△_|lﾖ|_△_ / ∩lｌ冊ll∩ |,","operator_rect":null,"uncertain":false,"description":"The narrow ∧ top sits between two separate ｑ flag-like forms. Below, _△_ shoulders flank |lﾖ|, and the third course combines rounded ∩ caps, narrow l/ｌ strokes and barred 冊. These different heights and spaces let a three-row castle read without a drawn wall polygon. Compare glyphs-materials-tone.md §4.4 items1–4 for in-place cooperating ink/altitude, proportional-sjis.md §15.3–6 for mixed-width native positions and art-construction.md §2.1 for recognition from the full construction. The adjacent cloud cap supplies context; it is not part of a closed castle boundary.","spans":[
+   {"row":0,"col0":21,"col1":27,"view":"raw","text":" ｑ　∧ ｑ"},
+   {"row":1,"col0":22,"col1":33,"view":"raw","text":" _△_|lﾖ|_△_"},
+   {"row":2,"col0":23,"col1":33,"view":"raw","text":"∩lｌ冊ll∩ |,"}
+  ]},
+  {"pid":"p2","depicts":["o2","o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[63,44,505,152],"size":{"rows":6,"width_px":442},"glyphs":"⌒'～⌒ヾ⌒ / separate ⌒´⌒ヽ; （ and ) turns; lower ～'つ / と / ッ and stalk ミ） context","operator_rect":null,"uncertain":false,"description":"Small upper caps occur on both sides of the castle. Row3 places offset （/) shoulders beside ⌒ヽ and 〃´⌒ヾ; row4 bends through ,ゝ'⌒ヽ on the left and a longer ⌒ヾ⌒'～｀⌒ヽ group at right. Row5 gives broad pale interiors between unequal parentheses. The next row adds several independent higher turns; row7 closes different lobes with ～'つ, ノ´⌒), ～'⌒ゝつ, と and ッ. The central ミ） belongs to the stalk context, so these are not exclusive cloud-glyph intervals. Compare rounded-constructions.md complete cap/side/return and Transfer, vegetation-and-ground.md sky/cloud qualifications, construction-examples.md Cooperating joins and caps, and proportional-sjis.md §15.3–5 for native altitudes and paper. No filled-cloud tone, rigid repeated circle, artist masking method or motion claim is inferred.","spans":[
+   {"row":2,"col0":15,"col1":23,"view":"raw","text":"　⌒'～⌒ヾ⌒ "},
+   {"row":2,"col0":33,"col1":38,"view":"raw","text":" ⌒´⌒ヽ"},
+   {"row":3,"col0":12,"col1":40,"view":"raw","text":"（　　　　　　　 ), ⌒ヽ〃´⌒ヾ 　　　　　）｀⌒ヽ"},
+   {"row":4,"col0":10,"col1":43,"view":"raw","text":",　´,ゝ'⌒ヽ,　　　　　　(⌒　　　　　 ,　⌒ヾ⌒'～｀⌒ヽ"},
+   {"row":5,"col0":9,"col1":45,"view":"raw","text":"（　 (　　　　　　　　　　　　　　　　　　 　　　 ）　　　　　　｀)"},
+   {"row":6,"col0":7,"col1":45,"view":"raw","text":"〃(⌒　⌒　　　　　　　　　　 メ,⌒　　　　　 ´ ⌒ヾ　　　　 〃´⌒)"},
+   {"row":7,"col0":5,"col1":51,"view":"raw","text":" (⌒　,ゝ　～'つ　' ～´ゝ,　ノ´⌒)ミ）～'⌒ゝつ　,　～´と ,　ッ´ ～ ´⌒)"}
+  ]},
+  {"pid":"p3","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[147,152,390,458],"size":{"rows":17,"width_px":243},"glyphs":"（こ( → )彡）; ,ﾍ,⌒)ン､シ / （⌒とて ノハ / ｀ー‐く´ノ; alternating （/／/人/八 beside ⊂づ and てつ leaves","operator_rect":null,"uncertain":false,"description":"The narrow （こ( and )彡） turns below the cloud give way to a protruding ,ﾍ,⌒) leaf-like cap; （⌒とて and ｀ー‐く´ノ form an unequal return below it. Through13–15, slanting ン/ノ strokes cross the wider winding body between （ and ）, while a low ＿Y/从 course belongs partly to the distant ridge. On16 ⊂づ~ leaves the left side beside Ｙ and 人. Rows17–19 alternate an interior ／, right 人 and rounded ） side; a right ⌒てつ protrudes on18. The left ⊂ﾆづ⌒) on20 is followed by '´ and 人;21 reverses through ／ toward Y~てこつ at right. Rows22–24 widen into 八/ノ/ヽ and /´＿__ beside unequal ﾉ/） returns and the separate ☆ accent. Whole neighboring turns, slanted crosscourses and intervening pale strips carry a twisting-stalk read rather than stacked uprights. Compare vegetation-and-ground.md plants/roots transfer qualifications, glyphs-materials-tone.md §4.4 items1–4, construction-examples.md Cooperating joins and caps, and proportional-sjis.md §15.3–6 for actual widths, position and linked turns. These contextual samples include adjacent ridge, roof and accent marks; no botanical species, growth process or physical helical geometry is established.","spans":[
+   {"row":8,"col0":25,"col1":29,"view":"raw","text":" （こ("},
+   {"row":9,"col0":24,"col1":27,"view":"raw","text":")彡）"},
+   {"row":10,"col0":20,"col1":29,"view":"raw","text":" ,ﾍ,⌒)ン､シ"},
+   {"row":11,"col0":17,"col1":25,"view":"raw","text":" （⌒とて ノハ"},
+   {"row":12,"col0":20,"col1":30,"view":"raw","text":" ｀ー‐く´ノ　ﾊ "},
+   {"row":13,"col0":16,"col1":33,"view":"raw","text":"｀ ｙ'ン´丶 cっ'（　 ノ　）"},
+   {"row":14,"col0":18,"col1":30,"view":"raw","text":"＿Y　　 ﾊ,ｃっ＿从_"},
+   {"row":15,"col0":23,"col1":30,"view":"raw","text":" （　 ／　）"},
+   {"row":16,"col0":18,"col1":31,"view":"raw","text":"　⊂づ~Ｙ´　 人　 　 "},
+   {"row":17,"col0":27,"col1":36,"view":"raw","text":"　 （　／ 　 ）"},
+   {"row":18,"col0":24,"col1":35,"view":"raw","text":"ﾂ　 　 人⌒てつ　　"},
+   {"row":19,"col0":26,"col1":35,"view":"raw","text":"（　　／ 　 ）　"},
+   {"row":20,"col0":25,"col1":39,"view":"raw","text":"⊂ﾆづ⌒) '´　　 人　 "},
+   {"row":21,"col0":22,"col1":39,"view":"raw","text":"　 〃　　 ／ 　 Y~てこつ ﾆ"},
+   {"row":22,"col0":24,"col1":38,"view":"raw","text":" 　 ゝ　 ／　 　 八　　"},
+   {"row":23,"col0":22,"col1":34,"view":"raw","text":"（　 〃☆　 ノ　 ヽ "},
+   {"row":24,"col0":26,"col1":41,"view":"raw","text":" /´＿__ ヾヾ　　 ﾉ ）"}
+  ]},
+  {"pid":"p4","depicts":["o3","o4","o11"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[180,476,387,530],"size":{"rows":3,"width_px":207},"glyphs":"人ノ￣￣彡' ／八（｀⌒ヽ、 / (, イ ）ハヾ ﾉノ /ﾊ ヾ⌒ヽヾゝ / ﾉノ乂ﾉヽ)（,ｲし介J ヽ）＼）","operator_rect":null,"uncertain":false,"description":"The high 人ノ and short ￣￣ course sit beside ／八 and a low （｀⌒ヽ、 turn. Below, separate (, イ ）, ハヾ, ﾉノ and /ﾊ passages fan outward, with the right branch returning through ヾ⌒ヽヾゝ. The lowest row uses unequal ﾉノ乂ﾉヽ), （,ｲし介J and ヽ）＼） courses, leaving narrow pale separations. Together they broaden the stalk into exposed roots rather than one straight trunk end. Compare vegetation-and-ground.md root/ground construction, structural-line-selection.md Relationship map before glyphs and art-construction.md §2.1 for branch/attachment and negative-shape reading, plus glyphs-materials-tone.md §4.4 and proportional-sjis.md §15.3–5 for actual native turns. Upper context overlaps the axe-like form; no tree species, cutting simulation or contact-test evidence follows.","spans":[
+   {"row":26,"col0":21,"col1":38,"view":"raw","text":"　　 人ノ￣￣彡' ／八（｀⌒ヽ、"},
+   {"row":27,"col0":22,"col1":42,"view":"raw","text":"(, イ ）ハヾ ﾉノ /ﾊ ヾ⌒ヽヾゝ"},
+   {"row":28,"col0":19,"col1":36,"view":"raw","text":"ﾉノ乂ﾉヽ)（,ｲし介J ヽ）＼）"}
+  ]},
+  {"pid":"p5","depicts":["o5","o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[52,224,538,296],"size":{"rows":4,"width_px":486},"glyphs":"へ / ＾ヽ / ／ … ン^く … ｀丶; 从/＿从_ strip; ＞ '´￣￣ and ￣｀＜´￣￣ returns","operator_rect":null,"uncertain":false,"description":"Detached へ and ＾ヽ tips on12 continue into displaced ／ rises and ン^く/｀ヽ/｀丶 descents on13. Their paper interiors remain open. The next course places repeated 从 peaks of differing group lengths on low ＿/_ links, interrupted by the central stalk. The lower left ＞ '´￣￣ and right ￣｀ ＜´￣￣ courses give a second uneven edge. Different glyph heights, grouped pointed marks and broad pale intervals establish ridge/treeline separation; every 从 is not a counted individual tree. Compare vegetation-and-ground.md terrain/foliage qualifications, art-construction.md §3 depth/overlap, glyphs-materials-tone.md §4.4 and proportional-sjis.md §15.3–5. This is no measured perspective grid, distance estimate, universal plant recipe or solid filled forest band.","spans":[
+   {"row":12,"col0":10,"col1":16,"view":"raw","text":" , へ　　"},
+   {"row":12,"col0":32,"col1":54,"view":"raw","text":"　 ,　＾ヽ　　　, へ　　　 　 , へ."},
+   {"row":13,"col0":9,"col1":16,"view":"raw","text":" 　 ／　　 "},
+   {"row":13,"col0":33,"col1":57,"view":"raw","text":"　／　　　 ン^く　　 ｀ヽ _ ／　　　｀丶,"},
+   {"row":14,"col0":4,"col1":21,"view":"raw","text":"＼ 从　从从 从 ＿从_从从＿Y　"},
+   {"row":14,"col0":28,"col1":45,"view":"raw","text":"从_从从　从　从 　 从从　_从＿"},
+   {"row":15,"col0":7,"col1":20,"view":"raw","text":" ＞ '　´￣￣　　　　　"},
+   {"row":15,"col0":33,"col1":46,"view":"raw","text":"　　　￣｀ ＜´￣￣￣￣￣"}
+  ]},
+  {"pid":"p6","depicts":["o6"],"roles":[],"plan_functions":["protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[57,296,537,548],"size":{"rows":14,"width_px":480},"glyphs":"separate short ﾞ\"ﾞ and \"ﾞ packets; longer '''\"\"''' courses","operator_rect":null,"uncertain":false,"description":"The small \"ﾞ pair left of the stalk contrasts with a longer '''\"\"''' packet to its right on16. A left packet on17, tiny ﾞ\"ﾞ on18/21/22, the longer20/24 groups and separated lower-right26/27 packets stagger over the broad paper. Near-bottom28 uses a tiny three-mark packet while29 again has a longer quote group. They provide localized grass-like surface cues with changing group length and position, not an unbroken tone field or monotone near/far density gradient. Compare vegetation-and-ground.md patchy grass, glyphs-materials-tone.md §8 Mark-purpose test for organization/owner/read, art-construction.md §2.1 positive/negative balance and proportional-sjis.md §15.1.3/§15.3–5 for context and actual ink heights. The old caption's statement that there is no ground tone is historical wording; this annotation records the actual localized marks without imposing a numeric tone threshold.","spans":[
+   {"row":16,"col0":16,"col1":18,"view":"raw","text":"\"ﾞ"},
+   {"row":16,"col0":31,"col1":39,"view":"raw","text":"'''\"\"'''"},
+   {"row":17,"col0":7,"col1":15,"view":"raw","text":"'''\"\"'''"},
+   {"row":18,"col0":12,"col1":15,"view":"raw","text":"ﾞ\"ﾞ"},
+   {"row":20,"col0":10,"col1":18,"view":"raw","text":"'''\"\"'''"},
+   {"row":21,"col0":15,"col1":18,"view":"raw","text":"ﾞ\"ﾞ"},
+   {"row":22,"col0":6,"col1":9,"view":"raw","text":"ﾞ\"ﾞ"},
+   {"row":24,"col0":5,"col1":12,"view":"raw","text":"'''\"\"''"},
+   {"row":26,"col0":51,"col1":59,"view":"raw","text":"'''\"\"'''"},
+   {"row":27,"col0":45,"col1":53,"view":"raw","text":"'''\"\"'''"},
+   {"row":28,"col0":38,"col1":41,"view":"raw","text":"ﾞ\"ﾞ"},
+   {"row":29,"col0":28,"col1":36,"view":"raw","text":"'''\"\"'''"}
+  ]},
+  {"pid":"p7","depicts":["o7","o8"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","opening","protected_negative_space"],"field_tone":["bounded_tone"],"view":"raw","bbox_px":[339,296,553,476],"size":{"rows":10,"width_px":214},"glyphs":"同二二ニコ ridge; ／＿_＼ and doubled slants; ゝゝ courses; ﾆ/二 front, 圖圖/|| opening, :: right face","operator_rect":null,"uncertain":false,"description":"The 同二二ニコ cap on16 precedes a ／＿_＼ gable beside four ゝ marks and a farther ＼ on17. Doubled ／／ and ＼＼ courses extend the front roof while the repeated ゝ groups move right with the receding slope. On19 the small paired 圖圖 window sits inside high/low front bars. Rows20/21 broaden the ﾆ/二 front under its eaves, with lヘＹ!:| at the right corner. Through22–25, horizontal wall courses stop at paired || window edges and at a right |/l boundary; the side has shorter colon bands ending in / and then a low ﾚ′. Pattern direction, unequal ink weights, openings and changing outline make two faces legible. Compare glyphs-materials-tone.md §4.4/§8 Mark-purpose for actual organization/owner/read, art-construction.md §3/§5 for plane/overlap cues, structural-line-selection.md Relationship map before glyphs and proportional-sjis.md §15.3–7 for native positions and local tone boundaries. Exact log construction, roof material, sun direction and renderer prescriptions in the old agent caption are not established.","spans":[
+   {"row":16,"col0":46,"col1":53,"view":"raw","text":"｀同二二ニコ､"},
+   {"row":17,"col0":47,"col1":56,"view":"raw","text":"／＿_＼ゝゝゝゝ＼"},
+   {"row":18,"col0":36,"col1":48,"view":"raw","text":"／／ﾆﾆﾆヽ＼ゝゝゝゝ＼"},
+   {"row":19,"col0":36,"col1":55,"view":"raw","text":"　　 ／／ﾆ 圖圖 ﾆ＼＼ゝゝゝゝ >"},
+   {"row":20,"col0":42,"col1":61,"view":"raw","text":"／ ｨ´ﾆﾆﾆﾆﾆﾆﾆﾆﾆ ＼＼ゝ ／"},
+   {"row":21,"col0":38,"col1":54,"view":"raw","text":"ﾆﾆﾆ二二二ﾆﾆﾆ lヘＹ!:|"},
+   {"row":22,"col0":41,"col1":66,"view":"raw","text":"|ﾆﾆﾆ||ニｌｌニ|| ﾆﾆﾆl::::::ﾚ/"},
+   {"row":23,"col0":38,"col1":62,"view":"raw","text":"|ﾆﾆﾆ||(ひ)っ|| ﾆﾆﾆ|::::::/"},
+   {"row":24,"col0":43,"col1":59,"view":"raw","text":"｜ﾆﾆﾆ二二二 ﾆﾆﾆ|:::/"},
+   {"row":25,"col0":42,"col1":57,"view":"raw","text":"lﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾆﾚ′"}
+  ]},
+  {"pid":"p8","depicts":["o8","o7"],"roles":[],"plan_functions":["opening","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[404,404,458,458],"size":{"rows":3,"width_px":54},"glyphs":"||ニｌｌニ|| / ||(ひ)っ|| / 二二二","operator_rect":null,"uncertain":true,"description":"Two paired upright frames persist across22/23. The upper ニｌｌニ forms a divided narrow inset, the lower (ひ)っ occupies some of its paper, and a short 二二二 course sits below. Their relationship to surrounding house bars supports a window-like opening. The internal form may depict a small person or another motif but does not establish anatomy, named character, a hand or a door. Compare structural-line-selection.md Relationship map before glyphs for openings, art-construction.md §2.1 recognition/negative shape and glyphs-materials-tone.md §4.4 with proportional-sjis.md §15.3–5 for mixed strokes and width-bearing paper. The old agent door description is superseded here only as this new interpretation, not by rewriting its original bytes.","spans":[
+   {"row":22,"col0":45,"col1":53,"view":"raw","text":"||ニｌｌニ||"},
+   {"row":23,"col0":42,"col1":50,"view":"raw","text":"||(ひ)っ||"},
+   {"row":24,"col0":47,"col1":50,"view":"raw","text":"二二二"}
+  ]},
+  {"pid":"p9","depicts":["o9","o10"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[112,404,212,548],"size":{"rows":8,"width_px":100},"glyphs":"＿,, / 〃ﾊヾ彡 / ﾘﾙ6ﾘ‘っ; （⌒(二ﾆｺつ; 〉＿__｝; / ｀￣´ヽ.; 〈^ｒ＝=＝ﾃ〉; unequal boot returns","operator_rect":null,"uncertain":false,"description":"The low ＿,, above 〃ﾊヾ彡 creates a short cap and multi-direction hair strokes. Beneath, ﾘﾙ and 6 sit behind the right-facing ‘っ profile. The next row changes to a rounded shoulder （⌒( and low 二ﾆｺ arm ending in つ, directed toward the narrow tool shaft. The torso contracts through 〉＿__｝, then flares into / ｀￣´ヽ. and a low 〈^ｒ＝=＝ﾃ〉 course. Two different boot returns (⌒_〉 and 〈__⌒) leave a broad gap. Compare art-construction.md §2.1/§3 for gesture/attachment and related shapes, glyphs-materials-tone.md §4.4 and construction-examples.md Cooperating joins and caps for the whole neighboring construction, and proportional-sjis.md §15.3–6 for native heights/advances. The skill's source-bound large-hand digit examples are not imported into this tiny つ; no thumb/pinky identity, tested grip, garment species or motion is inferred.","spans":[
+   {"row":22,"col0":16,"col1":19,"view":"raw","text":"＿,,"},
+   {"row":23,"col0":13,"col1":17,"view":"raw","text":"〃ﾊヾ彡"},
+   {"row":24,"col0":17,"col1":23,"view":"raw","text":"ﾘﾙ6ﾘ‘っ"},
+   {"row":25,"col0":15,"col1":22,"view":"raw","text":"（⌒(二ﾆｺつ"},
+   {"row":26,"col0":16,"col1":21,"view":"raw","text":"〉＿__｝"},
+   {"row":27,"col0":13,"col1":20,"view":"raw","text":"/ ｀￣´ヽ."},
+   {"row":28,"col0":10,"col1":18,"view":"raw","text":"〈^ｒ＝=＝ﾃ〉"},
+   {"row":29,"col0":11,"col1":23,"view":"raw","text":"(⌒_〉　　 〈__⌒)"}
+  ]},
+  {"pid":"p10","depicts":["o10","o11","o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[195,440,298,494],"size":{"rows":3,"width_px":103},"glyphs":"/´＿__ ヾヾ / つ===）二（ｺ ))） / 人ノ￣￣彡'","operator_rect":null,"uncertain":true,"description":"A narrow === course leaves the terminal つ and enters the broader ）二（ｺ group. Above it /´＿__ gives a slant and low upper course; below, 人ノ turns toward the short high ￣￣ return and 彡'. Paired ヾ and repeated closing curves sit beside that construction. In the whole story scene it reads as an axe-like implement directed at the stalk with pictorial action cues, while some courses can belong to the stalk/overlap context. Compare art-construction.md §2.1 gesture/contact observation, structural-line-selection.md Relationship map before glyphs, construction-examples.md Cooperating joins and caps and glyphs-materials-tone.md §4.4 for the linked passage rather than isolated cap/shaft. This does not establish exact glyph ownership, a literal contact_junction role, collision, swing direction, successful chopping or a tested physical grip.","spans":[
+   {"row":24,"col0":27,"col1":35,"view":"raw","text":"/´＿__ ヾヾ"},
+   {"row":25,"col0":21,"col1":33,"view":"raw","text":"つ===）二（ｺ ))）"},
+   {"row":26,"col0":24,"col1":30,"view":"raw","text":"人ノ￣￣彡'"}
+  ]},
+  {"pid":"p11","depicts":["o12"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[63,476,117,530],"size":{"rows":3,"width_px":54},"glyphs":"(‘∋ / (⌒ヽ）l / ￣￣´","operator_rect":null,"uncertain":false,"description":"The high (‘∋ puts a small eye-like tick behind a right-facing beak. The following (⌒ヽ） extends the body to its left while a narrow l descends beneath the head context; the short ￣￣´ course closes low. Head/body offset and intervening paper cooperate in the small bird read. Compare rounded-constructions.md complete/partial cap-return and Transfer, glyphs-materials-tone.md §4.4 and proportional-sjis.md §15.3–6 for native ink position rather than a generic circle recipe. Golden plumage, a particular goose species, legs, motion and an artist process are not established.","spans":[
+   {"row":26,"col0":10,"col1":13,"view":"raw","text":"(‘∋"},
+   {"row":27,"col0":5,"col1":10,"view":"raw","text":"(⌒ヽ）l"},
+   {"row":28,"col0":6,"col1":9,"view":"raw","text":"￣￣´"}
+  ]},
+  {"pid":"p12","depicts":["o13","o9","o3"],"roles":[],"plan_functions":["emphasis","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[104,422,282,458],"size":{"rows":2,"width_px":178},"glyphs":"separate c / ﾟ / ｃ beside head, ☆ near stalk","operator_rect":null,"uncertain":true,"description":"The small c and ring-like ﾟ on23 are separate from each other and the hair. The next-row fullwidth ｃ lies farther left than the profile, while the much larger ☆ sits near the stalk. Their isolation, unlike the ground quote packets, gives an effort/action-accent reading in the whole scene. Compare glyphs-materials-tone.md §8 Mark-purpose for occurrence organization/owner/read, proportional-sjis.md §15.1.3 for contextual character use and art-construction.md §2.1 for surrounding paper. Sweat, spark, impact, particle path and local operator retain/reject rationale remain uncertain; the combined rectangle is not one physical object or filled region.","spans":[
+   {"row":23,"col0":10,"col1":11,"view":"raw","text":"c"},
+   {"row":23,"col0":12,"col1":13,"view":"raw","text":"ﾟ"},
+   {"row":24,"col0":14,"col1":15,"view":"raw","text":"ｃ"},
+   {"row":23,"col0":26,"col1":27,"view":"raw","text":"☆"}
+  ]}
+ ],
+ "operator_links":[],
+ "relations":[
+  {"a":"o4","rel":"part_of","b":"o3","evidence":"Roots fan below the winding stalk; this is depiction, not a botanical simulation."},
+  {"a":"o8","rel":"part_of","b":"o7","evidence":"Paired window-like frame lies within the house front courses."},
+  {"a":"o10","rel":"part_of","b":"o9","evidence":"Rounded shoulder and extended sleeve/hand-like return continue from the small person's torso."}
+ ],
+ "temporal_candidates":[],
+ "vocabulary_gaps":["plant root base has no exact generic root subject id in the pinned vocabulary; do not force tree.root"],
+ "uncertain":["Exact model/physical material of house and castle","Inner (ひ)っ form in framed opening","Detailed tool/stalk stroke ownership and literal contact","Individual fingers/grip mechanics of tiny hand cue","Bird species and small action-mark meaning","No operator approval, animation, removal test, lighting or runtime proof"],
+ "review":{"root_hand":{"date":"2026-12-10","worker":"Codex root","result":"manual candidate awaiting independent exact-hash review","changes":["Native Add after complete native/identity overlay/all30rows and original context inspection. All semantic groups, descriptions and127 selected intervals were hand-written. A subsequent native Update corrected the relation field names to the pinned schema and recorded the verified span count.","An exploratory handwritten interval note was superseded by a second explicit manual table after raw-address inspection. Scripts measured only those literal supplied endpoints and did not choose groups, labels or spans.","Original agent caption/Y9 text and all source bytes remain unchanged. Page title supplies recognition context, not approval;171-only skip is not transferred."]}}
+}

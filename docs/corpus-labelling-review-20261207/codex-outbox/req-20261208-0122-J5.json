@@ -1,0 +1,74 @@
+{
+  "request_id": "req-20261208-0122-J5",
+  "piece_id": "aahub-mlt:6d913673944b1c3b0a109e87d24c69bb:5",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/6d913673-0005.json",
+  "annotation_sha256": "057f70d4b79b03954c0624af7372f9e0f20ab31357ec9cb707bd1b8b6498af07",
+  "reviewed_at": "2026-12-09T00:03:05.903613+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full26-row native/original no-selection overlay/original front approval board, complete native rows, all18objects/fivepassages/global fields/relations/uncertainties/operator evidence, four enlarged crops and fresh hash-bound0121 boxed screenshot personally reviewed. Fresh0122 review: all changed overview/passage/review prose, full unchanged-field comparison, successful literal Edit replay and fresh hash-bound0122 boxed screenshot personally inspected.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6d913673/0005.png",
+    "native_image_sha256": "75e5467b8d789474bbf96068e67fcfca260078f2a30c8935e6af8a87426af9d7",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/j5_top.png",
+      "scratchpad/root/j5_face.png",
+      "scratchpad/root/j5_neck.png",
+      "scratchpad/root/j5_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01A3ReMZ1HiREe4QccJFDRNi",
+      "toolu_01TMSoGat1MBkC89bb7Bedsk",
+      "toolu_01Dn1AsULFZSjtPiwpAutFaa",
+      "toolu_01LbE74PiiM5iE3iyiXWx8cn",
+      "toolu_017g7L6wR1m91KMq12GT5kie",
+      "toolu_01VPDcwjNEPySjWBhyubTwbY",
+      "toolu_015SW9kW7mUWicQxi8jikR7L",
+      "toolu_01Q45iMyaKYjaMjr1VMoNACX",
+      "toolu_01RPT2osGgiUwd9Si4op3CvU",
+      "toolu_01SXTAg17oMhmwpTiDANNUKw",
+      "toolu_01WYyWLmN9hVDuFE6hHjLXZB",
+      "toolu_01SD6rA5GuiFW1uCs5X4eduT",
+      "toolu_01T9iKkQUo5RsdmgY5ksz3hR",
+      "toolu_01GSnFHhy8BdLrtL5bWcyqoD",
+      "toolu_01EFowYwZzVFwzZt29444kDY"
+    ],
+    "checks": [
+      "One native annotation Write plus6 successful literal Edits replay exactly to requested hash. Full iv5.py explicitly hand-typed intervals; measurements/coverage/substrings only, no automatic semantic selection or annotation edits. Actual native/overlay and four crop Reads preceded annotation.",
+      "Full ink/source/crop command and native substring-codepoint check inspected, with successful results. Validator/render call bodies and actual results inspected. No forbidden script generation found.",
+      "Actual rejection Read00:00:18.236Z and face crop Read00:00:27.664Z preceded8 successful literal Edits00:00:32–48Z. Validation/render call00:00:53.308Z fully expanded and actual successful result checked; only tone/passage prose/review changed."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "coverage": "376ink,0unowned/nonancestor shared ink/child outside parent. Mechanical integrity does not establish visual correctness.",
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    }
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0122-J5/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0122-J5/boxed-view.html",
+    "boxed_view_sha256": "ab37cbe584221b3d20d9d69ac479c1ec913fd6727dd2a94d808bc1b7ff22e0a9",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/J5-5-req0122.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/J5-5.html"
+  },
+  "next_action": "Read decision; standalone guarded merge exactly0122. Continue existing serial /goal in operator priority order, one hand-labelled piece, fresh hash-bound Codex review before advancing. Retired workers remain retired.",
+  "resolved": [
+    "J5-tone-scope: overview now correctly distinguishes local bounded ::: ear-bowl shade from open-paper hair/shirt/lettering.",
+    "J5-nose-function: upper .: described by position above viewer-left nose base and protected paper, with tip/side/bridge/nostril function unresolved rather than asserted.",
+    "J5-row-and-glyph-prose: main fringe strand groups endr6, final right ヽ continuesr7x297; jaw comma-period-tick steps turn to period-plus-slash ./ at r12.",
+    "All18objects/exactspans/bboxes/relations/operator evidence unchanged. Five passages explain unequal eye constructions, dotted nose/two-row lips, open crown/fringe and shared hair-cheek line, bounded ear tone/jaw steps, cooperating7collar corner/shoulder turns/letter construction with applicable skill references.",
+    "One native source Write plus14successful literal Edits replay exactly to057f70d4. No scripted semantic generation/editing in inspected production; guard stays enabled."
+  ]
+}

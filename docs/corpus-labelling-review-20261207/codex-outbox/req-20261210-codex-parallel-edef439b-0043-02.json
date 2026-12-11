@@ -1,0 +1,88 @@
+{
+  "request_id":"req-20261210-codex-parallel-edef439b-0043-02",
+  "piece_id":"aahub-mlt:edef439bbc1585eb122f4fad5b9d3526:43",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/edef439b-0043.json",
+  "annotation_sha256":"173a34080e36da3f56076498c8b3e7ae9665fb152fecfd0d9e3fb9bc43d882ea",
+  "reviewed_at":"2026-12-10T16:23:15Z",
+  "review_time_source":"clock.curr_time returned2026-12-10 16:23:15 UTC immediately before native decision",
+  "author":"Codex parallel /root/author_train_185",
+  "reviewer":"Codex independent reviewer /root/author_e168",
+  "decision":"accept",
+  "status":"codex_review_approved",
+  "blocking_defects":[],
+  "revision_review":{
+    "previous_request":"req-20261210-codex-parallel-edef439b-0043-01",
+    "historical_source_sha256":"fc39caca36de2ce13c9c5a099cc1dd1ad37b3e2dfb59eaf7d83776ff8077f444",
+    "historical_immutable_decision_sha256":"f355173148b78054f461e0c256f4cd55c8e9250e5e357d17e5bebef065a640e2",
+    "post_acceptance_finding_sha256":"9e1a6c800f9a4295de4c487704718664a77cd505e591de4ca947f2eb8912def7",
+    "actual_changes":"Only p1/p7 role lists changed. Both unsupported tone_mid roles removed; p1 flank changed to side for straight slanted card edges. All7 objects,7 passages,96 spans,14 extents,6 relations, descriptions, field-tone records and uncertainty fields otherwise match the previously inspected source exactly.",
+    "responsibility":"This reviewer missed the overbroad roles in01. The original acceptance and appended defect finding remain preserved; this fresh02 decision independently judges the corrected hash rather than treating01 as sufficient approval."
+  },
+  "findings":[
+    "I read the complete new27049-byte source and all20 complete rows, reopened full218x376 native/no-event overlay, original yellow-highlight upload, whole Photo1 and all three source-bound glyph grids, and inspected fresh separate projections of all14 groups. I compared every changed and retained field, role, label, relation and exact span. The original compressed page/hash/entry43 and separate 【紙・カード】 heading are verified unchanged. The complete earlier original generic/context/worker/collector/f104/skill/actual production evidence personally inspected in this same continuing session is preserved and carried with its explicit limits; no changed semantic field was accepted by inheritance.",
+    "The two tone_mid removals resolve the reported defects. Its pinned definition is thinning band of a tone field. The card has bounded colon tone with a varying-width central semicolon band and a foreground-finger interruption; the cuff has one localized four-colon patch. Those observations do not establish thinning. The revised source keeps their actual tone descriptions and separation from open skin paper without forcing a replacement tone role or claiming a gradient. The exact taxonomy locator is pinned-labels.v1.json morphology_role.taxonomy.tone_mid and owner role_lookup.v1.json taxonomy.tone_mid.",
+    "The additional p1 flank→side correction is supported. The card's opposed / courses form straight slanted edges of a flat non-rounded plane. Side names a straight side of a non-rounded form; flank names a steep run of a rounded form. The remaining p1 rim/return roles correspond to the shallow upper turning run and interrupted lower card construction, not a claim that the entire card is a circle. Finger and palm passages retain flank where their changing rounded contours support it. Long source uprights are observed rather than promoted to a generic renderer curve rule.",
+    "The hand/card identification and relationships still agree with the whole drawing and original paper/card context. Long finger courses and paper lanes lead to the r=､/┤/|_ interruption in the card. The short left digit cap approaches ASCII y, whose other arm/descender continue the neighboring course; full-size イ supports the qualified curled-edge-to-palm transition. The highlighted fullwidth ｒ remains explicitly low-confidence crease/nail versus parting, with paper toward 丶. Whole intact glyphs and surrounding contexts remain selected. Exact handedness, finger numbering/count, physical split ownership, material, component measurements and photographer/artist process remain unproved or attributed as stated.",
+    "Original operator yellow spots and Photo1's logging request remain separate from worker interpretations and empty operator-note fields. The source-bound y/ｒ/イ rows/grids, original dispatch and actual f104 header were inspected. The header cites this card's bounded tone for a magazine face; that usage does not prove metallic material or successful transfer. Complete current applicable skill passages support neighboring-row construction, intact shared-glyph context, protected paper and material separation, including construction-examples' exact hand occurrences, art-construction2.1/3, glyphs-materials-tone4.4/8, sparse-line2/3 and proportional occurrence/advance rules. No original swipe verdict, whole-art approval, removed-glyph test or runtime result is invented.",
+    "I inspected the actual new author Read of the full finding/role definition/rows2242→2245, completed native plus original-yellow observations2256→2260, literal native Update2262, completed2263/physical2264 and successful result2265. Its two exact replacements are the only source changes. Original recorded native Add1638→completed1639/physical1640 and earlier full image chain remain preserved from01. Replay of original successful Add plus this successful Update equals exactly27049 bytes and173a3408…; verify_codex_authorship independently finds the final source at physical2264/ordinal2263. No script chose semantic groups or edited labels/spans, and this reviewer did not author the source changes.",
+    "I personally opened fresh p1,p7 and all browser screenshots, read their complete saved AX and actual parent CUA calls/results, and verified emitted JPEG bytes equal preserved PNG-named files. The exact173a… hash is literally present in submitted and approved snapshot HTML and visible in the browser. The p1 card shows side and no tone_mid beside visible card tone/interruption, while covering the right portion. The p7 card shows localized_cuff_colon_patch and no tone_mid beside visible cuff/open palm. The closed-card all view is unobscured and shows complete native/all14 extents. These are actual selection/pinning/context/close/show-all demonstrations, not physical pointer-hover proof. Source/media/region assets and the guard's exact boxed-view.html filename/hash were verified before acceptance."
+  ],
+  "independent_review":{
+    "agent_id":"/root/author_e168",
+    "thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4",
+    "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T08-37-28-01a2602c-593e-7022-9d91-a8126661a6d4.jsonl",
+    "separate_from_author":true,
+    "method":"Reinspect complete changed source/native/rows/roles/originals and fresh boxes/browser; exact comparison carries only unchanged previously personally inspected evidence with limits. Native author's literal role update separately audited. Historical erroneous acceptance does not approve02."
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/edef439b/0043.png",
+    "native_image_sha256":"37ee712675784906dc839f453b196d43728fd03c947f762181525ba82f363cdb",
+    "full_native_personally_viewed":true,"original_overlay_personally_viewed":true,"original_operator_highlight_and_whole_photo_personally_viewed":true,"all_complete_rows_personally_read":true,"fresh_saved_span_projection_personally_viewed":true,"actual_parent_browser_screenshots_personally_viewed":true,
+    "original_boxed_view_sha256":"f9dcdd89d86ee75a140468cb4158b6e3abb2b3fd718c333d0838f8aff32843b2",
+    "fresh_boxed_view_sha256":"fd5cbce2666f296b7fd5168b05024fa75b754598e31a5435a683e9bc05c9360e",
+    "annotation_hash_literal_present_in_submitted_html":true,
+    "annotation_hash_literal_present_in_snapshot_html":true,
+    "browser_proof":{
+      "operator":"Codex root; reviewer personally inspected actual calls/results, screenshots/AX and emitted-byte equality",
+      "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+      "calls":[
+        {"region":"p1","call_id":"call_083395aed193441495527f312f59e09e","call_ordinal":55329,"result_ordinal":55332,"screenshot_sha256":"bfedeb3684aa103bc4e45159613cf6e74bdf524ced896f3bd4e91e392ea4c633"},
+        {"region":"p7","call_id":"call_8af1ce9d3bb14bcea8826c73eeb8f9fe","call_ordinal":55336,"result_ordinal":55339,"screenshot_sha256":"39e738bb049f79bddaf3626c46a35bc68a7eba954cae66cfe2ee1133d1b6e4fa"},
+        {"region":"all","call_id":"call_8ac684b0c9ef4909a4d91e31838fdb87","call_ordinal":55341,"result_ordinal":55344,"screenshot_sha256":"56bf99aadf9a9e0cb0455cabeedc789b456cca4caed14a1c621aa55166c42b87"}
+      ],
+      "qualification":"p1 card covers right part; p7 cuff/open palm visible; separate closed all view unobscured. Exact source hash visible. Physical pointer-hover untested. PNG-named files preserve actual JPEG tool bytes."
+    }
+  },
+  "production_review":{
+    "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-15-18-01a2604e-f9d0-75e3-8c82-169db53dda26.jsonl",
+    "author_thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "revision_turn_id":"01a260bb-9ebb-7001-938a-ab0512bd7c4d",
+    "revision_native_observation":{"call_ordinal":2256,"result_ordinal":2260,"images":2},
+    "native_source_events":[
+      {"completed_line":1640,"completed_ordinal":1639,"event_id":"exec-8ff744d9-363e-4b45-941f-b42bc175c314","type":"add"},
+      {"call_ordinal":2262,"completed_line":2264,"completed_ordinal":2263,"result_ordinal":2265,"event_id":"exec-d32fc675-19fb-461a-a88c-497bdc8b7baa","type":"update"}
+    ],
+    "literal_replay_bytes":27049,
+    "literal_replay_sha256":"173a34080e36da3f56076498c8b3e7ae9665fb152fecfd0d9e3fb9bc43d882ea",
+    "verify_codex_authorship":{"passed":true,"line":2264,"ordinal":2263}
+  },
+  "mechanical_validation":{
+    "objects":7,"passages":7,"exact_spans":96,"stored_extents":14,"relations":6,
+    "only_p1_p7_role_lists_changed":true,"all_other_semantic_fields_equal":true,
+    "all_span_strings_extents_and_sizes_match":true,
+    "annotation_validation_errors":[],"operator_link_errors":[],"all_snapshot_manifest_hashes_match":true,
+    "qualification":"Byte/address integrity supplements the renewed personal semantic/visual review."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/boxed-view.html",
+    "boxed_view_sha256":"fd5cbce2666f296b7fd5168b05024fa75b754598e31a5435a683e9bc05c9360e",
+    "boxed_screenshot_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/browser-p1.png",
+    "browser_unobscured_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/browser-all.png",
+    "independent_objects_render":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/independent-objects-boxes.png",
+    "independent_passages_render":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/independent-passages-boxes.png",
+    "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-edef439b-0043-02/files.sha256.json",
+    "preservation":"86 files include complete unchanged original operator/source/glyph/worker/collector/f104/skill/native-production evidence; prior01source/request/submitted and approved HTML/decision/manifest and appended defect finding; new exact02source/request/HTML/regions, full current skills, actual successful revision calls/results and exact replay, fresh group boards, three browser screenshots/AX/actual events, integrity checks and85-entry new manifest. Historical01 remains unchanged."
+  },
+  "limits":"Only the corrected173a… source hash is accepted. Original operator highlights/logging request do not prove all assigned ownership; ｒ and anatomy/material remain uncertain. No component, physical-contact, artist-process, removal/tolerance, animation/LOD or runtime proof follows. Changed bytes require fresh independent review. No reviewer semantic-source, canonical, guard, staging or commit mutation."
+}

@@ -1,0 +1,46 @@
+{
+  "request_id": "req-20261208-0086-T45",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:45",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0045.json",
+  "annotation_sha256": "db245408a3603ef49b877479434ddcff1855275890b4f34a918003efe00823d0",
+  "reviewed_at": "2026-12-08T19:42:20.573046+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only. Empty-note yes and two unlabelled location selections supply no specific approval rationale. Three left foot figures lie over/within the mat; long creature is outside right. Crown/fringe, taper identity, held props, small-face slash and long-stroke interpretations remain qualified. Static local sizes do not establish movement or LOD-transition behavior.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0045.png",
+    "native_image_sha256": "26072b32501f6bf605cfd7f6c64400cdf14ce34535aa98a8894df0e864cb7270",
+    "directly_viewed": "Personally viewed full556x538 native, original two-selection overlay, genuine lower3x crop, then fresh0085 exact-hash boxed screenshot in a completed separate image call before this decision. Read all29 complete rows, all49 objects/full exact spans, all9 passages, globals, links/relations/uncertainties and entire history. Original event45 read verbatim. Fresh0086 final exact-hash boxed screenshot personally viewed in a separate completed image call before this approval. All changed fields (caption/composition, o9/o12/p8 descriptions, uncertainty and appended history/request) explicitly read; every object/passage span verified unchanged from complete0085 review.",
+    "construction": "Large unoutlined crown with protected pocket around seated cat, small face and three local diagonal-pair units; open upright trunk and root flare. Four distinct foot characters and three held props;17 local comma runs and9 quote marks with local sizes. D1 concerns their arrangement relative to the separate mat, not glyph legality. Corrected arrangement now preserves the mat boundary and the long creature outside it rather than merging their spatial relationship.",
+    "operator_scope": "r1 selects root/trunk/comma/mat corner/creature ears; r2 selects upper trunk/fringe/slash pair. Both labels are empty. Full-cell selection and partial advance-box containment distinguished; no approval rationale transferred from T42/T43 ROOT EX notes."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:34:33.530Z; complete rows19:34:34.689Z; full899-line JSON Reads19:34:37.547Z/39.757Z; genuine foot crop Read19:35:00.098Z.29 native literal Edits19:35:21.762Z..19:37:42.053Z replayed in memory from HEAD exactly to5bd88d37. All producing Bash inspected: crop, existing-span extents and explicit manual intervals, neighbor cells, existing selection counts, read-only validation/bbox/duplicates, render/hash and wait. No semantic generator/writer script or Agent/Task. Correction: actual rejection Read19:40:26.445Z and foot-crop re-Read19:40:29.026Z; eight native literal Edits19:40:38.696Z..19:40:57.562Z replayed in memory from0085 exactly todb245408. Read-only location searches and validation/bbox/duplicate/render/hash19:41:01.365Z. No semantic scripts or new Agent/Task."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1032,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; does not establish depicted spatial relationships."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0086-T45/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0086-T45/boxed-view.html",
+    "boxed_view_sha256": "8476397359f3c89de47100127f57fd71bf1c10b6b74f3f0c300f6ed5bb326de5",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T45-req0086.png",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0045.operator-rects.png"
+  },
+  "next_action": "Read exact approval, record location-only operator scopes, standalone guarded merge. Continue serial /goal with T46 then saved order, fullnative/fullrows/currentJSON before literal hand Edits, Muse hypotheses only, new exact-hash request then wait. No Claude fan-out. Codex saves stableT45; activeT46 stays unstaged.",
+  "resolved": [
+    "T45-D1: caption, composition, o9 group, o12 mat, p8 passage and uncertainty now distinguish three left figures within the mat from long creature outside its right side. Native spans and operator selections unchanged."
+  ]
+}

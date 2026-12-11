@@ -1,0 +1,91 @@
+{
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:97",
+ "aliases":["T #97","aa[97]","地形 【草原・荒野】 aa[97]"],
+ "inspected":{"media_viewed":["png","operator_overlay","rows_txt","glyphs_json"],"crops":[]},
+ "native_size":{"rows":27,"width_px":589,"height_px":484,"occupied_rows":[0,25],"ink_bbox_px":[8,9,580,475]},
+ "whole_picture":{
+  "caption":"Hibiscus and sea, as the printed title ハイビスカスと海 identifies. A broad pale cloud bank interrupts organized punctuation sky above a spaced low horizon course. The lower sea-like field is interrupted by large foreground floral constructions: smaller open blossoms cluster centrally, and tall side forms have high ※ accents, bounded i:i compartments, narrowing lower courses and broad pale lobes. Those side forms may be flower parts in this context; their exact anatomy remains unresolved. They are not established water sparkles or headlands.",
+  "view":{"projection":"uncertain","framing":"landscape","orientation":"frontal","setting":"exterior","notes":"Overlaps and different near/far detail establish a pictorial foreground/background contrast, not measured camera geometry or a tested scale transition."},
+  "medium":"proportional Japanese AA (Saitamaar)",
+  "composition":"Upper cloud/sky context, then a shallow horizon course and a narrow water-like band; broad side forms and a denser central blossom/vegetation-like cluster dominate the lower picture. The five row groups are mixed contextual selectors, not physical partitions.",
+  "tone":"Upper .::.:: courses change to .:.: below. Bounded i:i side compartments differ from longer colon-filled lower courses and paper lobes. Lower foliage-like knots, ;' members and flower outlines have different local weights; not every repeated mark is sky, water or undifferentiated fill.",
+  "negative_space":"Cloud interior paper contrasts with the surrounding organized field. Larger pale foreground lobes, small blossom pockets and gaps among dense neighboring courses remain distinct; dots do not occupy every outside cell.",
+  "lod":"One static 589×484 native image,27 LF entries with blank row1 and terminal row26. No motion or LOD series inspected.",
+  "page_heading_or_caption_text":"ハイビスカスと海","page_section":"【草原・荒野】","page_callout":"grass",
+  "subjects":["hibiscus and sea with clouds; exact side floral anatomy unresolved"],
+  "subjects_canonical":["atmosphere.sky","water.sea","nature.vegetation.flower","lettering.title"]
+ },
+ "objects":[
+  {"oid":"o1","label":"printed title","canonical":"lettering.title","part_of":null,"bbox_px":[8,8,120,26],"rows":[0,0],
+   "spans":[{"row":0,"col0":0,"col1":8,"text":"ハイビスカスと海"}],"size":{"rows":1,"width_px":112},"view":"raw",
+   "description":"The printed title identifies hibiscus and sea. It is source context for recognizing the picture, not proof of the anatomy of every neighboring form or operator approval.",
+   "skill_references":["annotation-evidence.md — preserve original heading/context separately from visual interpretation and human approval."],"uncertain":false},
+  {"oid":"o2","label":"upper cloud and organized sky context","canonical":"atmosphere.sky","part_of":null,"bbox_px":[8,44,572,206],"rows":[2,10],
+   "spans":[
+    {"row":2,"col0":1,"col1":182,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::ノ"},
+    {"row":3,"col0":0,"col1":183,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.:("},
+    {"row":4,"col0":0,"col1":165,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.:ノ⌒¨⌒ヽ.::.::.::.::.::.::.::.::.::.::.::.::.::.::ノ⌒"},
+    {"row":5,"col0":0,"col1":155,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.ノ　　　　　　).::.::.::.::.::.::.::.::.::.::.::.／"},
+    {"row":6,"col0":0,"col1":134,"text":".:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:ノ⌒丶.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:(　　　　　ノ⌒＾丶.:.:.:.:.:.:.:.:.:.:.:.:("},
+    {"row":7,"col0":0,"col1":100,"text":".:.:.:.:.:.:.:.:.:ノ⌒丶.:.:.:.:.:.:.:(⌒　　｀⌒ヽ.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:ノ⌒　　　　　　　　　＼.:.:.:.:.:ノ⌒"},
+    {"row":8,"col0":0,"col1":77,"text":".:.:.:.:.:.:(⌒　　　｀ヽ.:.:.:.:ノ⌒　　　　　(.:.:.:.:.:,､-～～-(　　　　　　　　　__ﾉ　　　｀¨´　　 __ノ⌒"},
+    {"row":9,"col0":0,"col1":48,"text":"⌒ヽノ⌒　　　　ノ辷'⌒　　　　　⌒~\"~´　　　　　　⌒＼　　:'⌒\"⌒　　　　　　　　;'´"},
+    {"row":10,"col0":0,"col1":33,"text":"ノ⌒　　　　　　　　　⌒ヽ、　　　　　;'´　⌒＼　　　　　　　丿"}
+   ],"size":{"rows":9,"width_px":564},"view":"raw",
+   "description":"The upper .::.:: field changes to .:.: at row6. The right central ノ⌒¨⌒ヽ cap opens into ノ and ) sides, then a ( recess and neighboring ノ⌒＾丶 rise. Lower ＼ and __ﾉ turns alternate with open paper and quoted/wavy courses; the large bank is not a set of identical closed puffs. Left lobes similarly change from ノ⌒丶 through (⌒/｀ヽ and a lower ノ/辷 meeting into broad pale context. The changing boundaries and gaps explain the cloud/sky contrast, rather than a glyph name alone.",
+   "skill_references":["art-construction.md — §2.1/§2.2/§3: characteristic shape events and protected negative shapes, including cloud interiors, cooperate across the shot.","rounded-constructions.md — chained scallops/shared returns and lost-and-found envelopes do not require independent closed circle stamps.","vegetation-and-ground.md — Vegetation and landscape construction: inspect clouds, horizon and field together; removing all organized sky members may destroy the intended paper contrast.","glyphs-materials-tone.md — §4.4/§8: compare adjacent-row articulation and the local purpose of organized field members."],"uncertain":false},
+  {"oid":"o3","label":"horizon course with neighboring high accents","canonical":"water.sea.horizon","part_of":null,"bbox_px":[8,206,579,224],"rows":[11,11],
+   "spans":[{"row":11,"col0":0,"col1":53,"text":"＿ ＿ ＿ ＿ ＿ ,※※ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ※※＿ ＿ ＿"}],"size":{"rows":1,"width_px":571},"view":"raw",
+   "description":"Spaced low ＿ strokes establish a long shallow course between cloud paper and the lower organized field. The two higher ※※ packets interrupt this row near the side foreground constructions: their adjacent rows contain bounded i:i forms, so sharing a horizon row does not make them water sparkles. Their exact role in the tall flower-like constructions is unresolved. This selector retains both the course and those neighboring accents.",
+   "skill_references":["art-construction.md — §2.1/§3/§5: read the whole overlap/depth context; marks on one text row need not belong to one depicted surface.","proportional-sjis.md — §15.1.3/§15.3–6: glyph ink altitude, advances and neighboring paper distinguish low course strokes from high accents."],"uncertain":true},
+  {"oid":"o4","label":"upper sea-like field and side-form context","canonical":"water.sea","part_of":null,"bbox_px":[8,224,581,278],"rows":[12,14],
+   "spans":[
+    {"row":12,"col0":0,"col1":166,"text":".:.:.:.:.:.:／⌒＼.:／i:i:i:i:i:i〉.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:./i:i:i:i:i＼.:.:.:.:.:.:.:.:"},
+    {"row":13,"col0":0,"col1":152,"text":"￣｀'く　　　　 :{i:i:i:i:i:i:i/.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:＿{i:i:i:i:i:i:i:i:ﾔ⌒￣"},
+    {"row":14,"col0":4,"col1":133,"text":"＼　　　iii:i:i:i:i:ﾂ丶.:.:.:.:.::.:.:.:.:.ｆ'^Y.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:ノ´　 乂i:i:i:i:i:i:ﾉ／"}
+   ],"size":{"rows":3,"width_px":573},"view":"raw",
+   "description":"Between the side forms, an organized .:.: band continues below the low horizon. At left ／i:i:i:i:i:i〉 turns into {…/ and iii…ﾂ; at right /i:i:i:i:i＼ turns through {…ﾔ and 乂…ﾉ. These are bounded dense compartments next to pale lobes, not established headlands. They continue into the following band, where narrower colon-filled courses lead toward broader foreground forms. The small ｆ'^Y near the middle relates to the blossom construction below, not an established isolated water mark. Field and foreground ownership must be read across the row-band cut.",
+   "skill_references":["glyphs-materials-tone.md — §4.4/§8: distinguish bounded repeating members, contour turns and intervening paper rather than treating every repeated mark as one material.","art-construction.md — §2.1/§3: neighboring rows and overlaps determine ownership; contextual selectors need not be exclusive masks.","vegetation-and-ground.md — Vegetation and landscape construction: foreground floral interruptions and horizon/field context must be considered together."],"uncertain":true},
+  {"oid":"o5","label":"lower floral constructions and mixed foreground context","canonical":"nature.vegetation","part_of":null,"bbox_px":[8,278,580,476],"rows":[15,25],
+   "spans":[
+    {"row":15,"col0":4,"col1":93,"text":". . ＼: : ｙ㍊ﾝﾞ　　 >--､.:.〈⌒ , ⌒〉⌒).:.:ｖｉｖ.:.:.:.:ｒへ.:.:.:.:.:.:.:.ハ.:.:.:/　　　. : : :Y^Y´. ."},
+    {"row":16,"col0":1,"col1":87,"text":". . : : : : : :}: /:::/. .　 ／　　　＼{__,､_〈⌒ , ⌒〉爻ｉ〈⌒ , ⌒〉狄⌒,⌒7　　　　. . . .|::::{: : : . ."},
+    {"row":17,"col0":0,"col1":95,"text":". . : : : : : : ::}/:::/: : :／: . . .　　 　Yh{｀)(___;､___)爻爻(___;､___)爻(___;､_,乂,， ´￣^＼|::::::＼／￣"},
+    {"row":18,"col0":0,"col1":75,"text":"'\"~￣｀丶Yﾞ::::/｀Y´__　　　　　　　}:::乂,_ 〉//ｰ<⌒j⌒狄爻;';';';';'ﾋ⌒'<_/　　　　. : : :>‐‐'′"},
+    {"row":19,"col0":3,"col1":71,"text":": : : :乂___ノ: : : : . ─-　 ＿,小'\"~\"'7厶ｨィｯ‐‐<⌒ヽ_ <⌒V/⌒7　　　　　　. ..{　　　:."},
+    {"row":20,"col0":3,"col1":77,"text":".: : : : : : :{: : : ＼: : : ..　　{狄从Y⌒刈_う)个ｧ‐‐//､___)<__人__7　　　　　　 ／ﾍ　　　::."},
+    {"row":21,"col0":2,"col1":80,"text":"／　.: : : : :.:{: : : : : ヽ: . .　　{ｯ'⌒丶,㍊⌒＼j込___人____)乂_}}ｉd{弍,　　　　 ／:::::;';'＼"},
+    {"row":22,"col0":0,"col1":92,"text":"／　　　 .:　　 {: : : : : : : ::.　　 ｀，　..::ﾉ:| |:'⌒'<^V{--<⌒寸狄水d{{{:::}〕つ7爪.:.:.::::::;';';';'ミｈ､"},
+    {"row":23,"col0":4,"col1":68,"text":"ノ____ノ:ゝ,　　　　　::.　　 }｀7⌒¨^Y　　 Vc}h,　 )ｯ-く⌒Yｄ{{{れ厂ア´￣￣￣`丶,|i:i:|￣"},
+    {"row":24,"col0":0,"col1":81,"text":"-‐‐イ⌒´　　｀ヽ,^' ｯ｡,　　　:.　ﾉ.:.{　　 ／ゝ ..__}c{{_)爪(　　灯⌒爻ｘ､Ｘ/　　　　.:.:.:.:.: ,:'´|i:i:|ノ"},
+    {"row":25,"col0":0,"col1":98,"text":".:.:.:ノ{.:.:.::　　　　 }::::::｝ｉ〕うぅ=＜⌒^Ｔ爪　　　}㌃＿ノ⌒う爪ｉ}}っ;';';';';';'/　　　　.:.:.:.:.:.:/;';';'|i:i:|;';'"}
+   ],"size":{"rows":11,"width_px":572},"view":"raw",
+   "description":"Central 〈⌒ , ⌒〉 caps sit above lower (___;､___) returns, enclosing pale blossom pockets beside 爻/狄-like branching ink and small ｉ accents. Neighboring ⌒V/⌒7 caps and <__人__7 returns form different lobed packets; lower 爪, d{{{, }〕 and ;' courses carry denser selected interior structure. At the sides, the preceding i:i compartments narrow into /:::/…乂___ノ and |::::{…>‐‐' courses beside broad pale outlined lobes. Those continuations motivate a flower-part candidate under the title, but exact stamen/style/petal/leaf ownership and every lower overlap remain uncertain. This band preserves that mixed context, not separate headland/rock/leaf masks or a mandatory petal recipe.",
+   "skill_references":["rounded-constructions.md — cap/shoulder/flank/return and overlapping lobes must be read with their individual paper and neighbors; no forced closure or one round spelling.","construction-examples.md — cooperating joins/caps require complete local construction, not ownership inferred from an isolated branch-shaped glyph.","glyphs-materials-tone.md — §4.4/§8: high/low return courses, bounded denser packets and cleared pale pockets have distinct drawing functions.","vegetation-and-ground.md — vegetation envelopes, selected interior structure and foreground interruptions are compared together, without copying density as a universal recipe."],"uncertain":true}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2","o3","o4"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],
+   "spans":[
+    {"row":3,"col0":33,"col1":144,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::"},
+    {"row":4,"col0":33,"col1":128,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.:ノ⌒¨⌒ヽ.::.::."},
+    {"row":5,"col0":33,"col1":124,"text":".::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.ノ　　　　　　).::."},
+    {"row":6,"col0":33,"col1":109,"text":":.:.:.:.:.:.:.:ノ⌒丶.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:(　　　　　ノ⌒＾丶"},
+    {"row":7,"col0":22,"col1":86,"text":":.:.:.:.:.:.:(⌒　　｀⌒ヽ.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:ノ⌒　　　　　　　　"},
+    {"row":8,"col0":18,"col1":64,"text":"ヽ.:.:.:.:ノ⌒　　　　　(.:.:.:.:.:,､-～～-(　　　　　　　　　__ﾉ"},
+    {"row":9,"col0":8,"col1":39,"text":"ノ辷'⌒　　　　　⌒~\"~´　　　　　　⌒＼　　:'⌒\"⌒　　"},
+    {"row":10,"col0":8,"col1":33,"text":"　　　⌒ヽ、　　　　　;'´　⌒＼　　　　　　　丿"},
+    {"row":11,"col0":9,"col1":41,"text":" ,※※ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿ ＿"},
+    {"row":12,"col0":17,"col1":125,"text":"／i:i:i:i:i:i〉.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:."}
+   ],"bbox_px":[98,62,450,242],"size":{"rows":10,"width_px":352},"glyphs":"ノ⌒¨⌒ヽ, ノ/), ( and ノ⌒＾丶; __ﾉ, quoted/wavy turns and protected paper; mixed lower horizon/side-form context",
+   "description":"Original r1 selects these exact cells and spaces across cloud/sky, then horizon and upper side-form context; it is not a cloud-only boundary. The right central cap ノ⌒¨⌒ヽ expands into ノ and ) sides and a lower ( recess beside ノ⌒＾丶. Further down, the paper widens between ノ⌒ and __ﾉ/quoted return cues. Left lobes use ノ⌒丶, (⌒ with ｀⌒ヽ, then ノ and a neighboring lower wavy course. High quotes, low underscores and changes of side shape cooperate across rows rather than repeating a circular stamp. Upper .::.:: switches to .:.: below, while portions near the lower bank remain open; not everything outside is filled. The original note specifically praises the cloud contour and blank interior against the background sky. The retained lower horizon/※/i:i context does not receive new water-sparkle or headland identity from that cloud praise.",
+   "skill_references":["art-construction.md — §2.1 protected negative shapes, including cloud interiors; §3 overlap and neighboring paper must be constructed together.","rounded-constructions.md — chained scallops/shared returns and lost-and-found envelopes: compare changing cap, side and return events without forcing closed puffs.","glyphs-materials-tone.md — §4.4/§8: rendered local combinations and organized-field purpose are assessed in context, not by punctuation class.","vegetation-and-ground.md — Vegetation and landscape construction: horizon, clouds, organized sky and foreground interruptions must be reviewed together; no blanket deletion of dots.","annotation-transfer-index.md — T97 r1 indexes the exact original cloud-contour and blank-interior/background contrast note; the construction explanation is my interpretation."],
+   "operator_rect":"L96:r1","uncertain":true}
+ ],
+ "operator_links":[
+  {"ref":"L96:note","event_line":96,"verbatim":"","verdict":"yes","scope":"Original whole-entry YES with empty reason; one separately labelled rectangle.","covered_objects":["o1","o2","o3","o4","o5"],"covered_passages":[],"interpretation":"Preserve bare whole-entry decision without inventing a rationale or local part approval. Objects provide context.","kind":"limited"},
+  {"ref":"L96:r1","event_line":96,"verbatim":"GOOD CONTOUR AND CONTRAST BETWEEN BLANK EMPTY INNER CLOUD BS BACKGROUND SKY, ","verdict":"yes","rect_px":{"x":108,"y":69,"w":329,"h":172},"rect_text_rows":"3-12","scope":"Exact original mixed selection around the middle cloud bank, with lower horizon/side-form context.","covered_objects":[],"covered_passages":["p1"],"interpretation":"Positive cloud-contour and blank-interior/background-sky contrast. This supports the observed local relationship, not a punctuation ban, blanket tone approval, separate foreground anatomy or general page approval.","kind":"retained"}
+ ],
+ "relations":[],"temporal_candidates":[],"vocabulary_gaps":[],
+ "uncertain":["Exact anatomy and ownership of the tall side floral constructions, their high ※ packets and bounded i:i compartments.","Individual blossom, foliage-like interior and side-lobe boundaries within the broad lower contextual band.","No physical contacts, material, original artist process, motion or scale-transition behavior established."],
+ "review":{"codex_manual":{"date":"2026-12-11","worker":"Codex root manual","result":"New manual reinspection candidate; independent exact-hash review required.","changes":["Personally opened complete native/original overlay; read all27LF entries, physical96 event/exact selected text, entire earlier source and0520 return. Current full vegetation and rounded guidance read; other applicable unchanged full readings continue prior terrain work.","Manually adopted all35 existing endpoints in preceding native MANUAL-ENDPOINTS.md as contextual selectors after inspection. Historical nearest-rectangle and automatic first/last endpoint derivation remains disclosed; no claim that old calculation was manual. Native Add supplies this new semantic source, with no script generating or editing labels/spans.","Removed unsupported water-sparkle/headland certainty, carried side-form uncertainty through whole and local descriptions, distinguished sky patterns/foreground bounded tone and added occurrence-specific skill links. Preserved original bytes, mixed selected paper, exact original note and bare YES. No removal, photo/process, temporal, LOD or runtime proof."]}}
+}

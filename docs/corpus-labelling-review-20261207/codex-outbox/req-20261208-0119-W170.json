@@ -1,0 +1,65 @@
+{
+  "request_id": "req-20261208-0119-W170",
+  "piece_id": "aahub-mlt:8d64d3d4fe1d643a0e995af21d6941bc:170",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/8d64d3d4-0170.json",
+  "annotation_sha256": "cafb0bbdee6e9b15418fbaa07d768465d970306c90b7e3a8fa489a4bda1e1bc9",
+  "reviewed_at": "2026-12-08T23:40:02.246589+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full personal0118 review: complete28-row native/original no-selection overlay/original front approval board, complete exact rows, all20objects/sixpassages/global fields/relations/operator source evidence, four enlarged regions and boxed screenshot. Fresh0119 review: complete changed p3/p5/review prose, unchanged object/span/relation/operator evidence byte comparison, exact successful literal edit replay and fresh hash-bound0119 boxed screenshot personally viewed.",
+  "resolved": [
+    "W170-shoulder-turn-direction resolved: shrinking horizontal steps at equal18px row descent now correctly described as steeper, turning into vertical flank. Newly typed r21 flank symbol corrected by root from | to / before resubmission, verified exact native row.",
+    "W170-fringe-brow-consistency resolved: fringe described above upper eye runs, preserving p1 brow/lid uncertainty rather than promoting brow diagnosis.",
+    "All20objects/exact spans/bboxes/relations/operator links conserved. Six passages explain actual cap/fringe/paper, unequal eye groups, nose side/dots and broken mouth, ear/jaw/neck separation, uniform jacket field/shoulder turns and paper-V/dotted tie/77777 junction with precise applicable skill comparisons. Ambiguous iris/pupil, neck/nape, arm gaps and closure/tie ownership remain qualified.",
+    "One native source Write plus5 successful literal Edits replay exactly to cafb0bbd. No programmatic semantic grouping or label edits found in actual successful production. Span-shaped JSON stdout attempt was blocked by hook; subsequent display only quoted manually supplied intervals as plain strings/codepoints and wrote no annotation. No guard bypass or session shutdown.",
+    "Operator selection scoped to liked static trace-conversion reference, not converter/draft/runtime/temporal acceptance. Caption context and possible view/ownership readings stay bounded; no new tracing/photo claim."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/8d64d3d4/0170.png",
+    "native_image_sha256": "7418ddaef966c9e44a928759334e2048b7c0b5681f332c9fe48bef3d40c167dc",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/w170_top.png",
+      "scratchpad/root/w170_face.png",
+      "scratchpad/root/w170_neck.png",
+      "scratchpad/root/w170_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01XMKt5rFRNrTzQiBnV9b65s",
+      "toolu_01EdVXmoHXZhNH98DRRPsogy",
+      "toolu_01NNkBbsSxv8Z2cM7oopA8bm",
+      "toolu_012ov9JVpY7rWDsk1ex62dpd",
+      "toolu_012No1p4Hg9ApragSQoXRJ4u",
+      "toolu_01BSmc34grXU6PRn4Gr9KAkC"
+    ],
+    "checks": [
+      "Full iv170.py toolu_01EG5AzULJqgWwymvmKnrD1u and other producing helpers expanded/read. Successful native/overlay and four crop Read results precede source Write23:34:48.932Z.",
+      "Blocked JSON-print actual error read; plain display actual result verified. Source native Write+one Edit replay exactly. Validator/render calls inspected.",
+      "Actual rejection Read23:37:51.941Z and lower crop Read23:37:55.038Z succeeded before4 native literal hand Edits23:38:00–08Z. Subsequent validator/render call23:38:13.023Z expanded/read. Only passages/review changed; all spans/objects/global fields/evidence unchanged."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "690ink,0unowned/nonancestor shared ink/child outside parent; mechanical integrity is not depiction correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0119-W170/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0119-W170/boxed-view.html",
+    "boxed_view_sha256": "4ca8ef65a5e930271238d392b0d95a6386de40e9b3d4ca888317c4e8014894f9",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/W170-170-req0119.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/W170-170.html"
+  },
+  "next_action": "Read decision and standalone guarded merge exactly0119. Continue existing serial /goal in operator priority order. STATUS changed after23:27; before next piece read current JP116/JP5 limitations and actual art/rows/skill, never copy their anatomy maps. One manual piece and hash-bound Codex review before advancing; retired workers remain retired."
+}

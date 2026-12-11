@@ -1,0 +1,55 @@
+{
+  "request_id": "req-20261208-0073-T36",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:36",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0036.json",
+  "annotation_sha256": "b9477700c16e92cd6870ac19e62e8ed15071e0071283ca778bf2ba4431edf8ad",
+  "reviewed_at": "2026-12-08T18:40:59.621920+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original underside/asterisk-contrast and grass-horizon praise remains scoped to the original two glyph selections; no approval of full tree, cats or props inferred. Asterisks as stars/glints/blossoms, short stub, knot, foot/lawn boundary, long object, lower hatching/bar, stick, box/grill and loose body marks remain qualified. Static dimensions do not establish LOD transitions or temporal behavior. Earlier worker assertions remain historical only.",
+  "resolved": [
+    "T36-D1: o5 and p4 distinguish narrow exposed top25/32px, reveal77px at row13, near-upright long column with modest lower widening to89px, and separate left-to-right tonal hatching. False one-glyph-per-row construction assertion removed from current prose; globals/o1 agree.",
+    "T36-D2: o10b records one high ﾟ eye and lower adjacent asterisk accent with qualified wink/cheek/sparkle alternatives; no settled expression asserted. Exact face span unchanged."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0036.png",
+    "native_image_sha256": "38186a4cbae695bdc7cd7cf1d4bb96578612b614693204afe80080d414b086b6",
+    "directly_viewed": "Personally viewed full649x520 native, original two-rectangle overlay, fresh0072/0073 exact-hash boxed screenshots, enlarged native cats/props4x, trunk3x and face4x crops. Read all28 complete exact rows, all66 final objects including38 asterisk children and their exact spans/semantics, all8 passages, globals, links/relations/uncertainties and complete review history. For0073 personally read all changed fields/new history and verified all unchanged object/passage spans and original operator links.",
+    "construction": "One coherent foliage field and one coherent staggered grass field remain intact.38 locally sized asterisk accents belong to crown rather than an unrelated overlapping owner; their meaning stays uncertain. Main diagonal110px/6row branch and opposite23px stub are distinct cooperating units. Trunk straight-side character strokes carry a separate tonal ramp;24px knot and99px root-foot have located uncertainty. Cats ears/faces/paws/body/loose marks,138px long object, tick band/double bar,33px held stick and38px lattice box are individually scoped. Shape and shade, text adjacency and depicted contact are distinguished.",
+    "operator_scope": "Original event36 verbatims with COTNRAST typo, double spaces and trailing spaces retained. r1[186,130,102,109] stores rows6-12, five full asterisk units, partial crown67/498 and branch4/7. r2[277,364,225,53] stores grass rows20-22,116/357 field cells. Partially overlapped glyph-cell membership differs from box containment; neither selection expands to whole art."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Full native Read18:30:11.621Z, complete rows18:30:12.474Z, entire JSON Read18:30:13.124Z and Muse candidate Read18:30:13.675Z, crop Read18:30:35.050Z precede26 native literal Edits18:33:14.626Z..18:35:57.697Z. In-memory replay from HEAD exactly reproduces0072. All producing Bash inspected: crop, existing span/cell coordinates, validators, role lookup, existing selection membership, renderer/hash and wait. No semantic script generator/writer or Claude agents. Root independently rejected incorrect Muse claim that selected passage excludes branch slashes.",
+    "correction": "Actual rejection Read18:38:07.199Z, native trunk/face crop Reads18:38:14.376Z/18:38:15.372Z and existing trunk-width measurements precede10 native literal Edits18:38:31.754Z..18:38:52.641Z. Exact read-only in-memory replay from frozen0072 matches approvedb9477700. An intermediate duplicate uncertain key was caught and removed by literal Edit before submission; final duplicate-key check independently clean. Only o1/o5/o10b semantic fields, p4 description, dependent globals and review history changed; all original spans and links unchanged. Bash only crops/measurement/prose lookup, validators/duplicate check, render/hash/wait. No semantic script writer or agents."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1159,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "duplicate_keys": [],
+    "meaning": "Consistency only; personal image and row review determines acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0073-T36/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0073-T36/boxed-view.html",
+    "boxed_view_sha256": "e170ce7ef63cd3939488ac726ee0109ba859c3ca9ccfdc52efb0eecb68cd9461",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0036.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T36-req0073.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0072-T36.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0072-T36/native-cats-props-4x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0073-T36/native-trunk-3x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0073-T36/native-face-4x.png"
+    ]
+  },
+  "next_action": "Read exact decision, record approval and scoped operator praise, standalone guarded merge. Continue existing serial /goal T37: full native/complete rows/exact JSON personally before native literal hand Edits, then one final hash request and wait for Codex. Muse T37 report is candidate only and reports incomplete method reads; root must apply its own complete applicable method/source reading. Muse T40/T41 read-only candidates also ready for later queue, not accepted. No Claude fan-out, semantic scripts, guard disablement or batch stopping. Codex commits stable T36 and completed Muse reports; active T37 stays unstaged."
+}

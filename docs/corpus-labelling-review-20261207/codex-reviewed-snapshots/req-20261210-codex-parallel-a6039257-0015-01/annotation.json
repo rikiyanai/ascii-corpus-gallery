@@ -1,0 +1,138 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:15",
+ "aliases":["E #15","bakuhatsu-kemuri/resK-15"],
+ "inspected":{"view":"raw","native_size_px":[534,412],"legacy_size_px":[534,390],"complete_rows":22,"original_operator_event":1633,"numeric_entities":0},
+ "native_size":{"rows":22,"width_px":534,"height_px":412},
+ "whole_picture":{
+  "caption":"A comic blast-like effect with a broad mostly pale dome, irregular lower stroke fringe, large outlined sound-effect lettering and scattered punctuation packets. A small blocky humanoid figure occupies the central lower opening. A separate widening colon field extends below its paired rounded lower returns. Exact character, physical fire/smoke, illumination and shadow identity are unresolved.",
+  "medium":"Proportional Japanese AA, Saitamaar16px,18px rows,8px padding. Preserved legacy rendering has17px rows; the complete original text is byte-identical.",
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"A flat comic composition. The figure has roughly paired left/right arrangements, but exact pose, facing anatomy and physical camera are not established. No interior/exterior setting is assigned."},
+  "composition":"Broad angular outlined lettering crosses the upper pale effect mass. Its lower fringe appears in separated unequal banks around the central figure. The lower tone field has two upper patches with paper between and a wider unified lower body. Selected groups include meaningful spacing and neighboring context; rectangular extents are not whole-object silhouettes or exclusive ink masks.",
+  "tone":"Short colon/= crown weighting, unequal narrow i/l/| fringe banks, the figure's bounded colon-bearing rectangular sections, isolated punctuation packets and the lower colon field have distinct organizations. They are not one shared brightness ramp or a universal material recipe.",
+  "negative_space":"The dome remains mostly pale. Broad paper lies between outlined letter strokes and around the small central figure; the lower field initially preserves a central gap before its sparse bridge and continuous colon rows. The exact clearance varies and is not measured as a one-glyph halo.",
+  "subjects":["comic blast-like effect","outlined sound-effect lettering","small humanoid figure with unresolved identity","widening lower tone field","detached punctuation packets"],
+  "subjects_canonical":["effect.explosion","lettering","uncertain"],
+  "source_notes":"Original page 爆発・煙, path 汎用AA/エフェクト/爆発・煙, preceding section aa0【爆発】. Actual operator1633 says whole NO with empty note and no rectangles; no local rationale or positive technique approval is supplied. Historical agent caption calls the fringe fire, the lower field lit ground/long shadow, and proposes a one-glyph actor halo for Y8. Those physical and runtime prescriptions are not established by this still and are not adopted. Adjacent original14 is a distinct composition without this central figure; its existence supplies no animation or removal test.",
+  "lod":"One22row still with differing within-picture footprints. No matched scale sequence, motion or runtime behavior was inspected."
+ },
+ "objects":[
+  {"oid":"o1","label":"selected crown and unequal lower fringe of the domal comic effect","canonical":"effect.explosion","uncertain":true,"alternatives":["stylized blast effect","pale domal comic effect of unresolved physical material"],"part_of":null,"view":"raw","bbox_px":[86,44,438,260],"size":{"rows":12,"width_px":352},"description":"The weighted __,,:::=====:::,, crown is followed by sparse mixed-height punctuation. Much lower, slash-led i/l/| banks differ in length and rhythm on either side of the central figure. These selected crown/fringe samples do not trace every side of the dome and do not establish physical flames or a smoke simulation.","spans":[
+   {"row":2,"col0":20,"col1":37,"text":"__,,:::=====:::,,"},
+   {"row":3,"col0":23,"col1":35,"text":".　　｀　´　´､ゝ''"},
+   {"row":4,"col0":21,"col1":29,"text":"..‐´　　　ﾞ"},
+   {"row":12,"col0":12,"col1":29,"text":"/i|lli;　i　. .;,　､"},
+   {"row":12,"col0":75,"col1":82,"text":",i|;iil"},
+   {"row":13,"col0":15,"col1":40,"text":"/ﾞ||lii|li||,;,.il|i;,|il"},
+   {"row":13,"col0":69,"col1":97,"text":".;,,　.i|i,..,.i|||l´i,.il|lヽ"}
+  ]},
+  {"oid":"o2","label":"large left outlined sound-effect lettering","canonical":"lettering","uncertain":true,"alternatives":["outlined kana sound-effect form; exact word unresolved"],"part_of":null,"view":"raw","bbox_px":[96,44,200,188],"size":{"rows":8,"width_px":104},"description":"A long low horizontal top changes into a parallel undercourse, a slanted stem, an outward angular branch and a short low return. The interior is paper. The whole-shot arrangement supports lettering rather than a limb or physical blast contour; the exact spelling is not transcribed as certain.","spans":[
+   {"row":2,"col0":9,"col1":14,"text":"＿＿＿＿＿"},
+   {"row":3,"col0":9,"col1":18,"text":"/＿＿＿　　 ./"},
+   {"row":4,"col0":15,"col1":19,"text":"/　 /"},
+   {"row":5,"col0":21,"col1":27,"text":"/　 　 ＼"},
+   {"row":6,"col0":21,"col1":28,"text":"/ 　/＼/^"},
+   {"row":7,"col0":12,"col1":17,"text":"./ 　/"},
+   {"row":8,"col0":9,"col1":15,"text":"/ / 　/"},
+   {"row":9,"col0":12,"col1":16,"text":"^--'"}
+  ]},
+  {"oid":"o3","label":"large right angular outlined lettering and lower hooked continuation","canonical":"lettering","uncertain":true,"alternatives":["outlined kana sound-effect cluster; exact word unresolved"],"part_of":null,"view":"raw","bbox_px":[331,26,514,224],"size":{"rows":11,"width_px":183},"description":"High /＼ and doubled diagonals lead through crossing branches, broad paper slots and a low ^--' end. A farther-right i^＼, ＼,＼, ／丶 and .i￣/-- course provides another angular letter-like segment. The selection retains their context without claiming physical attachment, a weapon or exact linguistic transcription.","spans":[
+   {"row":1,"col0":35,"col1":37,"text":"/＼"},
+   {"row":2,"col0":39,"col1":47,"text":"./^＼/　 /"},
+   {"row":3,"col0":36,"col1":47,"text":"＼ 　　 /　　/,/"},
+   {"row":4,"col0":37,"col1":47,"text":"/　　 ＼　　　 ＿"},
+   {"row":5,"col0":41,"col1":54,"text":"./ 　/＼　＼　/_,/"},
+   {"row":6,"col0":40,"col1":50,"text":"/　 /　 /　`."},
+   {"row":7,"col0":38,"col1":46,"text":"＼/ 　/　 /"},
+   {"row":8,"col0":35,"col1":39,"text":"/　 /"},
+   {"row":9,"col0":36,"col1":40,"text":"^--'"},
+   {"row":8,"col0":45,"col1":48,"text":"i^＼"},
+   {"row":9,"col0":47,"col1":51,"text":"＼, ＼"},
+   {"row":10,"col0":52,"col1":58,"text":"／丶, .ヽ"},
+   {"row":11,"col0":50,"col1":60,"text":".i￣　／--;\"´"}
+  ]},
+  {"oid":"o4","label":"small central blocky humanoid figure","canonical":"uncertain","uncertain":true,"alternatives":["small humanoid character","robotic or costumed figure"],"part_of":null,"view":"raw","bbox_px":[236,224,308,314],"size":{"rows":5,"width_px":72},"description":"A compact brace-framed upper section and bracketed colon-bearing lower section sit between paired narrow strokes. The [>-<] middle is followed by an angular flared course and two rounded foot-like lower returns separated by paper. Named character, face anatomy, exact clothing, hands and material are unresolved.","spans":[
+   {"row":12,"col0":43,"col1":56,"text":"{il:::ii::li}"},
+   {"row":13,"col0":47,"col1":67,"text":"i'i l:]::::::[:l i'i"},
+   {"row":14,"col0":40,"col1":55,"text":"i^i,,[>-<],,i^i"},
+   {"row":15,"col0":37,"col1":47,"text":",く,_,ｨ,__ゝ"},
+   {"row":16,"col0":25,"col1":36,"text":"(,,_ﾉ　ヽ_,,)"}
+  ]},
+  {"oid":"o5","label":"lower widening colon field with divided upper patches","canonical":"uncertain","uncertain":true,"alternatives":["graphic ground-like tone field","shadow-like or light-like comic field; physical reading unresolved"],"part_of":null,"view":"raw","bbox_px":[173,314,371,404],"size":{"rows":5,"width_px":198},"description":"Two eleven-colon patches with a broad central full-space gap widen through dot-ended banks. A sparse point/colon bridge appears between wider sides, followed by two continuous broader colon rows with low dot endpoints. No caster/receiver or illumination is supplied, so the shape alone does not establish cast shadow or lit ground.","spans":[
+   {"row":17,"col0":20,"col1":45,"text":":::::::::::　　　:::::::::::"},
+   {"row":18,"col0":18,"col1":54,"text":".::::::::::::::. 　 　 .:::::::::::::."},
+   {"row":19,"col0":17,"col1":68,"text":".::::::::::::::::::::...:..:...:::::::::::::::::::."},
+   {"row":20,"col0":16,"col1":74,"text":"..::::::::::::::::::::::::::::::::::::::::::::::::::::::.."},
+   {"row":21,"col0":15,"col1":81,"text":"..::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.."}
+  ]},
+  {"oid":"o6","label":"detached peripheral punctuation packet samples","canonical":"uncertain","uncertain":true,"alternatives":["comic atmospheric or effect accents","punctuation texture of unresolved physical identity"],"part_of":null,"view":"raw","bbox_px":[8,8,483,242],"size":{"rows":13,"width_px":475},"description":"A high right packet combines colons, semicolons, dots, apostrophes, a quote and a low comma tail. Three lower left packets vary internal full spaces and punctuation. Their isolated placement is visible; no trajectory, count of physical particles or material is inferred. The very broad extent covers disjoint samples, not a single large object.","spans":[
+   {"row":0,"col0":41,"col1":56,"text":":;:.,':;\":..,,,"},
+   {"row":10,"col0":1,"col1":9,"text":"';:.:,;'"},
+   {"row":11,"col0":1,"col1":9,"text":";　:.:,;'"},
+   {"row":12,"col0":0,"col1":7,"text":":.　:;:;"}
+  ]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","bounded_tone","protected_negative_space"],"field_tone":["hatching","bounded_tone"],"view":"raw","bbox_px":[205,44,329,98],"size":{"rows":3,"width_px":124},"glyphs":"__,,:::=====:::,, above separated . / ｀ / ´ / ､ゝ'' and ..‐´ / ﾞ","operator_rect":null,"uncertain":true,"description":"Low underscores and commas approach short colon banks around a five-equals high middle course; commas fall away at both ends. The next row spreads a low dot and raised grave/acute marks before ､ゝ'', while the row below has ..‐´ opposite an isolated ﾞ. These few rows weight a shallow crown above a large pale interior, without making a complete closed ring. Compare glyphs-materials-tone.md §4.4 in-box altitude, endpoint continuation and line weight across adjacent rows, §8 Mark-purpose for this locally bounded crown bank, and proportional-sjis.md §15.3–5 native advances and sub-cell turns. The original1633 whole NO gives no specific approval or rejection rationale for this crown. No physical flame, measured lighting, removed-mark test or original production order is established.","spans":[
+   {"row":2,"col0":20,"col1":37,"text":"__,,:::=====:::,,"},
+   {"row":3,"col0":23,"col1":35,"text":".　　｀　´　´､ゝ''"},
+   {"row":4,"col0":21,"col1":29,"text":"..‐´　　　ﾞ"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4; §8 Mark-purpose test","application":"Complete native-height crown and its local colon/= weighting, with surrounding paper; no inferred material law."},{"source":"proportional-sjis.md","section":"§15.3–5","application":"Native advances, width-bearing full spaces and shallow mixed-height marks across three actual rows."}]},
+  {"pid":"p2","depicts":["o1"],"roles":[],"plan_functions":["bounded_tone","continuation","protected_negative_space"],"field_tone":["hatching","bounded_tone"],"view":"raw","bbox_px":[86,224,438,260],"size":{"rows":2,"width_px":352},"glyphs":"/i|lli; … ,i|;iil above /ﾞ||lii|li||,;,.il|i;,|il … .;,, .i|i,..,.i|||l´i,.il|lヽ","operator_rect":null,"uncertain":true,"description":"The left first bank starts with a slash and mixed-height i/|/l/semicolon strokes, then a spaced i and small .;,/､ marks. The next row lengthens it into unequal |/l/i groups interrupted by ,;,. and ;,. On the right, a short ,i|;iil bank becomes several i|i and |||l clusters with punctuation gaps before ヽ. The banks stop well to either side of the central figure, leaving broad intervening paper; the figure is inspected in p5 rather than included in these spans. Compare proportional-sjis.md §15.1.3 occurrence classification and §15.6 letters as drawing strokes, glyphs-materials-tone.md §8 reading+organization+owner and §4.4 neighbor-row weight, and art-construction.md §2.1/§3 for protected foreground/background separation. These still pixels do not prove background ink was erased during production, a fixed one-glyph halo, flame direction or a physical contact shadow.","spans":[
+   {"row":12,"col0":12,"col1":29,"text":"/i|lli;　i　. .;,　､"},
+   {"row":12,"col0":75,"col1":82,"text":",i|;iil"},
+   {"row":13,"col0":15,"col1":40,"text":"/ﾞ||lii|li||,;,.il|i;,|il"},
+   {"row":13,"col0":69,"col1":97,"text":".;,,　.i|i,..,.i|||l´i,.il|lヽ"}
+  ],"skill_references":[{"source":"proportional-sjis.md","section":"§15.1.3; §15.6","application":"Specific i/l/| occurrences form unequal fringe banks, not linguistic letters or generic outline defaults."},{"source":"glyphs-materials-tone.md","section":"§4.4; §8 Mark-purpose test","application":"Two neighboring weighted banks and their interruptions are inspected with the owner and paper context."},{"source":"art-construction.md","section":"§2.1; §3 Depth checklist","application":"Visible separation around the figure, without claiming the historical editing mechanism or a measured halo."}]},
+  {"pid":"p3","depicts":["o2"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[96,44,200,188],"size":{"rows":8,"width_px":104},"glyphs":"＿＿＿＿＿ → /＿＿＿ ./ → / / → / ＼ → / /＼/^ → ./ / → / / / → ^--'","operator_rect":null,"uncertain":true,"description":"Five fullwidth underscores make a long low top course. The next row adds a diagonal at each end around a shorter parallel undercourse and paper. A separated slash pair descends into a rightward ＼ branch, then /＼/^ folds the angular projection back. Lower ./ and / pairs shift left before ^--' gives a short low end. The construction reads as a thick outlined sound-effect form, not a hand, gun or blast-wall surface. Compare glyphs-materials-tone.md §4.4 complete neighboring directions/turns/ink heights and proportional-sjis.md §15.1.3 for contextual lettering recognition rather than classifying every kana-like form as anatomy. Paper between paired sides is essential to the outlined-letter read. Exact word, physical motion and original lettering-production method remain unresolved.","spans":[
+   {"row":2,"col0":9,"col1":14,"text":"＿＿＿＿＿"},
+   {"row":3,"col0":9,"col1":18,"text":"/＿＿＿　　 ./"},
+   {"row":4,"col0":15,"col1":19,"text":"/　 /"},
+   {"row":5,"col0":21,"col1":27,"text":"/　 　 ＼"},
+   {"row":6,"col0":21,"col1":28,"text":"/ 　/＼/^"},
+   {"row":7,"col0":12,"col1":17,"text":"./ 　/"},
+   {"row":8,"col0":9,"col1":15,"text":"/ / 　/"},
+   {"row":9,"col0":12,"col1":16,"text":"^--'"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4","application":"Observe cap/undercourse, angular branch, changing slants and short lower end together with their paper."},{"source":"proportional-sjis.md","section":"§15.1.3; §15.3–6","application":"Classify the actual native-font passage in the whole image, preserving original spacing and drawing/lettering distinction."}]},
+  {"pid":"p4","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"view":"raw","bbox_px":[331,26,514,224],"size":{"rows":11,"width_px":183},"glyphs":"/＼; ./^＼/ /; ＼ / /,/; / ＼ ＿; ./ /＼ ＼ /_,/; ＼/ / /; ^--'; i^＼ → ＼,＼ → ／丶,.ヽ → .i￣ ／--;\"´","operator_rect":null,"uncertain":true,"description":"The upper /＼ peak changes to doubled angled strokes and open slots; crossing branches widen through ＼ and a short low ＿. The next rows preserve separate /＼ and /_,/ corners before paired slants descend into ^--'. Farther right a new i^＼ is followed by ＼,＼, a widened ／丶,.ヽ course and low .i￣/--;\"´ return. Each step keeps mixed native glyph heights and internal paper, so this is a compound outlined lettering context rather than one solid filled silhouette. Compare glyphs-materials-tone.md §4.4 and proportional-sjis.md §15.3–5 for endpoint/turn/spacing cooperation; §15.1.3 keeps linguistic identity distinct from mere kana/Latin codepoint membership. No hand anatomy, weapon, exact word, hidden join or timed impact trajectory is established.","spans":[
+   {"row":1,"col0":35,"col1":37,"text":"/＼"},
+   {"row":2,"col0":39,"col1":47,"text":"./^＼/　 /"},
+   {"row":3,"col0":36,"col1":47,"text":"＼ 　　 /　　/,/"},
+   {"row":4,"col0":37,"col1":47,"text":"/　　 ＼　　　 ＿"},
+   {"row":5,"col0":41,"col1":54,"text":"./ 　/＼　＼　/_,/"},
+   {"row":6,"col0":40,"col1":50,"text":"/　 /　 /　`."},
+   {"row":7,"col0":38,"col1":46,"text":"＼/ 　/　 /"},
+   {"row":8,"col0":35,"col1":39,"text":"/　 /"},
+   {"row":9,"col0":36,"col1":40,"text":"^--'"},
+   {"row":8,"col0":45,"col1":48,"text":"i^＼"},
+   {"row":9,"col0":47,"col1":51,"text":"＼, ＼"},
+   {"row":10,"col0":52,"col1":58,"text":"／丶, .ヽ"},
+   {"row":11,"col0":50,"col1":60,"text":".i￣　／--;\"´"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4","application":"Complete angular branches, native-height endpoints and paper slots across neighboring rows."},{"source":"proportional-sjis.md","section":"§15.1.3; §15.3–5","application":"Whole-shot lettering interpretation, original proportional placement and unresolved exact transcription."}]},
+  {"pid":"p5","depicts":["o4"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["hatching","stipple_dots","bounded_tone"],"view":"raw","bbox_px":[236,224,308,314],"size":{"rows":5,"width_px":72},"glyphs":"{il:::ii::li} → i'i l:]::::::[:l i'i → i^i,,[>-<],,i^i → ,く,_,ｨ,__ゝ → (,,_ﾉ ヽ_,,)","operator_rect":null,"uncertain":true,"description":"The brace-framed top combines paired il/li sides, interior ii strokes and colon banks. Below, l:]/[:l bracket sides surround a wider colon course, flanked by separated i'i strokes. The next row changes those sides to i^i around commas and inward [>-<] wedges. A flared ,く,_,ｨ,__ゝ course then leads into unequal (,,_ﾉ and ヽ_,,) lower returns with a full-space gap. Together these carry the small humanoid read; exact head covering, torso ornament, hands, named digits and foot anatomy remain uncertain. Compare art-construction.md §2.1 for the whole figure's positive/negative relationships, glyphs-materials-tone.md §4.4 for adjacent-row changes in weight/turn, proportional-sjis.md §15.6 for the narrow Latin drawing strokes, and rounded-constructions.md Transfer for the lower return/paper relationship without demanding complete circles. No material, precise pose, split-stroke ownership, removal or motion test is inferred.","spans":[
+   {"row":12,"col0":43,"col1":56,"text":"{il:::ii::li}"},
+   {"row":13,"col0":47,"col1":67,"text":"i'i l:]::::::[:l i'i"},
+   {"row":14,"col0":40,"col1":55,"text":"i^i,,[>-<],,i^i"},
+   {"row":15,"col0":37,"col1":47,"text":",く,_,ｨ,__ゝ"},
+   {"row":16,"col0":25,"col1":36,"text":"(,,_ﾉ　ヽ_,,)"}
+  ],"skill_references":[{"source":"art-construction.md","section":"§2.1","application":"Observe the compact figure and protected central/side paper before assigning anatomical parts."},{"source":"glyphs-materials-tone.md","section":"§4.4; §8","application":"Brace/bracket/colon courses, inward wedges and lower turns have local owners and different weights."},{"source":"proportional-sjis.md","section":"§15.6","application":"Narrow il/li/i sequences are drawing components in this occurrence, not linguistic labels or a universal outline choice."},{"source":"rounded-constructions.md","section":"Transfer","application":"Lower paired returns and intervening paper are inspected together; no complete circle or anatomical identity is forced."}]},
+  {"pid":"p6","depicts":["o5"],"roles":[],"plan_functions":["bounded_tone","protected_negative_space","continuation"],"field_tone":["stipple_dots","bounded_tone"],"view":"raw","bbox_px":[173,314,371,404],"size":{"rows":5,"width_px":198},"glyphs":"::::::::::: full-space gap ::::::::::: → dot-ended paired banks → ...:..:... central bridge → two broader continuous colon rows","operator_rect":null,"uncertain":true,"description":"The first row has two eleven-colon runs separated by three fullwidth spaces. The second row widens each dot-ended bank while the center remains paper with its original half/full-space mixture. The third row connects broader left/right banks with the much lighter ...:..:... group; the final two rows are continuous colon courses with two low dots at each edge and increasing width. The field is read from this organized widening edge and gap transition, without a separately traced outline. Compare glyphs-materials-tone.md §8 Mark-purpose and proportional-sjis.md §15.7 items2–3 for a contextual bounded tone field whose boundary can be density/transition rather than a drawn perimeter, plus §15.4 for width-bearing spacing. This supports a graphic lower field, not the old caption's asserted cast shadow, lit ground or runtime lighting rule. No caster/receiver, density measurement, removed-field comparison or tested one-glyph clearance is available.","spans":[
+   {"row":17,"col0":20,"col1":45,"text":":::::::::::　　　:::::::::::"},
+   {"row":18,"col0":18,"col1":54,"text":".::::::::::::::. 　 　 .:::::::::::::."},
+   {"row":19,"col0":17,"col1":68,"text":".::::::::::::::::::::...:..:...:::::::::::::::::::."},
+   {"row":20,"col0":16,"col1":74,"text":"..::::::::::::::::::::::::::::::::::::::::::::::::::::::.."},
+   {"row":21,"col0":15,"col1":81,"text":"..::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.."}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§8 Mark-purpose test","application":"Reading, organization and owner of the separate lower field are described without upgrading a plausible light/shadow interpretation to fact."},{"source":"proportional-sjis.md","section":"§15.4; §15.7 items2–3","application":"Original upper gap, sparse bridge and widening dot-ended density boundary; no universal sparsity/closure threshold or production claim."}]},
+  {"pid":"p7","depicts":["o6"],"roles":[],"plan_functions":["bounded_tone","protected_negative_space"],"field_tone":["stipple_dots","bounded_tone"],"view":"raw","bbox_px":[8,8,483,242],"size":{"rows":13,"width_px":475},"glyphs":":;:.,':;\":..,,, versus ';:.:,;', ; full-space :.:,;' and :. full-space :;:;","operator_rect":null,"uncertain":true,"description":"The high-right packet has raised quotes/apostrophes, doubled-height colons/semicolons, low dots and a trailing comma group. The lower-left samples alternate a compact mixed sequence with packets opened by a fullwidth space. They occupy widely separated peripheral positions, so the intervening paper and local rhythm matter more than their shared punctuation class. Compare glyphs-materials-tone.md §4.4 in-box ink position and §8 reading+organization+owner, and proportional-sjis.md §15.1.3 for source-bound occurrence classification. These are punctuation packet observations of unresolved physical meaning, not falling debris, sparks, a universal particle size or an inferred original brush/process. Whole NO1633 supplies no stated reason for these particular marks.","spans":[
+   {"row":0,"col0":41,"col1":56,"text":":;:.,':;\":..,,,"},
+   {"row":10,"col0":1,"col1":9,"text":"';:.:,;'"},
+   {"row":11,"col0":1,"col1":9,"text":";　:.:,;'"},
+   {"row":12,"col0":0,"col1":7,"text":":.　:;:;"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4; §8 Mark-purpose test","application":"Local mixed-height packet organization and surrounding paper, without an invented trajectory/material."},{"source":"proportional-sjis.md","section":"§15.1.3","application":"Actual isolated occurrences are distinct from classifying all punctuation as debris or generic filler."}]}
+ ],
+ "relations":[],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["Exact humanoid identity, anatomy, named digits, face and clothing are unresolved; positional construction is retained.","Physical fire/smoke, cast shadow, lit ground, exact lettering word and detached packet material are unproved.","Original operator1633 whole NO has no written reason or rectangles; no local positive judgment is invented.","Historical agent prescriptions for Y8 halo/paint behavior are unsupported transfers, not operator notes or observed runtime results."],
+ "review":{"codex_hand":{"author":"Codex parallel /root/author_e168","date":"2026-12-10","result":"manual candidate awaiting independent exact-hash review","changes":["Personally opened complete current534x412/legacy534x390/unmarked overlay, all22rows, originalpage/section and actual operator1633. Originalcompressed page matches currentorigin/main; legacy TXT is byte-identical. Native handwritten endpoints were measured read-only; no semantic spans/labels were generated by script. Exact canonical/all continuation/inbox/outbox/actual Claude WriteEdit scans clear immediately before source Add.","Historical caption inspected in full and preserved separately: its fire, shadow/lit-ground, one-glyph halo and runtime transfer claims are not adopted. Construction groups were personally chosen from the native picture, including the additional small central figure and lower tone field. No self-approval, material/removal/process/animation/runtime proof."]}}
+}

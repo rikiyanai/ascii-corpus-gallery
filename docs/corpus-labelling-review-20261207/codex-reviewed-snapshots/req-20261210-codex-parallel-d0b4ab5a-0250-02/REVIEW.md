@@ -1,0 +1,7 @@
+# HAND250 administrative author correction
+
+This request02 preserves the exact25395-byte source77c679b54395b1d9ce863c676365d1df54a5e8f281d19d8b76e6bd4b61398ab3 and the full independent review completed at2026-12-10T21:59:46Z. Original01 request, decision and102-file manifest were verified unchanged and copied separately as prior evidence. The original snapshot remains immutable.
+
+My01 decision omitted top-level author. The unchanged importer defaults absent author to Claude root, which would misattribute train185's work. This is my decision metadata defect, not a visual or source-authoring defect. Request02 explicitly identifies Codex parallel /root/author_train_185. The new decision records that author and supersedes01 for integration metadata, without changing source, labels, spans, taxonomy, production calls, guard or canonical records.
+
+I verified the new request0a257cf0d00ab4c48095d1cb1732c21c9c585c2a570493dedf641d88bfff30f1, unchanged current source, prior source snapshot, all102 prior evidence-file hashes, original01 decision51ce83ecaa4b4dd24f9d6586279a218ac6c6aa61d18e45828491b7eda454a522, and identical2467fc01… boxed-view bytes. PRIOR-REVIEW.md retains the personally completed full image/row/span/skill/operator/production/browser inspection and its limitations. No new image or browser observation is claimed for this metadata-only reaffirmation. Right pinned cards remain occluding; the prior closed all view supplied complete native evidence. No physical pointer-hover proof is claimed.

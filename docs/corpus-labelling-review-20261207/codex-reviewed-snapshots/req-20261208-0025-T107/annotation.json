@@ -1,0 +1,146 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:107",
+ "aliases": ["T #107", "T#107", "aa-0107", "9636c2401facd04b90778f4bfea720c3/aa-0107", "#107", "9636c240 #107", "地形（木・草原・荒野・砂漠・地割れ・クレーター）"],
+ "inspected": {
+  "media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs", "crops"],
+  "crops": ["scratchpad/R07/p107_ground.png (4x, x180-460 y150-262)"]
+ },
+ "native_size": {"rows": 14, "width_px": 459, "height_px": 268, "occupied_rows": [0, 13], "ink_bbox_px": [30, 9, 450, 257]},
+ "whole_picture": {
+  "caption": "A night landscape drawn without any sky tone: a round moon outline (a broken ring with a small ⊂ crescent mark inside it) at upper right, single-punctuation stars on blank paper (several in a diagonal streak from upper centre to lower left), two overlapping hairline hills with empty interiors (a broad left hill whose lower flank passes in front of a smaller right hill), a small cross-and-fence-like mark and a few ticks on the ground in front, a full-width ground hatch line and a few dots at its two ends.",
+  "view": {"projection": "perspective", "framing": "far distance, eye-level; hills across rows 6-11", "orientation": "frontal", "setting": "exterior", "notes": ""},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "stars and moon rows 0-6; hills rows 6-11; ground marks row 11; ground hatch line row 12; edge dots row 13. Horizontal extents are glyph advance boxes, not raster ink: stars x=41-363, moon x=257-300, left hill x=30-391, right hill x=250-451, ground marks x=222-332, ground line x=30-427, edge dots x=52-416. The raster ink bounding box of the whole picture is native_size.ink_bbox_px [30,9,450,257].",
+  "tone": "No tone fill anywhere; marks only.",
+  "negative_space": "Blank sky and blank hill interiors.",
+  "lod": "Far distance on the 459x268 PNG (14 text rows): the moon is 3 rows and 43 px; each star is one or two glyphs; the hills are thin contours of single tick glyphs (left hill 6 rows, 361 px; right hill 3 rows, 201 px); the ground line is one row.",
+  "page_heading_or_caption_text": null,
+  "subjects": ["atmosphere > sky > night", "atmosphere > moon", "atmosphere > star", "terrain > hill", "terrain > ground"],
+  "subjects_canonical": ["atmosphere.sky.night", "atmosphere.moon", "atmosphere.star", "terrain.hill", "terrain.ground"]
+ },
+ "objects": [
+  {"oid": "o2", "label": "night sky (blank paper with star marks)", "canonical": "atmosphere.sky.night", "part_of": null, "bbox_px": [41, 8, 363, 134], "rows": [0, 6], "spans": [], "size": {"rows": 7, "width_px": 322}, "view": "raw",
+   "description": "Rows 0-6: paper with isolated marks only; the sky has no tone. It is a field of blank paper, so it holds no spans of its own; the stars and the moon in it are separate objects.", "uncertain": false},
+  {"oid": "o3", "label": "stars (single punctuation marks)", "canonical": "atmosphere.star", "part_of": "o2", "bbox_px": [41, 8, 363, 134], "rows": [0, 6],
+   "spans": [{"row": 0, "col0": 14, "col1": 18, "text": "ﾟ．；・"}, {"row": 0, "col0": 19, "col1": 20, "text": "‘"}, {"row": 0, "col0": 31, "col1": 32, "text": "．"}, {"row": 0, "col0": 33, "col1": 34, "text": "+"}, {"row": 1, "col0": 9, "col1": 11, "text": "+."}, {"row": 1, "col0": 13, "col1": 15, "text": "。・"}, {"row": 2, "col0": 3, "col1": 4, "text": "・"}, {"row": 2, "col0": 11, "col1": 14, "text": "；・．"}, {"row": 3, "col0": 9, "col1": 11, "text": "：’"}, {"row": 3, "col0": 18, "col1": 20, "text": "・'"}, {"row": 3, "col0": 32, "col1": 33, "text": "．"}, {"row": 4, "col0": 7, "col1": 9, "text": "∵’"}, {"row": 4, "col0": 19, "col1": 20, "text": "・"}, {"row": 5, "col0": 6, "col1": 7, "text": "・"}, {"row": 5, "col0": 31, "col1": 32, "text": "．"}, {"row": 6, "col0": 4, "col1": 5, "text": "．"}],
+   "size": {"rows": 7, "width_px": 322}, "view": "raw",
+   "description": "Single marks of several kinds (ﾟ ． ； ・ ‘ ’ + 。 ： ∵ . ') placed one by one on blank paper, each its own accent; a group of them lies along a diagonal streak from upper centre down to the lower left. The ' next to the ・ on row 3 (col 19) is a tick of that star.", "uncertain": false},
+  {"oid": "o4", "label": "moon: broken ring outline with a ⊂ crescent mark inside", "canonical": "atmosphere.moon", "part_of": "o2", "bbox_px": [257, 26, 300, 80], "rows": [1, 3],
+   "spans": [{"row": 1, "col0": 25, "col1": 30, "text": ",-ｰ 、"}, {"row": 2, "col0": 24, "col1": 25, "text": "（"}, {"row": 2, "col0": 26, "col1": 28, "text": "⊂,"}, {"row": 3, "col0": 25, "col1": 28, "text": "`ー'"}],
+   "size": {"rows": 3, "width_px": 43}, "view": "raw",
+   "description": "Rows 1-3: `,-ｰ 、` over `（ ⊂,` over `` `ー' ``: a small round outline (cap at the top, a bracket on the left, short ticks at right and lower corners, a flat base) with broken, lost-and-found edges, and a ⊂ stroke standing inside it; the interior is paper. Reads as a round moon with a crescent shading mark; a ring moon is the alternative.", "uncertain": false, "alternatives": ["ring-shaped moon without a crescent"]},
+  {"oid": "o5", "label": "two overlapping hairline hills", "canonical": "terrain.hill", "part_of": null, "bbox_px": [30, 116, 451, 224], "rows": [6, 11], "spans": [],
+   "size": {"rows": 6, "width_px": 421}, "view": "raw",
+   "description": "Group (no spans of its own; its two hills hold the glyphs): a broad left hill (o9) in front and a smaller right hill (o10) behind it, both thin broken contours of `_ , - ' ~ ー` with blank interiors.", "uncertain": false},
+  {"oid": "o9", "label": "broad left hill (in front)", "canonical": "terrain.hill", "part_of": "o5", "bbox_px": [30, 116, 391, 224], "rows": [6, 11],
+   "spans": [{"row": 6, "col0": 10, "col1": 29, "text": "__,,,,一'''''~~~`-,,"}, {"row": 7, "col0": 6, "col1": 16, "text": "_,,,-''''~"}, {"row": 7, "col0": 25, "col1": 28, "text": "~・、"}, {"row": 8, "col0": 3, "col1": 10, "text": "_,,-''~"}, {"row": 8, "col0": 25, "col1": 27, "text": "`_"}, {"row": 9, "col0": 2, "col1": 3, "text": "~"}, {"row": 9, "col0": 23, "col1": 26, "text": "-,,"}, {"row": 10, "col0": 26, "col1": 33, "text": "~`ー,,,,"}, {"row": 11, "col0": 38, "col1": 48, "text": "~~''--,,,,"}],
+   "size": {"rows": 6, "width_px": 361}, "view": "raw",
+   "description": "The broad left hill: crest `__,,,,一'''''~~~`-,,` on row 6 (x=118-213), left flank `_,,,-''''~` (row 7), `_,,-''~` (row 8) and `~` (row 9, x=30-37), and right flank stepping down without a break: `~・、` (row 7, x=214-240), the saddle `` `_ `` (row 8, x=238-250), `-,,` (row 9, x=257-271), `` ~`ー,,,, `` (row 10, x=294-335) and `~~''--,,,,` (row 11, x=343-391) down to the ground line. Its lower right flank passes in front of the right hill's base, so this hill reads as the nearer one.", "uncertain": false},
+  {"oid": "o10", "label": "smaller right hill (behind)", "canonical": "terrain.hill", "part_of": "o5", "bbox_px": [250, 134, 451, 188], "rows": [7, 9],
+   "spans": [{"row": 7, "col0": 31, "col1": 40, "text": ",,-^ー,,,,"}, {"row": 8, "col0": 27, "col1": 31, "text": ",-'~"}, {"row": 8, "col0": 36, "col1": 42, "text": "~~ー, 、"}, {"row": 9, "col0": 35, "col1": 51, "text": "'~ '' -ー,,,,____"}],
+   "size": {"rows": 3, "width_px": 201}, "view": "raw",
+   "description": "The smaller right hill: its left flank `,-'~` (row 8, x=250-271) rises from the saddle on the left hill's flank to the peak `,,-^ー,,,,` (row 7, x=273-321, the `^` at x=287-294), and its right flank falls away `~~ー, 、` (row 8) and `'~ '' -ー,,,,____` (row 9) to the right edge (x=451). Its base is hidden behind the left hill's lower flank, so it reads as farther away.", "uncertain": false},
+  {"oid": "o6", "label": "small marks on the ground: a cross and a fence-like run, with ticks", "canonical": "uncertain", "part_of": null, "bbox_px": [222, 206, 332, 224], "rows": [11, 11],
+   "spans": [{"row": 11, "col0": 20, "col1": 37, "text": ",,,、。、十/i~i~i~i#:"}], "size": {"rows": 1, "width_px": 110}, "view": "raw",
+   "description": "Row 11, standing on the ground line: small ticks `,,,、。、` (the。is a tiny ring), then a 十 cross and `/i~i~i~i#:`, a row of vertical posts with small hump tops ending in a # block. Reads as a cross or sign with a fence; identity unsettled. The ticks on the left sit at ground level beside the cross, not on a hill line.", "uncertain": true, "alternatives": ["fence", "small hut", "sign", "grave marker", "row of gravestones"]},
+  {"oid": "o7", "label": "ground hatch line", "canonical": "terrain.ground", "part_of": null, "bbox_px": [30, 224, 427, 242], "rows": [12, 12],
+   "spans": [{"row": 12, "col0": 2, "col1": 20, "text": "`'~`'''`'`'`~'~~`~"}, {"row": 12, "col0": 21, "col1": 75, "text": "'`'`''''”`'`'~`~'~`”'`'`~'~~`'`'`~'~'~'~~'`'`'`'~'~'~`"}],
+   "size": {"rows": 1, "width_px": 397}, "view": "raw",
+   "description": "Row 12: a line of ` ' ~ ” ticks across the full width: the ground edge under the hills, reading as low brush or grass.", "uncertain": false},
+  {"oid": "o8", "label": "ground dots at the two ends", "canonical": "terrain.ground", "part_of": null, "bbox_px": [52, 242, 416, 260], "rows": [13, 13],
+   "spans": [{"row": 13, "col0": 4, "col1": 9, "text": "::::."}, {"row": 13, "col0": 10, "col1": 18, "text": "... .. ."}, {"row": 13, "col0": 44, "col1": 52, "text": ".:::::::"}],
+   "size": {"rows": 1, "width_px": 364}, "view": "raw",
+   "description": "Row 13: `::::. ... .. .` at the left and `.:::::::` at the right: dots beneath the ground line at the two ends only, with paper between.", "uncertain": true}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o3", "o4", "o9"], "roles": [], "plan_functions": ["emphasis", "protected_negative_space", "contour"], "field_tone": [],
+   "spans": [{"row": 0, "col0": 14, "col1": 18, "text": "ﾟ．；・"}, {"row": 0, "col0": 19, "col1": 20, "text": "‘"}, {"row": 0, "col0": 31, "col1": 32, "text": "．"}, {"row": 0, "col0": 33, "col1": 34, "text": "+"}, {"row": 1, "col0": 9, "col1": 11, "text": "+."}, {"row": 1, "col0": 13, "col1": 15, "text": "。・"}, {"row": 1, "col0": 25, "col1": 30, "text": ",-ｰ 、"}, {"row": 2, "col0": 3, "col1": 4, "text": "・"}, {"row": 2, "col0": 11, "col1": 14, "text": "；・．"}, {"row": 2, "col0": 24, "col1": 25, "text": "（"}, {"row": 2, "col0": 26, "col1": 28, "text": "⊂,"}, {"row": 3, "col0": 9, "col1": 11, "text": "：’"}, {"row": 3, "col0": 18, "col1": 20, "text": "・'"}, {"row": 3, "col0": 25, "col1": 28, "text": "`ー'"}, {"row": 3, "col0": 32, "col1": 33, "text": "．"}, {"row": 4, "col0": 7, "col1": 9, "text": "∵’"}, {"row": 4, "col0": 19, "col1": 20, "text": "・"}, {"row": 5, "col0": 6, "col1": 7, "text": "・"}, {"row": 5, "col0": 31, "col1": 32, "text": "．"}, {"row": 6, "col0": 4, "col1": 5, "text": "．"}, {"row": 6, "col0": 10, "col1": 29, "text": "__,,,,一'''''~~~`-,,"}],
+   "bbox_px": [41, 8, 363, 134], "size": {"rows": 7, "width_px": 322}, "glyphs": "every glyph cell the box overlaps, rows 0-6: the star marks (ﾟ ． ； ・ ‘ ’ + 。 ： ∵ '), the moon's ring and ⊂ (rows 1-3) and the sliver of the left hill's crest on row 6 (__,,,,一'''''~~~`-,,)",
+   "description": "Operator rect L106:r1: the stored selection, exactly the glyph cells overlapping the box (rows 0-6, partial rows included). It is a glyph selection that crosses three things: the isolated star accents on blank paper, the moon's outline and inner ⊂ stroke, and, incidentally, the row-6 sliver of the broad left hill's contour (the box edge cuts through that row). The label is the bare word GOOD, so the rationale is unresolved.",
+   "operator_rect": "L106:r1", "uncertain": false},
+  {"pid": "p2", "depicts": ["o3"], "roles": ["night_speckle"], "plan_functions": ["emphasis", "protected_negative_space"], "field_tone": [],
+   "spans": [{"row": 0, "col0": 14, "col1": 18, "text": "ﾟ．；・"}, {"row": 0, "col0": 19, "col1": 20, "text": "‘"}, {"row": 0, "col0": 31, "col1": 32, "text": "．"}, {"row": 0, "col0": 33, "col1": 34, "text": "+"}, {"row": 1, "col0": 9, "col1": 11, "text": "+."}, {"row": 1, "col0": 13, "col1": 15, "text": "。・"}, {"row": 2, "col0": 3, "col1": 4, "text": "・"}, {"row": 2, "col0": 11, "col1": 14, "text": "；・．"}, {"row": 3, "col0": 9, "col1": 11, "text": "：’"}, {"row": 3, "col0": 18, "col1": 20, "text": "・'"}, {"row": 3, "col0": 32, "col1": 33, "text": "．"}, {"row": 4, "col0": 7, "col1": 9, "text": "∵’"}, {"row": 4, "col0": 19, "col1": 20, "text": "・"}, {"row": 5, "col0": 6, "col1": 7, "text": "・"}, {"row": 5, "col0": 31, "col1": 32, "text": "．"}, {"row": 6, "col0": 4, "col1": 5, "text": "．"}],
+   "bbox_px": [41, 8, 363, 134], "size": {"rows": 7, "width_px": 322}, "glyphs": "ﾟ ． ； ・ ‘ ’ + 。 ： ∵ '",
+   "description": "The stars as a passage: isolated accents of mixed glyph kinds on blank paper, no tone, a loose diagonal streak among them.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p3", "depicts": ["o4"], "roles": ["whole_circle"], "plan_functions": ["contour", "silhouette", "lost_and_found_edge"], "field_tone": [],
+   "spans": [{"row": 1, "col0": 25, "col1": 30, "text": ",-ｰ 、"}, {"row": 2, "col0": 24, "col1": 25, "text": "（"}, {"row": 2, "col0": 26, "col1": 28, "text": "⊂,"}, {"row": 3, "col0": 25, "col1": 28, "text": "`ー'"}],
+   "bbox_px": [257, 26, 300, 80], "size": {"rows": 3, "width_px": 43}, "glyphs": ",-ｰ 、 （ ⊂, `ー'",
+   "description": "The moon as one round construction: a cap, a left bracket, short right and lower ticks and a flat base make a small ring with deliberately broken edges, and a ⊂ stroke inside it carries the crescent; the interior is paper.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p4", "depicts": ["o9", "o10"], "roles": ["shoulder", "rim_cap"], "plan_functions": ["contour", "silhouette", "lost_and_found_edge"], "field_tone": [],
+   "spans": [{"row": 6, "col0": 10, "col1": 29, "text": "__,,,,一'''''~~~`-,,"}, {"row": 7, "col0": 6, "col1": 16, "text": "_,,,-''''~"}, {"row": 7, "col0": 25, "col1": 28, "text": "~・、"}, {"row": 7, "col0": 31, "col1": 40, "text": ",,-^ー,,,,"}, {"row": 8, "col0": 3, "col1": 10, "text": "_,,-''~"}, {"row": 8, "col0": 25, "col1": 31, "text": "`_,-'~"}, {"row": 8, "col0": 36, "col1": 42, "text": "~~ー, 、"}, {"row": 9, "col0": 2, "col1": 3, "text": "~"}, {"row": 9, "col0": 23, "col1": 26, "text": "-,,"}, {"row": 9, "col0": 35, "col1": 51, "text": "'~ '' -ー,,,,____"}, {"row": 10, "col0": 26, "col1": 33, "text": "~`ー,,,,"}, {"row": 11, "col0": 38, "col1": 48, "text": "~~''--,,,,"}],
+   "bbox_px": [30, 116, 451, 224], "size": {"rows": 6, "width_px": 421}, "glyphs": "_,,,-'''~ 一'''''~~~ ,,-^ー,,,,",
+   "description": "Both hill contours as one passage: sparse stair-step runs of , - ' ~ _ with deliberate gaps; the hills are carried by these broken lines and their blank interiors, the left hill's lower flank overlapping the right hill's base.",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p5", "depicts": ["o7", "o8"], "roles": ["periodic_band", "tone_fringe"], "plan_functions": ["texture", "contact"], "field_tone": [],
+   "spans": [{"row": 12, "col0": 2, "col1": 20, "text": "`'~`'''`'`'`~'~~`~"}, {"row": 12, "col0": 21, "col1": 75, "text": "'`'`''''”`'`'~`~'~`”'`'`~'~~`'`'`~'~'~'~~'`'`'`'~'~'~`"}, {"row": 13, "col0": 4, "col1": 9, "text": "::::."}, {"row": 13, "col0": 10, "col1": 18, "text": "... .. ."}, {"row": 13, "col0": 44, "col1": 52, "text": ".:::::::"}],
+   "bbox_px": [30, 224, 427, 260], "size": {"rows": 2, "width_px": 397}, "glyphs": "' ` ~ ” :::. ...",
+   "description": "Ground hatch line and edge dots.",
+   "operator_rect": null, "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L106:note", "event_line": 106, "verbatim": "", "verdict": "yes", "scope": "Piece-level verdict yes with no top-level note; the only words are on r1.", "covered_objects": [], "covered_passages": [], "interpretation": "a retention with no stated reason.", "kind": "retained"},
+  {"ref": "L106:r1", "event_line": 106, "verbatim": "GOOD ", "verdict": "yes",
+   "scope": "Rect r1 (325x124 px at (41,6)): the stored selection, every glyph cell overlapping the box (rows 0-6), held exactly by passage p1: the star marks, the moon's ring and ⊂ stroke, and the sliver of the left hill's crest on row 6 that the bottom edge cuts. The label is the bare word GOOD, so the rationale is unresolved. It does not cover the hills below row 6, the ground marks, the ground line or the edge dots.",
+   "covered_objects": [], "covered_passages": ["p1"],
+   "interpretation": "Interpretation only: the box marks the night sky of isolated stars and the moon (and, incidentally, the top of a hill crest); no feature is named and none is inferred. Which objects the selected glyphs sit in (o3 stars, o4 moon, o9 the left hill's crest) is context only.",
+   "kind": "retained",
+   "objects_inside_box_by_glyph": ["o3", "o4", "o9"]}
+ ],
+ "relations": [
+  {"a": "o3", "rel": "part_of", "b": "o2"}, {"a": "o4", "rel": "part_of", "b": "o2"}, {"a": "o6", "rel": "contacts", "b": "o7"}, {"a": "o9", "rel": "part_of", "b": "o5"}, {"a": "o10", "rel": "part_of", "b": "o5"}, {"a": "o9", "rel": "occludes", "b": "o10"}
+ ],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": [
+  "The marks at row 11 (cross and fence-like run) are unidentified man-made marks.",
+  "The star streak is a placement note, not a labelled feature.",
+  "Bare GOOD: rationale unresolved.",
+  "Which hill is nearer is read from the left hill's lower flank running unbroken in front of the right hill's base (o9 occludes o10); the saddle `` `_ `` on row 8 is held by the left hill, the right hill's flank `,-'~` starts there."
+ ],
+ "review": {
+  "root_hand": {"date": "2026-12-08", "worker": "root (Claude Opus 5.5), serial hand pass for Codex review", "changes": ["hills split: o5 held both hills as one object, saying the crossing flanks could not be assigned. On a 4x crop of rows 6-11 (scratchpad/root/c107_h.png) with the glyph positions the left hill's right flank runs unbroken from `~・、` (row 7) through the saddle `` `_ `` (row 8, x=238-250), `-,,` (row 9), `` ~`ー,,,, `` (row 10) and `~~''--,,,,` (row 11) to the ground, in front of the right hill's base, while the right hill rises from that saddle (`,-'~`, row 8, x=250-271) to its `^` peak and falls to the right edge. o5 is now a group (no spans) with children o9 (left hill, nearer) and o10 (right hill, farther); relations o9/o10 part_of o5, o9 occludes o10; p4 depicts o9, o10; p1 (r1) spans unchanged, depicts and r1 objects_inside_box_by_glyph o5 -> o9 (its row-6 sliver is the left hill's crest)", "measurements set to span extents: o2 (group) [8,8,452,134] w444 -> its stars and moon [41,8,363,134] w322; o6 [160,206,320,224] w160 -> [222,206,332,224] w110; o7 [24,224,452,242] w428 -> [30,224,427,242] w397; o8 [24,242,452,260] w428 -> [52,242,416,260] w364; p5 -> [30,224,427,260] w397; p4 -> [30,116,451,224] w421", "caption, composition, lod and uncertain list: the two hills described as nearer/farther; measured extents distinct from the raster ink bbox [30,9,450,257]", "alias 'T annotation ([\\'r1\\'])' removed; every object view '' set to 'raw'"], "checked_unchanged": ["stars, moon ring with ⊂, cross-and-fence marks, ground line and end dots kept as grouped", "p1 = stored L106:r1 selection; verbatim 'GOOD ' kept", "native_size 459x268 = PNG"], "production": "Native Read of media/9636c240/0107.png, 0107.rows.txt, the whole record and one sips crop; read-only: scratchpad/root/v.py and bb.py, glyph positions rows 6-11 from 0107.glyphs.json. Hand Edits only (one replace_all of `\"view\": \"\",`); no script chose or wrote any label or span."},
+  "full_reinspection": {
+   "date": "2026-12-08", "worker": "rect-07 (Sonnet 5.5, whole-record re-inspection)", "result": "corrected",
+   "media_opened": ["media/9636c240/0107.png", "media/9636c240/0107.operator-rects.png", "scratchpad/R07/p107_ground.png", "rows via column-indexed print and the stored rect selection"],
+   "crops": ["scratchpad/R07/p107_ground.png"],
+   "objects_checked": 8, "passages_checked": 5,
+   "changes": [
+    "r1 passages now hold the whole stored selection: the old p1/p2 omitted the ' next to the star ・ on row 3 col 19 and the whole row-6 sliver of the left hill's crest (cols 10-28), both selected by the box; added the ' to the stars and a new rect passage p3 for the crest sliver",
+    "removed the leftover object o9 (a dumping ground of the ' and four ー glyphs): the ' belongs to its star, the ー strokes are part of the hill contour runs and moved into o5",
+    "o1 and o2 held spans that duplicated their members; now containers without spans",
+    "the ticks `,,,、。、` (row 11 cols 20-25) sit at ground level beside the cross, not on a hill contour; moved from the hill to the ground-marks object o6, which is now described as a cross with a fence-like run",
+    "caption: stars lie partly in a diagonal streak, two hills overlap, the ground-level marks described; role for p3 is the crest cap",
+    "link L106:r1 reworded to the actual selected glyph groups (stars, crescent, the hill-crest sliver) and what it does not cover"
+   ],
+   "disputed": "identity of the cross-and-fence marks (o6) stays open",
+   "production": "scripts run: crop.py (crop and 4x magnify), rows.py (column-indexed rows and the stored rect selection via rect_selected_cells), summ.py (compact print of the base record), uncov.py, val.py (validators). None chose a glyph or wrote a label; spans were typed by hand from the rows against the image."
+  },
+  "rect_reinspection": {
+   "date": "2026-12-08", "worker": "rect-07 (Sonnet 5.5)",
+   "rects": [
+    {"ref": "L106:r1", "crop": "scratchpad/R07/p107_ground.png", "result": "corrected", "changes": ["added the selected ' (row 3 col 19) to the star passage and a rect passage for the selected row-6 crest sliver; scope reworded"]}
+   ]
+  },
+  "independent_reinspection_review": {
+   "date": "2026-12-08", "reviewer": "IR07a", "result": "corrected",
+   "changes": [
+    "rect L106:r1: the selection was split into three object-shaped passages (stars, crescent, crest sliver), each tagged operator_rect. Replaced by one passage p1 holding exactly the stored selection (rows 0-6, cell overlap, 21 hand-typed spans) with depicts listing the three things the glyphs sit in as context only; stars (p2) and moon (p3) are separate passages without operator_rect; the old crest-sliver passage is dropped (the crest is part of the whole hill passage p4)",
+    "moon o4: the glyphs (cap ,-ｰ 、 / left bracket （ / lower ticks and base `ー' ) close all round, so it is a small round ring outline with a ⊂ crescent stroke inside, not a 'bracket crescent broken at the right'; label, description, caption and passage (role whole_circle, lost-and-found edge) rewritten, bbox [257,26,300,80]",
+    "removed the scene container o1, which carried canonical terrain.hill for the whole picture (it would make every search for hills hit the whole night scene); its members now have part_of null, o2 night sky stays as the blank-paper field with the stars and moon as parts",
+    "o3 bbox/size measured from its spans ([41,8,363,134], width 322); o5 description now states why the two hills stay one object (the right flank of the left hill and left flank of the right hill cross on rows 7-11 around cols 23-33 and the glyphs do not settle ownership); o6 alternatives gain 'row of gravestones' (i~ marks with a cross beside them)",
+    "link L106:r1: covered_objects emptied, covered_passages [p1], objects the glyphs sit in kept as context",
+    "removed history wording ('held before') from descriptions"
+   ],
+   "disputed": "none: stars, blank sky, two hairline hills with empty interiors, ground hatch line and end dots were confirmed by eye on the full PNG and 3x-5x crops. Left open as the worker had it: the row-11 cross-and-fence marks (fence, hut, sign, grave marker or gravestones) and whether the ー and ・ on rows 7-10 belong to one hill or the other (kept merged)",
+   "crops": ["scratchpad/IR07a/c107_moon.png (5x x230-380 y10-100)", "scratchpad/IR07a/c107_stars.png (4x x20-260 y0-140)", "scratchpad/IR07a/c107_hills.png (3x x0-460 y110-200)", "scratchpad/IR07a/c107_ground.png (4x x150-460 y190-268)"],
+   "full_json_read": true
+  },
+  "fix_F07R": {
+   "date": "2026-12-08",
+   "changes": ["native_size corrected after a native Read of media/9636c240/0107.png: the PNG is 459x268, so width_px 460 became 459 (height_px 268 was right); rows 14 and occupied_rows [0,13] confirmed (8+14*18+8 = 268); ink_bbox_px set to the measured dark-pixel bbox [30, 9, 450, 257] (was [8, 8, 452, 260], a padding-based estimate). No label, span, passage or link was changed"],
+   "production": "Edit tool only, after native Read of the PNG. Read-only scripts in scratchpad/F07R: `file` (PNG size) and inkbb.py (PNG size and dark-pixel bbox from the image and glyphs.json). No script wrote or edited the record."
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "request_id":"req-20261210-codex-root-0bd77d32-0055-03",
+ "piece_id":"aahub-mlt:0bd77d32b9d0101dd0eb6a3104ae4e15:55",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-root/0bd77d32-0055.json",
+ "annotation_sha256":"7e62abb197e1ddb30ace0af187c45882d0affed2feae206f11fa85142cb277a8",
+ "reviewed_at":"2026-12-10T15:36:24Z",
+ "author":"Codex root",
+ "reviewer":"Codex independent reviewer /root/author_hands_004",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "administrative_reaffirmation":{
+  "prior_request_id":"req-20261210-codex-root-0bd77d32-0055-02",
+  "prior_decision":"docs/corpus-labelling-review-20261207/codex-outbox/req-20261210-codex-root-0bd77d32-0055-02.json",
+  "prior_decision_sha256":"4594a4d59272f61dc5697726e255b533e7b803cd74fb5e7383d3afaa23a94c43",
+  "reason":"Immutable02 acceptance omitted the visual_review object consumed by unchanged corpus_guard.Policy.codex_piece. Its findings recorded actual native evidence, but the importer requires visual_review.native_image_path and native_image_sha256 explicitly. This03 request/decision adds that schema binding and03 snapshot paths;02 is not overwritten. Root identified this before merge. No guard change, source edit or new semantic acceptance from validation occurs.",
+  "annotation_bytes_unchanged":true,
+  "original_author_unchanged":true,
+  "semantic_labels_changed":false,
+  "new_visual_inspection_claimed":false
+ },
+ "independent_review":{
+  "agent_id":"/root/author_hands_004",
+  "thread_id":"01a2604e-753e-7b11-90e5-04d551306d78",
+  "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-14-44-01a2604e-753e-7b11-90e5-04d551306d78.jsonl",
+  "separate_from_author":true,
+  "method":"Same independent reviewer reaffirms the complete02 personal semantic/visual/production review for byte-identical7e62abb1 source; administrative field correction only. No unchanged-art rereview, source authorship, canonical integration, guard edit, staging or commit."
+ },
+ "findings":[
+  "The complete immutable02 decision and101-file evidence snapshot established personal full-native/overlay/full-owner/two-crop inspection, all28 complete rows, entire source, six objects/five passages/58 spans/11 extents/four relations, applicable full skill references, original evidence, actual producing chain and fresh hash-bound boxes/browser outputs. Those full findings and limits remain preserved in prior02-acceptance.json. Current source and copied02/03 approved annotation bytes are identical24660-byte7e62abb197e1ddb30ace0af187c45882d0affed2feae206f11fa85142cb277a8. No changed annotation inherits this review.",
+  "The sole01 defect was unsupported p2 tone_fringe; actual native correction removed it while preserving the bounded .: course, lower 乂_,,乂 turns, paper and uncertainＴＴ.02's full new review accepted that correction and the remaining concrete pot/ceiling/foreground/stack construction explanations. Historical owner readings, private circle-list membership and missing operator notes retain their qualifications.01 rejection remains immutable3cdc9e996c55d10a4fbd1986926af1a54f8bd9f76bf0ad6a87503744056085b5.",
+  "The03 copied native hash, annotation hash, boxed-view hash and snapshot contents were checked for exact identity. The missing importer-readable native-image object below binds the actual personally viewed image from02; it does not invent a new image call or turn placeholder metadata into visual correctness. The original author remains Codex root."
+ ],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/0bd77d32/0055.png",
+  "native_image_sha256":"0a543bf25d7d263d0438af1d4a85d2db4613a64ec4d50627232bffedae7d8d92",
+  "full_native_personally_viewed":true,
+  "original_overlay_personally_viewed":true,
+  "full_owner_comparison_personally_viewed":true,
+  "owner_role_crops_personally_viewed":true,
+  "fresh_boxed_render_personally_viewed":true,
+  "actual_parent_browser_screenshots_personally_viewed":true,
+  "inspection_scope":"These booleans refer to the completed full independent02 review, recorded at2026-12-10T15:33:00Z with actual own image calls and exact evidence. No repeat inspection is claimed for03.",
+  "original_boxed_view_sha256":"209265a3224644c245f9e5d446de8715b29e9da979ccca90ff3da2fe85d742cd",
+  "fresh_binding":"Same11-region fresh02 view, all saved fields and geometry match unchanged7e62 source. Copied03 relocated HTML retains exact annotation hash and native pixels; only snapshot receipt routing changes.",
+  "browser_proof":"Actual root calls53778/53783 and successful results53781/53786 were inspected during02. Emitted p2 image e6d3a18ce084a415c0b6f617e932363928441bf2480ad734f89f739e6d91627b and all-box image5bb3444206b0b06204e39001852c161376eb757d472c6ce3aaf8d244f3ec843c exactly match copied browser-02 files.02's descriptions, complete AX and original calls/results are preserved in03.",
+  "browser_limit":"Parent operated navigation/selection/pin/card/close/show-all. Physical pointer-hover was not tested. Original emitted JPEG bytes retain .png names. Preintegration provisional status remains historical; this receipt does not claim canonical gallery state."
+ },
+ "production_review":{
+  "log":"/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+  "replay_exact":true,
+  "source_chain":"Same actual separately completed full native53264/result53268 before Add53360/completed53362, Update53398/completed53399, and correction Update53758/completed53759/result53762. Actual full01 rejection Read53751/result53754 preceded correction. The complete1Add+2Update chain replayed exactly to7e62 during02 and remains frozen; no new authoring event is invented for administrative03.",
+  "verify_codex_authorship":{"line":53759,"ordinal":53758,"thread_id":"01a23cac-ffdd-7851-bc1d-5fbd63924b81","turn_id":"01a26077-7334-7d83-aaca-5e3b582f9a53"},
+  "qualification":"Original root author and separate reviewer retained; no Claude hook receipt, application ACK, guard exemption or source-edit claim is fabricated."
+ },
+ "mechanical_validation":{"same_as_full02_review":true,"objects":6,"passages":5,"spans":58,"extents":11,"relations":4,"exact_annotation_bytes":true,"exact_native_image_bytes":true,"schema_native_fields_explicit":true},
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-root-0bd77d32-0055-03/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-root-0bd77d32-0055-03/boxed-view.html",
+  "boxed_view_sha256":"2282eccb372157a5b6c11bf0d40addaa6b9758e65b8c881903d45de604473abe",
+  "boxed_screenshot_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-root-0bd77d32-0055-03/browser-02-p2.png",
+  "unobscured_browser_view":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-root-0bd77d32-0055-03/browser-02-all.png",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-root-0bd77d32-0055-03/files.json",
+  "preservation":"104 copied/administrative evidence files plus manifest, including unchanged02 full evidence, exact accepted source/view/native, prior02 request/acceptance/files manifest and03 request. Immutable01 rejection and02 acceptance/snapshots remain untouched."
+ },
+ "limits":"Reaffirm only unchanged7e62abb197e1ddb30ace0af187c45882d0affed2feae206f11fa85142cb277a8. Preserve all02 uncertainty and no-hover/no-motion/no-runtime/no-TRAIN/no-artist-process limits. Administrative schema repair supplies no new semantic labels, acceptance of changed bytes or canonical mutation."
+}

@@ -1,0 +1,59 @@
+{
+  "request_id": "req-20261209-0132-P140",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:140",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0140.json",
+  "annotation_sha256": "551cd95f571a36513827f7793c0844b4db2b627a705beb5d114663633c077e40",
+  "reviewed_at": "2026-12-09T01:04:16.494722+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full24-row native/original no-selection overlay/original approved-original-140 attachment, all20objects/fourpassages/global fields/complete exact rows/spans/relations/operator evidence, both enlarged crops and fresh0131/0132boxed screenshots personally reviewed. Six revised literal Edits and exact conservation of all source selections independently checked.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0140.png",
+    "native_image_sha256": "1aa9381ae9df2c34e79ceba92b66edf38782ae2122a259e562556031da729124",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/p140_face.png",
+      "scratchpad/root/p140_hand.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "notes": [
+      "Existing bounded hair motif, fringe/face paper, two-row eye constructions, short nose/lip/chin, shaded wrist/hand and two right diagonals inspected directly.",
+      "Approval attachment matches native art; ALSO GOOD REFS is preserved with manifest/cloud-message provenance limits. Archive caption attribution is distinct from approval and does not prove photo/process."
+    ]
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "checks": [
+      "One successful native source Write plus21successful literal Edits replay exactly to0132bytes, including17successful Edits in this enrichment. Earlier failed string-not-found Edit was skipped as nonexecuted.",
+      "All11current source Edits and actual successful results fully inspected, plus full row/cell/motif/caption/skill lookup and validator/bbox/source-id/duplicate-key/render calls and actual results. Address finding and measurement were read-only; no script semantic label edits found.",
+      "Only passages/uncertain/review changed relative to historically accepted source, including new p4 manually copying existing hand spans. Objects, source spans, relations and operator evidence unchanged. Native full piece, face/hand crop actual Read results verified.",
+      "Full six revised source Edit bodies and actual successful results inspected, together with revalidation/render/wording-check call toolu_01CdEsimz1z6E157PCo3WswX and successful results. Leftover only-solid phrase occurs only in historical review note recording removal, not current semantic description. Source-aware validators independently repeated."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "729ink,0unowned/nonancestor shared ink/child outside parent per actual checks. Source-aware annotation/operator validators independently return[]; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0132-P140/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0132-P140/boxed-view.html",
+    "boxed_view_sha256": "6166e4855f72799756aec1dd7365d09aa4912ac0069869161fd47ab0bf943621",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P140-140-req0132.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P140-140.html"
+  },
+  "next_action": "Read decision; standalone guarded merge exactly0132. Preserve0131 rejection and historical0099 evidence. Continue existing serial /goal to P441 and T50 technique enrichments, then remaining operator-priority corpus. One manual piece/hash review before advancing; guards remain enabled.",
+  "resolved": [
+    "Hand passage describes several bowed courses and returns without assigning one anatomical finger/knuckle per row. Bottom r21 curve and r22 apostrophe-ended line distinguished as lower-edge construction. Paper is described between/beside the courses, with drawn tip-to-return strokes acknowledged; count/joints remain unresolved.",
+    "Eye pupil-ring core is described alongside the separate 。 nose-side accent with uncertain function. Unsupported exclusive solid-accent inventory removed from p2 and global tone.",
+    "Hair repetition/lock cues/fringe bound against paper, two-row asymmetric eye words, graded punctuation shading and multi-row hand construction now connect observed combinations to exact applicable skill passages. Archive caption identity remains attribution only, separate from original static-reference approval and any photo/process claim.",
+    "Objects/spans/bboxes/relations/operator evidence conserved. Rejected0131 snapshot and historical accepted0099 bytes remain immutable. Root actually read full rejection and reopened both crops before six further native Edits."
+  ]
+}

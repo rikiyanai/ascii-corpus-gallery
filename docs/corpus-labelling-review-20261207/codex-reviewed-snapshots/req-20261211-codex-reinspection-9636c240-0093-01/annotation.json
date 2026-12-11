@@ -1,0 +1,93 @@
+{
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:93",
+ "aliases":["T #93","aa[93]","地形 【草原・荒野】 aa[93]"],
+ "inspected":{"media_viewed":["png","operator_overlay","rows_txt","glyphs_json","original_page","original_operator_event"],"crops":[]},
+ "native_size":{"rows":28,"width_px":688,"height_px":502,"occupied_rows":[0,26],"ink_bbox_px":[8,9,679,493]},
+ "whole_picture":{
+  "caption":"Original title 風車と入道雲 identifies windmill and towering cloud context. At the upper left, a narrow oblique sail course descends toward a rounded hub and a broad shallow crosswise sail. Paired tower strokes continue below amid smaller framed and sloping constructions. Several large pale lobed forms interrupt the organized punctuation sky, while the foreground combines angular cells, compound vegetation-like ink and an open receding middle strip beside a stepped right field edge. Exact identity and attachment of every smaller frame, ground mass and plant remain unresolved.",
+  "view":{"projection":"uncertain","framing":"landscape","orientation":"uncertain","setting":"exterior","notes":"Recession is suggested by the narrow middle strip and changing foreground/middle scale; no calibrated camera, vanishing point or physical topology is established."},
+  "medium":"proportional Japanese AA (Saitamaar)",
+  "composition":"Title above mixed upper windmill/sky/cloud context; smaller vertical and sloping packets across the middle; heavier angular and compound ink at lower left, broad pale middle passage and stepped mixed-tone field at lower right. The saved broad row bands provide context across these intersections, not exclusive whole-object boundaries.",
+  "tone":"The sky carries long .: courses, with a spaced-colon start at row11 and interruption by line constructions and large paper interiors. Local windmill hub/tower punctuation differs from the sky. Middle and foreground combine repeated voiced marks, ﾐ/爻 packets, semicolon/colon bands and mixed i:i/field strokes. Original r1 rejects its selected dots/tonality while retaining its contour; no other field receives positive-style approval from that local selection.",
+  "negative_space":"Large cloud interiors contrast with the occupied sky; narrow pale strips separate sail courses and frames. Lower down, open paper between left angular/compound ink and the right stepped field contributes to recession. Source punctuation and selected paper are retained for descriptive evidence, without an invented removal result.",
+  "lod":"One static28LF-entry drawing at688x502. No size-series or temporal behavior established.",
+  "page_heading_or_caption_text":"風車と入道雲",
+  "page_section":"【草原・荒野】",
+  "page_callout":"grass",
+  "subjects":["windmill and pale towering cloud forms with smaller frames, angular foreground forms and vegetation-like field construction"],
+  "subjects_canonical":["architecture.windmill","atmosphere.cloud.cumulus","nature.vegetation.grass","lettering.title"]
+ },
+ "objects":[
+  {"oid":"o1","label":"original title","canonical":"lettering.title","part_of":null,"bbox_px":[8,8,100,26],"rows":[0,0],
+   "spans":[{"row":0,"col0":0,"col1":6,"text":"風車と入道雲"}],
+   "size":{"rows":1,"width_px":92},"view":"raw","description":"Original linguistic title names windmill and towering cumulus-like cloud context. It helps identify the large scene but does not resolve each smaller frame, field or physical attachment. Skill: annotation-evidence.md distinguishes source captions/page context from operator approval and current agent interpretation.","uncertain":false},
+  {"oid":"o2","label":"upper contextual band: windmill courses, punctuation sky and pale lobed forms","canonical":"uncertain","part_of":null,"bbox_px":[8,26,680,242],"rows":[1,12],
+   "spans":[
+    {"row":1,"col0":0,"col1":210,"text":".:.:.:.:.:.:.:. : `、　 'i,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:."},
+    {"row":2,"col0":0,"col1":211,"text":".:.:.:.:.:.:.:.:.:.:.:.`、　 i,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:"},
+    {"row":3,"col0":0,"col1":211,"text":".:.:.:.:.:.:.:.:.:.: .:. `、　'i,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:"},
+    {"row":4,"col0":0,"col1":198,"text":".:.:.:.:.:.:.:.:.:.:.:.:.:.: `、 ﾞi,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.ノ⌒～┐.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:"},
+    {"row":5,"col0":0,"col1":197,"text":".:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.::`、 i,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:ノ　　　　　 ）.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:."},
+    {"row":6,"col0":0,"col1":186,"text":".:.:.:.:.:.:.:.:.:.:.:.:.:_,,..､､`､_i＿.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:(　　　　　　⌒＼.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:."},
+    {"row":7,"col0":0,"col1":145,"text":".:.:.:.:.: ┌=ﾆ¨　　　|（::::.....)-‐　''\"´￣´\"'ｰ-　 ,,_.:.⌒)　　　　　　　⌒＼.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:."},
+    {"row":8,"col0":0,"col1":140,"text":".:.:.:.:.:.: |__,,.． -=ﾆ丁7ｆ‐''´￣　　　…‐-　　 ＿´\"''ｰ-　　__　　　　　　 ）.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:"},
+    {"row":9,"col0":0,"col1":142,"text":".:.:.:.:.:.:..:`ｰ─:|: : : :|/ |.:.:.:.:.:.:.:.ノ⌒＾ヽ::.:.:.:.:.:.:.:.:￣ア¨\"ア\"´　　　__ノ¨´.:.:.:.:.:.:.:.γ'⌒丶、.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:／"},
+    {"row":10,"col0":0,"col1":135,"text":".:.:.:.:.:.:.:.:.:.:.:.:.:.|: : : /: |.:＜｀'＜,､～:: ､　 ｢|'⌒ヽ／　 ／　　　　 ⌒ヽ.:.:.:.:.:.:.:.:.:.:.:.:）　　　ノ.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:__("},
+    {"row":11,"col0":0,"col1":122,"text":": : : : : : :.:.:.:.:.:|: : /.:.:|.:/⌒＞ﾐ:;.: ;.:, ﾐ＜,|:| 　 ./　／　　　　　　　__ノ.:.:.:.:.:.:.:.:.:.:.:ﾉ　　　　 ）.:.:.:.:.:.:.:.:／⌒'´"},
+    {"row":12,"col0":0,"col1":89,"text":".:.:.:.:.:.:.:.:.:.:／ |: /　.:|'''⌒　　⌒ＹＹ´､___,|:|＼/／　　　　　丿　　　）.:.:.:.:＿_ノ⌒　　　　ノ⌒ヽ.:.:.:.:("}
+   ],
+   "size":{"rows":12,"width_px":672},"view":"raw",
+   "description":"This is mixed context, not a sky-owned mask. At upper left, successive `、/`､ and narrow i/voiced-mark courses advance toward a low _,,..､､ packet and （::::.....) hub. ┌=ﾆ¨ above |__,,.．-=ﾆ and 丁7ｆ separates a shallow sail with high/low edge articulation and broad paper inside. Its extended rightward course mixes quotes/high￣ with low＿ and ア turns; the lower diagonal /／ courses cross toward the hub region without proving every neighboring stroke physically joins. Paired tower uprights persist below while internal slants change position. In the cloud context, ノ⌒～┐ opens to ノ and ） across a wide paper interior; ( and successive ⌒＼ broaden another turn, then ） and __ノ¨´ return. Lower ⌒ヽ/__ノ and the separate γ'⌒丶、/）/ノ packets continue the pale-versus-punctuation read into the next band. Long .: courses surround these interruptions, with a spaced-colon left start at row11; not every paper pocket is a closed puff and uniform whole-sky fill is not asserted. Skill: rounded-constructions.md compares caps, changing flanks and returns with protected paper; glyphs-materials-tone.md §4.4/§4.6 concerns cooperating neighboring glyph ink/altitude, while §8 Mark-purpose separates sky field, hub punctuation and contour accents. proportional-sjis.md §15.3–5 requires actual variable advances and high/low ink, not scalar-column direction. vegetation-and-ground.md landscape paragraph relates cloud/sky contrast to neighboring forms without a blanket dot rule.",
+   "uncertain":true},
+  {"oid":"o3","label":"middle contextual band: tower continuation, smaller frames, sloping courses and lower cloud turns","canonical":"uncertain","part_of":null,"bbox_px":[8,242,671,368],"rows":[13,19],
+   "spans":[
+    {"row":13,"col0":0,"col1":87,"text":".:.:.:.:.:.:.:.::.(　　|/　　|　　　　_jﾆ=┴=廴. |:|^'i∧　　 , ｰ～´　. . : :ノ.:.:.ノ ',ヽ　　　　　　⌒ヽ　　　　／>"},
+    {"row":14,"col0":0,"col1":89,"text":"¨⌒ヽ.: .: ）　/　　 |,､,､,,ｉ''´_,.．-|‐--.. | |:|__|_|_',　'´　　,-、　　'⌒¨¨´　　'.ﾟ。　　　　　　 ,-----''_／"},
+    {"row":15,"col0":2,"col1":86,"text":"⌒ヽ'´ ./_,.､-‐ﾐ;ﾐミ'|´.::|　::::|　 　 :| |:l　| |l: ',￣~ｉノﾉ_}　　　　　　　　　〉`､,___＿　 　 ￣)￣|| |"},
+    {"row":16,"col0":4,"col1":102,"text":". :.:/|-‐|￢ﾐ;ﾐ;ﾐ;ﾐ;ｘ,,|,､,､,|,_,_,_,_,|_|:|ｘＸｘ|　',　 |/|￣ﾍ　　　＿,|　　,// |￣￣　　　　ノ 　 || | . . : : . . ."},
+    {"row":17,"col0":0,"col1":111,"text":"｀''-､,,＿_/_|_／￣ヽ,.へﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾐ;ﾐ;ﾐ;ﾐ;vivj|[」＿「|:　:　:　:||＼〈/::| |: . .　　　　ノ: : .　.|Ｖ: : :γ⌒ヽ"},
+    {"row":18,"col0":0,"col1":79,"text":"vivivivivf`_|_{＿j＿/＿_>\"´￣´´´´￣｀`冖￢～ｰ-:/::::::Г冖￢'┴-　　⊥|__　__ノ＾＼ 　 . : :| |: : 丿"},
+    {"row":19,"col0":0,"col1":94,"text":"Ｖ从小从j止Ｌュ=ｧ--ｒ‐┬--‐‥…‥ｰ-　　 ,,__. :.く＿__,|､、:.:.:.:.: : : : ノ＼ノ厂};;;:}　:::√{‐-　|_|_,,..　-‐　'' \"´"}
+   ],
+   "size":{"rows":7,"width_px":663},"view":"raw",
+   "description":"The upper band's paired tower courses descend at left through |/ and |, then an oblique ./_,.､ course and further slash/upright samples among compound foreground ink. The separate _jﾆ=┴=廴 packet on row13 is to their right: its low j/廴 and short high/low bars accompany neighboring |:|, ∧, rectangular __|_| and later |/l courses. This supports smaller framed/roof-like construction context, not the previous definite claim that this packet is the main windmill base. Subsequent paired uprights and low _,_ levels preserve narrow paper bays; ﾞ;ﾞ repetitions and ﾐ;ﾐ; compound courses sit between them and the left ground edge. At right, ⌒ヽ and a shallow ,-----''_／ course precede 〉`､,___＿ and )￣/ノ returns; narrow || and cloud-like lobes interleave without resolving physical attachment. Lower viviviviv and Ｖ从小从 packets contrast with the more level 冖￢/┴/⊥ courses. Exact buildings-versus-fences, individual supports, cloud overlap and ground ownership remain qualified. Skill: art-construction.md §2.1–2.2 and §3 require selected relationships/openings and distinguish proximity from physical contact; glyphs-materials-tone.md §4.4/§4.6 and proportional-sjis.md §15.3–5 apply to these neighboring high/low, slanted and upright courses. vegetation-and-ground.md ties foreground interruption and compound patch ink to composition, not a forced species or branch count.",
+   "uncertain":true},
+  {"oid":"o4","label":"foreground contextual band: angular cells, compound ink, open middle strip and stepped right field","canonical":"uncertain","part_of":null,"bbox_px":[8,368,677,494],"rows":[20,26],
+   "spans":[
+    {"row":20,"col0":0,"col1":114,"text":"\"\"´√厂{＿/⌒'く::::::ﾉ _ЛﾆＬ/: :{:＼/:LN''<_」辷～ | || |　　Ｙ＾'ヽ.:.:.:´''::.,, };;;:::/::;;{.:.:.:/:::::}`ｰ┐ ´~ﾟ\" ''～　..,,__"},
+    {"row":21,"col0":0,"col1":116,"text":";:;:::::{ノ´:λ:::＼＿/厂「::{-{__しＬノﾍ,:::しuぃい-''\"´　 |_|l_|　 ＜\"\"\".:.:.:.:.:.:.:.:｀\"\"'''ｰ--く＿_j_:::;;;ﾉ`ｰｒﾍ : : : ::. . . ."},
+    {"row":22,"col0":0,"col1":122,"text":"＿_ﾉ＼_廴>‐く__j‐く⌒¨辷__,_」二ｉｯ爻ﾐ㌻　　　. . : : ¨: ¨. .　　｀つ;';';';';';';';';';';';';';';';':;.:,:;.:,:;.:,:;.:,￣⌒¨¨´:.:.: : : : : :"},
+    {"row":23,"col0":0,"col1":138,"text":"＼廴ノ__xく__/＼{:;:;:＞-ｯヾ;:ﾐ:ﾐ宀冖¨¨::::: : : .　　　. : :, : : : . .　　　 ￣〉i:i:i:i:;';';';';';';';';';';':;.:,:;.:,:;.:,:;.:,.:.:.:.: : : : : : : :"},
+    {"row":24,"col0":0,"col1":161,"text":";::;;}:::j:;(::;: ;:: |:::;:,ノ爻ﾐ;ﾐヾ;:ﾐ:ミく:;:;:;::::: : : : : . .　　　. . . : :, :, :, :, : : . .　└i:i:i:i:i:i:i:i:i:i:i:i::i::i::i: i i i i i ; ; ; ; : : : : : : :"},
+    {"row":25,"col0":0,"col1":120,"text":"ヽ'´:;:しｙvrf收狄爻ﾐ;ﾐ;ﾐ;ﾐ;<⌒;:;:;:;:::::: : : : : : . .　　. . . : : :, :, :, :, : : . .　　｀´刈州州川川川 ｉ ｉ ｉ ｉ ｉ ｉ ｉ ; ; ; ; : : :"},
+    {"row":26,"col0":0,"col1":122,"text":";;jｕｨ縱統狄爻ﾐ;ﾐ;ﾐ;ﾐ;Ｘ⌒;:;:;:;:;:;:::::::::::::: : : : : : . . .　　　. . . : : : : : : : .:.:.:;:;:;:;:;:;:｀\"刈州州州川川川川川 ｉ ｉ ｉ ｉ ｉ"}
+   ],
+   "size":{"rows":7,"width_px":669},"view":"raw",
+   "description":"At left √厂{ and low＿/angledく packets lead into alternating ＼＿/厂「 and low-return 廴/く/辷 cells. Their repeated changes of direction preserve angular pale compartments beside colon/semicolon bands; rock-like reading is plausible but every cell is not a proven separate stone or facet. Toward lower left, 爻/狄/ﾐ/ヾ/ミ combine dense crossing and short strokes beside more open punctuation, supplying vegetation-like patch character without a one-glyph-one-stem map. The middle strip stays relatively open, with separated dot/colon courses broadening toward the bottom; this contrasts with the right field's stepped boundary and mixed i:i/semicolon courses. Lower 刈/州/川 packets become repeated narrow strokes and spaced fullwidthｉ across the right, not a demonstrated physical growth or tone algorithm. Retain p1's actual local contour praise/tonal rejection; neither all left fill nor all right field style is approved by it. Skill: vegetation-and-ground.md, Vegetation and landscape construction, compares patch envelopes, lean and empty intervals with foreground interruptions; art-construction.md §2.1–2.2 relates the open middle strip and neighboring field edge to scene gesture and protected paper. glyphs-materials-tone.md §8 Mark-purpose requires local reading/organization/owner for dense compound ink and punctuation, with §4.4 whole-glyph connection tests; no removal or light-direction test is claimed.",
+   "uncertain":true}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o4"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],
+   "spans":[
+    {"row":20,"col0":50,"col1":72,"text":"Ｙ＾'ヽ.:.:.:´''::.,, };;"},
+    {"row":21,"col0":55,"col1":77,"text":"＜\"\"\".:.:.:.:.:.:.:.:｀\""},
+    {"row":22,"col0":47,"col1":71,"text":"　｀つ;';';';';';';';';';';"},
+    {"row":23,"col0":60,"col1":76,"text":"　　　 ￣〉i:i:i:i:;'"},
+    {"row":24,"col0":85,"col1":107,"text":", : : . .　└i:i:i:i:i:i"},
+    {"row":25,"col0":71,"col1":87,"text":" :, : : . .　　｀´刈"},
+    {"row":26,"col0":73,"col1":101,"text":": : : : : .:.:.:;:;:;:;:;:;:"}
+   ],
+   "bbox_px":[369,368,473,494],"size":{"rows":7,"width_px":104},"glyphs":"Ｙ＾'ヽ; ＜ and highquotes; ｀つ; high￣〉; └; ｀´刈; adjacent .:/;'/i:i courses and selected paper",
+   "description":"Original r1 is a glyph selection with paper, not a whole mound outline. The selected upper Ｙ＾'ヽ course gives way to ＜ with three high quotes, then the rounded ｀つ turn, high￣ with 〉 and a lower └. These changing inward/outward steps border broad pale middle context against denser right punctuation; lower ｀´刈 is an additional compound accent, and the final selected row is contextual punctuation rather than a fabricated continuous edge. Neighboring .: courses change to ;' repetitions and i:i with different high/low ink; selected spans also retain punctuation and paper to the left. Original CONTOUR GOOD DOTS/TONAL BAD praise/rejection remains mixed and local; description does not approve the selected fill, infer its artist process or invent a cleaned replacement/removal result. Skill: glyphs-materials-tone.md §4.4/§4.6 connects these intact multi-stroke turns and punctuation altitude across rows, while §8 Mark-purpose concerns the separate contour/field contribution and rejection of undirected fill. art-construction.md §2.1–2.2 protects the open strip alongside the stepped edge; proportional-sjis.md §15.3–5 preserves actual variable advances and paper. annotation-transfer-index.md T93r1 records the original contour-retained/tonality-rejected scope, not an additional glyph rationale from the operator.",
+   "operator_rect":"L92:r1","uncertain":false}
+ ],
+ "operator_links":[
+  {"ref":"L92:note","event_line":92,"verbatim":"","verdict":"yes","scope":"Whole-entry YES with empty note; one separate labelled glyph selection has its own mixed scope.","covered_objects":["o1","o2","o3","o4"],"covered_passages":[],"interpretation":"Original whole-art verdict preserved; objects are context, with no new local rationale invented.","kind":"limited"},
+  {"ref":"L92:r1","event_line":92,"verbatim":"CONTOUR GOOD DOTS/TONAL BAD ","verdict":"yes","rect_px":{"x":379,"y":382,"w":92,"h":98},"rect_text_rows":"20-26","scope":"Original selected glyphs/paper on the stepped left edge of the foreground right field; rectangle is not an object mask.","covered_objects":[],"covered_passages":["p1"],"interpretation":"Retain selected contour; reject selected dots/tonality. No global punctuation ban, exact rejected mask or positive other-field tone approval supplied.","kind":"retained"}
+ ],
+ "relations":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["contextual row bands mix several subjects and do not supply whole-object boundaries","separate row13 frame-packet identity and attachment to the earlier main windmill tower are unresolved","smaller buildings versus fences/supports and individual physical joins","exact ownership of foreground angular cells, compound plants and field masses","no source-supported light, material, botanical species, physical movement or scale correspondence"],
+ "review":{"root_hand":{"date":"2026-12-11","worker":"Codex root manual","result":"New separate source, awaiting different-agent exact-hash review; no selfapproval.","changes":["Personally reopened full native/original overlay, read all28LFentries/original page93/physical92event/complete old source and0518return, and freshly reread full current vegetation reference plus transfer scope. Other unchanged routed full reference readings continue from preceding work, not inferred from copies/hashes.","Handwritten native complete Add after a separate manual interval-adoption note. All34 existing intervals personally retained after current visual inspection, including selected leading/trailing paper. Historical Claude nearest-rectangle address derivation remains recorded, not retrospectively called manual. Scripts may validate/render/measure supplied intervals only; no semantic generation or mutation.","Resolved unregistered setting/functions/fieldtone/above relations; replaced conflicting definite lower-base attribution with qualified smaller-frame context. Added occurrence-bound skill and neighboring-course accounts, preserving original mixed selection/wholeYES and source bytes. Broad row-band contexts remain qualified rather than forcing an exhaustive segmentation."]}}
+}

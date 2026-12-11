@@ -1,0 +1,102 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:10",
+ "aliases":["E #10","resK-10","res10"],
+ "inspected":{"media_viewed":["full721x538 current native","full721x509 original legacy","complete1442x1076 nearest-neighbor operator overlay after incomplete direct preview","all29complete rows","original aa10/aa0/page/header/reconciliation","original operator physicalL1628","full old agent caption","lower burst crop from native [0,160,721,450] at2x"],"crops":[{"source":"native.png","bounds_px":[0,160,721,450],"purpose":"inspect broken envelope, low stippled band, curl and pointed returns together"}]},
+ "native_size":{"rows":29,"width_px":721,"height_px":538},
+ "whole_picture":{
+  "caption":"A stylized explosion/burst with a broad pale dome-like middle indicated by broken arc fragments, a low elongated stippled and curling band, radial strokes above/below/at the sides, and detached angular fragments.",
+  "subjects":["broken pale burst envelope","low dust/smoke-like band with pointed and curling ends","detached angular fragment sample","upper and lower vertical samples of the surrounding radial stroke field"],
+  "subjects_canonical":["effect.explosion","effect.smoke","effect.particle","effect.motion"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"Stylized effect drawing. No calibrated camera, literal hemispherical shell, ground-plane geometry, physical interior/exterior setting or trajectory is established."},
+  "composition":"A small shallow double horizontal cap above the middle leads into interrupted slant/punctuation side courses around a broad pale area. The bottom spreads into a long low band with sharp left projections, internal dotted/colon passages, curls and unequal pointed ends. Long oblique rays and narrow upright groups surround that middle; small angular fragments and isolated accents remain separated by paper. Saved groups sample useful constructions, not exact whole-object masks or an exhaustive segmentation.",
+  "tone":"The lower band carries spaced colons and dots among large gaps, curls and stronger edge strokes. The upper/middle volume is predominantly paper with sparse interior punctuation rather than entirely empty. Tone contributes the low horizontal spread without establishing measured density, heat, illumination, physical dust composition or a material-only mask.",
+  "negative_space":"Protect the broad paper inside the interrupted dome-like arc, the irregular gaps between detached fragments, the narrow separations among radial strokes and the paper intervals within the low band. Neither the broken envelope nor the band must be forced into a sealed polygon. The depiction includes sparse interior marks; pure blankness would misdescribe it.",
+  "lod":"One29-row still at current18px and legacy17px row pitch. Depicted directional accents are not an observed animation, outward travel, explosion timing, size series, particle emission or runtime behavior.",
+  "source_section":"Original 爆発・煙, 汎用AA/エフェクト/爆発・煙; aa0 【爆発】. Heading assists recognition but does not itself establish each local mark's meaning.",
+  "source_preceding_heading":{"entry":"aa[0].value","verbatim":"【爆発】\n","scope":"Original contextual heading, not a selected local technique or source of physical measurements."},
+  "source_notes":"Original physicalL1628 at2026-10-09T15:13:25.202Z says whole-entry yes with empty note and rects[]. No local reason or rectangle approval is invented. The complete old resK-10.render.json is agent commentary. Its no-dome-contour assertion conflicts with the visible broken cap/flank course; its empty-center statement needs qualification because sparse interior marks remain. Its prescribed renderer, material grammar, outward animation and timing are not original artist-process or motion evidence."
+ },
+ "objects":[
+  {"oid":"o1","label":"broken dome-like pale burst envelope sampled by cap and flank fragments","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[144,188,548,368],"rows":[10,19],"size":{"rows":10,"width_px":404},"uncertain":true,
+   "spans":[
+    {"row":10,"col0":31,"col1":34,"text":"＿＿＿"},{"row":11,"col0":31,"col1":38,"text":"\"´￣￣￣｀゛"},
+    {"row":13,"col0":19,"col1":23,"text":",　 ´"},{"row":13,"col0":46,"col1":47,"text":"､"},
+    {"row":14,"col0":18,"col1":19,"text":"／"},{"row":14,"col0":49,"col1":50,"text":"＼"},
+    {"row":15,"col0":18,"col1":19,"text":"〃"},{"row":15,"col0":51,"col1":52,"text":"/"},
+    {"row":16,"col0":15,"col1":16,"text":"'"},{"row":16,"col0":51,"col1":52,"text":"V"},
+    {"row":17,"col0":15,"col1":16,"text":","},{"row":17,"col0":58,"col1":59,"text":"∨"},
+    {"row":18,"col0":16,"col1":17,"text":"/"},{"row":18,"col0":52,"col1":53,"text":"V"},
+    {"row":19,"col0":14,"col1":15,"text":"'"}
+   ],
+   "description":"A shallow upper cap and interrupted descending side courses imply a large pale curved burst envelope. This selection does not cover every effect mark, a closed shell or a literal sphere. Some side samples are doubled or V-shaped strokes; their role follows the neighboring envelope and paper, not a universal glyph meaning."},
+  {"oid":"o2","label":"low elongated dust/smoke-like stippled band with sharp and curling boundary context","canonical":"effect.smoke","part_of":null,"view":"raw","bbox_px":[8,332,684,440],"rows":[18,23],"size":{"rows":6,"width_px":676},"uncertain":true,
+   "spans":[
+    {"row":18,"col0":56,"col1":65,"text":"イL＿　,イ　:."},
+    {"row":19,"col0":9,"col1":66,"text":"|V　|　'　　 ／　,　 ＿　　　　　　　　　　　, \"　　7　　　　　　　　　　　-‐ ⌒　 　　　: : ／"},
+    {"row":20,"col0":5,"col1":70,"text":"、|＼　 |　　V ,　ィ　　,　 \"´　　　　　　　　　　 ／ 　 ,　　　　　・ _　～\"て　　　　　　　　　　: :く　　}"},
+    {"row":21,"col0":5,"col1":69,"text":"＼　V　　　　　.: : :く／(_ ,ィ　_　-‐　\"て　　　　　 ／　=-‐　　⌒　　　　　　　　　　　　　　: : :て＿"},
+    {"row":22,"col0":0,"col1":104,"text":"＿＿＿＿　>: : : : :　: : : :　　　　／　　　　　　　＿＿: : :　　　. . . . .　 . . . : : : : . . . : : : : : : : : . . . -‐＜二￣￣"},
+    {"row":23,"col0":2,"col1":52,"text":"￣￣ﾌ　 ⌒\"｀～　⌒￣\"\"7　―-　⌒＼＿て￣￣￣＞　　―-　　て: : : 　―＝＝‐-　て￣￣"}
+   ],
+   "description":"A low spreading band mixes stipple, sharp notches, curling returns and large open intervals. Smoke/dust-like is the qualified depictive reading; physical dust versus vapor, actual ground contact, material, light and exact fragment ownership remain uncertain. Context selections include adjacent graphic strokes rather than isolating pure tone pixels."},
+  {"oid":"o3","label":"detached upper-left angular fragment with stepped rim and returning lower marks","canonical":"effect.particle","part_of":null,"view":"raw","bbox_px":[165,170,208,224],"rows":[9,11],"size":{"rows":3,"width_px":43},"uncertain":true,
+   "spans":[{"row":9,"col0":16,"col1":20,"text":"r‐､＿"},{"row":10,"col0":16,"col1":21,"text":"L／ _/"},{"row":11,"col0":15,"col1":16,"text":"￣"}],
+   "description":"One angular airborne-fragment-like graphic separated from neighboring rays and the pale envelope. Its exact broken object, material, orientation, velocity or former attachment is not known. The scalar row11 position differs from the previous two; actual advances place its small high line under the local construction."},
+  {"oid":"o4","label":"upper and lower near-vertical samples of the radial stroke field","canonical":"effect.motion","part_of":null,"view":"raw","bbox_px":[272,8,409,530],"rows":[0,28],"size":{"rows":29,"width_px":137},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":32,"col1":33,"text":"|"},{"row":1,"col0":31,"col1":34,"text":"|　l"},{"row":2,"col0":33,"col1":34,"text":"!"},
+    {"row":3,"col0":35,"col1":36,"text":"|"},{"row":4,"col0":34,"col1":37,"text":"|　l"},{"row":5,"col0":33,"col1":34,"text":"!"},
+    {"row":7,"col0":33,"col1":34,"text":"l"},{"row":8,"col0":37,"col1":38,"text":"|"},
+    {"row":24,"col0":33,"col1":43,"text":"|　　　 　 　 |"},{"row":25,"col0":28,"col1":43,"text":"i　　　　 |!　　　　　　l"},
+    {"row":26,"col0":27,"col1":43,"text":"｜　　 　 !　　　 　 　 !"},{"row":27,"col0":30,"col1":31,"text":"|"},{"row":28,"col0":30,"col1":31,"text":"|"}
+   ],
+   "description":"Narrow stroke groups above and below the broad pale middle participate in the surrounding radial speed/impact graphic. They are not literal posts or lettering in this context. Sampling both sides does not establish physical outward motion, common exact ray origins, temporal persistence or a procedural direction field."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[144,188,548,368],"size":{"rows":10,"width_px":404},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":10,"col0":31,"col1":34,"text":"＿＿＿"},{"row":11,"col0":31,"col1":38,"text":"\"´￣￣￣｀゛"},
+    {"row":13,"col0":19,"col1":23,"text":",　 ´"},{"row":13,"col0":46,"col1":47,"text":"､"},
+    {"row":14,"col0":18,"col1":19,"text":"／"},{"row":14,"col0":49,"col1":50,"text":"＼"},
+    {"row":15,"col0":18,"col1":19,"text":"〃"},{"row":15,"col0":51,"col1":52,"text":"/"},
+    {"row":16,"col0":15,"col1":16,"text":"'"},{"row":16,"col0":51,"col1":52,"text":"V"},
+    {"row":17,"col0":15,"col1":16,"text":","},{"row":17,"col0":58,"col1":59,"text":"∨"},
+    {"row":18,"col0":16,"col1":17,"text":"/"},{"row":18,"col0":52,"col1":53,"text":"V"},
+    {"row":19,"col0":14,"col1":15,"text":"'"}
+   ],
+   "glyphs":"low＿＿＿ over quoted high￣￣￣ cap; separated comma/acute marks; left／/〃/apostrophe/comma/slash and right＼/slash/V/∨/V",
+   "description":"The small row10 low＿＿＿ and row11 quoted high￣￣￣ cooperate as a shallow cap with fine turned ends. After an unselected row containing surrounding fragments and accents, separated comma/acute marks and obliques place two curving side courses around broad paper. The left side changes from ／ to 〃 and small punctuation before the lower slash; the right changes from ＼ and / into V/∨/V double-sided marks. These are interrupted found edges, not a continuous mathematical curve or proof that every V belongs to one physical surface. The full still also has sparse interior marks, so the dome-like middle is predominantly paper rather than empty of all ink. Compare glyphs-materials-tone.md§4.2 high/low horizontal altitude and§4.4 neighboring turns/ink/paper; proportional-sjis.md§15.3–5 actual advances and shallow arc idioms; rounded-constructions.md Rounded constructions beyond one circle spelling and construction-examples.md Cooperating joins and caps for complete cap/flank/void context. This observed broken envelope contradicts the old agent caption's blanket no-dome-contour claim; original yes contains no local explanation. No split-glyph ownership, sealed sphere or original stroke order is asserted.",
+   "skill_references":["glyphs-materials-tone.md — §4.2 high/low horizontal placement and §4.4items1–4 local turns, ink weight, continuation and separation.","proportional-sjis.md — §15.3–5 native advances, width-bearing paper and multi-glyph shallow contour idioms.","rounded-constructions.md — Rounded constructions beyond one circle spelling: full local cap/side/return context, not a compulsory complete circle.","construction-examples.md — Cooperating joins and caps: complete neighboring relationships/voids; cap alone is not a physical junction."]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"plan_functions":["contour","bounded_tone","texture","protected_negative_space"],"field_tone":["stipple_dots","bounded_tone"],"bbox_px":[8,332,684,440],"size":{"rows":6,"width_px":676},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":18,"col0":56,"col1":65,"text":"イL＿　,イ　:."},
+    {"row":19,"col0":9,"col1":66,"text":"|V　|　'　　 ／　,　 ＿　　　　　　　　　　　, \"　　7　　　　　　　　　　　-‐ ⌒　 　　　: : ／"},
+    {"row":20,"col0":5,"col1":70,"text":"、|＼　 |　　V ,　ィ　　,　 \"´　　　　　　　　　　 ／ 　 ,　　　　　・ _　～\"て　　　　　　　　　　: :く　　}"},
+    {"row":21,"col0":5,"col1":69,"text":"＼　V　　　　　.: : :く／(_ ,ィ　_　-‐　\"て　　　　　 ／　=-‐　　⌒　　　　　　　　　　　　　　: : :て＿"},
+    {"row":22,"col0":0,"col1":104,"text":"＿＿＿＿　>: : : : :　: : : :　　　　／　　　　　　　＿＿: : :　　　. . . . .　 . . . : : : : . . . : : : : : : : : . . . -‐＜二￣￣"},
+    {"row":23,"col0":2,"col1":52,"text":"￣￣ﾌ　 ⌒\"｀～　⌒￣\"\"7　―-　⌒＼＿て￣￣￣＞　　―-　　て: : : 　―＝＝‐-　て￣￣"}
+   ],
+   "glyphs":"left |V/|＼/V points; local .: : : and long : :/. . band; upper -‐⌒/～quotedて; low＿＿ and high￣￣ﾌ/⌒＼＿て/＞ returns; rightく/て＿/-‐＜二￣￣ tip",
+   "description":"The left rows19–21 combine upright/oblique |V and ＼V points around paper, then row22's > enters a spaced colon group. Across that low row the colons alternate with dot-only intervals and larger gaps; no uniform density or monotonic ramp is measured. The right rows18–21 step through イL＿, : :／, : :く and : : :て＿ before the row22 -‐＜二￣￣ tip. Row23 returns through high rules, ﾌ, ⌒/～, a low ＼＿て and unequal ＞/て ends. These rows make the low smoke/dust-like spread readable together with sparse tone, curl turns and open paper. Reading=low burst band; organization=local stipple packets among uneven boundary/curl courses; physical material and light owner uncertain. Compare glyphs-materials-tone.md§8 Mark-purpose and§4.4 ink height/weight/separation, proportional-sjis.md§15.7items2–3 for tone function and legible contextual boundaries/transitions, and art-construction.md§2.1 for protected negative shapes. No separate closed outline or universal sparsity rule is imposed. The selection includes surrounding graphic strokes, so it is not a material-only mask. No removal experiment, measured density, ground-contact shadow, outward motion or artist-process claim follows from it.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose: depictive function, organization, owner and surrounding paper; §4.4 local ink/turn/separation.","proportional-sjis.md — §15.7items2–3: contextual field function and boundaries/transitions, including open-ended bands; no mandatory closure or universal density.","art-construction.md — §2.1 Observation, construction and mark hierarchy: protect negative relationships and purposeful tone separately from measured geometry."]},
+  {"pid":"p3","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[165,170,208,224],"size":{"rows":3,"width_px":43},"operator_rect":null,"uncertain":true,
+   "spans":[{"row":9,"col0":16,"col1":20,"text":"r‐､＿"},{"row":10,"col0":16,"col1":21,"text":"L／ _/"},{"row":11,"col0":15,"col1":16,"text":"￣"}],
+   "glyphs":"r‐､＿ upper stepped rim; L／ _/ unequal lower corners; separate high￣ under the local fragment",
+   "description":"The upper r‐､＿ changes from a short upright/hook to a low horizontal step. The next row's L／ and separated _/ turn inward beneath it while keeping a little paper interval; the final high￣ sits under that angular construction at its actual native advance position. This makes a detached fragment-like accent among the surrounding small marks, not the literal letters r/L or a recognizable source object. The high/low marks and short slants must be viewed together: a glyph catalog entry alone cannot identify debris. Compare proportional-sjis.md§15.1.3 occurrence-level drawing/lettering/uncertain reading and§15.3–4 advance/paper placement, glyphs-materials-tone.md§4.4 neighboring turn/separation, and construction-examples.md Cooperating joins and caps for the whole local meeting. No original object breakage, material, spin, velocity, fill removal or exact historical production is proved by this still.",
+   "skill_references":["proportional-sjis.md — §15.1.3 classify the occurrence in its complete drawing context; §15.3–4 actual advance placement and width-bearing paper.","glyphs-materials-tone.md — §4.4items1–4 neighboring turns, ink positions and separation.","construction-examples.md — Cooperating joins and caps: complete neighboring courses and voids, not automatic attachment or process."]},
+  {"pid":"p4","depicts":["o4"],"roles":[],"plan_functions":["gesture","continuation","emphasis","protected_negative_space"],"field_tone":[],"bbox_px":[272,8,409,530],"size":{"rows":29,"width_px":137},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":0,"col0":32,"col1":33,"text":"|"},{"row":1,"col0":31,"col1":34,"text":"|　l"},{"row":2,"col0":33,"col1":34,"text":"!"},
+    {"row":3,"col0":35,"col1":36,"text":"|"},{"row":4,"col0":34,"col1":37,"text":"|　l"},{"row":5,"col0":33,"col1":34,"text":"!"},
+    {"row":7,"col0":33,"col1":34,"text":"l"},{"row":8,"col0":37,"col1":38,"text":"|"},
+    {"row":24,"col0":33,"col1":43,"text":"|　　　 　 　 |"},{"row":25,"col0":28,"col1":43,"text":"i　　　　 |!　　　　　　l"},
+    {"row":26,"col0":27,"col1":43,"text":"｜　　 　 !　　　 　 　 !"},{"row":27,"col0":30,"col1":31,"text":"|"},{"row":28,"col0":30,"col1":31,"text":"|"}
+   ],
+   "glyphs":"upper |/| fullspace l/!/|/| fullspace l/! then l/|; lower separated | pairs/i/|!/l/｜/! and two terminal |",
+   "description":"Above the middle, narrow upright strokes alternate |, l and ! with unequal neighboring placements and gaps; below the band, rows24–26 carry separated vertical groups before rows27/28 leave one narrow stroke. Some !/i marks contain detached dot components, while | is an uninterrupted stroke; they are not identical glyph silhouettes. In the full picture, oblique rays at the sides and broad intervening paper make these selected upper/lower groups read as radial impact/speed emphasis rather than posts or a literal caption. This sampling does not assert a perfectly continuous ray, a mathematical common center or observed motion direction. Compare proportional-sjis.md§15.6 narrow Latin used as shapes in context and§15.3–4 actual native spacing, glyphs-materials-tone.md§4.4 in-box ink/continuation/separation, and art-construction.md§2.1 scene gesture and selected structural hierarchy. No automatic all-letter exemption, detector prescription, emission rule or animation law is inferred; operator yes has no named local technique.",
+   "skill_references":["proportional-sjis.md — §15.6 contextual Latin stroke use, not a codepoint allowlist; §15.3–4 actual native advance/paper placement.","glyphs-materials-tone.md — §4.4items1–4 distinguish each glyph's complete ink and the neighboring continuation/separation.","art-construction.md — §2.1 Observation, construction and mark hierarchy: scene-scale gesture, purposeful emphasis and protected negative relationships."]}
+ ],
+ "relations":[],
+ "operator_links":[{"ref":"L1628:note","event_line":1628,"verbatim":"","verdict":"yes","kind":"whole_entry_verdict","covered_objects":[],"covered_passages":[],"scope":"Original operator approved this whole entry; empty note and rects[]. No written rationale or local rectangle labels were supplied."}],
+ "annotation_notes":{"author":"Codex parallel /root/author_e168","status":"manual_candidate_awaiting_independent_review","method":"Native hand-authored after complete original/native/overlay/rows/operator/skill inspection; explicit interval note before measurement. Scripts render/project/measure supplied endpoints/validate/replay only, never choose semantic groups or generate/edit source labels/spans.","limits":["Eight saved groups sample a broken envelope, band, fragment and vertical ray context; not every scene mark or physical boundary.","Original yes scope preserved without inventing reasons; old agent caption's no-dome/empty-center/animation prescriptions are qualified or withdrawn as factual claims.","No tested occlusion/remove/fill alternative, original artist process, exact physical sphere/material/trajectory, LOD or runtime acceptance."]}
+}

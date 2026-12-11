@@ -1,0 +1,87 @@
+{
+ "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:77",
+ "aliases": ["T #77", "aa[77]", "地形 【草原・荒野】 aa[77]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 17, "width_px": 542, "height_px": 322, "occupied_rows": [0, 16], "ink_bbox_px": [8, 9, 533, 303]},
+ "whole_picture": {
+  "caption": "A grassland with two hills and two trees. A large tree stands in the middle: its crown is rows of ; dots broken by ゞ ヾ marks and closed by （ ) curves, with ＼＼ / / branches leading down into a tall trunk of | l i strokes that ends in a MjiijMrｿﾙＭ root base. To its left, a low hill is outlined by ,:-'\"⌒\"'-:, and filled with spaced ::: dots; to its right, a taller hill is drawn as outline only. A small tree with a (;;;;) crown and a |li| trunk stands in front of the right hill. A small ⊂二⊃ cloud floats at the upper left. A row of '\" marks forms the horizon, and small '\" tufts are scattered with wide spacing over the ground below.",
+  "view": {"projection": "uncertain", "framing": "landscape", "orientation": "frontal", "setting": "grassland", "notes": ""},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Cloud x 30-78 (row 1), large tree crown x 133-336 (rows 0-4), trunk x 204-283 (rows 4-9), left hill x 8-211 (rows 4-8), right hill x 264-534 (rows 2-7), small tree x 332-425 (rows 4-9), horizon x 8-531 (row 9), tufts x 8-513 (rows 10-16).",
+  "tone": "The large crown and the small crown are filled with ; dots; the left hill is filled with spaced ::: dots; the right hill has no fill.",
+  "negative_space": "The right hill's interior, the sky, and the wide ground below the horizon are paper.",
+  "lod": "17 rows, 542 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【草原・荒野】",
+  "page_callout": "grass",
+  "subjects": ["landscape > grassland with hills and trees"],
+  "subjects_canonical": ["nature.vegetation.tree", "terrain.hill", "atmosphere.cloud"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "cloud", "canonical": "atmosphere.cloud", "part_of": null, "bbox_px": [30, 26, 78, 44], "rows": [1, 1],
+   "spans": [{"row": 1, "col0": 2, "col1": 5, "text": "⊂二⊃"}],
+   "size": {"rows": 1, "width_px": 48}, "view": "raw", "description": "A small cloud drawn as ⊂二⊃ at the upper left.", "uncertain": false},
+  {"oid": "o2", "label": "large tree crown", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [133, 8, 336, 98], "rows": [0, 4],
+   "spans": [{"row": 0, "col0": 13, "col1": 53, "text": "（;;;;;ゞ;;;;ヾ;;;;;;;ゞ;;;;ヾ;;;ゞ;;;;ヾ;;;;;)"}, {"row": 1, "col0": 10, "col1": 58, "text": "（;;;;;ゞ;;;;ヾ;;;;;;;;;ゞ;;;;ヾ;;;;;;;;;ゞ;;;;ヾ;;;;;)"}, {"row": 2, "col0": 12, "col1": 50, "text": "（;;;;;ゞ;;;;ヾ＼＼/ /;;;/ /;;;;;;;;;ゞ;;;;)"}, {"row": 3, "col0": 13, "col1": 52, "text": "(;;;;ゞ;;;;;ヾ;;;| l i l i ／;;;;;;;ゞ;;;;)"}, {"row": 4, "col0": 21, "col1": 22, "text": "("}],
+   "size": {"rows": 5, "width_px": 203}, "view": "raw", "description": "The crown of the large tree: rows of ; dots broken into clumps by ゞ and ヾ marks, with （ ( on the left and ) on the right closing each row. On row 2 the branches ＼＼ / / and on row 3 the trunk top | l i l i ／ open down through the middle of the crown. A lone ( on row 4 hangs below the crown's left side.", "uncertain": false},
+  {"oid": "o3", "label": "large tree trunk and base", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [204, 80, 283, 188], "rows": [4, 9],
+   "spans": [{"row": 4, "col0": 24, "col1": 36, "text": ".|i | il i |"}, {"row": 5, "col0": 33, "col1": 46, "text": ".| l i | i l|"}, {"row": 6, "col0": 36, "col1": 48, "text": "| |i l i | |"}, {"row": 7, "col0": 40, "col1": 54, "text": "|i | il i |i.|"}, {"row": 8, "col0": 45, "col1": 59, "text": "| l i | i li |"}, {"row": 9, "col0": 37, "col1": 47, "text": "MjiijMrｿﾙＭ"}],
+   "size": {"rows": 6, "width_px": 79}, "view": "raw", "description": "A tall, straight trunk of | l i strokes with | edges on both sides, and a root base drawn with M j i ｿ ﾙ Ｍ letters on row 9 where it meets the horizon.", "uncertain": false},
+  {"oid": "o4", "label": "left hill", "canonical": "terrain.hill", "part_of": null, "bbox_px": [8, 80, 211, 170], "rows": [4, 8],
+   "spans": [{"row": 4, "col0": 8, "col1": 19, "text": ",:-'\"⌒\"'-:,"}, {"row": 5, "col0": 6, "col1": 31, "text": ",:-'\":::　:::　:::　::\"'-:,,"}, {"row": 6, "col0": 4, "col1": 36, "text": ",:-'\"　::::　:::::　:::::　::::　　\"':"}, {"row": 7, "col0": 2, "col1": 40, "text": ",:-'\"　::::　　:::::::　　:::::　:::::　:::::"}, {"row": 8, "col0": 0, "col1": 45, "text": ",:-'\"　::::::　　:::::::::　　　::::::::　::::::::::"}],
+   "size": {"rows": 5, "width_px": 203}, "view": "raw", "description": "A low hill at the left, outlined by a ,:-'\" slope rising to a ⌒ top and descending as \"'-:, toward the large trunk, and filled with groups of ::: dots separated by gaps of paper that widen toward its foot.", "uncertain": false},
+  {"oid": "o5", "label": "right hill", "canonical": "terrain.hill", "part_of": null, "bbox_px": [264, 44, 534, 152], "rows": [2, 7],
+   "spans": [{"row": 2, "col0": 55, "col1": 66, "text": ",:-'\"⌒\"'-:,"}, {"row": 3, "col0": 56, "col1": 61, "text": ",:-'\""}, {"row": 3, "col0": 67, "col1": 72, "text": "\"'-:,"}, {"row": 4, "col0": 66, "col1": 71, "text": "\"'-:,"}, {"row": 5, "col0": 52, "col1": 56, "text": ",:-'"}, {"row": 5, "col0": 84, "col1": 89, "text": "\"'-:,"}, {"row": 6, "col0": 51, "col1": 56, "text": ",:-'\""}, {"row": 7, "col0": 54, "col1": 59, "text": ",:-'\""}],
+   "size": {"rows": 6, "width_px": 270}, "view": "raw", "description": "A taller hill at the right drawn only as an outline: the same ,:-'\"⌒\"'-:, units step up from the large trunk to a ⌒ top on row 2 and step down to the right edge. Its interior is left as paper. The small tree's crown interrupts its left slope on row 4.", "uncertain": false},
+  {"oid": "o6", "label": "small tree", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [332, 80, 425, 188], "rows": [4, 9],
+   "spans": [{"row": 4, "col0": 44, "col1": 57, "text": "(;;;;;;);;;;)"}, {"row": 5, "col0": 56, "col1": 74, "text": "(;;;;;);;;;;);;;)\""}, {"row": 6, "col0": 58, "col1": 73, "text": "(;;;;;;(;;;;;;)"}, {"row": 7, "col0": 65, "col1": 69, "text": "|li|"}, {"row": 8, "col0": 67, "col1": 71, "text": "|il|"}, {"row": 9, "col0": 59, "col1": 67, "text": "ｿjﾙMｿﾙｿﾙ"}],
+   "size": {"rows": 6, "width_px": 93}, "view": "raw", "description": "A small tree in front of the right hill: a crown of ( ;;; ) clumps over three rows, a short |li| trunk, and a ｿjﾙM base of root letters on row 9. The \" at the end of row 5 is included with the crown.", "uncertain": false},
+  {"oid": "o7", "label": "horizon line", "canonical": "terrain.plain.horizon", "part_of": null, "bbox_px": [8, 170, 531, 188], "rows": [9, 9],
+   "spans": [{"row": 9, "col0": 0, "col1": 37, "text": "\"'\"''\"'\"'\"\"'\"''\"'\"'\"''\"'\"''\"'\"'\"''\"'\""}, {"row": 9, "col0": 47, "col1": 59, "text": "\"'\"'\"'\"''\"'\""}, {"row": 9, "col0": 67, "col1": 84, "text": "'\"\"'\"\"\"\"\"'\"\"'\"'\"'"}],
+   "size": {"rows": 1, "width_px": 523}, "view": "raw", "description": "A row of '\" marks across the width, interrupted by the two trees' root bases.", "uncertain": false},
+  {"oid": "o8", "label": "grass tufts", "canonical": "nature.vegetation.grass", "part_of": null, "bbox_px": [8, 188, 513, 314], "rows": [10, 16],
+   "spans": [{"row": 10, "col0": 4, "col1": 8, "text": "\"\"'\""}, {"row": 10, "col0": 19, "col1": 36, "text": "\"\"'\"\"'\"\"'\"'\"''\"'\""}, {"row": 11, "col0": 14, "col1": 16, "text": "\"\""}, {"row": 11, "col0": 36, "col1": 42, "text": "\"'\"\"\"\""}, {"row": 12, "col0": 28, "col1": 32, "text": "\"\"\"\""}, {"row": 13, "col0": 4, "col1": 8, "text": "\"\"\"'"}, {"row": 13, "col0": 44, "col1": 50, "text": "'\"\"\"\"'"}, {"row": 14, "col0": 0, "col1": 4, "text": "\"\"'\""}, {"row": 14, "col0": 20, "col1": 24, "text": "\"\"\"\""}, {"row": 14, "col0": 32, "col1": 38, "text": "\"\"'\"\"\""}, {"row": 15, "col0": 9, "col1": 17, "text": "'\"\"\"\"'\"\""}, {"row": 16, "col0": 16, "col1": 20, "text": "\"\"'\""}, {"row": 16, "col0": 40, "col1": 47, "text": "'\"\"\"\"'\""}],
+   "size": {"rows": 7, "width_px": 505}, "view": "raw", "description": "Quote/apostrophe grass patches scatter over the ground with wide paper gaps between them. Short separated groups coexist with the longer contiguous row10[19,36) course immediately below the large tree base; that course contains seventeen quote/apostrophe characters. The groups are horizontally offset across neighboring ground rows rather than stacked as a continuous vertical column.", "uncertain": false}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o4", "o7"], "roles": [], "plan_functions": ["contour", "bounded_tone", "texture"], "field_tone": ["stipple_dots"],
+   "spans": [{"row": 2, "col0": 2, "col1": 10, "text": "　　　　　　　　"}, {"row": 3, "col0": 2, "col1": 10, "text": "　　　　　　　　"}, {"row": 4, "col0": 2, "col1": 13, "text": "　　　　　　,:-'\""}, {"row": 5, "col0": 2, "col1": 15, "text": "　　　　,:-'\":::　"}, {"row": 6, "col0": 2, "col1": 17, "text": "　　,:-'\"　::::　::"}, {"row": 7, "col0": 2, "col1": 20, "text": ",:-'\"　::::　　::::::"}, {"row": 8, "col0": 4, "col1": 24, "text": "\"　::::::　　:::::::::　"}, {"row": 9, "col0": 4, "col1": 20, "text": "'\"'\"'\"\"'\"''\"'\"'\""}],
+   "bbox_px": [25, 44, 122, 188], "size": {"rows": 8, "width_px": 97}, "glyphs": ",:-'\" :::",
+   "description": "Selection of r1 ('GOOD OUTLINE BUSSY LOOK '), matched to the original rect's stored text (x31-117, rows 2-9): each row's span equals the stored row text exactly, including paper. Rows 2-3 are paper only (U+3000), kept as the open sky the operator selected above the hill. It holds the left side of the left hill: the ,:-'\" outline (the ⌒ top at x121 lies just outside the rect and is not selected) and the groups of ::: dots inside it, plus part of the horizon row. The operator approves the outline and the bushy look; my reading is that the spaced ::: groups make the hill read as bushy. Skill: vegetation-and-ground.md L8, L16-18 (patch envelopes and empty intervals). Original note index: annotation-transfer-index.md L153 (bushy outline and spacing, separately approved).", "operator_rect": "L76:r1", "uncertain": false},
+  {"pid": "p2", "depicts": ["o8"], "roles": [], "plan_functions": ["texture", "protected_negative_space"], "field_tone": [],
+   "spans": [{"row": 11, "col0": 7, "col1": 24, "text": "　　　　　　　\"\"　　　　　　　　"}, {"row": 12, "col0": 7, "col1": 24, "text": "　　　　　　　　　　　　　　　　　"}, {"row": 13, "col0": 9, "col1": 25, "text": "　　　　　　　　　　　　　　　　"}, {"row": 14, "col0": 9, "col1": 26, "text": "　　　　　　　　　　　\"\"\"\"　　"}, {"row": 15, "col0": 7, "col1": 17, "text": "　　'\"\"\"\"'\"\""}, {"row": 16, "col0": 7, "col1": 25, "text": "　　　　　　　　　\"\"'\"　　　　　"}],
+   "bbox_px": [85, 206, 272, 314], "size": {"rows": 6, "width_px": 187}, "glyphs": "'\"",
+   "description": "Selection of r2 ('GOOD SPACING '), matched to the original rect's stored text (x91-261, rows 11-16): each row's span equals the stored row text exactly, including paper. Rows 12-13 are paper only (U+3000). The row 12 stored text is all U+3000, so its exact start column is located from the rect geometry (col 7, nearest occurrence); that placement is my measurement. It holds four separate '\" tufts and the wide paper between them, which is what the spacing praise is about. The operator approves the spacing between the tufts. Skill: vegetation-and-ground.md L8, L16-18 (empty intervals). Original note index: annotation-transfer-index.md L153.", "operator_rect": "L76:r2", "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L76:note", "event_line": 76, "verbatim": "", "verdict": "yes", "scope": "Verdict yes with an empty note, recorded as given; it gives no reason and approves no construction in detail.", "covered_objects": ["o1", "o2", "o3", "o4", "o5", "o6", "o7", "o8"], "covered_passages": [], "interpretation": "Bare whole-entry yes, kept only as piece context; the objects are listed as context, not as approved constructions. The rect labels carry the reasons and stay local to their passages.", "kind": "limited"},
+  {"ref": "L76:r1", "event_line": 76, "verbatim": "GOOD OUTLINE BUSSY LOOK ", "verdict": "yes", "rect_px": {"x": 31, "y": 55, "w": 86, "h": 129}, "rect_text_rows": "2-9", "scope": "rect r1 on the left side of the left hill.", "covered_objects": [], "covered_passages": ["p1"], "interpretation": "Praise for the outline and the bushy look in p1's selected cells.", "kind": "retained"},
+  {"ref": "L76:r2", "event_line": 76, "verbatim": "GOOD SPACING ", "verdict": "yes", "rect_px": {"x": 91, "y": 219, "w": 170, "h": 93}, "rect_text_rows": "11-16", "scope": "rect r2 on the grass tufts below the horizon.", "covered_objects": [], "covered_passages": ["p2"], "interpretation": "Praise for the tuft spacing in p2's selected cells.", "kind": "retained"}
+ ],
+ "relations": [{"a": "o2", "rel": "above", "b": "o3"}, {"a": "o4", "rel": "left_of", "b": "o3"}, {"a": "o6", "rel": "in_front_of", "b": "o5"}, {"a": "o7", "rel": "above", "b": "o8"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": [],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "root hand record; no Codex approval or decision exists for T #77",
+   "changes": [
+    "Root hand record of T #77. Before drafting, root checked CODEX_APPROVALS.md and the codex outbox: no approved record or decision exists for T #77. Root read the native PNG, every row's cells, operator event L76 with its two labelled rects, and transfer-index L153. Root typed every interval by hand (scratchpad/root/L77.txt; two edge-space ends trimmed while writing the record); a read-only script printed only the listed intervals' text with escapes (scratchpad/root/i77.txt). ink_bbox_px is the raster ink bounds from a read-only stdlib PNG decode. No script assigns ownership.",
+    "Paper restoration (same defect as CODEX-0408 on T #51, applied before review): p1 rows 2-6 and 8 and p2 rows 11-16 now equal the original rects' stored row text exactly, including paper; paper-only rows 2-3 (p1) and 12-13 (p2) are added from the stored text. The row 12 all-U+3000 text is placed at col 7 by rect geometry. bbox/size are the paper-inclusive advance extents. Native Edits only; the read-only checker reports 0 mismatches.",
+    "Vocabulary correction per CODEX-0463 ('apply the same actual vocabulary check to later drafts manually'): unregistered IDs replaced with labels.v1.7 IDs by native Edit. subjects_canonical [nature.vegetation, nature.terrain, nature.sky] -> [nature.vegetation.tree, terrain.hill, atmosphere.cloud]; o1 'cloud' nature.sky -> atmosphere.cloud; o4 and o5 hills nature.terrain -> terrain.hill; o7 'horizon line' nature.terrain -> terrain.plain.horizon; o8 'grass tufts' nature.terrain -> nature.vegetation.grass. Spans, passages and operator evidence unchanged."
+   ]},
+  "codex_repair": {
+   "author": "Codex parallel /root/author_e168",
+   "author_thread_id": "01a2602c-593e-7022-9d91-a8126661a6d4",
+   "basis": "Separate manual repair of the rejected Claude0508 source9ca7f996d52dc9d71dbb39eba71180b1c81f427bcc1d42dc21a639264e59e425. Historical root_hand above records Claude's earlier production, not present approval or current Codex authorship. Full immutable0508 decision was read; original source/decision remain unchanged.",
+   "observation": "Fresh full native and original overlay opened, all17 complete rows and original physicalL76/two stored selections reread before this native Add. Applicable full skill references read in the continuing lane, with fresh full vegetation/annotation evidence and pinned function/tone registry reading. No new span or group selected.",
+   "changes": [
+    "native_size.rows and whole_picture.lod are17, matching rows0-16 and542x322 at18px pitch/pad8. The terminal LF terminates row16; no source text or raster changed.",
+    "p1 uses contour for the shallow ,:-'\" hill edge, bounded_tone and texture for the organized ::: groups inside the hill, and stipple_dots as the registered punctuation-field class. These name observed organization/owner, not calibrated shade, physical lighting or a forced tone morphology role. The original free descriptive outline/bushy account and its explicitly inferential explanation are preserved.",
+    "p2 uses texture for the four tuft groups and protected_negative_space for their selected wide paper intervals. This maps the actual tuft-spacing account and the operator's GOOD SPACING locally; no new paper mask, tempo or LOD claim follows.",
+    "p1.glyphs omits⌒ because the selected spans exclude the cap; the description keeps its outside location as context. All61 span strings/endpoints,10 extents,8 objects,4 relations, original operator labels/coordinates/links and every earlier construction description remain unchanged."
+   ],
+   "status": "manual_candidate_awaiting_independent_exact_hash_review",
+   "review_limit": "The Codex author also wrote the old0508 rejection, so a different reviewer must inspect these new bytes and the actual producing call/image evidence. No self-approval or canonical integration."
+  }
+ }
+}

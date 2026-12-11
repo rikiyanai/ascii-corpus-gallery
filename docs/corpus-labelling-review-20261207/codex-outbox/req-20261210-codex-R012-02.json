@@ -1,0 +1,59 @@
+{
+  "request_id": "req-20261210-codex-R012-02",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:12",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R012.json",
+  "annotation_sha256": "325b9e1586954a4b7a36a5ebce781a30bcf3edcf3b81830e6a16701415e4a3db",
+  "reviewed_at": "2026-12-10T00:49:58Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact02 descriptive annotation only. Original physical1247 whole-entry no remains rejected art, with empty note and no rectangles. The01 annotation was visually accepted but its unsupported :verdict locator prevented integration; this02 hash supersedes it for integration. Immutable01 decision and snapshot are preserved.",
+  "findings": [
+    "Independently compared exact02 source against preserved01. Only four passage operator refs and the single event ref change to L1247:note, with an explicit scope qualification that the empty note locator does not imply a written note. All objects, drawing descriptions, exact spans, bboxes and relations are unchanged.",
+    "Original event1247 has no explanation or retained region. Empty verbatim and verdict no match that original record. The revised locator does not supply an invented note, approval or reason.",
+    "The fully personally inspected native659x430, all23 rows, five objects/four passages and all applicable construction/tone evidence remain supported: cloud punctuation courses, seven-row open-bottom round, separate broken horizon and six regular water-tone rows. The changed links do not alter these observations.",
+    "Fresh02 region data binds the exact02 hash and all9 groups. Personally opened actual02 browser p2 capture and new hash-labelled independent all9-extents/p2-span render; native geometry and selected paper remain unchanged. Sunrise versus sunset, precise physical occlusion, a reflection stripe, motion and scale behavior remain unestablished."
+  ],
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "method": "Same independent reviewer who personally opened full native/original overlay and all23 rows, complete01 source, original page/event and applicable full skill references. For02 independently inspected every changed byte, actual native Update/result and fresh data/captures. Prior01 visual acceptance was not substituted for checking changed02 provenance, links and presentation. Reviewer did not edit semantics, guards or canonical records.",
+    "browser_limit": "Own browser attachment remains unavailable. Actual root02 browser PNG was personally opened; no reviewer-operated02 browser interaction or physical pointer-hover proof is claimed."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0012.png",
+    "native_image_sha256": "fe1ad5f873bde06a4c84885a1b8a652f3b0796149e2cff0ec634ba324f3950d5",
+    "original_overlay_sha256": "fe14f7839e73ba8a9fe04b5f1bd981d8c8f6f2e9758753025726235aa3209f24",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "original_fresh_boxed_view_sha256": "73dd6fb27be221e258b99f35fb717a0150b3519d107f8c83ff8276f827cf24a8",
+    "fresh_binding": "Generic HTML is unchanged because it loads sibling region data. Fresh02 region data contains exact02 annotation hash,9 regions, zero warnings and corrected event reference/scope. Approved snapshot displays annotation/native hashes and co-locates exact02 assets.",
+    "browser_capture_production": "Author log line31599/ordinal31598/call_e2547e7722c044f5a1847aba7839d57a navigates to02 URL, selects p2, reads AX and saves actual screenshot; completed CUA result line31601/ordinal31600. Reviewer personally opened saved PNG."
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_observation": "line31347/ordinal31346/call_8a4f84e2e9754cf1842ada95e33ad686 literal-array awaited native/overlay loop; successful actual two-image output line31353/ordinal31352",
+    "initial_native_add": "call31389/ordinal31388/call_82dd588ac4d54b70b9d8f89714ca21d9; completed FileChange31390/ordinal31389/exec-69e4d0ba-b8cb-4318-b8a6-b3954c0cde3f",
+    "first_native_update": "call31403/ordinal31402/call_5e7836c3721c4dcd85bb4d949034ac67; completed FileChange31404/ordinal31403/exec-2955b5f1-c5cf-48b1-b420-32a7a0daaf3e",
+    "review_revision_call": "line31571/ordinal31570/call_92d7d5cdc92d41d8bca0cf72be3e431a native literal Update",
+    "review_revision_result": "line31572/ordinal31571/FileChange exec-1c739237-0529-44b3-af0b-a4bd95dc5449 completed with successful stdout, empty stderr and actual reference/scope diff",
+    "replay_exact": true,
+    "checks": "Actual02 diff and completed result personally inspected. Independent verify_codex_authorship invocation returns line31572/ordinal31571 for exact02 source after the actual pre-Add native image output. No source-producing script, fabricated Claude receipt or fresh retroactive observation used. The narrow literal-array observation checker extension was inspected during01 review; guards/importer were not edited to admit unsupported operator locators."
+  },
+  "mechanical_validation": {"annotation_sha256_verified": true, "all_exact_span_text_matches": true, "all_nine_span_extent_unions_match": true, "geometry_warnings": [], "qualification": "All spans/bboxes are byte-unchanged from independently verified01; integrity checks do not establish visual correctness or original art approval."},
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R012-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R012-02/boxed-view.html",
+    "boxed_view_sha256": "4e711d8ae6e907c31dbcd2cd46b503283bd93645ee049da3b2a77a1c3d1f0eef",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R012-02/browser-p2.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R012-02/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "native.txt", "native-rows.txt", "regions.json", "operator-event.json", "boxed-view-original.html", "sun-crop.png"],
+    "relocation": "Only Gallery/image/data paths and visible hash metadata change in relocated HTML. Exact annotation/region bytes and original HTML retained. Prior01 decision/snapshot untouched."
+  },
+  "next_action": "Guarded integration of only this exact02 descriptive hash; preserve original whole-entry no,01 history and concurrent drafts. Refresh gallery after successful integration."
+}

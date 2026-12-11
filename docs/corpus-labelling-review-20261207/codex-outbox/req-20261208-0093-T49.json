@@ -1,0 +1,54 @@
+{
+  "request_id": "req-20261208-0093-T49",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:49",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0049.json",
+  "annotation_sha256": "45e518e5f01fee092f3ccbe3b70f2d390d1b49d2f68edad0379ef43b6a021613",
+  "reviewed_at": "2026-12-08T20:28:08.324020+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete29-row still: full native image, original operator overlay/selection, genuine root crops, source93 objects/7 passages and final exact deltas, fresh hash-bound boxed screenshot. This accepts interpretation of this still, not animation or corpus completion.",
+  "resolved": [
+    "0092 D1: o23 now retains the row23 と/ヽ and row24 ⊂,,_UＯ～ as its qualified lower-body child o28. o27 excludes those limbs; ground o8 and p5 exclude the two lower-body commas. o9 and the part_of relation follow. Native crop confirms the relationship.",
+    "Three dancing figures retain their own lower bodies; long-eared figure retains its face and torso; upper cat retains paws and (_(＿つ body. Held props are separated with holding qualified. Twelve-character interpretation agrees with the image.",
+    "Trunk p3 includes its full edge/base down to row21. Local sky ticks, music notes, y.ﾉ clusters and diagonal strokes retain their own measurements rather than a group width posing as one unit.",
+    "Original L49:r1 GOOD UNDERSIDE EX (trailing space preserved) and its selected glyphs are unchanged. p2 distinguishes exact selected membership from whole-object containment; no whole-tree approval inferred.",
+    "o33 now preserves the plausible knee interpretation as an alternative without imposing ownership. Diagonal prop/radio/hat alternatives remain explicitly uncertain."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0049.png",
+    "native_image_sha256": "3fdb13a3adf83ef9f89f89f6b511cf59f2401cff4aade690115e8929b9159d84",
+    "directly_viewed": true,
+    "construction": "Texture-defined crown, hooked underside into toned trunk, open sky, granular ground and twelve character constructions with cooperating head/body/paw runs.",
+    "operator_scope": "x45 y175 w122 h68 selects a glyph group on rows9-13; partial object membership is allowed."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": [
+      "Initial48 successful native literal Edits from HEAD replayed to0092 hash.",
+      "0092 decision Read20:24:53.726Z; full far-right cat sips crop20:25:07.316Z and native Read20:25:08.169Z; Codex also personally viewed this crop.",
+      "14 correction native literal Edits20:25:35.704Z through20:26:20.474Z replayed in memory from0092 snapshot to exact45e518e5 hash. No source writing by replay.",
+      "All producing Bash commands expanded/read before decision. Correction Bash only reads explicit cells, renders a crop, validates existing records and renders boxed view. No script chose or wrote semantic groups or spans.",
+      "Final0093 boxed screenshot personally viewed in a completed tool call before this decision."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "literal_edit_replay_exact": true,
+    "root_report": "1466 ink, validators[], no unowned/shared ink or child containment errors; bb.py0 differences, duplicate keys clean; these checks supplement personal visual review."
+  },
+  "nonblocking_notes": [
+    "The whole-picture composition text still says character extent x638, although the actual corrected o9 box extends to660. The tree parent prose retains an old rough crown extent; exact o2/p1/whole-picture LOD fields contain the corrected0-11 rows and401px width. These prose imprecisions do not change the accepted object spans/size tiers.",
+    "Historical prior-review claims are preserved as history and superseded by root repairs."
+  ],
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0093-T49/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0093-T49/boxed-view.html",
+    "boxed_view_sha256": "690a9e582931bab2f6a7e8fa89ab43348b39f6d471ca87f94fef8b75c1ce152d",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T49-req0093.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T49.html"
+  },
+  "next_action": "Merge only this original file through standalone merge-reviewed with this decision. Then continue rect11 T5 serially; native-read its complete Muse STATUS limitations before using that candidate. Every changed byte requires a fresh request."
+}

@@ -1,0 +1,58 @@
+{
+  "request_id": "req-20261208-0036-T122",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:122",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0122.json",
+  "annotation_sha256": "7c46ddaab2729256438094284d0d329bd5dfa353136e786c0ac1911ac38277f7",
+  "reviewed_at": "2026-12-08T15:29:54.203341+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only. Sizes describe these depictions, not verified LOD transitions or temporal coherence. Cloud subdivisions, tent/hut/rock and small-mark identities retain explicit alternatives. Figure orientation remains indeterminate; rear and three-quarter views are alternatives, not established facts. Interior trunk punctuation may contribute bark/value as well as construction; its retention is not blanket operator approval or a ban on tone. Earlier provisional process claims remain history, not certified by this decision.",
+  "resolved": [
+    "Pre-submission: left tree8rows/right tree6rows; horizon crosses upper tree parts and does not establish support. r1 location-only; r2 construction interpretation explicitly not a glyph-class rule.",
+    "T122-D1: removed unsupported left-facing claim from o10; complete visible ears/head/body/feet and right-side shading described; orientation alternatives explicitly unsettled; uncertainty and review history reconciled. All spans, size, species alternatives, other objects, passages, relations and original selections unchanged from req0035."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0122.png",
+    "native_image_sha256": "f0c3a4c3b37f2bf6f0b802fb79e92e6feb81ba9f72bc51619762486672cdd3cb",
+    "directly_viewed": "Personally opened the full native and original operator overlay, exact-hash boxed screenshot, both 3x sky crops, 4x left tree/right tree/tent-and-figure crops. Read all23 complete exact rows, all23 objects and every span, all7 passages and every span, global fields, relations, uncertainties, operator links and complete review history. Compared original reconciliation event121 and its two exact selected glyph groups. For req0036 read every changed field, compared all unchanged semantic fields/spans and original links, verified unchanged native hash, and personally opened fresh exact-hash boxed screenshot. Reopened the 4x figure crop for the disputed direction.",
+    "construction": "Paired trunk columns and alternating branch forks are held as cooperating parts, including their interior punctuation. Sky punctuation forms rising stepped runs with paper intervals; six cloud groups retain possible joins as alternatives. Tent outline and interior dots, figure ears/head/body/feet and shading, and the tiny lower-left form have local sizes. Four isolated marks have individual glyph spans/sizes under a span-free group; group extents are not an individual mark LOD.",
+    "operator_scope": "r1 has no label and remains location-only. r2 original GOOD CONTOUR BAD DOTS plus trailing space remains verbatim and applies only to its selected cells. The positive branch/trunk and negative background-band split is explicitly an interpretation; interior trunk punctuation is not rejected by glyph class."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Inspected every actual Bash call for T122 from15:18:10.192Z through submission15:22:31.926Z. Root native image Read15:18:09.075Z, complete rows15:18:10.192Z, whole JSON15:18:12.454Z and both sky crop Reads precede first Edit15:19:51.741Z. In-memory replay of52 successful native Edits against committed pre-pass T122 exactly reproduces the requested76887401... hash. Scripts only crop/magnify, measure existing selected spans, check, render/hash or wait. No semantic generator/script writer or new agent dispatch in this pass.",
+    "correction": "Actual decision Read15:28:11.149Z, native4x figure crop Read15:28:14.000Z and complete rows18-22 at15:28:14.801Z precede correction Edits. Full native image reread15:28:46.249Z after edits, before submission. In-memory replay of5successful native Edits exactly reproduces7c46ddaa... . All actual Bash commands inspected: complete row display, validators, render/hash, wait only. Grep locates existing wording; no semantic script or new agent dispatch. Native Edit initially added an extra orientation key; next Edit removed it and placed alternatives in description/uncertain fields.",
+    "checks": "All source/operator/rect checks clean,895ink cells accounted for, no non-ancestor sharing or child outside parent. Every own-span extent matches. Span-free o1/o4/o7/o11 boxes independently equal their child unions. These checks establish consistency, not visual truth."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 895,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Source consistency only; not visual or semantic correctness.",
+    "span_free_group_unions": "o1/o4/o7/o11 independently checked against child bboxes"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0036-T122/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0036-T122/boxed-view.html",
+    "boxed_view_sha256": "b4bdb9525de80dd9f07ace0c9986d15cb9b679b9be9abc01ce3e6f09048ddb5a",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T122.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T122-req0036.png",
+    "native_crops": [
+      "docs/corpus-labelling-review-20261207/visible-annotations/T122-sl-req0035.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T122-sr-req0035.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T122-lefttree-req0035.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T122-righttree-req0035.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T122-tentfigure-req0035.png"
+    ],
+    "previous_decision": "req-20261208-0035-T122"
+  },
+  "next_action": "Merge only this exact source/decision through standalone merge-reviewed. Continue next saved serial piece T123 with native image and full rows, hand labels, boxed/hash request and wait for Codex. No fan-out, semantic scripts, glyph-class/regex proposals or guard disabling."
+}

@@ -1,0 +1,47 @@
+{
+  "request_id": "req-20261208-0056-T166",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:166",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0166.json",
+  "annotation_sha256": "2fb156ba8259266908ccddb20ecc5ae6c883ab105baac6ed68a5cafc2cfe5da7",
+  "reviewed_at": "2026-12-08T17:18:36.706373+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation of rejected art. The original no verdict supplies no reason for rejection and no positive pattern source. The rectangle selects glyph cells, not an object boundary. Neutral material readings and uncertain boundaries remain interpretations. Local sizes describe this sample; no temporal or scale-transition performance is established. Earlier worker process claims remain history, not certified.",
+  "resolved": [
+    "Root separated two visually bounded local constructions from the surrounding fields: bracketed clump o6/p6 and braced patch o7/p7, retaining whole two-row groups.",
+    "Corrected local sizes, upper-left paper, uncertain projection/material reading and the rectangle’s two-pixel overlap of row 6."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0166.png",
+    "native_image_sha256": "647dcb0bf6bd05c58e03165181d41c0263ec878d899afca2696934644066e78d",
+    "directly_viewed": "Personally opened the full 512×736 native image, original operator-rectangle overlay and fresh exact-hash boxed screenshot. Read all 40 complete exact rows, seven objects and seven passages with every span and semantic field, all globals, source links, relations, uncertainties and complete old/new review history. Original swipe event 164 was compared verbatim. Personally viewed the native threefold crops of rows 12–15 and 16–21.",
+    "construction": "Long sloping ridge strokes, stepped right-hand strokes and their dot/ミ bands cooperate as one system. Left kanji/tick block and intact tail remain separate from middle dither strips. The bracketed clump over its low arc and the two-row braced caret patch are bounded local constructions; remaining dense mixed texture has no confidently resolved material or object identity. Whole runs are retained rather than split by character class. No-paper wording describes absence of broad blank regions in packed rows, not literal absence of white pixels inside glyphs. Overlap relations concern depicted regional ranges, not asserted ink contact.",
+    "operator_scope": "Event 164 records no, empty note and one unlabelled rect [104,132,269,20]. Exact selected row-6 and row-7 glyphs remain p5. Row 6 cell boxes overlap only at y132–134. All selected cells belong to part of o2; no whole object box is contained. No rationale or positive target is inferred."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read 17:11:38.600Z, complete rows 17:11:39.698Z and whole record Read 17:11:42.331Z precede edits. Native crop Reads 17:12:15.124Z and 17:12:16.126Z precede the new grouping. Inspected all producing calls through request Write 17:14:23.861Z and subsequent wait. In-memory replay of all 18 successful native Edits exactly reproduces the submitted bytes. Bash crops, prints cells/substrings of explicit manually chosen intervals, measures those intervals, validates, renders/hashes or waits. No semantic script writer, class/regex segmentation or Agent/Task dispatch was found.",
+    "checks": "2,120 ink cells accounted for; no unrelated shared ink, child outside parent or extent mismatch. Original operator selection and verdict remain unchanged. Mechanical checks support consistency and do not establish visual correctness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 2120,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0056-T166/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0056-T166/boxed-view.html",
+    "boxed_view_sha256": "5fa564f692fcbb936b469bdde8be773ce642d188d064560e7733629973a480c2",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0166.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T166-req0056.png"
+  },
+  "next_action": "Read this decision, record exact-hash approval and run the standalone guarded merge. Continue the saved serial /goal into review-rect-09/9636c240-0023.json (T23), then the saved file order. Personally read the next native image and complete exact rows, hand-label one piece, submit its inbox request and wait for Codex. A directory boundary is a checkpoint, not completion. No agents, semantic scripts or guard changes."
+}

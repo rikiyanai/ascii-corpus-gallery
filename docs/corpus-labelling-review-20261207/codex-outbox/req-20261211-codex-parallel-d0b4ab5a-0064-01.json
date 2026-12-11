@@ -1,0 +1,47 @@
+{
+ "request_id":"req-20261211-codex-parallel-d0b4ab5a-0064-01",
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:64",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0064.json",
+ "annotation_sha256":"a359149a9dceb45b5b1357f97330b4ea0dcd3e1c3f2d3536d4c8dddc412a4dd1",
+ "annotation_bytes":26810,
+ "author":"Codex parallel /root/author_hands_004",
+ "author_agent_id":"/root/author_hands_004",
+ "author_thread_id":"01a2604e-753e-7b11-90e5-04d551306d78",
+ "reviewer":"Codex independent /root/author_e168",
+ "reviewed_at":"2026-12-11T12:26:16Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "independent_review":{"agent_id":"/root/author_e168","thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","source_author_agent_id":"/root/author_hands_004","separate_from_author":true},
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0064.png",
+  "native_image_sha256":"85a9428b5fd8b06094bf85f97b153cd43247717cd22a32a18101b1ac941345b8",
+  "full_native_legacy_overlay_personally_opened":true,
+  "complete_drawing_rows_personally_read":33,
+  "all_spans_personally_reviewed":120,
+  "all_extents_personally_reviewed":11,
+  "browser_operator":"Parent root operated actual tab40; reviewer independently recovered actual calls/results and personally opened all four screenshots/read complete AX.",
+  "browser_scope":"Actual p2,p3,p6 selection/pinned-card display and Close/Showall. P2/p3 context visible left; p6 heavily right-card-occluded. Final entire native/all11extents unobscured without card. Stale p6 pinned AX text after Close has no card container. No controlled physical-hover/everyselector claim."
+ },
+ "findings":[
+  "Full source/native597x610/legacy597x577/all33rows/both original contexts/caption/crops/all11freshindividualpanels personally inspected. Upper curled hand/finger divisions and lower hand-like cap/return retain useful construction, with long peripheral ownership and named anatomy/contact/force/material/process unresolved. One qualified o5 part_of o1 supported; no forced exhaustive partition/extra role/tone. All120strings/manualaddresses/11extents/sizes and current registeredfields verify. Six selected fullwidth overscores and five selected low underscores agree with native source, without treating context boxes as exact silhouettes.",
+  "Exact current applicable citation passages inspected: art2.1/3 protected shapes/qualified contact, glyph4.4/4.6 neighboring partial ink, proportional15.1.3/15.3–6 native occurrence/metrics/spacing, rounded cap/side/return/broken envelope and source-bound construction/annotation limits. No physical junction or artist process is inferred. AA159 pinky correction explicitly source-specific; no named digit transfer. All101authorfiles/15currentrefcopies match; fresh versus continuing reads and truncated combined executor limits recorded in full REVIEW.",
+  "Primary d0b4:64 and distinct c942:242 remain separate exact-text originals with candidate legacyq8526, aliases[]/nullhuman/exact64events[]. Raw6b4822fe…/1432raw/1431rstripLF including32internalLF/1399rowchars correct. Parent-installed metadata equals proposal30454b86… plus queue9265, all9265earlierrawlines unchanged at review. Parent owns intake; earlier pending-install source/history wording is explicitly Add-stage chronology with INSTALLED-CONTEXT completion beforeformal. No original operator approval or globalmapping inherited.",
+  "Actual sole nativeAdd27015→FC27016ordinal27015→success27018 literal/completedcontent replay26810Bexact. Native note26863/26864 +o5-onlyUpdate26935/26936 precede samecall suppliedmeasure26941. All98submittedrecords equal originals;500boundedactualevents separately preserved. All14imagepayloads byteequal/12preAdd. Actual supplied-only measurement/render/projection mechanisms inspected, no scriptedsemanticselection established. Initial85pathfilter corrected beforefreeze to98mappedresults; originalscript/report chronology preserved. Genuine helper27016 is eligibilityonly.",
+  "Fresh reviewer rootacb9f721… binds exacta359149a…/localnative/11savedregions. Actual rootnavigation93071/result93074, three-image selectorloop93076/result93079, Close/Showall93083/result93086 recovered intact. FourJPEGs byteequal and fourfullAX verbatim in actualresults; all personally opened/read by reviewer. Selected p6card occlusion and stalepinAX finalwithoutcard retained honestly. Fullnative/freshpanels supply remaining semantic inspection. No reviewer source/sharedfile mutation."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0064-01/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0064-01/boxed-view.html",
+  "boxed_view_sha256":"acb9f721024dd3cf81c45b19be37bb54d3159e4a72de0d22f5ce4803890eace8",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0064-01/REVIEW.md",
+  "review_sha256":"ac7a3c3de9106a1e29cf656d96486081ef7fb18d3aab2d336287097448b85e19",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0064-01/files-sha256.json",
+  "snapshot_manifest_sha256":"3c18be5286d24382bfc7250205856c8e3213cbc83d91b3dd7f6f7b69ab530aa1",
+  "files_verified":159,
+  "checks":"independent-checks.json;independent-source-intake-check.json;regions.json;eleven *-context-nearest2x.png panels",
+  "production":"independent-production-audit.json;actual-author-bounded-events.json;actual-source-27015.patch;actual-handnote-*.patch;actual-author-image-payloads/",
+  "browser":"actual-browser-calls-results.json;browser-byte-audit.json;browser-{p2,p3,p6,all}.{png,ax.txt}"
+ },
+ "limits":"Exact annotation-byte acceptance only. No original human approval, uniquealias resolution, named-digit/contact/material/artistprocess/removal/animation/LOD/training/runtime/FPS result. Parent alone owns guarded integration/canonical/gallery; all author sources, original candidate mappings and concurrent work remain preserved."
+}

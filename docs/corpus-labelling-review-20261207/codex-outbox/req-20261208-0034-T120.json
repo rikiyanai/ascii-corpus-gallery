@@ -1,0 +1,61 @@
+{
+  "request_id": "req-20261208-0034-T120",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:120",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0120.json",
+  "annotation_sha256": "f66573c84a3cdffca7a9240045d8f85a80383a3242f7844c592fb2aa7f1c5173",
+  "reviewed_at": "2026-12-08T15:17:48.754697+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only. Size/LOD describes this drawing, not verified size transitions or temporal coherence. Ridge/cloud readings, woodland versus field/settlement, little huts/posts/trunks and line identities retain explicit alternatives. The o36 contacts relation is a depicted adjoining relationship with a small gap, not physical support or established occlusion. Earlier provisional review-history/process claims remain historical claims; this approval does not certify them.",
+  "resolved": [
+    "T120-D1: complete row20 -‐‐'\"´ retained in o6; final3glyphs removed from tone child o7/p4 and restored to GOOD CONTOUR p3. All other tone units unchanged; exact union of r2selected cells/verbatims unchanged.",
+    "T120-D2: corrected in req0033 and retained: ﾛ1glyph/9px, []2glyphs/10px, each1row; o14two rows/798px; other upper groups2-4rows as named. Parent o11 span-free, individual sizes in o62/o63.",
+    "T120-D3: o36 describes adjoining runs at upper-wall height and beside building; supports relation removed, adjacency/contact interpretation retained with hill/road alternatives; no forced occlusion. p5 and whole-picture prose reconciled.",
+    "T120-D4: current o8 names o38 as the row14stroke owner; current o12 names o43/o44 for the kanji woodland, leaving actual tone in o9. Prior history retained and superseding correction appended."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0120.png",
+    "native_image_sha256": "b07bb79807b52aa25570f92d78d4e882f3a2553ae13d3296fa6519ba257cc7b3",
+    "directly_viewed": "Personally opened full838x430 native image, original4rectangle overlay, all5native2-4x crops (four quadrants and both box marks), dedicated5x r2-edge and building crops, and req0032/0033 exact-hash boxed screenshots. Read all23complete exact rows and all62objects/8passages with every span/semantic field, relations, uncertainties and full review history, against original reconciliation event119. For req0034 read every changed field and checked all unchanged objects/spans/links, verified native hash unchanged, and opened fresh exact-hash boxed screenshot.",
+    "construction": "Upper strokes are held as connected line/band groups including rises, curls and tapering bar stacks; plateau cap and falling sides continue beyond the operator box. Foreground woodland has distinct masses and internal upright/tuft forms with explicit uncertain identities. Enclosed plot dots stay with its bracketed form; ambient tone stays separate. The r2 rising edge now includes its punctuation continuation instead of being cut by a character-class reading. Small box marks have individual contexts and sizes.",
+    "operator_scope": "Original BAD DOTS GOOD CONTOUR APPLIES TO ALL ABOVE RECTS with trailing space is preserved verbatim in L119:r4; its explicit scope reaches r1-r3. Positive/negative assignments are per selected glyph group, including recorded partial-cell overlap, not wholesale approval of context objects. r2 contour/tone union unchanged after repair; r4 crest comma remains contour and r3 wall-base comma remains part of the construction. Negative tone passages remain rejected pattern sources."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Inspected all actual root Bash calls14:49:57.168Z..15:06:58.474Z. Native full image/record, all4quadrant crops and complete rows precede first semantic Edit15:01:13.480Z; separate box crop/rows precede native child split. Scripts only crop/magnify, print complete rows in fixed chunks, print explicitly enumerated cell positions, check existing spans/owners/extents, render/hash or wait. No class/regex range generator, semantic script writer or agent dispatch in this T120 pass. In-memory replay of109successful native Edits exactly reproduces req0032 hash982e3fdc... .",
+    "lod_correction": "Three observed native Edits15:09:05.634Z/15:09:12.171Z/15:09:13.922Z change only LOD and root review metadata to req0033; all semantic groups/spans/links unchanged, fresh hash/boxed view inspected.",
+    "final_correction": "Native decision Read15:13:48.759Z, both named5x crop Reads15:13:51.778Z/15:13:52.380Z and complete rows12/13/20 before correction Edits. In-memory replay of16successful native Edits exactly reproduces f66573c8...;1failed metadata Edit excluded using actual result. Read/grep locate existing prose, validators/render/hash only; no generator or semantic script. Changed o7/o8/o12/o36, p3/p4/p5, one relation and dependent global/review prose; every other object/span unchanged.",
+    "checks": "Source/operator/rect validators clean;1830ink cells accounted for; no non-ancestor sharing or child outside parent. Own-span extents match; o11 bbox is only the union of individual box-child extents. These checks establish source consistency, not visual truth."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1830,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0034-T120/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0034-T120/boxed-view.html",
+    "boxed_view_sha256": "ee83e916feab833214a3fcfb1918bddb4544f3051dbf6302fc0ae133322fd200",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T120.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T120-req0034.png",
+    "native_crops": [
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-ul-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-ur-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-ll-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-lr-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-marks-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-r2-edge-req0032.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T120-building-req0032.png"
+    ],
+    "previous_decision": "req-20261208-0033-T120"
+  },
+  "next_action": "Merge only this exact source/decision through standalone merge-reviewed and preserve correction/history. Continue next saved serial piece with full native image/rows, native hand labels, boxed/hash request and wait for Codex. Do not label by glyph class or use class/regex span proposals. No agents, semantic scripts, guard disabling or acceptance by mechanical checks."
+}

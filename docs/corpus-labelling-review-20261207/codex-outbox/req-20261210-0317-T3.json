@@ -1,0 +1,36 @@
+{
+ "request_id":"req-20261210-0317-T3",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:3",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-skill/9636c240-0003.json",
+ "annotation_sha256":"11c7d420b46858436508521541c9c99edbc14dd14bfac5497fd41e39012ddb15",
+ "reviewed_at":"2026-12-10T04:30:00Z",
+ "reviewer":"Codex root, independent of Claude author",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "supersedes":"req-20261210-0311-T3; rejected bytes and decision remain immutable",
+ "scope":"Exact still annotation: four objects, three passages, all39 spans, seven extents, three relations and complete global fields. Original yes/note has no rectangles. Passage rows are the annotator's choices; the distant interpretation of p1 remains explicitly uncertain.",
+ "findings":[
+  "Personally inspected the full498x314 native, original no-rectangle overlay, all17 serialized rows including final empty row, all39 exact spans, all labels/relations, original physical event3, original compressed page aa3 with exact native text, full historical agent caption and pinned Y9 note. The original note's spelling and trailing newline are preserved. Static appearance does not establish winter, death, artist process, removal tolerance, motion, scale-transition behavior or runtime correctness.",
+  "The fresh exact11c7 boxed view shows separated open crown curls, trunk kinks, the row11 base opening into row12 root hooks, and tuft patches at several heights. The caption/o4/view no longer force short left patches to distant depth. Keeping row14 as a p1 example is acceptable only with its explicit uncertain interpretation and acknowledgment that it lies below the roots; the note names distant grass without selecting rows. This does not establish near/far ordering from length or spacing alone.",
+  "p2 now connects the row11 opening and four row12 hooks, including the comma attached to し, to vegetation-and-ground.md L20 root flare/ground contact. p3 links branch entry and paper between curls to L20-21. p1 links patch envelopes and empty intervals to L8-11 as alternatives, not mandatory layers. Operator statements and these comparisons remain distinct.",
+  "Original manual native Write56452/result56455 and bbox Edit56470/result56473 replay to rejected96e4c8c4. Actual full rejection Read57112/result57113 and full skill Read57124/result57125 are byte-exact after removing Read line numbering. Six successful native correction Edits57130,57137,57142,57147,57152,57177 with actual results replay exactly to11c7d420. Failed57135/result57136 made no mutation and is retained as failed. No span changed and no script chose semantic groups or authored labels/spans. Mechanical text/extent validation supports this review but did not establish visual correctness. Actual rejection application ACK57269 was inspected and audited.",
+  "Fresh all-box display and pinned p1/p2 cards were personally opened in the actual browser. Exact highlights and corrected uncertainty/skill/note context were inspected. No physical pointer-hover event was claimed. Original0311 evidence and correction history are retained."
+ ],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0003.png",
+  "native_image_sha256":"f5beb9bd71a94527b0213d8fdebf5976b12fbdbfd6f2f6175130860c99ac2ad2",
+  "full_native_and_original_overlay_personally_viewed":true,
+  "all_complete_rows_and_exact_spans_personally_read":true,
+  "fresh_boxed_screenshot_personally_viewed":true,
+  "original_fresh_boxed_view_sha256":"7deb18e42979c32888a6d93783278476b80174aa5e53b13f2e42ddea2247aa46",
+  "browser_limit":"Actual all-box and region-picker/pinned cards; no physical pointer-hover claim."
+ },
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0317-T3/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0317-T3/boxed-view.html",
+  "boxed_view_sha256":"a19918a6edaa81361621d5fd270a01e58cb929fb014a5f3e7eb611067db757f5",
+  "production":"Snapshot preserves full actual initial production and correction calls/results, the failed no-mutation attempt, original evidence and fresh browser captures."
+ },
+ "next_action":"Read this full decision, standalone guarded one-piece integration of exact11c7d420, then actual application ACK. Preserve original0311 rejection and all concurrent drafts. Changed bytes require fresh review."
+}

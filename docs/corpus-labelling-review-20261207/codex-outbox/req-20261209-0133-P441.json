@@ -1,0 +1,69 @@
+{
+  "request_id": "req-20261209-0133-P441",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:441",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0441.json",
+  "annotation_sha256": "fc048a3caa79435ce2b80158702a525dc66669f6a0e852ea6e7ce76a736d829c",
+  "reviewed_at": "2026-12-09T01:11:29.326191+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete17-row native, original no-selection overlay, original approved-original-441 attachment, all19objects/sixpassages/global fields/complete exact rows/spans/relations/operator evidence, enlarged hair and face crops and fresh hash-bound0133boxed screenshot personally reviewed. Historical0098 acceptance did not supply visual correctness.",
+  "resolved": [
+    "New left-hair passage describes two courses separated by paper on r3-8, the narrower gathering/turn at r9-10 and lower lock endings. Right-hair passage describes cap, split/stem and end marks, paired curved strands and narrowing sweep. Fringe passage binds opposing slants and curved pairs to protected forehead paper.",
+    "P140/P441 comparison is scoped to observed construction: bounded patterned bob with lock cues versus line-separated layered courses. It does not treat a glyph token as universally hair or infer physical hair colour.",
+    "Three-row offset eye words, local sparse colon shade with unresolved function, and capped 三/圭 shoulder fields connect actual adjacent rows and glyph combinations to exact applicable skill passages. Existing hanging-lock/cheek, brow/fringe, jaw/hair and collar alternatives preserved.",
+    "Nine native source Edits manually enrich passages and archive-caption attribution; all source objects/spans/bboxes/relations/operator evidence conserved. New passages manually copy existing selected spans. Original static-reference approval does not establish photo registration, artist process or runtime/motion/LOD acceptance."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0441.png",
+    "native_image_sha256": "d2486e5247de9cf9d73fa92b923f67deebccdb7cb29c3ba52069981784f1ee3d",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/p441_hair.png",
+      "scratchpad/root/p441_face.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "notes": [
+      "All17rows and every exact selected interval compared to native geometry, including two-course hair paper, lower lock turns, face dots, and shoulder tone.",
+      "Original approval attachment matches complete native art. GOOD REFERENCE FIND MORE LIKE THIS retained with cloud-message/skill-manifest provenance limits; Debbie Harry identification is archive-caption context only."
+    ]
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_013bLwJwWoJgCBwyojYkPuw3",
+      "toolu_01MxGrkrfUBT3qWfK8APwe4z",
+      "toolu_01A4d97hGXPCwz7ynYCWocUC",
+      "toolu_01Kv1yqwW913w8QaKKe7NNeG",
+      "toolu_013tw88jrDc45VPdbttb4UGL",
+      "toolu_01H9CAQPqBoKhxS7ggh1aRWe",
+      "toolu_01FBzaVHeK5rfsCKnPKBsZ7u",
+      "toolu_01Uf2UWdwyaWhR74Y9Ca4dj9",
+      "toolu_01VeKK8RTnjhBfjPhgd7z17m"
+    ],
+    "checks": [
+      "One successful native annotation Write plus9successful literal Edits replay exactly to0133requested bytes. All9enrichment Edit bodies and successful actual results inspected in full.",
+      "Full actual row/cell address, cell-extent, manually supplied substring/codepoint, crop and skill/caption lookup calls/results inspected. These display addresses and measure selected glyphs only; no script semantic group generation or annotation editing found.",
+      "Actual full native/hair/face Read results verified image blocks. Full validators/bbox/source-id/duplicate-key/render calls and actual successful outputs inspected. Source-aware operator validation independently uses actual reconciliation source_record IDs. Mechanical checks do not establish visual correctness."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "308ink,0unowned/nonancestor shared ink/child outside parent per actual checks; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0133-P441/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0133-P441/boxed-view.html",
+    "boxed_view_sha256": "2e1d39070ad1380eb516153314fa817105a0a036bbe63a1f8cb6719f3ca22af8",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P441-req0133.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P441.html"
+  },
+  "next_action": "Read decision; standalone guarded merge exactly0133. Preserve historical0098 evidence. Continue existing serial /goal to T50 manual technique enrichment, then remaining operator-priority corpus. One piece/hash review before advancing; guards remain enabled, retired Claude workers remain retired."
+}

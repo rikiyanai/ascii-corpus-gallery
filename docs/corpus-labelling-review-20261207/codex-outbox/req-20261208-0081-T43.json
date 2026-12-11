@@ -1,0 +1,44 @@
+{
+  "request_id": "req-20261208-0081-T43",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:43",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0043.json",
+  "annotation_sha256": "c54057a3e874cbb040491ab34cfb248c1de857280dac5487e3f52f06c83ea6aa",
+  "reviewed_at": "2026-12-08T19:24:20.272152+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only; ROOT EX is scoped to the selected root exemplar and trunk meeting. Neighboring character, comma and speck glyphs caught by the rectangle do not gain operator approval. Figure/prop identity, loose-mark ownership, arm versus counter, branch versus leaf slashes and grass versus ground specks retain explicit alternatives. Depicted structural joins may be inferred across paper. Static sizes do not prove temporal coherence or LOD transitions.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0043.png",
+    "native_image_sha256": "65fe0f046b9b2d2b2200f37a2616d049507172c619e02308709b7d40947bfcec",
+    "directly_viewed": "Personally viewed complete646x466 native, original ROOT EX overlay, both actual3x crowd crops, then fresh0081 exact-hash boxed screenshot in a separate completed image call before this decision. Read all25 complete rows, all88 objects with exact spans, all6 full passages, globals, relations, uncertainties and entire history. Original operator event43 read verbatim.",
+    "construction": "Field-defined crown with paper gaps and four local longer-stroke units; seven-row open trunk bundle and root flare.19 local figures with cooperating ears/face/body/feet, four separately scoped cups, bars/rules/pole/sleep lettering.27 local comma runs,10 isolated marks and8 loose units have local sizes rather than one false distant construction. Proportional positions confirm o21/o24/o26 and distinct o14/o17 ears; cross-row column offsets did not decide ownership.",
+    "operator_scope": "ROOT EX trailing space preserved. Stored selection is37 ink cells across rows14-17, includes all8 root cells and the lone dot, plus partial trunk/comma/three characters. Full glyph selection is distinguished from partial advance-box containment at the rectangle edges. No blanket approval of caught neighbors or crown."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:15:10.967Z; complete rows19:15:12.123Z; current JSON three complete Reads19:15:16.246Z/18.605Z/21.045Z; actual crowd crop Reads19:15:32.485Z/33.366Z.66 native literal Edits19:17:06.417Z..19:22:25.038Z replayed in memory from HEAD exactly to c54057a3. All producing Bash inspected: native crops; existing-span extents; explicitly supplied manual intervals and neighboring glyph positions; existing selection counts; read-only validators/bbox/duplicate/stale wording checks; rendering/hashing. No semantic generator/writer script, no Agent/Task. The v.py/bb.py actual files were inspected as read-only. Native Write created only memory and the review request, not annotation semantics."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1095,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "duplicate_keys": [],
+    "meaning": "Consistency only; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0081-T43/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0081-T43/boxed-view.html",
+    "boxed_view_sha256": "b89575c410c4751cf681593047708dd61454443b3f9b3a5f27ef021b06dfb216",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0043.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T43-req0081.png"
+  },
+  "next_action": "Read exact approval, native approval receipt and standalone guarded merge. Continue existing serial /goal with T44 then T45 onward in saved rect10 order. Full native image/rows/current JSON, Muse as hypotheses only, literal hand Edits, one exact-hash request then wait. T48/T49 candidates now saved; they explicitly did not view named crops. No Claude fan-out or semantic generation scripts. Codex saves stableT43; next active draft stays unstaged."
+}

@@ -1,0 +1,107 @@
+{
+ "piece_id":"aahub-mlt:1861b534e0b188d3bf67802d0f337a57:142",
+ "aliases":["res142","aa[142]","hooded supplementary drapery reference 142"],
+ "inspected":{"media_viewed":["full343x322 native","identity no-event overlay","full343x305 original legacy","all17 complete original rows","original compressed aa142 and heading aa0","complete drapery skill and reference provenance"],"crops":[]},
+ "native_size":{"rows":17,"width_px":343,"height_px":322},
+ "whole_picture":{
+  "caption":"A hooded human figure with an obscured, diagonally hatched head opening, layered wraps around the neck and shoulders, and a broad robe widening toward the lower edge. Two long oblique courses descend leftward from the front wrap through otherwise pale cloth. The drawing ends without a shown lower hem, hands or feet. A separate period remains far left on row9, with its purpose unresolved.",
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"The hood opening faces the viewer generally, but the stylized wrap does not establish a calibrated view or exact body turn. No interior/exterior setting is shown. The lower garment courses reach the last source row; no full-body proportions or hidden limbs are reconstructed."},
+  "medium":"proportional Japanese AA in Saitamaar",
+  "composition":"The hood occupies the upper-right region. Its neck returns feed a wider shoulder wrap; the left outer garment course moves progressively left while the right course is nearly upright. A paired diagonal strip runs below the wrap between broad open robe planes. The isolated far-left period is retained separately rather than attributed to cloth.",
+  "tone":"The small hood opening contains neighboring slash hatching. Most garment planes are paper, articulated by oblique folds, narrow upright courses and the nested horizontal/diagonal neck bands. No calibrated light direction, cloth species or cast shadow is established.",
+  "negative_space":"Paper separates the parallel falling courses and the inner from outer garment edges. The large empty robe planes distinguish those few courses from a filled column. Selected spans include contextual paper; their bounding extents are not complete object masks.",
+  "lod":"One observed17-row static drawing. No size variant or motion comparison was performed.",
+  "page_section":"人間・モブ11（フード） / original heading 【フード】",
+  "subjects":["hooded human figure","wrapped shoulder and neck cloth","long falling garment folds","obscured head opening","unresolved isolated period"],
+  "subjects_canonical":["human.figure","human.clothing","uncertain"],
+  "source_scope":"Supplementary agent-selected res142 in drapery-and-folds.md and its bundled provenance, not a direct operator approval. The bundle's other selected garments and outline-only qualifications do not become approval of this entry. No swipe verdict, written local reason or original selection rectangle is recorded for this source."
+ },
+ "objects":[
+  {"oid":"o1","label":"hooded figure and its broad robe","canonical":"human.figure","part_of":null,"bbox_px":[104,8,335,314],"rows":[0,16],"view":"raw","size":{"rows":17,"width_px":231},"uncertain":false,
+   "spans":[
+    {"row":0,"col0":23,"col1":25,"text":"＿_"},
+    {"row":1,"col0":25,"col1":29,"text":"/ ＿＼"},
+    {"row":2,"col0":21,"col1":29,"text":"/ ///ﾊ |"},
+    {"row":3,"col0":22,"col1":32,"text":"_| ｛//// |"},
+    {"row":4,"col0":21,"col1":34,"text":"__┌| '、V／_ノ｝、"},
+    {"row":5,"col0":19,"col1":30,"text":"//\u3000\u3000＼ニニ\u3000/\u3000＼"},
+    {"row":6,"col0":15,"col1":28,"text":"l ＼＼＼｀ニﾆ´\u3000／/〉"},
+    {"row":7,"col0":15,"col1":35,"text":"l l \u3000 ＼＼ ‐--‐ \u3000 // l"},
+    {"row":8,"col0":14,"col1":30,"text":"l\u3000l\u3000\u3000\u3000 ＼＼＿／//\u3000 l"},
+    {"row":9,"col0":17,"col1":37,"text":"l\u3000 |\u3000\u3000\u3000\u3000/\u3000─‐ｧ‐'ﾞｌ\u3000\u3000l"},
+    {"row":10,"col0":13,"col1":34,"text":"l\u3000\u3000ｌ\u3000\u3000\u3000 /\u3000\u3000\u3000/ \u3000 ｌ\u3000\u3000 l"},
+    {"row":11,"col0":14,"col1":37,"text":"ｌ\u3000\u3000 ｌ\u3000 \u3000 /\u3000 \u3000 /\u3000\u3000 l\u3000\u3000\u3000l"},
+    {"row":12,"col0":16,"col1":40,"text":"ｌ\u3000\u3000\u3000l\u3000\u3000 /\u3000 \u3000 /\u3000 \u3000 ｌ\u3000\u3000\u3000 l"},
+    {"row":13,"col0":12,"col1":37,"text":"ｌ\u3000\u3000\u3000 l \u3000 /\u3000 \u3000 /\u3000\u3000\u3000 ｌ\u3000\u3000\u3000\u3000l"},
+    {"row":14,"col0":14,"col1":40,"text":"l\u3000\u3000 \u3000 l\u3000 /\u3000 \u3000 /\u3000\u3000\u3000\u3000ｌ\u3000\u3000\u3000\u3000 l"},
+    {"row":15,"col0":10,"col1":35,"text":"ｌ\u3000\u3000\u3000\u3000\u3000 /\u3000 \u3000 /\u3000\u3000\u3000\u3000 l\u3000\u3000\u3000\u3000\u3000l"},
+    {"row":16,"col0":12,"col1":40,"text":"l\u3000\u3000\u3000\u3000\u3000 /\u3000 \u3000 / \u3000 \u3000 \u3000 l\u3000\u3000\u3000\u3000\u3000 |"}
+   ],"description":"Context container for the hood and garment. The narrow upper hood and broadening lower cloth read together as a hooded person; the source does not resolve a face, individual limbs or a specific identity. These row spans retain internal paper and neighboring courses rather than claiming a segmented body mask."},
+  {"oid":"o2","label":"hood outline around a hatched head opening","canonical":"human.clothing","part_of":"o1","bbox_px":[214,8,284,98],"rows":[0,4],"view":"raw","size":{"rows":5,"width_px":70},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":23,"col1":25,"text":"＿_"},
+    {"row":1,"col0":25,"col1":29,"text":"/ ＿＼"},
+    {"row":2,"col0":21,"col1":29,"text":"/ ///ﾊ |"},
+    {"row":3,"col0":22,"col1":32,"text":"_| ｛//// |"},
+    {"row":4,"col0":26,"col1":33,"text":"'、V／_ノ｝"}
+   ],"description":"A low＿_ cap, advancing left / courses and the right＼/| enclosure surround the narrower diagonal hatch group. The lower V／_ノ｝ course turns the opening back toward the neck wrap. The hatching obscures the head area; it is not an identified eye, mouth, beard or measured shadow. The selected lower return includes hood/neck context with uncertain local ownership."},
+  {"oid":"o3","label":"layered shoulder wraps and open hanging robe","canonical":"human.clothing","part_of":"o1","bbox_px":[104,80,335,314],"rows":[4,16],"view":"raw","size":{"rows":13,"width_px":231},"uncertain":false,
+   "spans":[
+    {"row":4,"col0":21,"col1":26,"text":"__┌| "},
+    {"row":4,"col0":33,"col1":34,"text":"、"},
+    {"row":5,"col0":19,"col1":30,"text":"//\u3000\u3000＼ニニ\u3000/\u3000＼"},
+    {"row":6,"col0":15,"col1":28,"text":"l ＼＼＼｀ニﾆ´\u3000／/〉"},
+    {"row":7,"col0":15,"col1":35,"text":"l l \u3000 ＼＼ ‐--‐ \u3000 // l"},
+    {"row":8,"col0":14,"col1":30,"text":"l\u3000l\u3000\u3000\u3000 ＼＼＿／//\u3000 l"},
+    {"row":9,"col0":17,"col1":37,"text":"l\u3000 |\u3000\u3000\u3000\u3000/\u3000─‐ｧ‐'ﾞｌ\u3000\u3000l"},
+    {"row":10,"col0":13,"col1":34,"text":"l\u3000\u3000ｌ\u3000\u3000\u3000 /\u3000\u3000\u3000/ \u3000 ｌ\u3000\u3000 l"},
+    {"row":11,"col0":14,"col1":37,"text":"ｌ\u3000\u3000 ｌ\u3000 \u3000 /\u3000 \u3000 /\u3000\u3000 l\u3000\u3000\u3000l"},
+    {"row":12,"col0":16,"col1":40,"text":"ｌ\u3000\u3000\u3000l\u3000\u3000 /\u3000 \u3000 /\u3000 \u3000 ｌ\u3000\u3000\u3000 l"},
+    {"row":13,"col0":12,"col1":37,"text":"ｌ\u3000\u3000\u3000 l \u3000 /\u3000 \u3000 /\u3000\u3000\u3000 ｌ\u3000\u3000\u3000\u3000l"},
+    {"row":14,"col0":14,"col1":40,"text":"l\u3000\u3000 \u3000 l\u3000 /\u3000 \u3000 /\u3000\u3000\u3000\u3000ｌ\u3000\u3000\u3000\u3000 l"},
+    {"row":15,"col0":10,"col1":35,"text":"ｌ\u3000\u3000\u3000\u3000\u3000 /\u3000 \u3000 /\u3000\u3000\u3000\u3000 l\u3000\u3000\u3000\u3000\u3000l"},
+    {"row":16,"col0":12,"col1":40,"text":"l\u3000\u3000\u3000\u3000\u3000 /\u3000 \u3000 / \u3000 \u3000 \u3000 l\u3000\u3000\u3000\u3000\u3000 |"}
+   ],"description":"The broad shoulder wrap changes from short horizontal neck bands into paired slants and a low front turn, above long diagonal folds and more upright side courses. Paper remains between the selected edges. The nearly vertical right edge belongs to this depicted hanging garment; it is not a curve construction or universal fold spelling. The image does not expose hands, feet or an established hem."},
+  {"oid":"o4","label":"isolated far-left period of unresolved purpose","canonical":"uncertain","part_of":null,"bbox_px":[8,170,11,188],"rows":[9,9],"view":"raw","size":{"rows":1,"width_px":3},"uncertain":true,"spans":[{"row":9,"col0":0,"col1":1,"text":"."}],"description":"A literal period appears far from the figure on row9 in both original TXT and native image. Its purpose is unresolved; it is not labelled falling material, cloth tone, a physical object or a proven rendering artifact."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"plan_functions":["contour","opening","bounded_tone"],"field_tone":["hatching"],"bbox_px":[214,8,284,98],"size":{"rows":5,"width_px":70},"glyphs":"＿_ / ＿＼ / ///ﾊ | / _| ｛//// | / '、V／_ノ｝","uncertain":true,
+   "spans":[
+    {"row":0,"col0":23,"col1":25,"text":"＿_"},
+    {"row":1,"col0":25,"col1":29,"text":"/ ＿＼"},
+    {"row":2,"col0":21,"col1":29,"text":"/ ///ﾊ |"},
+    {"row":3,"col0":22,"col1":32,"text":"_| ｛//// |"},
+    {"row":4,"col0":26,"col1":33,"text":"'、V／_ノ｝"}
+   ],"description":"The＿_ top and row1 / ＿＼ set a narrow hood envelope. Its left course steps through the next / and _| while the right side becomes |; inside, row2 ///ﾊ and row3 ｛//// produce a denser diagonal group separated from the enclosing course by paper. The lower '、V／_ノ｝ turns beneath that group toward the wrapped neck. Reading=obscured head opening; organization=short neighboring diagonal hatch rows within a larger enclosure; owner=the head-opening context, with exact face-versus-hood-shadow ownership unresolved. The hatching is not an eye/face feature inventory or a known illumination model. Compare glyphs-materials-tone.md §4.4 items1–4 for continuation, ink position, separation and weight, and §8 Mark-purpose test for reading/organization/owner. Compare construction-examples.md Cooperating joins and caps: the cap alone does not supply the surrounding head/hood construction. The supplementary drapery reference is not a direct operator approval; no local hand note establishes more specific anatomy.",
+   "skill_references":["glyphs-materials-tone.md — §4.4 Line and material combinations, items1–4; §8 Mark-purpose test, bounded direction/grouping and owner.","construction-examples.md — Cooperating joins and caps; preserve contextual flanks, returns and paper rather than assigning a cap alone.","drapery-and-folds.md — Supplementary cloth references, res142; explicitly not direct operator approval."]},
+  {"pid":"p2","depicts":["o2","o3"],"roles":[],"plan_functions":["crease_fold","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[175,80,313,188],"size":{"rows":6,"width_px":138},"glyphs":"__┌| '、V／_ノ｝、 / // ＼ニニ / ＼ / ＼＼＼｀ニﾆ´ ／/〉 / ＼＼ ‐--‐ // / ＼＼＿／// / ─‐ｧ‐'ﾞ","uncertain":false,
+   "spans":[
+    {"row":4,"col0":21,"col1":34,"text":"__┌| '、V／_ノ｝、"},
+    {"row":5,"col0":19,"col1":30,"text":"//\u3000\u3000＼ニニ\u3000/\u3000＼"},
+    {"row":6,"col0":17,"col1":28,"text":"＼＼＼｀ニﾆ´\u3000／/〉"},
+    {"row":7,"col0":21,"col1":33,"text":"＼＼ ‐--‐ \u3000 //"},
+    {"row":8,"col0":21,"col1":27,"text":"＼＼＿／//"},
+    {"row":9,"col0":25,"col1":33,"text":"/\u3000─‐ｧ‐'ﾞ"}
+   ],"description":"The lower hood return is read beside the shoulder entry __┌| and the separate right 、, not in isolation. Row5's ＼ニニ and / lie between wider shoulder slants. Below, ｀ニﾆ´ and then ‐--‐ form shorter inner neck courses, while the left ＼ groups move down-right and the right // courses come inward. Row8's ＼＼＿／// makes a low front turn; row9's / and ─‐ｧ‐'ﾞ start the falling front context below it. These differently directed neighboring courses articulate a wrapped shoulder/neck volume with open bands between them. Paper prevents their union into one dark diagonal block. Some sequences meet by placement/continuation; this is not proof every endpoint touches or a mechanical split of glyph strokes. Compare drapery-and-folds.md Supplementary res142 and Apply and falsify1–3: supports, turning courses, separated layers and open planes. Compare art-construction.md §2.1 constructed relationships and §3 connection versus overlap, and glyphs-materials-tone.md §4.4 items1–3. No material species, wind, hidden arm, shared-stroke ownership or artist process is established.",
+   "skill_references":["drapery-and-folds.md — Supplementary res142, long falling diagonal folds under wrapped shoulder/neck; Apply and falsify1–3, supports, courses, layers and open planes.","art-construction.md — §2.1 constructed positive/negative relationships; §3 Composition and layers, connection versus overlap.","glyphs-materials-tone.md — §4.4 items1–3, connection/separation, continuation/turn and protected negative shape."]},
+  {"pid":"p3","depicts":["o3"],"roles":[],"plan_functions":["crease_fold","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[167,152,297,314],"size":{"rows":9,"width_px":130},"glyphs":"＼＼＿／// / ─‐ｧ / /　　/ / /　 　 /","uncertain":true,
+   "spans":[
+    {"row":8,"col0":21,"col1":27,"text":"＼＼＿／//"},
+    {"row":9,"col0":25,"col1":30,"text":"/\u3000─‐ｧ"},
+    {"row":10,"col0":21,"col1":26,"text":"/\u3000\u3000\u3000/"},
+    {"row":11,"col0":23,"col1":29,"text":"/\u3000 \u3000 /"},
+    {"row":12,"col0":24,"col1":30,"text":"/\u3000 \u3000 /"},
+    {"row":13,"col0":21,"col1":27,"text":"/\u3000 \u3000 /"},
+    {"row":14,"col0":23,"col1":29,"text":"/\u3000 \u3000 /"},
+    {"row":15,"col0":17,"col1":23,"text":"/\u3000 \u3000 /"},
+    {"row":16,"col0":19,"col1":25,"text":"/\u3000 \u3000 /"}
+   ],"description":"Below the row8 wrap turn, row9 gives a left / beside the ─‐ｧ front course. The two lower / starts on rows10–16 move from x218/259 through211/251,203/243,194/234,185/225,176/216 to167/207. Thus both courses descend leftward together; they are not independent repeated upright marks. From row11 their start separation is40px, including paper between the slash advances. The broad unmarked cloth on both sides and the narrower protected strip between them retain distinct planes. The selected row8/9 context explains their entry from the shoulder wrap; it does not prove a literal shared junction or distinguish a seam from every possible fold. Their visible lower ends reach the final source row, with no bottom return or hem shown. Compare drapery-and-folds.md res142 and Apply and falsify1–4: follow long courses and ends, preserve posed layers/open planes, and do not impose a fixed fold height or repeated palette stamp. Compare structural-line-selection.md Vocabulary continuation/grouping and glyphs-materials-tone.md §4.4 items2–3. This still gives no tested removal, pose variation, material or temporal claim.",
+   "skill_references":["drapery-and-folds.md — Supplementary res142; Apply and falsify1–4, long courses, pose/attachments, open planes and no universal fixed-height fold.","structural-line-selection.md — Vocabulary: continuation and grouping, interpreted through neighboring courses rather than isolated glyph names.","glyphs-materials-tone.md — §4.4 items2–3, endpoint continuation/turn and protected negative shape."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["exact head/face anatomy behind the hatch group","head-opening versus hood-shadow ownership of diagonal hatching","specific body turn and hidden limbs","exact seam/fold identity of each long course","purpose of isolated row9 period","material species and light direction"],
+ "review":{"root_hand":{"date":"2026-12-10","worker":"Codex root","result":"manual candidate awaiting a different independent exact-hash reviewer","changes":["Personally opened full native343x322, identity no-event overlay and original343x305 legacy. Read all17 complete original rows, source entry/heading, supplementary skill provenance and full applicable references. Current-owner reference differences were checked; no direct operator approval or original rectangle exists for142.","All groups/endpoints were hand-recorded in browse/manual-review/human142-root-01/manual-intervals.txt through native apply_patch before read-only measurement of those addresses. Semantic labels, descriptions, links and exact spans are typed through native apply_patch; scripts do not choose groups or write semantic fields.","H142 is distinct from musicianP142, the gun-page25 hand, H25weapon bands and resK154/aa159pinky correction. Main figure, hood opening, garment and far-left unresolved period remain separate. No source was removed, recolored, normalized or promoted to a new style approval."]}}
+}

@@ -1,0 +1,73 @@
+{
+  "request_id": "req-20261208-0115-M390",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:390",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0390.json",
+  "annotation_sha256": "4c121d158ee0a972c8407c73fc10a46ae8dcee02a587ff65f01dbcc3cbda072b",
+  "reviewed_at": "2026-12-08T23:13:12.786091+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personal full0114 review retained: complete26-row native/original overlay/front approval board, full exact rows, all21objects/sixpassages/spans/global fields/relations/uncertainties/operator evidence and three enlarged regions. Fresh0115 review: complete changed whole-picture/passage/review fields, all unchanged object/span/relation/source evidence compared byte-for-byte, native reopened and fresh hash-bound0115 boxed screenshot personally viewed.",
+  "resolved": [
+    "M390-shirt-paper-direction corrected: actual inner suit edges converge inward; shirt paper opening narrows from178px at r18 to121px at r25, while the tie separately widens. Native lower image and manually chosen interval measurements agree.",
+    "M390-eye-tone-overstatement corrected: both under-eye accent zones are named, their lid/shadow/cheek-transition functions remain unresolved, and conflicting no-other-tone sentence removed. Open-paper face read retained.",
+    "M390-brow-qualification corrected: no separately resolved brow is claimed; lid reading attributed to prior skill comparison, possible brow-lid merge retained, prior photo registration not re-verified.",
+    "All21objects/spans, passage spans/bboxes, relations, operator links and source evidence unchanged from full personal0114 review. Six passages explain actual eye words, nose/mouth/dot weight, two hair lines/paper, ear hooks, separate jaw/neck/collar and bounded suit/tie constructions with applicable exact skill comparisons. Static yellow selection is not conversion/runtime approval.",
+    "Final source native Write plus13 successful literal Edits replay exactly. Earlier scratch brief Write is not a semantic annotation source and was excluded from source-call count. Full manual interval helper and revision gap-measurement/check/render calls inspected: no automatic semantic selection or label edits."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0390.png",
+    "native_image_sha256": "120e3acb008e1d09fcc4cbf015ea04d33b0090efe8404ebc7358140435489aec",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/m390_face.png",
+      "scratchpad/root/m390_top.png",
+      "scratchpad/root/m390_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_011Ggiq97TFxn2LEewithYRm",
+      "toolu_01UK91hDEj9jPk95usw3tN7o",
+      "toolu_019GZKeYVG2225vj7i5SoXPu",
+      "toolu_01Jm1D8ZnyqJyT9n3B4eQPJy",
+      "toolu_017N53VeTK9QaxDck1Ce5cpC",
+      "toolu_01245tgjXUUT85VQAo4Zypsm",
+      "toolu_01QeL2C2kHb5ko3uqZroVMTi",
+      "toolu_01GvBi4VHFzcf2RB5MmhPpHM",
+      "toolu_01FtFk4G9Kk8pJHKyfpKXHkn",
+      "toolu_01RXQUJv2o3BgouSpcRwWLf1",
+      "toolu_01648GVTHZezhDZUAhNYgS8v",
+      "toolu_01X3qzxdesDuUhJNj5WkKued",
+      "toolu_012j2rLH9j4WWRwAdjSNR4Ei",
+      "toolu_01EYbGivYMLMQTXYgzV959Jg"
+    ],
+    "checks": [
+      "Actual native/overlay/front-board Reads22:59:26–27Z and three crops Read22:59:42–44Z before native Write23:03:45.253Z.",
+      "Full iv390.py actual Bash toolu_012qABA6WoJtEUnDw6zHPQgt expanded/read: explicit hand-typed interval dicts, measurements/coverage/substrings only.",
+      "Subsequent source/skill/caption/STATUS checks and validator/render Bash calls expanded/read. Native Write+7 successful literal Edits through23:04:49.535Z replay exactly. No candidate-report ingestion claimed; STATUS warnings read.",
+      "Actual rejection Read23:07:39.779Z and native lower/face crop Reads23:07:45.794/46.795Z preceded six successful native Edits23:08:05–25Z. Read-only gap measurement23:08:19.507Z and full validator/render23:08:31.762Z expanded/read. Only whole_picture/passages/review changed; all object/span/evidence bytes conserved."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "440 ink,0 unowned/nonancestor shared ink/child outside parent per existing read-only checks. Mechanical integrity is not depiction correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0115-M390/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0115-M390/boxed-view.html",
+    "boxed_view_sha256": "47afaf0942be2f54d1f667ea3557b124aa8f4e74e36c1644c0597f616e04d34e",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/M390-390-req0115.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/M390-390.html"
+  },
+  "next_action": "Read this decision; perform standalone guarded merge of exactly approved0115 source. Continue existing serial /goal in operator priority order, one manually edited piece and hash review at a time. Retired workers remain retired; Muse reports candidate-only."
+}

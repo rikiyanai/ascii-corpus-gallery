@@ -1,0 +1,230 @@
+{
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:250",
+  "aliases": ["aa[250]", "te-ude-03/resK-245", "res245", "operator-three-hand-references right panel"],
+  "inspected": {
+    "media_viewed": ["png", "rows_txt", "glyphs_json", "unmarked_operator_overlay", "original_legacy_png_and_txt", "original_three_hand_operator_upload", "original_compressed_source"],
+    "crops": ["full unmarked overlay2x", "left x100-315 y0-214 at3x", "right x255-451 y35-214 at3x"]
+  },
+  "native_size": {"rows": 11, "width_px": 451, "height_px": 214, "occupied_rows": [0, 10]},
+  "whole_picture": {
+    "caption": "Two opposed raised hand-like constructions with long curved upper courses, small hooked returns, bounded colon patches and pale lower openings. A broad paper interval separates the two constructions; a physical contact between the hands is not shown.",
+    "subjects": ["two raised hand-like forms", "curved finger-like upper courses", "bounded colon planes", "lower open paper channels"],
+    "subjects_canonical": ["human.hand"],
+    "view": {"projection": "uncertain", "orientation": "uncertain", "notes": "Two separate oblique hand-like forms are visible. Exact handedness, digit names/count, palm versus back and camera are unresolved. Source section title supplies a clue, not an anatomical or motion verdict."},
+    "medium": "proportional Japanese AA, current Saitamaar16px/18px-row/pad8 native render; original451x203 legacy raster preserved separately",
+    "composition": "At left a high shallow multi-course arc descends through compact hooks and colon planes toward broad lower paper. At right repeated obliques lead from a small upper cap toward hooked lower contours and more colon patches. They face across a large white central interval. The groups retain neighboring marks and paper; their rectangles are contextual glyph selections rather than exclusive anatomical masks.",
+    "tone": "Colons form localized planes within each construction. At left changing colon-and-space courses are bounded and interrupted by obliques and hooked returns; at right a narrow upper strip and larger lower patches adjoin open paper. The upper left 三/二/≡ and lower right ≡ add local horizontal weight. No physical material, light source, measured density ramp or thinning tone band is established.",
+    "negative_space": "The large central gap separates the two hands. Within the left lower form, paper between .l, ﾉ／, ｿ and the final /…i iﾍ＿ keeps several descending exits distinct. At right, paper between upper parallel slants and inside lower hooked contours remains unfilled. No contact, grasp, object held between the hands or within-glyph ownership split is inferred from these gaps.",
+    "lod": "One11-row still; neither motion state, animation correspondence, speed, stroke order nor tested scale behavior is established.",
+    "page_heading_or_caption_text": "Original page 手・腕03（攻撃・技・負傷・特殊な手）, 汎用AA/体/手・腕. Preceding aa[249] is a different drawing, not a target caption or transferable pose label.",
+    "operator_evidence": "The operator's three-reference upload, message msg_01a261d9-e230-7821-8d8b-361adce39701 at root physical64013, includes this drawing in its right panel and asks WHAT ABOUT THESE, ALSO before discussing correction propagation. It establishes a requested reference, with no rectangles, anatomical labels or completed whole-picture approval. No exact250 event was found in the checked original swipe file; that is not an all-session absence claim.",
+    "source_authority_limit": "Legacy resK-245 text matches original aa250, not aa245. The historical render.json caption calls one hand moving and the other static and proposes a swing-arc/runtime use. Those are agent interpretations, preserved as evidence rather than adopted as observed motion or artist process. Direct reconciliation has human_decisions null. The current corrected HAND159 pinky rule is source-specific and supplies no named digit for250.",
+    "render_version_limit": "Current451x214 native uses18px pitch; original451x203 legacy uses17px pitch. Exact text and both raster versions are retained. No reason for the original raster version or revision relationship is inferred. Source gzip byte-equals checked origin/main776b725ccebb2c15e9bea9cd329f5b20084c9400."
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "left raised hand-like construction", "canonical": "human.hand", "part_of": null,
+      "bbox_px": [107, 8, 395, 206], "rows": [0, 10],
+      "spans": [
+        {"row": 0, "col0": 25, "col1": 34, "text": ",,,--─＝=-"},
+        {"row": 1, "col0": 25, "col1": 41, "text": ", x≦彡-´,-´´三二≡=-"},
+        {"row": 2, "col0": 23, "col1": 40, "text": ",xっ: ::／´,-<´ .＞´"},
+        {"row": 3, "col0": 21, "col1": 37, "text": "__x´｀ 7ノ´,-´<ノ<／"},
+        {"row": 4, "col0": 14, "col1": 38, "text": ",x-´ ｀i,--=≡: : :: ::）´."},
+        {"row": 5, "col0": 18, "col1": 36, "text": "ﾉ- i_ ∠,,, γ ｀i._／"},
+        {"row": 6, "col0": 13, "col1": 31, "text": "ノ: : :/´: : : ::ソ´"},
+        {"row": 7, "col0": 12, "col1": 32, "text": "／: : ::/: : : : : :/"},
+        {"row": 8, "col0": 10, "col1": 22, "text": "厂´｀ヽ.ゝ´｀ヽ: /"},
+        {"row": 9, "col0": 10, "col1": 21, "text": ".l　　ﾉ／　　　 ｿ"},
+        {"row": 10, "col0": 9, "col1": 22, "text": "/　／ﾉ　　　/i iﾍ＿"}
+      ],
+      "size": {"rows": 11, "width_px": 288}, "view": "raw",
+      "description": "The left hand-like grouping rises from lower open contours through bounded colon planes into long upper curved courses. Successive commas, x/≦/彡 and mixed high/low dashes cooperate with hooked ノ/< returns. It reads as a hand reference in the original upload and page context, but exact fingers and a separation between streak-like contour and motion effect are unresolved.", "uncertain": true
+    },
+    {
+      "oid": "o2", "label": "left central colon planes and turning contours", "canonical": "human.hand", "part_of": "o1",
+      "bbox_px": [118, 80, 299, 170], "rows": [4, 8],
+      "spans": [
+        {"row": 4, "col0": 20, "col1": 38, "text": "i,--=≡: : :: ::）´."},
+        {"row": 5, "col0": 21, "col1": 36, "text": "i_ ∠,,, γ ｀i._／"},
+        {"row": 6, "col0": 13, "col1": 31, "text": "ノ: : :/´: : : ::ソ´"},
+        {"row": 7, "col0": 12, "col1": 32, "text": "／: : ::/: : : : : :/"},
+        {"row": 8, "col0": 10, "col1": 22, "text": "厂´｀ヽ.ゝ´｀ヽ: /"}
+      ],
+      "size": {"rows": 5, "width_px": 181}, "view": "raw",
+      "description": "Horizontal --=≡ meets a short colon patch and ）´ return; below, i_/∠ and γ…i._／ define smaller open turns. The broader row6/7 colon field has an internal /´ then / course, with ノ/／ at its left boundary and ソ´/ at its right. The lower 厂 and paired ´｀ヽ caps turn into the open lower form. These are neighboring contour/tone contexts, without a forced palm/back or individual-digit assignment.", "uncertain": true
+    },
+    {
+      "oid": "o3", "label": "left lower paper openings and descending exits", "canonical": "human.hand", "part_of": "o1",
+      "bbox_px": [107, 152, 228, 206], "rows": [8, 10],
+      "spans": [
+        {"row": 8, "col0": 10, "col1": 22, "text": "厂´｀ヽ.ゝ´｀ヽ: /"},
+        {"row": 9, "col0": 10, "col1": 21, "text": ".l　　ﾉ／　　　 ｿ"},
+        {"row": 10, "col0": 9, "col1": 22, "text": "/　／ﾉ　　　/i iﾍ＿"}
+      ],
+      "size": {"rows": 3, "width_px": 121}, "view": "raw",
+      "description": "Two shallow ´｀ヽ turns and 厂 sit over broad lower white lanes. At left .l gives way to /; interior ﾉ／ continues toward ／ﾉ, while the right ｿ descends into /i iﾍ＿ context. Paper separates the exits rather than becoming another ink plane. Exact wrist/finger/thumb ownership and a within-glyph split are not resolved.", "uncertain": true
+    },
+    {
+      "oid": "o4", "label": "right raised hand-like construction", "canonical": "human.hand", "part_of": null,
+      "bbox_px": [249, 44, 443, 206], "rows": [2, 10],
+      "spans": [
+        {"row": 2, "col0": 48, "col1": 52, "text": "、.,、"},
+        {"row": 3, "col0": 45, "col1": 50, "text": "／//:i"},
+        {"row": 4, "col0": 46, "col1": 52, "text": ".／／/:/"},
+        {"row": 5, "col0": 43, "col1": 53, "text": ", ,／／　/:/l"},
+        {"row": 6, "col0": 39, "col1": 55, "text": "__／ヽ/7　 /::/i::l"},
+        {"row": 7, "col0": 40, "col1": 58, "text": ",ノ≡、: ::ﾉ _ノy:）/:l"},
+        {"row": 8, "col0": 29, "col1": 54, "text": ",,ノ__　 ） }:ﾉ´/: : ::ｿ/::}"},
+        {"row": 9, "col0": 26, "col1": 52, "text": ",,,,ノ: : : ::ヽ／´ ./＿:::ﾚ´U"},
+        {"row": 10, "col0": 25, "col1": 51, "text": ",x≦｀ ヽ: : /　 　 ノ´ﾉ Y: :::/"}
+      ],
+      "size": {"rows": 9, "width_px": 194}, "view": "raw",
+      "description": "The right hand-like form has parallel upper slants from a small 、.,、 cap, narrow colon/upright side context and several short hooked lower returns. Larger lower colon planes end beside broad internal paper. It remains a separate grouping across the central gap; no physical touch or grasp with the left hand is established.", "uncertain": true
+    },
+    {
+      "oid": "o5", "label": "right upper finger-like parallel courses", "canonical": "human.hand.finger", "part_of": "o4",
+      "bbox_px": [330, 44, 443, 152], "rows": [2, 7],
+      "spans": [
+        {"row": 2, "col0": 48, "col1": 52, "text": "、.,、"},
+        {"row": 3, "col0": 45, "col1": 50, "text": "／//:i"},
+        {"row": 4, "col0": 46, "col1": 52, "text": ".／／/:/"},
+        {"row": 5, "col0": 43, "col1": 53, "text": ", ,／／　/:/l"},
+        {"row": 6, "col0": 39, "col1": 55, "text": "__／ヽ/7　 /::/i::l"},
+        {"row": 7, "col0": 50, "col1": 58, "text": "_ノy:）/:l"}
+      ],
+      "size": {"rows": 6, "width_px": 113}, "view": "raw",
+      "description": "Small top punctuation gives way to ／//:i, then changing pairs of ／ and / across successive rows. A narrow colon/upright strip remains beside open shafts; the lower _ノy:） curve and outer /:l carry the turn into the larger hand. This selects a finger-like multi-course context rather than claiming a digit count, named finger, fingernail or shared-stroke split inside y.", "uncertain": true
+    },
+    {
+      "oid": "o6", "label": "right lower hooked contours colon planes and paper", "canonical": "human.hand", "part_of": "o4",
+      "bbox_px": [249, 116, 430, 206], "rows": [6, 10],
+      "spans": [
+        {"row": 6, "col0": 39, "col1": 45, "text": "__／ヽ/7"},
+        {"row": 7, "col0": 40, "col1": 58, "text": ",ノ≡、: ::ﾉ _ノy:）/:l"},
+        {"row": 8, "col0": 29, "col1": 54, "text": ",,ノ__　 ） }:ﾉ´/: : ::ｿ/::}"},
+        {"row": 9, "col0": 26, "col1": 52, "text": ",,,,ノ: : : ::ヽ／´ ./＿:::ﾚ´U"},
+        {"row": 10, "col0": 25, "col1": 51, "text": ",x≦｀ ヽ: : /　 　 ノ´ﾉ Y: :::/"}
+      ],
+      "size": {"rows": 5, "width_px": 181}, "view": "raw",
+      "description": "The shallow __／ヽ/7 turn leads into ≡/、, ） and }/ﾉ hooks; below, successive left commas and ノ bring the lower colon plane toward ,x≦. On the right, ｿ/::}, ＿:::ﾚ´U and Y: :::/ retain a separate bounded patch beside the large central opening. The exact hand surface and individual anatomical ownership remain uncertain; U/Y are preserved as shape marks, not linguistic lettering.", "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o1"], "roles": [], "plan_functions": ["contour", "continuation"], "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 25, "col1": 34, "text": ",,,--─＝=-"},
+        {"row": 1, "col0": 25, "col1": 41, "text": ", x≦彡-´,-´´三二≡=-"},
+        {"row": 2, "col0": 23, "col1": 40, "text": ",xっ: ::／´,-<´ .＞´"},
+        {"row": 3, "col0": 21, "col1": 37, "text": "__x´｀ 7ノ´,-´<ノ<／"},
+        {"row": 4, "col0": 14, "col1": 38, "text": ",x-´ ｀i,--=≡: : :: ::）´."}
+      ],
+      "bbox_px": [162, 8, 395, 98], "size": {"rows": 5, "width_px": 233},
+      "glyphs": ",,,--─＝=-; x≦彡 and 三二≡; xっ/／´ and short -</ノ< returns",
+      "description": "The upper left shallow arc uses mixed comma/dash heights before the denser x≦彡 and 三二≡ courses. Neighboring row2 turns with っ/／´ and short -<´; row3 brings __x and 7ノ toward successive <ノ<／ returns. Row4's --=≡ and ）´ join a lower local colon plane. Native ink heights and proportional spacing make these changing courses cooperate; they are not repeated identical slash cells. The curved/streak-like group reads with the hand, but its exact division into digit contour, hatch and motion effect remains uncertain. No effect_line, physical swing or moving-hand state is assigned.",
+      "skill_references": [
+        "glyphs-materials-tone.md §4.4 Line and material combinations, neighboring rows/endpoints/ink-height and weight: compare this actual comma/dash, ≦彡/三二≡ and hooked-return succession.",
+        "sparse-line-rules.md §2 Spell a line as a run and §3 Uprights, slants and rounds: the useful observation is a cooperating curved course with turns, not independent slash picks.",
+        "art-construction.md §2.1 Observation, construction and mark hierarchy: separate visible curved construction from unresolved motion/anatomical interpretation. The old resK245 agent caption's swing claim is not original operator approval."
+      ],
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o2", "o1"], "roles": [], "plan_functions": ["contour", "continuation", "bounded_tone", "protected_negative_space"], "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 4, "col0": 20, "col1": 38, "text": "i,--=≡: : :: ::）´."},
+        {"row": 5, "col0": 21, "col1": 36, "text": "i_ ∠,,, γ ｀i._／"},
+        {"row": 6, "col0": 13, "col1": 31, "text": "ノ: : :/´: : : ::ソ´"},
+        {"row": 7, "col0": 12, "col1": 32, "text": "／: : ::/: : : : : :/"},
+        {"row": 8, "col0": 10, "col1": 22, "text": "厂´｀ヽ.ゝ´｀ヽ: /"}
+      ],
+      "bbox_px": [118, 80, 299, 170], "size": {"rows": 5, "width_px": 181},
+      "glyphs": "--=≡ colon plane ）´; i_ ∠,,, γ ｀i._／; ノ/／ around : : :/´ and : : ::/ courses; 厂´｀ヽ.ゝ´｀ヽ",
+      "description": "The short row4 colon patch stops against ）´, below a --=≡ run. Row5 changes to compact i_/∠ and γ…i._／ turns with open paper. The broader row6/7 colon planes then lie between a left ノ→／ boundary and right ソ´→/ exit; an internal /´→/ divides the neighboring stippled contexts. The lower 厂 and two ´｀ヽ turns stop that plane above the broad pale openings. Colon placement is bounded surface tone against paper; changing field width and abrupt stops alone do not establish the defined thinning tone_mid role. Exact material and palm/back assignment are unresolved.",
+      "skill_references": [
+        "glyphs-materials-tone.md §4.4 Line and material combinations and §8 Mark-purpose test: here colons form bounded interior planes, while /´, / and hooked outer marks carry contour/turn information.",
+        "proportional-sjis.md §15.7 items2–3, state a tone group's depictive function/owner and make its boundary or transition legible: compare the local colon fields against preserved lower openings; no measured material-density or physical-light result is claimed.",
+        "construction-examples.md Worked multi-row constructions, Hand: web recesses and paper beside the pinky: carry over the need to inspect tone versus paper and neighboring courses, not HAND159's source-specific named pinky. This original upload gives250 no anatomical correction."
+      ],
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o3", "o1"], "roles": ["opening_paper_gap"], "plan_functions": ["contour", "continuation", "protected_negative_space"], "field_tone": [],
+      "spans": [
+        {"row": 8, "col0": 10, "col1": 22, "text": "厂´｀ヽ.ゝ´｀ヽ: /"},
+        {"row": 9, "col0": 10, "col1": 21, "text": ".l　　ﾉ／　　　 ｿ"},
+        {"row": 10, "col0": 9, "col1": 22, "text": "/　／ﾉ　　　/i iﾍ＿"}
+      ],
+      "bbox_px": [107, 152, 228, 206], "size": {"rows": 3, "width_px": 121},
+      "glyphs": "厂/´｀ヽ paired turns above .l paper ﾉ／ paper ｿ, then / paper ／ﾉ paper /i iﾍ＿",
+      "description": "Row8's shallow turns lead into the open lower form. At left .l continues down to /; the neighboring ﾉ／ becomes ／ﾉ, while the far-right ｿ is followed by the /i iﾍ＿ course. Broad paper between these descents keeps exits legible and leaves the lower hand unfilled. This is an actual opening/paper grouping, not another colon plane or a complete isolated digit. The l/i marks are shape components. Exact thumb, wrist and shared-stroke anatomical ownership remain unresolved; intact glyph selection is retained.",
+      "skill_references": [
+        "glyphs-materials-tone.md §4.3 Alphanumerical distraction and §4.4 Line and material combinations: l/i act as shape marks beside the actual hooked/slant courses and protected paper, not a readable caption.",
+        "construction-examples.md Split-stroke ownership and Worked multi-row constructions, Hand: web recesses and paper beside the pinky: inspect adjoining paper and neighboring courses before assigning ownership; no source159 digit name or proven within-glyph split transfers here.",
+        "proportional-sjis.md §15.3 Metric model and §15.4 Whitespace law: the different spaces preserve the lower lanes at native advances; scalar intervals are not equal-width cells."
+      ],
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p4", "depicts": ["o5", "o4"], "roles": [], "plan_functions": ["contour", "continuation", "bounded_tone", "protected_negative_space"], "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 2, "col0": 48, "col1": 52, "text": "、.,、"},
+        {"row": 3, "col0": 45, "col1": 50, "text": "／//:i"},
+        {"row": 4, "col0": 46, "col1": 52, "text": ".／／/:/"},
+        {"row": 5, "col0": 43, "col1": 53, "text": ", ,／／　/:/l"},
+        {"row": 6, "col0": 39, "col1": 55, "text": "__／ヽ/7　 /::/i::l"},
+        {"row": 7, "col0": 50, "col1": 58, "text": "_ノy:）/:l"}
+      ],
+      "bbox_px": [330, 44, 443, 152], "size": {"rows": 6, "width_px": 113},
+      "glyphs": "、.,、 over ／//:i and .／／/:/; , ,／／ paper /:/l; __／ヽ/7 and /::/i::l; _ノy:）/:l",
+      "description": "The small punctuation cap gives way to several sloping courses: ／// at row3, .／／/ at row4 and , ,／／ beside a separate /:/l strip at row5. Their distinct horizontal positions and paper lanes continue into the compact __／ヽ/7 turn and narrow /::/i::l strip. At row7 _ノy:） bends into the lower context, while /:l remains at the outside. The narrow colon planes have actual side courses and nearby paper, rather than a generic all-over hatch. This reads as finger-like upper construction without an exact digit segmentation, nail claim, material boundary or proven split within y.",
+      "skill_references": [
+        "sparse-line-rules.md §2 Spell a line as a run and §3 Uprights, slants and rounds: examine successive slant positions and their lower hooked turns together, retaining the narrow paper lanes.",
+        "glyphs-materials-tone.md §4.4 Line and material combinations and §8 Mark-purpose test: distinguish the / and i/l contour courses from local colon tone; a narrow bounded strip is not automatically a thinning band.",
+        "art-construction.md §3 Split-stroke ownership and construction-examples.md Split-stroke ownership: intact y and neighboring _ノ/） are recorded without assigning different parts of y to named anatomical structures. Operator right-panel reference request does not establish that split."
+      ],
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p5", "depicts": ["o6", "o4"], "roles": ["opening_paper_gap"], "plan_functions": ["contour", "continuation", "bounded_tone", "protected_negative_space"], "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 6, "col0": 39, "col1": 45, "text": "__／ヽ/7"},
+        {"row": 7, "col0": 40, "col1": 58, "text": ",ノ≡、: ::ﾉ _ノy:）/:l"},
+        {"row": 8, "col0": 29, "col1": 54, "text": ",,ノ__　 ） }:ﾉ´/: : ::ｿ/::}"},
+        {"row": 9, "col0": 26, "col1": 52, "text": ",,,,ノ: : : ::ヽ／´ ./＿:::ﾚ´U"},
+        {"row": 10, "col0": 25, "col1": 51, "text": ",x≦｀ ヽ: : /　 　 ノ´ﾉ Y: :::/"}
+      ],
+      "bbox_px": [249, 116, 430, 206], "size": {"rows": 5, "width_px": 181},
+      "glyphs": "__／ヽ/7; ,ノ≡、 and _ノy:）; ） }:ﾉ´ beside /: : ::ｿ/::}; colon plane ヽ／´ and ＿:::ﾚ´U; Y: :::/",
+      "description": "The row6 __／ヽ/7 course turns into the small ≡/、 and ）/} hooked courses below. On the left of this lower group, commas and ノ step outward toward the lower ,x≦; its colon plane terminates beside ヽ／´ then ヽ…/. On the right, ｿ/::}, ＿:::ﾚ´U and Y: :::/ keep another bounded patch beside a broad central opening. Short ノ´ﾉ at the bottom and the earlier ） }:ﾉ´ remain separated by paper, so this is a contextual lower hand construction rather than a single solid mask. The opening and tone contrast are visible; named digits, palm/back, material, physical touch and a split inside Y are not established.",
+      "skill_references": [
+        "glyphs-materials-tone.md §4.4 Line and material combinations and §8 Mark-purpose test: compare local colon planes, turning hooks and the unfilled central opening; bounded tone is distinct from a depicted material boundary or measured shadow.",
+        "proportional-sjis.md §15.6 Letters as shapes and §15.3–15.4 metric/whitespace law: U/Y and mixed spaces contribute shape and positioning here, without making linguistic lettering or equal-width cells.",
+        "structural-line-selection.md Relationship map before glyphs and Attachment is not construction: neighboring course/turn/paper relationships are documented directly; overlapping context rectangles and the old moving/static caption do not prove physical hand-to-hand contact or motion."
+      ],
+      "operator_rect": null, "uncertain": true
+    }
+  ],
+  "operator_links": [], "relations": [], "temporal_candidates": [], "vocabulary_gaps": [],
+  "uncertain": [
+    "Exact handedness, digit names/count, palm versus back, wrist boundaries and camera are unresolved.",
+    "Upper left curved/streak-like courses do not establish a moving hand or a separable motion-effect object; old agent caption's moving/static and swing claims are not adopted.",
+    "No physical contact/grasp between the two hands is visible across the broad central gap; no named held object is assigned.",
+    "Intact y/Y and other multi-stroke marks are preserved without a proven within-glyph anatomical split.",
+    "No exact250 event in the checked swipe file does not establish historical absence from all sessions; the current upload is a reference request rather than a completed approval."
+  ],
+  "review": {
+    "parallel_hand": {
+      "date": "2026-12-10", "worker": "Codex parallel /root/author_train_185, native apply_patch", "result": "Manual candidate awaiting a different independent exact-hash reviewer; no self-approval or canonical integration.",
+      "changes": [
+        "Exclusive transferred250 reservation; exact canonical/all continuation/inbox and actual Claude Write/Edit collisions checked before authoring. Other authors'183/203 and all concurrent drafts preserved.",
+        "Personally opened original operator three-hand upload, full native451x214, original451x203 legacy, direct unmarked overlay and full2x overlay plus two explicitly bounded3x crops; direct tiny overlay preview is not treated as full observation. All11 complete rows and scalar addresses personally read.",
+        "Originalaa250/neighbor249/page/reconciliation/agent caption/currentowner/upstream bytes inspected. Original raw text matches resK245, not aa245. Operator request and historical agent claims have separate authority; no original rectangles or anatomical approval invented.",
+        "Fresh current corrected installed skill copies read, including full construction-examples/rounded-constructions/structural-line-selection/proportional-sjis/glyphs-materials-tone and current index, plus applicable annotation/source/falsifier context. Current HAND159 correction queried and kept source-specific; no pinky/thumbnail propagation assumed for250.",
+        "Native handwritten manual-intervals note precedes read-only endpoint measurement. Entire groups/labels/exact spans/neighboring construction are hand-written here after completed native images. Scripts only render/crop/measure supplied endpoints/project/validate/replay, never select semantic groups or generate/edit semantic source.",
+        "No canonical, global metadata, helper, guard, skill, collector, gallery builder, staging or commit mutation by this candidate."
+      ]
+    }
+  }
+}

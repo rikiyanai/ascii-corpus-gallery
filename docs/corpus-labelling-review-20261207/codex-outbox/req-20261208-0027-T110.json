@@ -1,0 +1,49 @@
+{
+  "request_id": "req-20261208-0027-T110",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:110",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0110.json",
+  "annotation_sha256": "b148273df1fa4d37d197131825d51d84f3b47a9944e69fa76cba6bb5ee48233f",
+  "reviewed_at": "2026-12-08T14:13:12.024242+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. Sheet/scene framing, sun/cloud readings, box/house, small-cat pose, bug anatomy, floating marks and scattered grass/ground texture are interpretations, with explicit uncertainty retained. Operator bird/bug identities and bare GOOD are limited to their exact selected glyphs. No timing, motion path or LOD-transition proof.",
+  "resolved": [
+    "T110-M1: whole-sheet label now puts characters below the quote-mark line and flower further below.",
+    "T110-M2: tuft description now places rows20/21/24 below the row17 line among characters, with no invented contact."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0110.png",
+    "native_image_sha256": "3488421e792c70fface0a992042d068f27f9f37217633c462f482e1e4b6ad05b",
+    "directly_viewed": "Personally opened full native636x520 image and original three-rectangle overlay; read all28 complete exact rows and all29 objects/11 passages with every span/semantic field, relations, uncertainties and operator links. Initial large record output truncated centrally; separately read all omitted objects/passages including o18 and o19..27. Opened req0026 exact-hash boxed screenshot. For req0027 verified identical native hash, exact two-field-only diff and two native Edit byte reproduction, then personally opened updated boxed screenshot. Unchanged visual findings explicitly carried forward.",
+    "construction": "Upper sun has ring centre and8 radial directions; lower sun retains its absent upper spokes as a different partial construction. Three scalloped cloud bars retain their whole caps/ends/returns, birds their tiny arc-dot-arc runs, diamonds their isolated paper. Foliage block and trunk continue down the left edge. Box cat, separate sitting/lying small cats and repeated two larger cat bodies are recognizable distinct constructions; the small cats are separated by row22 paper/ground ticks. Flower is below all characters; row17 repeated quotes sits above them. Floating marks now have separate children and uncertain identities; scattered tuft/ground textures may remain explicitly disclosed multi-cluster texture groups.",
+    "operator_scope": "Original L109 yes/empty note and GOOD/PERFECT BIRD /PERFECT BUG verbatim texts including trailing spaces compared with original event. p1 combines sun plus first diamond as the selected group; p2 preserves the two birds; p3 preserves infinity and tilde with blank margin cells not promoted to objects. No whole-object or whole-sheet approval inferred from rectangles."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected every root producing call14:06:48.673Z through14:09:28.089Z. Full native image/rows and complete annotation in parts precede22 successful native Edits. Exact in-memory replay of those Edits from committed pre-pass bytes reproduces req0026 hash. Shell scripts only read/check/measure explicit manually entered ranges/render/hash or wait. No semantic script writes/generation and no new agents in this pass.",
+    "correction": "Root read exact rejection14:11:20.541Z and made two native Edits14:11:23.603Z/14:11:25.398Z. Exact replay reproduces req0027 SHA; structured comparison shows only o1 label and o18 description changed. All groups/spans/extents/operator text/uncertainties unchanged.",
+    "checks": "All own-span bboxes/sizes match glyph map and group extents match descendants. Read-only validators confirm source consistency/selected glyph membership and437 ink cells accounted for; mechanical checks separate from visual judgement."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 437,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0027-T110/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0027-T110/boxed-view.html",
+    "boxed_view_sha256": "4d78b0476384269a2f0e8b35f81da41836b8c0b7f49f1a34d3a906a145e778eb",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T110.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T110-req0027.png",
+    "previous_decision": "req-20261208-0026-T110"
+  },
+  "next_action": "Merge only this exact source/decision through merge-reviewed. Continue next pending piece in saved serial plan; native full image/rows, hand edits, boxed/hash ping and wait. No agents or semantic script generation/writes."
+}

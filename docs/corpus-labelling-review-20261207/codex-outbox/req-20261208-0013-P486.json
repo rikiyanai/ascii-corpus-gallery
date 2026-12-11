@@ -1,0 +1,45 @@
+{
+  "request_id": "req-20261208-0013-P486",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:486",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0486.json",
+  "annotation_sha256": "f64c8a1ca6afc78a9d4d9e1625a6e35f9fa2a3429589abc9f1cfeaf0718e801c",
+  "reviewed_at": "2026-12-08T13:06:16.816815+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only; ambiguous facial marks and lower form remain interpretations. No playback or LOD-transition proof.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0486.png",
+    "native_image_sha256": "dc982365b19e02352bce170fef5641b3d659a1257c6caa54d721fd5c5b021c2c",
+    "directly_viewed": "Opened full native P486, original operator-rect overlay and exact-hash boxed P486-req0013.png. Read complete record and all11 source rows/spans. Crown/tuft/taper, rounded cap, ○/∧ row, three interior marks, bounded dot field, lower-left step, right diagonal and long dotted lower edge agree with their stored groups.",
+    "operator_scope": "Original L1218 has yes verdict, empty top note and exact CONTOUR/GLYPH CHOICE GOOD label including trailing space. The123x33 rect at50,176 selects the complete glyphs of rows9..10, including tone and outline. p10 preserves the selected group without imposing a whole-object boundary; the proposed reason for praise is explicitly inference.",
+    "hierarchy": "The row10 lower edge is visually connected to the overall figure but is outside the torso object ending at row9. Root preserves every glyph while recording it as uncertain part of the whole, attached to torso. Closure versus leg/foot alternatives remain explicit; no mechanical clipping or new segmentation.",
+    "source_comparison": "Read original aa485/487 page values:485 differs only9..10;487 only6..8.487 mirror-box/bracket comparison is explicitly text-only. Same crown/cap ranges and453 identification source were personally checked against originals in the preceding P484 review and are unchanged here. Playback order/timing remains unestablished."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Read actual root native image/row/full-record Reads13:02:23..24Z, crop command and native crop Read, all subsequent hand Edits and source/metric checks through req0013. bb.py/v.py are existing read-only validators and renderer only displays stored spans. No script generated/edited semantic labels or spans, and no agents were dispatched. The hierarchy repair was a native Edit assessed here by eye, not accepted solely from containment checks.",
+    "specific_checks": "Independently checked each stored bbox/width against its actual glyph spans, native dimensions, original selection and raw rows. No dimension mismatch found. Historical worker acceptance/self-report is not used as proof."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 147,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "meaning": "Supporting source validation only; direct visual review supplies judgement."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0013-P486/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0013-P486/boxed-view.html",
+    "boxed_view_sha256": "fe6bfcfa4601530ba63314aa49e809b8c635a1db8354a846fdc7d3be2e90251f",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P486.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P486-req0013.png",
+    "operator_overlay_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0486.operator-rects.png"
+  },
+  "next_action": "Merge only this approved source/decision via merge-reviewed, then continue next ONE piece by root native full image/row reading and manual Edits, boxed/hash request and wait. No agents, batch labelling or script semantic writes."
+}

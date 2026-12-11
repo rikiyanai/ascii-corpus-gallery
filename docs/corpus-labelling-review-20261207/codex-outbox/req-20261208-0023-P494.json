@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261208-0023-P494",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:494",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/7a9ec108-0494.json",
+  "annotation_sha256": "7fed1ce9b3ae440daa788ee9123c8f72d9b93f9f42a551dd0214e81ad6560d54",
+  "reviewed_at": "2026-12-08T13:59:20.444181+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. Tucked-berry/shared-contour readings and the uncertain diagonal stem/shading run retain alternatives. Size descriptions measure this drawing; no temporal coherence or LOD-transition behavior is established.",
+  "resolved": [
+    "D1: lower E cap/left flank/fork/return now coherent; D/H neighbors and genuine shared-divider participation described.",
+    "D2: tucked partial berry o27 distinguished from K/N/L and shared ./ seam described; sixteen-berry reading includes the uncertain partial unit.",
+    "D3: diagonal double-tick run o26 represented separately with stem/shading alternatives; universal one-highlight wording removed.",
+    "M1-M3: p6 now depicts o27 and both selected-passage context descriptions match their corrected membership arrays."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0494.png",
+    "native_image_sha256": "8690662f39b2625048a1d6e47f8d47d4d68fa7cc905c140ad16d368469c3dee4",
+    "directly_viewed": "Personally opened full native P494, original operator rectangle overlay, all18 complete exact rows, initial full boxed view and enlarged native sprig/right crop. Read all original objects, passages, relations, operator links and uncertainties; read every changed field on req0022. Opened exact-hash req0022 boxed view and fresh5x lower-centre native crop, comparing E cap/flank/fork/base and diagonal continuity. For metadata-only req0023 verified unchanged native hash, exact three-field semantic diff and three-Edit byte reproduction, then personally opened updated boxed screenshot. Unchanged visual observations explicitly carried forward.",
+    "construction": "Proportional rings cooperate through shared caps, forked contacts and returns around paper interiors. E has its visible whole cap/flank/fork/base; neighboring D/H turns are distinguished. Right tucked partial ring has its own inner mark and neighboring shared seam. Central double-tick continuation is kept separate from the small C2 ring without asserting certainty about anatomical identity. Outer tick marks stay outside berry I.",
+    "operator_scope": "L1226 exact yes/empty note and all verbatim rectangle notes retained including trailing spaces. All three original selected passage spans unchanged. r1/r3 judgments apply only to selected glyphs; r2 remains unlabelled location only. Historical other-project transfer note is provenance, not an instruction to write another repository."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected all actual producing calls for initial req0021 and correction through13:52:49.045Z: full native/rows and fresh crop Reads precede native Edits. Every successful req0022 correction Edit replayed in memory reproduces annotation hash exactly (34 edits). For req0023 inspected all calls13:57:02..20: three native Edits and only read-only validation/render/hash and inbox write. No semantic script generation/writes and no agent dispatch in this serial pass.",
+    "revision_integrity": "req0023 differs from preserved req0022 only by p6 depicts gaining o27 and the two exact context description fixes. All objects, spans, groups, extents, original operator text, relations and uncertainties unchanged. Exact three-Edit replay reproduces approved SHA.",
+    "checks": "Read-only validators clean; all own-span object/passage bboxes and sizes match native glyph geometry. Group descendant extents and operator selections checked. These checks do not replace visual judgement."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 287,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0023-P494/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0023-P494/boxed-view.html",
+    "boxed_view_sha256": "791c23424d71e4a754f9340af4e7a7983f57e1e8c94796f562534e153618c3f8",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P494.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P494-req0023.png",
+    "lower_centre_crop_path": "docs/corpus-labelling-review-20261207/visible-annotations/P494-lower-centre-req0022.png",
+    "previous_decision": "req-20261208-0022-P494"
+  },
+  "next_action": "Merge only this exact source/decision via merge-reviewed. Continue next pending piece in saved serial plan; native full image/rows, hand edits, boxed/hash request and wait. No agents or semantic script generation/writes."
+}

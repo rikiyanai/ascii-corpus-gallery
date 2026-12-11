@@ -1,0 +1,120 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:19",
+ "aliases":["E #19","bakuhatsu-kemuri/resK-19"],
+ "inspected":{"view":"raw","native_size_px":[563,502],"legacy_size_px":[563,475],"complete_rows":27,"original_operator_event":1637,"numeric_entities":0},
+ "native_size":{"rows":27,"width_px":563,"height_px":502},
+ "whole_picture":{
+  "caption":"A dense comic explosion graphic: a broad base of angular bands feeds a long diagonal fan toward the upper right, with horizontal double-stroke hatching, dotted pale strips and interrupted slant courses. A narrow pointed feature rises to its left, while separated diamond-like and other angular accents surround the mass. The exact substance, physical fragments, narrow feature and explosion mechanism are unresolved.",
+  "medium":"Original proportional Japanese AA, newly rendered in Saitamaar16px/18px rows/pad8; legacy view has17px rows and identical text.",
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"Diagonal graphic organization is visible. The still does not establish a calibrated 3D camera, ground plane, physical flow vector or direction of travel."},
+  "composition":"The upper-right fan contrasts long slants and double horizontal strokes with the open upper-left paper. Narrow upright courses and pointed ∧/∨ turns stand left of the main fan. The base spreads horizontally into angular caps, notches and punctuation bands. Rectangles select contextual glyph groups and can include adjacent ink; they are not whole-object boundaries, exclusive material masks or operator selections.",
+  "tone":"Repeated 二/ﾆ supply paired horizontal strokes, interrupted by slash courses, kana-shaped turns and dotted intervals. Lower punctuation changes from low commas to paired colon dots, alternating semicolon/comma rows and wider paper. Those fields organize the graphic mass; no measured ink-density ramp, illumination, opacity or constant physical material is inferred.",
+  "negative_space":"Paper intervals separate the pointed left feature from the diagonal fan, keep angular fragment interiors legible and interrupt the basal bands. Dotted strips retain much lighter paper than the repeated 二 fields. The longest streaks end as complete glyphs above padding; neither literal source clipping nor continuation outside the picture is established.",
+  "subjects":["comic explosion graphic","diagonal hatched fan","unresolved narrow pointed feature","separated angular particle-like accents"],
+  "subjects_canonical":["effect.explosion"],
+  "source_notes":"Original page 爆発・煙, path 汎用AA/エフェクト/爆発・煙, aa0【爆発】. Original operator event1637 is whole NO with empty note and no rectangles. No reason or locally approved construction is supplied. Historical agent caption calls the fan fire/smoke, the narrow feature a toppling spire, the fragments flying debris and small circles sparks, then proposes upstream/downstream Y8 runs and animation. These physical identities, directions, original-production and runtime prescriptions are not adopted. Explosion is the contextual comic-effect reading, not a claim that every band depicts a specific substance or physical component.",
+  "lod":"One27row still, no observed same-subject scale sequence, ordered animation, removal comparison, original artist process or renderer result."
+ },
+ "objects":[
+  {"oid":"o1","label":"diagonal explosion graphic with dense angular base","canonical":"effect.explosion","uncertain":true,"alternatives":["stylized explosive burst","directional graphic effect of unresolved physical substance"],"part_of":null,"view":"raw","bbox_px":[41,62,548,494],"size":{"rows":24,"width_px":507},"description":"Contextual sample across the fan, pale interruptions, left pointed courses and broad base. The comic explosion reading agrees with the original section and graphic organization; it does not identify fire, opaque smoke, a ground surface, an emitting body or actual travel. The selector is not a complete exterior or exclusive ink mask.","spans":[
+   {"row":3,"col0":37,"col1":47,"text":"、　　、`　　／_-"},
+   {"row":6,"col0":35,"col1":64,"text":",//................_-二/.....／"},
+   {"row":10,"col0":30,"col1":59,"text":"/......././....|...._-二／/二/／／"},
+   {"row":14,"col0":14,"col1":52,"text":"∨ |　 |.. n|　∧　/../....ｒりィち､二二二二/　　　／／／"},
+   {"row":18,"col0":18,"col1":44,"text":"|　∨　∧......|/二二二二二二イィオイ二/／"},
+   {"row":21,"col0":14,"col1":67,"text":"入,,,,,,,,,,/＾>/￣>二........_-ﾆ二/二＼／二: : : . . .　　-ﾆ二丶´"},
+   {"row":24,"col0":8,"col1":59,"text":"/￣￣＼: : . . . . .＼{: ; . ; , ;>＼＿斗ﾆ二イ二爪、: : 斗=へ、　 ＿"},
+   {"row":26,"col0":3,"col1":45,"text":"_ノ二/：。：。：{￣￣ ｒ―――＜二／ﾆ/＿斗二二/二二二二二二二二ﾆ=--__￣"}
+  ]},
+  {"oid":"o2","label":"narrow left pointed feature with changing paired sides","canonical":"uncertain","uncertain":true,"alternatives":["narrow graphic spike within the burst","unresolved upright fragment or streak"],"part_of":null,"view":"raw","bbox_px":[202,134,279,368],"size":{"rows":13,"width_px":77},"description":"An isolated comma begins a short upright tip; |i, and ||| develop into separated side strokes around paper. Lower dot and 二 courses enter the interval, then ∧/∨ and slants carry it into neighboring angular bands. This is a visible narrow construction, not an identified building, spire, limb or toppling object.","spans":[
+   {"row":7,"col0":19,"col1":20,"text":"、"},
+   {"row":8,"col0":20,"col1":23,"text":"|i,"},
+   {"row":9,"col0":19,"col1":22,"text":"|||"},
+   {"row":10,"col0":20,"col1":24,"text":"|| |"},
+   {"row":11,"col0":20,"col1":23,"text":"|　|"},
+   {"row":12,"col0":19,"col1":27,"text":"|......|"},
+   {"row":13,"col0":18,"col1":24,"text":"|...ﾆ|"},
+   {"row":14,"col0":19,"col1":25,"text":"|.. n|"},
+   {"row":15,"col0":18,"col1":26,"text":"∧...二|二∨"},
+   {"row":16,"col0":19,"col1":24,"text":"∧二∨ ∧"},
+   {"row":17,"col0":21,"col1":24,"text":"∧二∨"},
+   {"row":18,"col0":22,"col1":30,"text":"∧......|"},
+   {"row":19,"col0":22,"col1":30,"text":"∨......∨"}
+  ]},
+  {"oid":"o3","label":"separated angular particle-like accent groups","canonical":"effect.particle","uncertain":true,"alternatives":["diagrammatic flying-fragment cues","angular graphic accents with unresolved material"],"part_of":null,"view":"raw","bbox_px":[63,242,478,440],"size":{"rows":11,"width_px":415},"description":"A large two-row diamond at left, a smaller open angle pair, a |/| chip-like cue, short hatched polygon and single ◇ marks are isolated by paper. The grouped selector links analogous accents rather than one continuous physical object. Exact rock, metal, glass, sparkle, trajectories and impact timing are not established.","spans":[
+   {"row":13,"col0":5,"col1":7,"text":"／＼"},
+   {"row":14,"col0":5,"col1":8,"text":"＼／゜"},
+   {"row":17,"col0":9,"col1":12,"text":"〈 〉"},
+   {"row":18,"col0":12,"col1":17,"text":"|/|　◇"},
+   {"row":20,"col0":9,"col1":14,"text":"///->"},
+   {"row":21,"col0":9,"col1":13,"text":"＼／ ◇"},
+   {"row":23,"col0":70,"col1":74,"text":"、,、◇"}
+  ]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["gesture","contour","bounded_tone","protected_negative_space"],"field_tone":["hatching","stipple_dots","bounded_tone"],"view":"raw","bbox_px":[317,8,548,260],"size":{"rows":14,"width_px":231},"glyphs":"isolated _/、`/、、、 and slants; // and ／; dotted strips; _- and 二/ﾆ horizontal pairs","operator_rect":null,"uncertain":true,"description":"At0–3 the diagonal gesture breaks into low underscore, comma/backtick and separated full slants rather than one closed tip. Rows4–6 place narrow // alongside full ／, a long low-dot strip and a stepped _- entry into 二. Rows7–10 widen the repeated horizontal pairs toward the lower left while slash courses bound or interrupt the lighter dotted strips; their scalar lengths alone are not physical widths in this font. Rows11–13 interleave | and full/narrow slashes with short paper intervals, dot strips and the broader 二/ﾆ band. Read the slanted outer gesture and changing interior bands together: the main course is diagonal even though much of its ink is horizontal. Compare glyphs-materials-tone.md §4.4 for neighboring in-box ink and edge character, proportional-sjis.md §15.3–4/§15.6 for actual advances and drawing use of 二/ﾆ, and §15.7items2–3 for owner-bound fields and contextual interruptions. This is not proof of a flow direction, a pure hollow smoke lobe, measured density or the historical caption's upwind/downstream mechanism. Operator1637NO supplies no local endorsement.","spans":[
+   {"row":0,"col0":48,"col1":49,"text":"_"},
+   {"row":1,"col0":48,"col1":50,"text":"、`"},
+   {"row":2,"col0":42,"col1":48,"text":"、、、 ／、"},
+   {"row":3,"col0":37,"col1":47,"text":"、　　、`　　／_-"},
+   {"row":4,"col0":36,"col1":49,"text":"//　／　　 ／ _- ／"},
+   {"row":5,"col0":35,"col1":57,"text":".//／　.............._-／"},
+   {"row":6,"col0":35,"col1":64,"text":",//................_-二/.....／"},
+   {"row":7,"col0":34,"col1":55,"text":"//....._-...._二二/..／,"},
+   {"row":8,"col0":37,"col1":56,"text":"./...._-~..._ 二二/／／"},
+   {"row":9,"col0":40,"col1":63,"text":"/.../....._-_.._二二-/..／"},
+   {"row":10,"col0":40,"col1":59,"text":"/....|...._-二／/二/／／"},
+   {"row":11,"col0":47,"col1":61,"text":"|._--／　/二/..／/"},
+   {"row":12,"col0":43,"col1":63,"text":"|.../|-／......./二/／／"},
+   {"row":13,"col0":38,"col1":55,"text":"/........／二二二ﾆ/ ／"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4; §4.6 item5","application":"Full/narrow slants, low dots/underscores and horizontal pairs are read across actual neighboring rows, not independently fitted as one character per diagonal segment."},{"source":"proportional-sjis.md","section":"§15.3–4; §15.6; §15.7 items2–3","application":"Native advances and whitespace organize the fan; 二/ﾆ are drawing hatching here. Dot/hatch fields have identifiable graphic context without establishing physical substance or measured density."},{"source":"annotation-evidence.md","section":"Annotation evidence and transfer boundaries","application":"Whole1637NO without note/rectangle is preserved without inventing a rejection reason or technique approval."}]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"plan_functions":["contour","continuation","opening","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots","hatching","bounded_tone"],"view":"raw","bbox_px":[202,134,279,368],"size":{"rows":13,"width_px":77},"glyphs":"、 over |i, / ||| / || | / |　|; |......| / |...ﾆ| / |.. n|; lower ∧ 二 ∨ and paper","operator_rect":null,"uncertain":true,"description":"A small comma at7 precedes |i, at8 and three narrow upright strokes at9. At10 the right stroke is separated from the paired left strokes; at11 a fullwidth paper interval lies between two bars. Row12 holds low dots between the bars, row13 adds a short ﾆ beside dots and row14 a small n-shaped bend. At15–19 the construction changes to pointed ∧/∨ turns and 二 cross-courses, with dotted paper between neighboring arms; it is no longer simply a constant-width upright shaft. Those lower contexts connect the narrow feature visually to the surrounding burst without identifying a falling spire or measured attachment topology. Compare glyphs-materials-tone.md §4.4 for the actual tip-to-side-to-turn relationship and proportional-sjis.md §15.1.3/§15.6 for |i and n as drawing strokes in this occurrence, not lexical text. Art-construction.md §2.1 requires this positive course and its paper to be considered jointly. No upright is being proposed as a generic rounded flank, and no anatomy or architectural identity is assigned.","spans":[
+   {"row":7,"col0":19,"col1":20,"text":"、"},
+   {"row":8,"col0":20,"col1":23,"text":"|i,"},
+   {"row":9,"col0":19,"col1":22,"text":"|||"},
+   {"row":10,"col0":20,"col1":24,"text":"|| |"},
+   {"row":11,"col0":20,"col1":23,"text":"|　|"},
+   {"row":12,"col0":19,"col1":27,"text":"|......|"},
+   {"row":13,"col0":18,"col1":24,"text":"|...ﾆ|"},
+   {"row":14,"col0":19,"col1":25,"text":"|.. n|"},
+   {"row":15,"col0":18,"col1":26,"text":"∧...二|二∨"},
+   {"row":16,"col0":19,"col1":24,"text":"∧二∨ ∧"},
+   {"row":17,"col0":21,"col1":24,"text":"∧二∨"},
+   {"row":18,"col0":22,"col1":30,"text":"∧......|"},
+   {"row":19,"col0":22,"col1":30,"text":"∨......∨"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4","application":"The narrow upright tip, changing side spacing and lower pointed turns make one contextual sequence; no glyph-name rule resolves the physical feature."},{"source":"proportional-sjis.md","section":"§15.1.3; §15.6","application":"The |i/n/二 occurrences function as graphic strokes and hatch in the inspected source; this is not a universal alphanumeric exemption."},{"source":"art-construction.md","section":"§2.1","application":"Actual interior paper, dots and side turns are recorded together without filling all gaps or inventing anatomy."}]},
+  {"pid":"p3","depicts":["o1"],"roles":[],"plan_functions":["contour","bounded_tone","protected_negative_space"],"field_tone":["hatching","stipple_dots","bounded_tone"],"view":"raw","bbox_px":[235,260,470,404],"size":{"rows":8,"width_px":235},"glyphs":"ｒりィち､ / ｒィイ / }〉 / ｒイ（ against dot strips, 二 fields, イィオイ and `ﾏ; lower ＼／ interruption","operator_rect":null,"uncertain":true,"description":"Rows14–17 change the lighter strip's left edge from slash into ｒりィち､, then ｒィイ and another ｒりィち, before ｒイ（ turns into a longer dotted interval. Its right side changes through }〉, slash and -= into repeated 二. Row18 replaces much of that dot strip with a horizontal 二 course and the multi-stroke イィオイ turn; at19 the low-dot interval opens again beside a small backtick/ﾏ notch. Rows20/21 retain the long dotted strip but interrupt the horizontal hatch with opposing ＼／ strokes. Thus dots, complex glyph turns and two-stroke hatch describe unequal interlocking graphic bands, not a uniform slab or a readable kana word. Compare proportional-sjis.md §15.1.3/§15.6 for occurrence-level drawing use, glyphs-materials-tone.md §4.4 for the complete turn/spacing/weight relationship and §8 Mark-purpose test for the bounded lighter strip within o1. This record does not assign separate hidden forms to individual kana strokes or infer original artist tooling; construction-examples.md Split-stroke ownership requires specific evidence before such an assignment.","spans":[
+   {"row":14,"col0":28,"col1":46,"text":"/../....ｒりィち､二二二二/"},
+   {"row":15,"col0":27,"col1":50,"text":"/ｒィイ.............}〉二二 ／"},
+   {"row":16,"col0":24,"col1":44,"text":"ｒりィち.........../二二/／"},
+   {"row":17,"col0":24,"col1":55,"text":"ｒイ（..................-=二二/、二二/／"},
+   {"row":18,"col0":29,"col1":44,"text":"|/二二二二二二イィオイ二/／"},
+   {"row":19,"col0":30,"col1":56,"text":"./二.............`ﾏ二二二二二二/／"},
+   {"row":20,"col0":27,"col1":53,"text":"―二.................二二二/＼二／"},
+   {"row":21,"col0":28,"col1":49,"text":"/￣>二........_-ﾆ二/二＼／二"}
+  ],"skill_references":[{"source":"proportional-sjis.md","section":"§15.1.3; §15.6","application":"Multi-stroke kana and 二 are drawing occurrences within the dotted/hatch bands, not classified as linguistic text from codepoints."},{"source":"glyphs-materials-tone.md","section":"§4.4; §8 Mark-purpose test","application":"Changing edge turns and intervals articulate the fan's lighter band against heavier horizontal hatch; owner and contextual organization are explicit."},{"source":"construction-examples.md","section":"Split-stroke ownership","application":"The rule is kept as a limit: these selected kana have no independently established multi-form stroke-ownership assignment or artist-process evidence."}]},
+  {"pid":"p4","depicts":["o1"],"roles":[],"plan_functions":["contour","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots","hatching","bounded_tone"],"view":"raw","bbox_px":[96,386,548,494],"size":{"rows":6,"width_px":452},"glyphs":"入 plus comma return; : : / ;,; / mixed : ; . , fields; angular /￣/＿ and ＞=＜/＞＝＜; lower 二/ﾆ/斗/爪 and paper notches","operator_rect":null,"uncertain":true,"description":"Row21 places 入 over a low-comma bottom course and a slash turn, beside small /￣> angular strokes. Row22 separates colon pairs by paper, interrupted by /＿/ and an opposed ＞=＜ pinch. The next row changes to a much longer alternating semicolon/comma band, cut by a descending ＼, another ＞＝＜ pinch and a ∨/二 interruption, before its right end breaks into more widely spaced punctuation. Row24 mixes high ￣ caps, opposing slants, a smaller : ; . ; , ; pocket and broad paper beside the 斗/ﾆ/二/爪 course. Rows25/26 make a lower shelf of long 二 and mixed full/narrow horizontal strokes, interrupted by paper notches and angular upward/downward strokes. The basal mass is built from these unequal bands and protected breaks, not one solid black fill. Compare glyphs-materials-tone.md §8 Mark-purpose test and proportional-sjis.md §15.7items2–3 for specifically bounded fields, and §4.4/§4.6item5 for low commas versus paired/mixed punctuation altitude. No ground material, impact contact, fragment count, whole-source density statistic or tested removal benefit is inferred.","spans":[
+   {"row":21,"col0":14,"col1":31,"text":"入,,,,,,,,,,/＾>/￣>"},
+   {"row":22,"col0":15,"col1":44,"text":": : : : : : : /＿/二＞=＜二二|/二二二／"},
+   {"row":23,"col0":11,"col1":74,"text":": : :;,;,;,;,;,;,＼;,;,;,＞＝＜;,;,;,;,;,;,;,;,∨二二二;,＜ ; , ; , 、,、◇"},
+   {"row":24,"col0":8,"col1":59,"text":"/￣￣＼: : . . . . .＼{: ; . ; , ;>＼＿斗ﾆ二イ二爪、: : 斗=へ、　 ＿"},
+   {"row":25,"col0":9,"col1":41,"text":"∨/￣￣|　>＞＜二二二二二/　　　/＼二二二二二二-/＿/二>"},
+   {"row":26,"col0":12,"col1":45,"text":"{￣￣ ｒ―――＜二／ﾆ/＿斗二二/二二二二二二二二ﾆ=--__￣"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§8 Mark-purpose test; §4.4; §4.6 item5","application":"Low comma rows, paired colon dots and semicolon/comma fields have different altitudes and interrupted extents within this basal effect. Paper notches remain part of the selected construction."},{"source":"proportional-sjis.md","section":"§15.7 items2–3","application":"Field ownership/transition is specified in context; the source does not need a closed material outline and the page's median density is not imported as a measurement."},{"source":"art-construction.md","section":"§2.1","application":"Angular base and negative breaks are documented jointly; detailed structure is not automatically approval or a prescription to keep every mark in another composition."}]},
+  {"pid":"p5","depicts":["o3"],"roles":[],"plan_functions":["contour","opening","protected_negative_space"],"field_tone":["hatching"],"view":"raw","bbox_px":[63,242,478,440],"size":{"rows":11,"width_px":415},"glyphs":"／＼ above ＼／; 〈 〉; |/| and ◇; ///-> over ＼／; isolated 、,、◇","operator_rect":null,"uncertain":true,"description":"The large left diamond is built over two rows: ／＼ meets above the reversed ＼／ course, enclosing paper, with a separate small ゜ to its right. The lower 〈 〉 pair leaves a narrow open interior; |/| and single ◇ sit nearby but are not the same multi-row construction. The short ///-> patch at20 is followed by a lower ＼／ return at21 and another separate ◇. A far-right ◇ is separated from the basal punctuation near23. These variable scales and paper intervals give discrete angular accent cues around the heavier mass. Compare glyphs-materials-tone.md §4.4 for opposed turns and neighboring rows, art-construction.md §2.1 for interior/surrounding paper and proportional-sjis.md §15.1.3 for distinguishing a single-symbol ◇ from the larger two-row outline. They are particle-like accents with uncertain material, not proved stones, sparks, calibrated perspective sizes or trajectories. No universal diamond recipe or physical connection is claimed.","spans":[
+   {"row":13,"col0":5,"col1":7,"text":"／＼"},
+   {"row":14,"col0":5,"col1":8,"text":"＼／゜"},
+   {"row":17,"col0":9,"col1":12,"text":"〈 〉"},
+   {"row":18,"col0":12,"col1":17,"text":"|/|　◇"},
+   {"row":20,"col0":9,"col1":14,"text":"///->"},
+   {"row":21,"col0":9,"col1":13,"text":"＼／ ◇"},
+   {"row":23,"col0":70,"col1":74,"text":"、,、◇"}
+  ],"skill_references":[{"source":"glyphs-materials-tone.md","section":"§4.4","application":"Opposed full slants form the two-row diamond; a hatch-topped polygon and isolated symbols remain distinct contextual constructions."},{"source":"art-construction.md","section":"§2.1","application":"Actual paper inside and between the angular accents preserves their separation from the larger field."},{"source":"proportional-sjis.md","section":"§15.1.3","application":"Source occurrence and complete context distinguish multi-row outline from a single-symbol accent, without automatic material/motion classification."}]}
+ ],
+ "relations":[],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["Original1637NO has no note or selected region and remains whole-art rejection, not reversed by annotation.","Fire/smoke substance, spire/building identity, physical debris/sparks, calibrated viewpoint, ground contact and direction of motion are not established.","Contextual selectors overlap and include neighboring ink/paper; they are not complete physical boundaries or evidence of attachment topology.","Dense kana/horizontal/punctuation courses are drawing occurrences; no readable word, universal glyph ownership, material classifier or original artist workflow is inferred.","No same-subject size family, removal test, animation lifecycle, opacity/light measurement or Y8/runtime acceptance is supplied by this still."],
+ "review":{"codex_hand":{"author":"Codex parallel /root/author_e168","date":"2026-12-11","result":"manual candidate awaiting independent exact-hash review","changes":["Personally opened complete563x502 currentnative/unmarkedoverlay,563x475 legacy and1126x1004 nearest2x; read all27rows, originalpage/aa0/aa19/event1637 and current applicable skill sources. All14 routed skill files hash-identical to earlier personally full-read E18 copies; applicable art/glyph/annotation/sparse/rounded/construction and proportional passages revisited. No new anatomy/round-lobe requirement forced.","Native hand-selected endpoint note preceded supplied-only measurement and this literal native semantic Add. Fresh prewrite canonical/allcontinuation/inbox/outbox/actual8038ClaudeWriteEdit scan had no exactE19 collision, reservation announced root/hands/train. No script selected groups, labels or spans; no selfapproval.","An initial read-only assertion comparing originalevent to reconciliation copy failed because reconciliation adds the physical line field. Both complete actual records were then read; their original semantic fields agree, with no evidence mutation or invented operator marks."]}}
+}

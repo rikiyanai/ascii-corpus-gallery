@@ -1,0 +1,139 @@
+{
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:177",
+ "aliases":["T #177","T#177","aa-0177","9636c2401facd04b90778f4bfea720c3/aa-0177","地形（木・草原・荒野・砂漠・地割れ・クレーター）"],
+ "inspected":{"media_viewed":["png","operator_overlay","rows_txt","glyphs_json","legacy_png","legacy_txt"],"crops":[]},
+ "native_size":{"rows":24,"width_px":806,"height_px":430,"occupied_rows":[0,22],"ink_bbox_px":[8,8,798,422]},
+ "whole_picture":{
+  "caption":"A broken stepped rock/cliff construction beside a broad patterned right field. Shallow interrupted upper rim courses lead into unequal ledges, narrow falls and large pale face intervals. The lower-left face uses differing upright, oblique and hooked strokes beneath rising/falling courses. On the right, repeated ニ changes to 三 and then 圭 toward the bottom; its exact physical identity remains unresolved.",
+  "view":{"projection":"uncertain","framing":"rock and cliff contexts beside a dense right field","orientation":"uncertain","setting":"exterior","notes":"The original section is 【地割れ】. A rock/cliff reading is supported, but these upper courses do not establish a separate mountain. Waterfall, chasm depth and far-wall readings for the right field remain alternatives, not demonstrated identities."},
+  "medium":"proportional Japanese AA in Saitamaar16; current annotation native uses18px rows/pad8, legacy uses17px rows",
+  "composition":"Five contextual selections retain upper rim, middle stepped rock, lower-left falls, lower middle/right ledges and the broad patterned right field. There are54object intervals and six passage occurrences,60 total; rectangular display bounds are not exclusive physical masks.",
+  "tone":"Open rock courses and differently spaced narrow face strokes contrast with the repeated right field. The right field changes its glyph weight from ニ/occasional terminal二 or halfwidthﾆ to 三 and then 圭. This is a visible static change in patterned weight, not a measured lighting, material or depth law.",
+  "negative_space":"Large pale rock-face intervals lie between broken ledges and selected narrow strokes. Paper near oblique returns and between the lower-left falls keeps those courses separate from the denser right field. No removal test or universal punctuation ban is implied.",
+  "lod":"One static806×430 source with23drawingrows plus terminal LF; no motion, scale series, renderer or performance behavior is established.",
+  "page_heading_or_caption_text":null,"page_section":"【地割れ】","page_callout":null,
+  "subjects":["broken rock/cliff faces and ledges beside a physically uncertain patterned field"],
+  "subjects_canonical":["terrain.rock","uncertain"],
+  "skill_references":["R0 art-construction.md — §2.1/§3: the shallow rim, narrow falls, ledges and pale face intervals are assessed together, not as an arbitrary list of strokes.","R0 glyphs-materials-tone.md — §4.4/§8: neighboring glyph altitude, ledge turns and differing field organization have specific contextual functions.","R0 vegetation-and-ground.md — Ground forms: distinguish useful edge/face/opening relationships from dominating fill; its T176 comparison preserves a mixed judgement rather than rejecting every tonal mark.","R0 annotation-evidence.md and annotation-transfer-index.md — T177: resolve the previous comment in original event172 before interpreting current173; backward transfer remains inference."],
+  "skill_source_owner":"R0 means /Users/rikihernandez/.codex/skills/ascii-art-authoring, resolving to the installed .claude owner. Current file hashes are recorded in review.skill_source_bindings; R1/.agents differs in five files and is not silently substituted."
+ },
+ "objects":[
+  {"oid":"o1","label":"broken upper rock/rim course context","canonical":"terrain.rock","part_of":null,"bbox_px":[8,8,455,62],"rows":[0,2],
+   "spans":[
+    {"row":0,"col0":0,"col1":53,"text":".　　　　　 _,,,,,　 .＿__、　 _,,,,,,,,,,, .,,,,,,,,,,,、.,,,_"},
+    {"row":1,"col0":0,"col1":62,"text":"｀ﾞﾞﾞﾞﾞ匸''＞　 \"″　　｀ﾞ\"　　　　　　_,;;jj,,ﾞﾘﾞ|!ﾞﾞ￣.｀ﾞﾞ'''''^ﾞ￣´ﾞ\"ﾞ\"￢､ ＿"},
+    {"row":2,"col0":0,"col1":71,"text":". -;;二'\" 　 　 　 　 _,,..　-- ,i-./ '二　|..|,!ﾉ''\"´_,,,,..、　　　　　　　　｀ﾞﾞﾞﾞ'''マ"}
+   ],
+   "size":{"rows":3,"width_px":447},"view":"raw",
+   "description":"A qualified upper rock/rim context, not a certain mountain. Low comma/underscore packets on r0 alternate with raised ﾞ and quote strokes and the short 匸''＞ return on r1. On r2, . -;;二 and the separate _,,..　-- course change height beside ,i-./ and the narrow |..|,!ﾉ packet. Longer ｀ﾞﾞﾞﾞ'''マ toward the right lowers the course before the rock/field context below. Large pale intervals between these unequal fragments and the narrow downward entries keep an irregular rim/face reading; no single closed skyline or whole physical object is identified by this rectangle.",
+   "skill_references":["R0 glyphs-materials-tone.md SHA152546993a7ca417d0e3bd5cc8a40630af33142317129f7ea89a447c066c06e1 — §4.4 Line and material combinations: shallow high/low neighboring combinations and required continuation/separation, not a universal punctuation string.","R0 art-construction.md SHA9f39df663e6e245ba52adee598aa58b2bbfc5b9668d80141d5a40da86b778daf — §2.1/§3: assess the positive course, adjoining face and protected pale intervals in the complete shot.","R0 vegetation-and-ground.md — Ground forms: compare actual edge/face/opening relationships without inventing geology."],"uncertain":true},
+  {"oid":"o2","label":"middle stepped rock face context","canonical":"terrain.rock","part_of":null,"bbox_px":[8,62,465,242],"rows":[3,12],
+   "spans":[
+    {"row":3,"col0":0,"col1":67,"text":"｀　　　 .-―ｰrtｒ'\" .ｌ　､ .! ,./ :!..-!''\"ﾞ´　　.i''″　　 ｀'-．　　　　　　　ｨ‐'''ﾐ ｝"},
+    {"row":4,"col0":9,"col1":82,"text":"＼、\u0060|''| ,! |.ｌ'!ト .._　.,..-　　゛ ._,, -''''''''''''''''\"ﾞﾞﾞﾞﾞヽ　　　.,)i .lﾞ,!"},
+    {"row":5,"col0":5,"col1":64,"text":"_,,,.. -‐''''/./ .i.!　　! !_ソ'!'“~￣　　　　　　　　　　　　　}ﾞ'l　　l ,!!!"},
+    {"row":6,"col0":0,"col1":66,"text":"＿,, ‐''|´　 |　l　l,.\" .ｌ lﾞ　.lﾆﾐ,,　　 __,,,,,_、　　　　　　　　　　　　゛　　./'i |!"},
+    {"row":7,"col0":1,"col1":80,"text":"!〟 |‘'ｌ .!ﾞ,|-ﾞ‐''^ﾞ'''ｼ._....|,l_,l_.ｌ｀ .l._,ゝ 〉'!!''r‐-､,,,、　　　　　.,-‐'\"|'''〕/"},
+    {"row":8,"col0":1,"col1":65,"text":",,/-c--'\" 　.--ｯ'''\"゛　　　　 ｀´　 \u0060'\"｀'ｰ ､,,,! \" ｀'>---ッ''゛ 、.|.\".i.l"},
+    {"row":9,"col0":0,"col1":62,"text":"´　　 .ﾞ!|'''；　　 .'\"　　 　 　 　 　 ,,　- ,,、　　　　│/ ,i-‐.!┐ .|　\"...|.!"},
+    {"row":10,"col0":4,"col1":62,"text":".!｀ !　 　 　 　 　 　 ,,,　､.　　　　　._..-'\"´ .! 〉,,|､　\".|　lﾞ !　|｀i"},
+    {"row":11,"col0":5,"col1":64,"text":"l...,｣　　　　ー―＜,,,,,,....ﾆ=---ｒ'\"　　 .｝ .ｽ　! l__,　\" \" .! lﾞ .!"},
+    {"row":12,"col0":5,"col1":57,"text":"|......ｌ　　　　　　　 　 　 　 　 　 ＼ |゛　.ｌ　 ! i1.ｌ, ￣｀''､、/　|"}
+   ],
+   "size":{"rows":10,"width_px":457},"view":"raw",
+   "description":"Stepped open rock-face context. The long r4 raised quote course ends in ヽ while r5 has a different _,,,.. -‐''''/./ rise and a pale shelf interval. Lower ＿,, ‐''|´, .lﾆﾐ,, and r7–8 hooked 〉/ッ courses combine ledge height changes with narrow |/!/l/ｌ strokes. The r11 ー―＜,,,,,,....ﾆ=---ｒ packet gives a long low turn above r12 ＼ and short upright pieces. These unequal ledge/fall relationships and intervening paper carry the face read; exact ownership of every tick or punctuation fragment remains unresolved.",
+   "skill_references":["R0 art-construction.md — §2.1/§3: selected interior structure and actual meetings/continuations work with negative shapes.","R0 glyphs-materials-tone.md — §4.4: compare full neighboring turns, in-box ink altitude and required gaps.","R0 sparse-line-rules.md §3 is a scoped renderer-rule intake, not proof that this static source satisfies a MAIN run implementation."],"uncertain":true},
+  {"oid":"o3","label":"lower-left cliff falls and ledge context","canonical":"terrain.rock","part_of":null,"bbox_px":[8,242,301,422],"rows":[13,22],
+   "spans":[
+    {"row":13,"col0":4,"col1":35,"text":".,┴　!　　　　　　　　 　 　 　 　 _, ｲ !　　."},
+    {"row":14,"col0":3,"col1":42,"text":",r\".... ､!　　　　　　　　　　　 _,,-''´ ., | .!´|"},
+    {"row":15,"col0":1,"col1":53,"text":"／,..-ﾆ\" ﾞ'- ........ 　,,__.. -‐'''\"´　 .! ｰ,,! ﾞl　 .ｌ"},
+    {"row":16,"col0":0,"col1":44,"text":".lゞ´　　　｀''-、'レ l . i .，　 ｌ　 |,　　!　|.,　|　 /ｯ."},
+    {"row":17,"col0":6,"col1":42,"text":". ＿/ﾘ\"│.,! .|　 . !､　′/ .,,\"|　′,!,ﾉ''"},
+    {"row":18,"col0":3,"col1":47,"text":"_..-'{´、 ,i　 l　\":!　 !　 !　.!　　.|.；| .,／ﾞﾞﾞﾞ＼,"},
+    {"row":19,"col0":0,"col1":42,"text":"'ｰ'″.､ .\" !　! ''i ﾞ‐i .! .,!、 l./ .!′　!,ｱ´"},
+    {"row":20,"col0":0,"col1":29,"text":". l　　│　/　.ｌ .!　 | .，リ　 .| ＿_／"},
+    {"row":21,"col0":1,"col1":29,"text":"!″,i'ﾞ、 .!　|| .! .､.ｌ .l　｀　／"},
+    {"row":22,"col0":2,"col1":23,"text":"〉.!　.ヽ \"」″　.! \u0060 ﾞ .／゛"}
+   ],
+   "size":{"rows":10,"width_px":293},"view":"raw",
+   "description":"The r13–15 ledges rise and bend around pale face intervals, followed by differing narrow drops and oblique returns. The r15 ／,..-ﾆ\" and ,,__.. -‐'''\"´ courses sit above r16 .lゞ´/｀''-、 and separated l/i/ｌ/|/! strokes. Continuing rows change the fragments and end in different ／/＿_／/〉 turns rather than one identical stack of uprights. The contextual split from o4 is manually adopted for display; it is not a measured physical seam or a claim that every isolated narrow glyph is an entire cliff unit.",
+   "skill_references":["R0 glyphs-materials-tone.md — §4.4 combinations/§15 via proportional-sjis: narrow glyphs must be read with their actual neighbors and paper.","R0 art-construction.md — §2.1: meaningful interior structure and deliberate gaps, not complete wireframe occupancy.","R0 sparse-line-rules.md SHAa55386dc34e592ae25741dd34899b9032724a25b8b652e9f9c16c0e83de9269e — §3 Uprights, slants and rounds: actual projected vertical scope and the separate multi-glyph cliff-run rule are renderer obligations, not automatic acceptance of these source fragments."],"uncertain":true},
+  {"oid":"o4","label":"lower middle and right open ledge context","canonical":"terrain.rock","part_of":null,"bbox_px":[296,242,798,422],"rows":[13,22],
+   "spans":[
+    {"row":13,"col0":35,"col1":62,"text":"′| \"/ ﾞ'‐　　 .｀'''''''''ｰ ,,"},
+    {"row":13,"col0":84,"col1":85,"text":"."},
+    {"row":14,"col0":44,"col1":72,"text":"...ﾑ.ト‐゛　　　　　　　　 ｀'''''ー !,_"},
+    {"row":15,"col0":54,"col1":80,"text":"/ 　　　　　　.,ﾉ''‐　　　.、　　　 ,,彳"},
+    {"row":16,"col0":44,"col1":83,"text":".......yｯr=｀-“′　.-'\"..｀　 _,.. i‐'./ .l|"},
+    {"row":17,"col0":42,"col1":76,"text":"'\"゛ . ｌ　　　　 　 　 　 　 ｀'ｰ|.._\" l .｀i"},
+    {"row":18,"col0":51,"col1":84,"text":"!._,,,..、　　　 　 　 　 　 　 ￣\"''―--　,、"},
+    {"row":19,"col0":47,"col1":84,"text":"レ. ／ 　　 ＼　_.. - ..,、　　　　 　 　 　 　 　 ﾞｺ"},
+    {"row":20,"col0":37,"col1":77,"text":"ﾞi　 　 　 　 　 ＿　　　　 　 　 　 　 　 　 : ..､(,.l．"},
+    {"row":21,"col0":40,"col1":82,"text":"l !　　　　 _..‐\"　 .--―ｰ､、　 .__,,,,,．　　　　　｀ﾞl、"},
+    {"row":22,"col0":38,"col1":76,"text":"た.ｌ　　　　　　　　　　　　　｀ﾞ´　　　-、　　　　　 \u0060ｰ-..,,,"}
+   ],
+   "size":{"rows":10,"width_px":502},"view":"raw",
+   "description":"Open lower ledges and broken turns between the left cliff falls and dense right field. Long raised/lowered quote-dash courses on r13–14 and r18 lead toward unequal narrow returns; r19–22 leave large pale interiors between the short left packets and the right edge. The detached rightmost r13 period is preserved context, not a physical attachment. This broad rectangle is not one closed ledge mask, and the adjacent field does not by itself establish chasm depth or water.",
+   "skill_references":["R0 art-construction.md — §2.1/§3: positive and negative shapes and contextual grouping do not prove contact.","R0 glyphs-materials-tone.md — §4.4/§8: shallow turn organization and protected paper have different functions from the neighboring dense field."],"uncertain":true},
+  {"oid":"o5","label":"physically uncertain right ニ/三/圭 field","canonical":"uncertain","part_of":null,"bbox_px":[418,62,796,422],"rows":[3,22],
+   "spans":[
+    {"row":3,"col0":67,"col1":82,"text":"ニニニニニニニニニニニニニニニ"},
+    {"row":4,"col0":82,"col1":99,"text":"ニニニニニニニニニニニニニニニニニ"},
+    {"row":5,"col0":64,"col1":84,"text":"ニニニニニニニニニニニニニニニニニニニニ"},
+    {"row":6,"col0":66,"col1":88,"text":"ニニニニニニニニニニニニニニニニニニニニニ二"},
+    {"row":7,"col0":80,"col1":104,"text":"ニニニニニニニニニニニニニニニニニニニニニニニニ"},
+    {"row":8,"col0":65,"col1":90,"text":"ニニニニニニニニニニニニニニニニニニニニニニニニﾆ"},
+    {"row":9,"col0":62,"col1":85,"text":"三三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":10,"col0":62,"col1":85,"text":"三三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":11,"col0":64,"col1":87,"text":"三三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":12,"col0":57,"col1":80,"text":"三三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":13,"col0":62,"col1":84,"text":"三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":14,"col0":72,"col1":90,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":15,"col0":80,"col1":97,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":16,"col0":83,"col1":100,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":17,"col0":76,"col1":93,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":18,"col0":84,"col1":97,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":19,"col0":84,"col1":97,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":20,"col0":77,"col1":89,"text":"圭圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":21,"col0":82,"col1":93,"text":"圭圭圭圭圭圭圭圭圭圭圭"},
+    {"row":22,"col0":76,"col1":85,"text":"圭圭圭圭圭圭圭圭圭"}
+   ],
+   "size":{"rows":20,"width_px":378},"view":"raw",
+   "description":"A repeated right field with an irregular left boundary beside broken rock courses. Its upper rows use katakana ニ, with occasional terminal 二 or halfwidthﾆ; r9–13 use 三, and r14–22 use 圭. The visible pattern gains stroke weight downward. The kanji/kana act as drawing marks in this context, not a linguistic inscription. Water/waterfall, chasm depth and a far face remain alternatives; no material, surface normal, light source or motion follows from the static weight steps.",
+   "skill_references":["R0 glyphs-materials-tone.md — §8 Mark-purpose test: organization and possible owner must be separated from a generic density label; owner here remains uncertain.","R0 proportional-sjis.md — §15.6 Letters as shapes and §15.7.2–3: repeated drawing glyphs and a contextually bounded transition need not be lettering or a material identification.","R0 annotation-evidence.md — preserve the inferred negative density scope without inventing an operator rationale."],"uncertain":true,"alternatives":["chasm depth","water or waterfall","far face"] }
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o5"],"roles":[],"plan_functions":["bounded_tone"],"field_tone":["graded_tone"],
+   "spans":[
+    {"row":8,"col0":65,"col1":90,"text":"ニニニニニニニニニニニニニニニニニニニニニニニニﾆ"},
+    {"row":9,"col0":62,"col1":85,"text":"三三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":13,"col0":62,"col1":84,"text":"三三三三三三三三三三三三三三三三三三三三三三"},
+    {"row":14,"col0":72,"col1":90,"text":"圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭圭"}
+   ],
+   "bbox_px":[422,152,795,278],"size":{"rows":7,"width_px":373},"glyphs":"katakana ニ/halfwidthﾆ, kanji 三/圭 used as drawing pattern",
+   "description":"Two sampled static pattern transitions: r8–9 ニ/terminalﾆ changes to 三, and r13–14 三 changes to 圭. The increased ink/stroke complexity makes the lower field visibly heavier; spacing and the irregular boundary still contribute, so this is not a measured glyph-only density formula. Current173 note is exactly \"same as before \". Predecessor172 note is exactly \"bad inner dense glyphs the clupe strucutre liens and glyphs amazing \". Reading that backward reference as criticism of this dense inner field is an annotator inference, not an original rectangle, a new detailed rationale or a ban on every tone mark. Physical field identity remains uncertain.",
+   "skill_references":["R0 annotation-transfer-index.md SHAd16f0f39224cce3b7caa525f68ea8acd93640c475014576e3b117c45202fff1f — T177 previous-comment entry: resolve T176 before interpreting the backward reference.","R0 vegetation-and-ground.md — Ground forms: T176 preserves dense-inner-glyph criticism with structural-line praise; it supplies no universal density/removal threshold.","R0 glyphs-materials-tone.md SHA152546993a7ca417d0e3bd5cc8a40630af33142317129f7ea89a447c066c06e1 — §8 Dithering/Mark-purpose test: substitution grading can be observed without inferring a physical light or material law."],
+   "operator_rect":null,"uncertain":true},
+  {"pid":"p2","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],
+   "spans":[
+    {"row":15,"col0":1,"col1":53,"text":"／,..-ﾆ\" ﾞ'- ........ 　,,__.. -‐'''\"´　 .! ｰ,,! ﾞl　 .ｌ"},
+    {"row":16,"col0":0,"col1":44,"text":".lゞ´　　　｀''-、'レ l . i .，　 ｌ　 |,　　!　|.,　|　 /ｯ."}
+   ],
+   "bbox_px":[8,278,299,314],"size":{"rows":2,"width_px":291},"glyphs":"fullwidth ／; halfwidthﾆ/ﾞ/ｯ; narrow ASCII ! | l i; changing high/low punctuation and paper",
+   "description":"The r15 ／,..-ﾆ\" rise and separate ,,__.. -‐'''\"´ course vary glyph altitude and stroke weight before shorter .!/ｰ,,!/ﾞl/.ｌ entries. R16 .lゞ´ and ｀''-、'レ turn into differently spaced narrow l/i/ｌ/|/! strokes and the right /ｯ. fragment. Pale gaps and differing neighboring turns make a broken ledge-over-fall reading, not one repeated upright recipe. The current note is exactly \"same as before \"; predecessor172 says exactly \"bad inner dense glyphs the clupe strucutre liens and glyphs amazing \". Interpreting its literal clupe/strucutre/liens wording as praise for cliff structure lines here is a qualified backward-transfer inference. No silently cleaned-up operator quotation, original selected box or local removal test is supplied.",
+   "skill_references":["R0 art-construction.md SHA9f39df663e6e245ba52adee598aa58b2bbfc5b9668d80141d5a40da86b778daf — §2.1–2.2/§3: meetings, continuations, interior structure and protected gaps are assessed jointly.","R0 glyphs-materials-tone.md — §4.4 Line and material combinations: the shallow rise, low units, raised quotes and unequal fall entries earn their roles in this actual native passage.","R0 sparse-line-rules.md SHAa55386dc34e592ae25741dd34899b9032724a25b8b652e9f9c16c0e83de9269e — stable §3 Uprights, slants and rounds: straight-vertical scope is the L69 rule in this installed copy, cliff multi-glyph units/joins is separately L72. R1L68 is not substituted for R0L68, and a static source is not MAIN renderer acceptance.","R0 annotation-transfer-index.md — T177 previous-comment entry; R0 vegetation-and-ground.md — Ground forms/T176: literal mixed note and uncertain backward transfer stay distinct."],
+   "operator_rect":null,"uncertain":true}
+ ],
+ "operator_links":[
+  {"ref":"L173:note","event_line":173,"verbatim":"same as before ","verdict":"yes","scope":"Whole-entry YES with note and rects[]; it names no rows or exact construction.","covered_objects":[],"covered_passages":["p1","p2"],"interpretation":"A backward reference. Actual predecessor172/T176 is exactly \"bad inner dense glyphs the clupe strucutre liens and glyphs amazing \". Interpreting clupe as cliff and applying the negative density/positive structure split to p1/p2 is inference, not corrected operator spelling or a new selected rectangle. The source note does not specify a numerical density, removal test or renderer rule.","kind":"retained"}
+ ],
+ "relations":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["Upper rock/rim context is not an established separate mountain.","Dense field physical identity and exact local face ownership remain unresolved.","Backward transfer from literal173 to predecessor172, including clupe interpretation, is inference.","Contextual o3/o4 display split is not a physical seam; detached o4 dot is context.","One static image supplies no artist-process, lighting, motion, LOD, removal/tolerance, renderer or FPS result."],
+ "review":{
+  "manual_reinspection":{"date":"2026-12-11","author_agent_id":"/root/author_train_185","author_thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","status":"new separate manual record requiring different-person exact-hash review","prior_source_sha256":"12cac7f71b72919065162fb92513c283c6d958db886a4f8b72f1fccecc216c8e","prior_request":"req-20261210-1062-T177","changes":["Personally read full immutable1062 decision/REVIEW/current source, original173/172 notes and complete native/legacy/rows before manual adoption. Correct upper identity and occurrence account; retain exact operator quotation/uncertain interpretation; bind actual installed skill owners rather than ambiguous line numbers.","Native manual-endpoints.json precedes supplied-only measurement and this source Add. All54object intervals and6passage occurrences are deliberately adopted after current visual inspection. Sourcehistory55 was wrong; count here is60 total. No changed valid endpoint is demanded as proof of manual selection.","Initial historical44093/44109 chose semantic groups with glyph classes/x thresholds/row bands and was withdrawn; later actual45914/45925 literal H table is a genuine54interval manual rederivation/equality record. This new note is a separate current author decision, not inheritance of the automatic procedure. Old Claude Write+9Edits, source and all requests/returns remain unchanged.","New whole/upper descriptions remove mountain certainty; field uses bounded_tone/graded_tone without a physical shade commitment. Lower p2 has specific ledge/fall/paper functions and depicts its actually selected o3 context. Original notes remain unlocalized; no operator rectangle is invented."]},
+  "skill_source_bindings":{"R0":"Literal installed /Users/rikihernandez/.codex/skills/ascii-art-authoring resolves to .claude; exact current copies/hashes retained in isolated support, distinct from R1/.agents.","art-construction.md":"9f39df663e6e245ba52adee598aa58b2bbfc5b9668d80141d5a40da86b778daf","glyphs-materials-tone.md":"152546993a7ca417d0e3bd5cc8a40630af33142317129f7ea89a447c066c06e1","sparse-line-rules.md":"a55386dc34e592ae25741dd34899b9032724a25b8b652e9f9c16c0e83de9269e","vegetation-and-ground.md":"c113615025a368855900c991fe3360a1469caadcfe1737646a4e5b822ff6aee5","annotation-transfer-index.md":"d16f0f39224cce3b7caa525f68ea8acd93640c475014576e3b117c45202fff1f","annotation-evidence.md":"d6a7d4d92326ca9a5b2407e7c9b373ef4ff42e53e1cfbdd1a32cf457442bcc6d"}
+ }
+}

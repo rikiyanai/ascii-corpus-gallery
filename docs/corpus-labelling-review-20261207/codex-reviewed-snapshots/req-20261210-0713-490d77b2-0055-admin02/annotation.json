@@ -1,0 +1,113 @@
+{
+ "piece_id": "aahub-mlt:490d77b2635026ab95abd5fd8762aa72:55",
+ "aliases": ["aa-0055", "地形（森林） aa[55]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 16, "width_px": 922, "height_px": 304, "occupied_rows": [0, 15], "ink_bbox_px": [8, 8, 914, 296]},
+ "whole_picture": {
+  "caption": "Titled もののけ姫\u3000シシ神の森: a deep old forest. The upper rows are dense foliage built from kanji fills (淡, 炎, 戀, 樊, 爻) and ミﾐ / ;'; runs, with trunks drawn as bracketed { … } courses of i, l and colons among ;:;: dots. Lower down the forest opens onto a dotted floor crossed by long 三Ξ二── streaks, some of which break into ‐ - dashes, and a dark 樊樊樊樊樊 band runs across the middle. Whether the streaks are still water or low mist is not settled.",
+  "view": {"projection": "uncertain", "framing": "scene", "orientation": "frontal", "setting": "deep forest with a pale floor (water or mist unresolved)", "notes": "The title names a scene from an existing film; the record describes only the drawing's marks."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Title x 8-171 (row 0); forest x 8-914 (rows 1-9); dotted floor with streaks x 8-903 (rows 10-15).",
+  "tone": "Dark, busy upper forest; light dotted floor with dark horizontal streaks.",
+  "negative_space": "Fullwidth gaps on the floor rows between dot runs and streaks.",
+  "lod": "16 rows, 922 px wide.",
+  "page_heading_or_caption_text": "もののけ姫\u3000シシ神の森",
+  "page_section": "地形（森林）",
+  "page_callout": "see-through meshes (forest)",
+  "subjects": ["forest", "trunks", "streaks (water or mist)", "title"],
+  "subjects_canonical": ["nature.vegetation.forest", "uncertain", "lettering.title"]
+ },
+ "objects": [
+  {"oid": "o0", "label": "title above the picture", "canonical": "lettering.title", "part_of": null, "bbox_px": [8, 8, 171, 26], "rows": [0, 0],
+   "spans": [{"row": 0, "col0": 0, "col1": 11, "text": "もののけ姫\u3000シシ神の森"}],
+   "size": {"rows": 1, "width_px": 163}, "view": "raw", "description": "Title naming the scene.", "uncertain": false},
+  {"oid": "o1", "label": "forest scene (whole picture below the title)", "canonical": "nature.vegetation.forest", "part_of": null, "bbox_px": [8, 26, 914, 296], "rows": [1, 15],
+   "spans": [
+    {"row": 1, "col0": 0, "col1": 131, "text": ": : : : .: :{;;;;;;;;;;;;;;;;|;:;:;:;:;:;:;:;:小戀戀淡焚淡沙:ｉ:＾'ﾂ淡淡淡:;.:,:;.:,乂戀戀戀戀炎淡淡淡淡ミﾐﾐﾐﾐ;';';';';';ﾐミﾐミﾐミﾐミﾐミﾐミﾐﾐﾙ;{;;;/;:,:淡淡淡淡淡淡淡淡"},
+    {"row": 2, "col0": 0, "col1": 136, "text": ": : : .: : :};;;;;;;;;;;;州;:;:;:;:;:;:;:/:{樊焚災爻 刈i:i:;:;:;:;:;:;:淡淡淡′ .:淡:ン戀戀炎淡淡淡淡淡淡ｿﾐミﾐﾐ;';';';';';'ﾐミﾐﾐミﾐ;';';'ミﾐﾐｼﾟ;:;:{/;:;ハ淡淡爻爻淡淡淡淡"},
+    {"row": 3, "col0": 0, "col1": 153, "text": ": : .: : : :};;;;;;;;=爻{;:;:;:;:;: /\u3000{冽;:;:;:;:;/ /二´.:;:;:;:;:;:;淡淡淡′,:淡淡辷;:ｘi{;';';';';';'州淡淡;';';'淡;:;:;:;:ﾆ=-ミﾐﾐﾐﾐﾐﾐﾐﾐｿ⌒7 ,:ソ;:;:;:;{.:::′ 川爻爻爻焚刈i淡i7"},
+    {"row": 4, "col0": 0, "col1": 190, "text": ";:;:;: : : ::{;;;;;;:;:;:;:;:;{;:;:;:;:;,′.::}刈;:;:;:;/ ,;{ililili{i:i:i:i:;:;:;:;:√~7,′,;炎炎ﾂﾟ;:;:八;';';';';';'ﾉ从淡災;';';';'ﾙ;:;:;:};:;:;:{＾'弍ﾐﾐﾐぅ⌒:; :;{ ,;;:;:;:;:;:;:∧\u3000 ,;;;.′ .::{\"'ﾝ彡'⌒i⌒7"},
+    {"row": 5, "col0": 0, "col1": 214, "text": ";: : : : : :{;;;;:;:;:;:;:,'j;:;:;:;:,′.: :{ﾙj;:;:;/ ,;:;{ilililｉ{i:i:i:;:;: : : |.:./.′,;i:i:i:{.' {;:;:'´: :戔苳彡ｨﾊﾂン～=彡;:;:;: j;:;:;:j\u3000,;i:i:i,'{ilili::;.:,:;.:, {.:;:;:;:;:;:;:′ ∨;;,′ .: :{i:i:i:i:i:i:i:;:;:j :,′"},
+    {"row": 6, "col0": 0, "col1": 241, "text": ";:;:: : : : :};:;:;:;:;:/ {;:;:;:,′.: .:.{ilj;:;:;:' ,;:;:j{ilili:i:}i:i:;:;: : : ::|/,′.,:i:i:,' {' ﾉ;:;: : : {ilil;:;:;:;:ﾚﾙｉlｉlｉli:i:i:{ilili;:;:;:;: .:{;:;:;:|/,;i:i:,' {ilil:;.:,;:;:: : };:;:;:;:;:;:′ .:,'∨\u3000 .:\u3000:}i:i:i:i:i:;:;:;:;:{:′.:"},
+    {"row": 7, "col0": 0, "col1": 239, "text": ":;: : : : : {.::;.:,:,'\u3000j;:;:/;:;:;:;:: : :V;:;,' ,;;:;:;i{ilili:i:{i:i:i:;:;:;:;: /:〈. ../i:i7.: { j;:;:; : : :i{ilil;:;:;:;{洲洲i|i:i:i:}ilil;:;:;:;:;:;:{;:;:;ﾉ,;i:i:,' /ilil:;.:,:i:i::;.:,:j;:;:;:;:;,′..:,': .′ .:\u3000\u3000{i:i:i:i:i:i:;:;:;:{\u3000.′"},
+    {"row": 8, "col0": 0, "col1": 219, "text": ": : : : : 八:;.:,'\u3000/i:川 ﾉ.:.:.:.};:;:V ,;;:;:;洲ilili:i:{i:i:j';:;:;:/\u3000.:.∨i:i:′.:Ｙ;:;:}:;.:,i.:.{.:＼;:;:{洲ilililili:i:i:{ilil;:;:;:;:;:;:{;:;:;:{,;i:i' /ililil;:;:;:;ヽ:;.:,{;:;:;:;:'\u3000.: :,': .′ : \u3000\u3000:{i:i:i:i:i:i:i:;:;:ﾍ′"},
+    {"row": 9, "col0": 0, "col1": 184, "text": ";:;: : :{ {_.:.:｀ヽ'i:i:/i:i:i:{;:;:;:;:;|;:;:;},;;:;:;:;洲ilililil{i:i:i:i:i:i:′.:.:.:.:｀`'ー＜;:;:{:;.:,ﾊ乂:;.:｀弌樊樊樊樊樊─ ‐ ‐ ‐ ‐{ilililil;:;ハ;:;}:;.:|'''''７\u3000\u3000′.′\u3000\u3000\u3000 .}i:i:i:i:i:i:i:|:;.:,乂"},
+    {"row": 10, "col0": 0, "col1": 154, "text": ";:;: : 从 ＾i;:;:: :∨-=弌:;.:,:八:;:};:;:;:;:;:;:;:;:;:;:樊樊尖ｧｧ7刈樊-─…∵“＂￣￣. . . . . . .: .: .: .: .: .:\u3000\u3000\u3000\u3000;:;:;:;:;:;:: : :;:;:;:;:;:; : : . . ...\u3000\u3000\u3000\u3000\u3000\u3000\u3000ΞΞΞΞΞ"},
+    {"row": 11, "col0": 0, "col1": 174, "text": ";:;: : {J小乂川:}⌒''＜ノ´;:;:;:;:;:;:;:;:.:.:.:.:.:.:.:.: . . . . . .\u3000\u3000\u3000\u3000. . : : . .\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000. . : : : : : : : . ..:.:.:.:.:.:.:.:.:.:.: .: .: .: .:\u3000\u3000. . .\u3000\u3000\u3000\u3000\u3000\u3000. . . : - - - - -"},
+    {"row": 12, "col0": 0, "col1": 132, "text": ";:;: : ゞ- ⊥_^~^`'㍉.:.:.:.:＞'\"´´｀`'㍉｡-─-──-二二三Ξ──\u3000‐\u3000-\u3000-\u3000-.:.:.:.:.:.:.:.:.:.:.:.: .: .:\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000. . . . . . .\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000. . . . .: .:"},
+    {"row": 13, "col0": 0, "col1": 147, "text": "｀ヽ/＿\u3000.:\u3000｀ヽ.:\u3000.:￣⌒ｰ\u3000-\u3000＿.:\u3000.:\u3000.:\u3000_二ﾆ=-─\u3000\u3000￣\u3000 -=三三Ξ三── ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐\u3000‐\u3000‐\u3000.::.::.::.::.::.:.:.:.:.:.:.:.:: : : : : : .:.:.:.:.:.:.:.::::::;:;:;:;:"},
+    {"row": 14, "col0": 0, "col1": 156, "text": ".:ノ-ﾐ\u3000⌒⌒＾^'ー‐-‐\u3000⌒ヽ...::i:i:〈⌒Y´´.:\u3000.:\u3000.:\u3000.:\u3000.:\u3000.:\u3000:\u3000:\u3000: : : : ｀`''～こ三三三Ξ二──\u3000-\u3000-\u3000-\u3000-\u3000- - :::::::::::::::::::::::::::::::::::::::::::::::::;.:,:;.:,:;.:,:;.:,"},
+    {"row": 15, "col0": 0, "col1": 189, "text": ".:\u3000.:\u3000.:\u3000.:\u3000.:\u3000.:.:\u3000.:\u3000.:\u3000.:\u3000.:i:i:i:i:i:;:;:;:;:\u3000.:\u3000.:\u3000.:\u3000.:\u3000.:\u3000.:\u3000.:\u3000:\u3000:\u3000:\u3000:\u3000:\u3000: : : : : : ㍉三三ΞΞ二─ ─\u3000‐\u3000‐\u3000.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::.::."}
+   ],
+   "size": {"rows": 15, "width_px": 906}, "view": "raw", "description": "Container for the scene: the forest rows (child o2), the dotted floor with its 樊樊樊樊樊 band and roots, and the streaks (child o3).", "uncertain": false},
+  {"oid": "o2", "label": "dense forest of foliage and bracketed trunks", "canonical": "nature.vegetation.forest", "part_of": "o1", "bbox_px": [8, 26, 914, 170], "rows": [1, 8],
+   "spans": [
+    {"row": 1, "col0": 0, "col1": 131, "text": ": : : : .: :{;;;;;;;;;;;;;;;;|;:;:;:;:;:;:;:;:小戀戀淡焚淡沙:ｉ:＾'ﾂ淡淡淡:;.:,:;.:,乂戀戀戀戀炎淡淡淡淡ミﾐﾐﾐﾐ;';';';';';ﾐミﾐミﾐミﾐミﾐミﾐミﾐﾐﾙ;{;;;/;:,:淡淡淡淡淡淡淡淡"},
+    {"row": 2, "col0": 0, "col1": 136, "text": ": : : .: : :};;;;;;;;;;;;州;:;:;:;:;:;:;:/:{樊焚災爻 刈i:i:;:;:;:;:;:;:淡淡淡′ .:淡:ン戀戀炎淡淡淡淡淡淡ｿﾐミﾐﾐ;';';';';';'ﾐミﾐﾐミﾐ;';';'ミﾐﾐｼﾟ;:;:{/;:;ハ淡淡爻爻淡淡淡淡"},
+    {"row": 3, "col0": 0, "col1": 153, "text": ": : .: : : :};;;;;;;;=爻{;:;:;:;:;: /\u3000{冽;:;:;:;:;/ /二´.:;:;:;:;:;:;淡淡淡′,:淡淡辷;:ｘi{;';';';';';'州淡淡;';';'淡;:;:;:;:ﾆ=-ミﾐﾐﾐﾐﾐﾐﾐﾐｿ⌒7 ,:ソ;:;:;:;{.:::′ 川爻爻爻焚刈i淡i7"},
+    {"row": 4, "col0": 0, "col1": 190, "text": ";:;:;: : : ::{;;;;;;:;:;:;:;:;{;:;:;:;:;,′.::}刈;:;:;:;/ ,;{ililili{i:i:i:i:;:;:;:;:√~7,′,;炎炎ﾂﾟ;:;:八;';';';';';'ﾉ从淡災;';';';'ﾙ;:;:;:};:;:;:{＾'弍ﾐﾐﾐぅ⌒:; :;{ ,;;:;:;:;:;:;:∧\u3000 ,;;;.′ .::{\"'ﾝ彡'⌒i⌒7"},
+    {"row": 5, "col0": 0, "col1": 214, "text": ";: : : : : :{;;;;:;:;:;:;:,'j;:;:;:;:,′.: :{ﾙj;:;:;/ ,;:;{ilililｉ{i:i:i:;:;: : : |.:./.′,;i:i:i:{.' {;:;:'´: :戔苳彡ｨﾊﾂン～=彡;:;:;: j;:;:;:j\u3000,;i:i:i,'{ilili::;.:,:;.:, {.:;:;:;:;:;:;:′ ∨;;,′ .: :{i:i:i:i:i:i:i:;:;:j :,′"},
+    {"row": 6, "col0": 0, "col1": 241, "text": ";:;:: : : : :};:;:;:;:;:/ {;:;:;:,′.: .:.{ilj;:;:;:' ,;:;:j{ilili:i:}i:i:;:;: : : ::|/,′.,:i:i:,' {' ﾉ;:;: : : {ilil;:;:;:;:ﾚﾙｉlｉlｉli:i:i:{ilili;:;:;:;: .:{;:;:;:|/,;i:i:,' {ilil:;.:,;:;:: : };:;:;:;:;:;:′ .:,'∨\u3000 .:\u3000:}i:i:i:i:i:;:;:;:;:{:′.:"},
+    {"row": 7, "col0": 0, "col1": 239, "text": ":;: : : : : {.::;.:,:,'\u3000j;:;:/;:;:;:;:: : :V;:;,' ,;;:;:;i{ilili:i:{i:i:i:;:;:;:;: /:〈. ../i:i7.: { j;:;:; : : :i{ilil;:;:;:;{洲洲i|i:i:i:}ilil;:;:;:;:;:;:{;:;:;ﾉ,;i:i:,' /ilil:;.:,:i:i::;.:,:j;:;:;:;:;,′..:,': .′ .:\u3000\u3000{i:i:i:i:i:i:;:;:;:{\u3000.′"},
+    {"row": 8, "col0": 0, "col1": 219, "text": ": : : : : 八:;.:,'\u3000/i:川 ﾉ.:.:.:.};:;:V ,;;:;:;洲ilili:i:{i:i:j';:;:;:/\u3000.:.∨i:i:′.:Ｙ;:;:}:;.:,i.:.{.:＼;:;:{洲ilililili:i:i:{ilil;:;:;:;:;:;:{;:;:;:{,;i:i' /ililil;:;:;:;ヽ:;.:,{;:;:;:;:'\u3000.: :,': .′ : \u3000\u3000:{i:i:i:i:i:i:i:;:;:ﾍ′"}
+   ],
+   "size": {"rows": 8, "width_px": 906}, "view": "raw", "description": "Dense foliage of kanji fills (淡 炎 戀 樊 爻) and ミﾐ / ;'; runs at the top, with trunk courses of i, l and colons that are opened and closed by { } j brackets and slash or prime marks, standing among ;:;: dots.", "uncertain": false},
+  {"oid": "o3", "label": "long horizontal streaks over the floor", "canonical": "uncertain", "part_of": "o1", "bbox_px": [233, 188, 903, 296], "rows": [10, 15],
+   "spans": [
+    {"row": 10, "col0": 149, "col1": 154, "text": "ΞΞΞΞΞ"},
+    {"row": 11, "col0": 165, "col1": 174, "text": "- - - - -"},
+    {"row": 12, "col0": 36, "col1": 56, "text": "-─-──-二二三Ξ──\u3000‐\u3000-\u3000-\u3000-"},
+    {"row": 13, "col0": 31, "col1": 74, "text": "_二ﾆ=-─\u3000\u3000￣\u3000 -=三三Ξ三── ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐\u3000‐\u3000‐"},
+    {"row": 14, "col0": 62, "col1": 87, "text": "｀`''～こ三三三Ξ二──\u3000-\u3000-\u3000-\u3000-\u3000- -"},
+    {"row": 15, "col0": 93, "col1": 106, "text": "㍉三三ΞΞ二─ ─\u3000‐\u3000‐"}
+   ],
+   "size": {"rows": 6, "width_px": 670}, "view": "raw", "description": "Horizontal streak courses of 三 Ξ 二 ─ with different starts and ends: some lead in with _ or ｀`'' marks, some trail into spaced ‐ or - dashes, and two short runs (ΞΞΞΞΞ and - - - - -) sit at the far right. Read as still water or low mist on the forest floor; which one is unresolved.", "uncertain": true}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o2"], "roles": ["side", "flank"], "plan_functions": ["contour", "material_boundary"], "field_tone": ["wood", "foliage_texture"],
+   "spans": [
+    {"row": 1, "col0": 12, "col1": 30, "text": "{;;;;;;;;;;;;;;;;|"},
+    {"row": 2, "col0": 12, "col1": 26, "text": "};;;;;;;;;;;;州"},
+    {"row": 3, "col0": 12, "col1": 24, "text": "};;;;;;;;=爻{"},
+    {"row": 4, "col0": 58, "col1": 75, "text": "{ililili{i:i:i:i:"},
+    {"row": 5, "col0": 57, "col1": 72, "text": "{ilililｉ{i:i:i:"},
+    {"row": 6, "col0": 58, "col1": 73, "text": "j{ilili:i:}i:i:"}
+   ],
+   "bbox_px": [54, 26, 277, 134], "size": {"rows": 6, "width_px": 223}, "glyphs": "{ } | j ; i l :",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x, following two courses through neighbouring rows. At the far left, rows 1-3 each begin with a bracket at x 54 ({ on row 1, } on rows 2-3) and fill to x 110 with ; dots. Row 1 is closed by a | at x 110, while rows 2 and 3 end in 州 or =爻{ instead, so this left band has a drawn left edge and a changing right end rather than a fill change only. In the centre, the trunk course on rows 4-6 is opened by { (rows 4-5) or j{ (row 6) at x 218-224 and carries ilili / i:i: marks, with a second bracket inside it ({ on rows 4-5, } on row 6) dividing an il run from an i:i run. The course stays at about x 218-277 over the three rows. So these forms are outlined by brackets as well as told apart by fill; reading the il runs as lit bark is an interpretation, not a lighting measurement (vegetation-and-ground.md L20-22: trunk turn and branch entry; glyphs-materials-tone.md §4.4 'Line and material combinations' L56-66, item 1 connection/attachment).",
+   "operator_rect": null, "uncertain": true},
+  {"pid": "p3", "depicts": ["o2"], "roles": ["opening_paper_gap"], "plan_functions": ["contour", "opening"], "field_tone": [],
+   "spans": [
+    {"row": 4, "col0": 170, "col1": 176, "text": ",;;;.′"},
+    {"row": 5, "col0": 180, "col1": 185, "text": "∨;;,′"},
+    {"row": 6, "col0": 206, "col1": 211, "text": ".:,'∨"},
+    {"row": 7, "col0": 200, "col1": 208, "text": ",′..:,':"}
+   ],
+   "bbox_px": [728, 80, 807, 152], "size": {"rows": 4, "width_px": 79}, "glyphs": ", ′ ∨ ; . :",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x. On the right side a pale lane runs down between darker fills. Its edges are short comma-and-prime courses: ,;;;.′ on row 4 (x 776-807), ∨;;,′ on row 5 (x 761-802), .:,'∨ on row 6 (x 757-785) and ,′..:,': on row 7 (x 728-765). The ∨ on rows 5 and 6 turns the edge at the bottom of a step, and the courses move left going down, so the lane is bounded by these opposed slant and prime marks, not by a change of fill alone (structural-line-selection.md §'Vocabulary' L52-53; glyphs-materials-tone.md §4.4 L56-66, item 2 endpoint/turn).",
+   "operator_rect": null, "uncertain": true},
+  {"pid": "p2", "depicts": ["o3"], "roles": [], "plan_functions": ["continuation", "lost_and_found_edge"], "field_tone": [],
+   "spans": [
+    {"row": 10, "col0": 149, "col1": 154, "text": "ΞΞΞΞΞ"},
+    {"row": 13, "col0": 31, "col1": 74, "text": "_二ﾆ=-─\u3000\u3000￣\u3000 -=三三Ξ三── ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐ ‐\u3000‐\u3000‐"},
+    {"row": 14, "col0": 62, "col1": 87, "text": "｀`''～こ三三三Ξ二──\u3000-\u3000-\u3000-\u3000-\u3000- -"}
+   ],
+   "bbox_px": [262, 188, 903, 278], "size": {"rows": 5, "width_px": 641}, "glyphs": "_ 二 ﾆ = - ─ ￣ 三 Ξ ‐ ｀ ' ～ こ",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x; each course is described separately. Row 13 (x 262-659) starts low with _二ﾆ=-─, breaks for two fullwidth spaces and a ￣, picks up again with -=, reaches its heaviest part 三三Ξ三──, and then becomes ten spaced ‐ dashes and two more ‐ after fullwidth spaces. Row 14 (x 417-687) starts with a ｀`'' lead and a ～こ curl, then 三三三Ξ二──, then - dashes separated first by fullwidth and finally by halfwidth spaces. Row 10 has only a short block ΞΞΞΞΞ at x 823-903, which ends at the frame edge without a fade. The long courses thin from heavy marks into gapped dashes, which reads as a reflection or mist band fading out. This is not true of every streak, and whether it is water or mist stays open (glyphs-materials-tone.md §4.4 L56-66, item 4; structural-line-selection.md §'Vocabulary' L52-53: lost-and-found edge).",
+   "operator_rect": null, "uncertain": true}
+ ],
+ "operator_links": [
+  {"ref": "L2598:note", "event_line": 2598, "verbatim": "", "verdict": "no", "scope": "verdict no with an empty note and no rectangles.", "covered_objects": [], "covered_passages": [], "interpretation": "A no with no stated reason. It supplies no rationale and attaches to no specific marks; the accounts in p1-p3 are the annotator's and do not say what was rejected.", "kind": "limited"}
+ ],
+ "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["whether the streaks are water or mist", "whether the 樊樊樊樊樊 band is wood or a shoreline", "the operator's reason for no"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "revision after Codex rejection req-20261210-0696",
+   "changes": [
+    "First submission 2d4e8572 (req-20261210-0696) was rejected and is preserved, not merged.",
+    "Revision: root printed rows 1-15 with column markers (display only), read the PNG, and recorded the intended intervals by hand in scratchpad/root/L55b.txt before any measuring script. Only then did a script measure those supplied addresses (text, x, paper ends). No glyph-class scan proposed groups. (1) o3 intervals were re-chosen by eye: row 13 now includes its _二ﾆ=-─ lead (cols 31-74) and row 14 its ｀`'' lead-in (cols 62-87). o3 canonical became uncertain, the whole-picture setting and subjects_canonical now leave water or mist unresolved, and water.surface was removed. (2) p1 was rewritten to follow two hand-selected neighbouring-row courses: the bracketed left band (rows 1-3) and the bracketed central trunk course (rows 4-6). The three-fill rule was dropped and the lit-bark reading qualified. A new p3 covers the right pale lane bounded by opposed ′ / ,′ courses turning through ∨ (rows 4-7). (3) p2 now describes rows 13, 14 and 10 individually, including their differing starts and row 10's unfaded block, with no universal claim. The full record was rewritten by native Write."
+   ]}
+ }
+}

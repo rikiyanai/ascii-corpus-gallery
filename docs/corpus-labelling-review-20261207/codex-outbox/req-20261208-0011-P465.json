@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261208-0011-P465",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:465",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0465.json",
+  "annotation_sha256": "e678757ca43854c317d11359bb2d6a3cc13ae9a24993b529bc689a7b071d7ae4",
+  "reviewed_at": "2026-12-08T12:56:06.549202+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. Semantic readings remain interpretations; no playback coherence or LOD-transition proof.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0465.png",
+    "native_image_sha256": "6f019734b5ab6b146232d5a59efede7497cf81b0acc9c5dced77bc063e4c39ca",
+    "directly_viewed": "Opened full native P465 and exact-hash boxed P465-req0011.png. Read complete annotation and all11 exact rows. Tuft/crown/taper, cap, one ring eye, four interior marks (including two-codepoint ゝﾞ), left-only ./ and 弋, bounded dotted body and neutral lower edge agree with their stored spans. The side group and body have distinct glyph ownership without clipping the joining strokes.",
+    "operator_scope": "Read original L1197 event: yes verdict, empty top note and rect label, rect[51,112,147,62], selected rows5..9. pr1 preserves complete selected glyph cells despite partial overlap of first/last rows. It is a glyph group, not a full-object boundary; no rationale is invented.",
+    "source_comparison": "Read raw aa464/465 and compared eye/ﾌ glyph coordinates in both native glyph maps. Rows0..6 unchanged, rows7..10 differ. The ﾌ changes codepoint column8->9 while its advance remains89..98, with eye95..111 unchanged. These are observed static correspondences; frame order remains candidate only. P453 family source was personally read in the preceding review and current root comparison checks it again."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Read actual root native image/row/full-record Reads12:51:16..17Z, every Edit and Bash source/metric check through req0011. bb.py/v.py were already inspected in full and are unchanged read-only checks. The renderer displays stored labels only. Native Edit calls implement the submitted semantic and metadata changes; no script writes labels or selects spans, and no new agent dispatch occurred.",
+    "specific_checks": "Independently checked every object/passage bbox and width against its stored spans: no discrepancy beyond explicit1px enclosing-edge convention. Whole advance width87 and actual separated side/body extents agree. Existing worker self-reports were not treated as approval."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 144,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "meaning": "Supporting source validation; direct visual review supplies static annotation judgement."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0011-P465/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0011-P465/boxed-view.html",
+    "boxed_view_sha256": "68916a29eb41d8fde57692571cc810027bf885b81b397a047bb1d623e693261d",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P465.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P465-req0011.png"
+  },
+  "next_action": "Merge only this exact piece/decision via merge-reviewed. Continue root-only serial goal with next native image/rows and manual edits; submit boxed/hash request then wait. No agents or script-generated semantic labels."
+}

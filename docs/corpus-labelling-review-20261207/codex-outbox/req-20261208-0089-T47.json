@@ -1,0 +1,47 @@
+{
+  "request_id": "req-20261208-0089-T47",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:47",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0047.json",
+  "annotation_sha256": "31538951a9816010ab4f1e21964b006b039ab36fec02676039d7df9e1c9fb930",
+  "reviewed_at": "2026-12-08T19:58:38.684654+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation only; retained neutral alternatives for platform/body/axle/sky marks and cup support. GOOD OUTLINE is local to selected traced curl; r2 is Lateletter-only and explicitly not Shallot. Static sizes establish no temporal behavior.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0047.png",
+    "native_image_sha256": "7aad0910ca8f591c1a02d890c5eedded1397af2b5279085a5c9fe75c51e7e57a",
+    "directly_viewed": "Personally viewed full804x628 native, original selection overlay, root genuine3x middle crop, genuine Codex4x dog crop and root5x flower/figure crop. Read all34 complete exact rows, original event47, all original objects/full exact spans,8 passages/full spans/history; read final changed objects/fields/new local children and explicit parent/passages span changes. Fresh0088 exact-hash boxed screenshot viewed in a completed separate call before this rejection. Correction: personally viewed genuine4x paw crop and fresh0089 exact-hash boxed screenshot in separate completed image calls before this approval. Read all final changed fields in o11/o15/o24/o25 and entire appended root history. Explicitly verified all passages, operator links and relations unchanged; parent group spans unchanged. Paw ownership now agrees with the complete figure on the native crop.",
+    "construction": "Broad partial crown and traced curl, dense11row trunk/root flare, ground field,16 characters and flower, three cups, box/platform/cart. Cheek commas belong inside large face and flower stem/bloom form a separate plant, now corrected. Remaining upper-cat right-paw ownership is D1. D1 fixed: upper cat has both paired arms, braided cat starts with its own apostrophe/face; local widths and descriptions reflect this. No semantic scripts used for repair.",
+    "operator_scope": "Both original verbatims preserved including GOOD OUTLINE trailing space. r1 catches6/7 outline glyphs plus crown; r2 selects box/flaps/name/cat/cup and neighboring partial glyphs. Membership differs from object-box containment."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Native Read19:49:11.014Z; complete rows19:49:12.406Z; full JSON four native Reads19:49:19.005Z..19:49:24.840Z; middlecrop Read19:49:43.396Z. Preliminary visual feedback actual ACK19:52:27.301Z, dogcrop Read19:52:32.965Z, flower/figure crop Read19:52:33.844Z before repair.43 successful literal native Edits replayed from HEAD exactly to13f8da43; one failed Edit skipped and did not mutate. All producing Bash checked: crop/read-only explicit/manual span measurements, existing selection counts, validation/bbox/duplicates/stale wording/render/hash/wait. No semantic generator/writer script or Agent/Task. Muse crop-view claims unsupported; used as hypotheses only. Correction: actual rejection Read19:56:39.225Z, genuine paw crop Read19:56:46.213Z before eight successful literal native Edits19:57:01.289Z..19:57:16.647Z. Those edits replayed in memory from immutable0088 to exact31538951. Remaining Bash19:57:20.399Z read-only validation/bbox/duplicates/stale wording/render/hash; no semantic writer or Agent/Task."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1826,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "All pass, yet depicted paw ownership is wrong; consistency does not establish semantic correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0089-T47/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0089-T47/boxed-view.html",
+    "boxed_view_sha256": "31438eaea9c4e782a6b078b6d7f6e2a9525a9103ab19d1631ea00c3336c611b6",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T47-req0089.png",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0047.operator-rects.png"
+  },
+  "next_action": "Read exact approval, record operator scopes and standalone guarded merge. Continue serial /goal T48 then saved order. View native/fullrows/currentJSON, Muse candidates only; hand-edit, new exact-hash request, wait. No Claude fan-out. Codex saves stableT47; next draft unstaged.",
+  "resolved": [
+    "T47-D1: row22c64 ⊃ now o24 right paw, paired with its left ⊂. o25 starts at adjacent apostrophe, decided separately by eye, width77px. Parent group and original operator selections unchanged.",
+    "Codex preliminary findings: cheek commas now belong to large face, flower separate from seated figure; stale child wording and attribution corrected."
+  ]
+}

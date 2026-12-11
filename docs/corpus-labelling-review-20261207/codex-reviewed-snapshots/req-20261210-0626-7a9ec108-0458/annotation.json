@@ -1,0 +1,58 @@
+{
+ "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:458",
+ "aliases": ["P #458", "aa[458]", "その他植物 【茨】 aa[458]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 11, "width_px": 163, "height_px": 214, "occupied_rows": [0, 10], "ink_bbox_px": [74, 10, 153, 203]},
+ "whole_picture": {
+  "caption": "The same small mandrake as P #457, turned: the chevron leaf tuft is unchanged, but the body shows one ○ eye near the right edge, a ﾏ on the right of row 7 and a ∨ on row 8. Two | strokes inside the body on row 7 and a 弋 on the left of row 9 replace P #457's ,ｨ' and U handles. Short ヽ､ノ legs close the bottom.",
+  "view": {"projection": "uncertain", "framing": "single object", "orientation": "three-quarter", "setting": "none", "notes": "One of a run of related frames on this page; the operator calls it animation frame 1."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Leaf tuft x 74-155 (rows 0-4), body x 79-145 (rows 5-9), legs x 101-131 (row 10).",
+  "tone": "Body filled with alternating . : marks.",
+  "negative_space": "Only outside the figure.",
+  "lod": "11 rows, 163 px wide.",
+  "page_heading_or_caption_text": null,
+  "page_section": "【茨】",
+  "page_callout": "grass / plants",
+  "subjects": ["plants > mandrake with face"],
+  "subjects_canonical": ["nature.vegetation"]
+ },
+ "objects": [
+  {"oid": "o1", "label": "leaf tuft", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [74, 8, 155, 98], "rows": [0, 4],
+   "spans": [{"row": 0, "col0": 7, "col1": 15, "text": ",､,ﾍ∧ﾊ,､"}, {"row": 1, "col0": 6, "col1": 20, "text": "<::<:<::>:>::>"}, {"row": 2, "col0": 6, "col1": 23, "text": "<::<::<:::>::>::>"}, {"row": 3, "col0": 7, "col1": 18, "text": "ﾏﾍ::|i::/:/"}, {"row": 4, "col0": 8, "col1": 14, "text": "ﾏﾍ|ﾚ'/"}],
+   "size": {"rows": 5, "width_px": 81}, "view": "raw", "description": "The same chevron tuft text as P #453 and P #457.", "uncertain": false},
+  {"oid": "o2", "label": "body", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [79, 98, 145, 188], "rows": [5, 9],
+   "spans": [{"row": 5, "col0": 7, "col1": 21, "text": "γ.:.:.:.:.:.:ヽ"}, {"row": 6, "col0": 7, "col1": 22, "text": "ｌ.:.:.:.:.:○.:l"}, {"row": 7, "col0": 7, "col1": 23, "text": "|.:.:|.:.|.:.:ﾏ|"}, {"row": 8, "col0": 7, "col1": 22, "text": "|.:.:∨.:.:.:.:|"}, {"row": 9, "col0": 7, "col1": 21, "text": "弋.:.:.:.:.:.:ノ"}],
+   "size": {"rows": 5, "width_px": 66}, "view": "raw", "description": "A rounded body with γ … ヽ top, ｌ / | edges, 弋 … ノ bottom corners and .: fill; two | strokes inside on row 7.", "uncertain": false},
+  {"oid": "o3", "label": "face marks", "canonical": "nature.vegetation", "part_of": "o2", "bbox_px": [101, 116, 140, 170], "rows": [6, 8],
+   "spans": [{"row": 6, "col0": 18, "col1": 19, "text": "○"}, {"row": 7, "col0": 21, "col1": 22, "text": "ﾏ"}, {"row": 8, "col0": 12, "col1": 13, "text": "∨"}],
+   "size": {"rows": 3, "width_px": 39}, "view": "raw", "description": "One ○ eye near the right edge, a ﾏ on the right of row 7 and a ∨ on row 8; their exact facial roles are uncertain.", "uncertain": true},
+  {"oid": "o4", "label": "legs", "canonical": "nature.vegetation", "part_of": null, "bbox_px": [101, 188, 131, 206], "rows": [10, 10],
+   "spans": [{"row": 10, "col0": 9, "col1": 12, "text": "ヽ､ノ"}],
+   "size": {"rows": 1, "width_px": 30}, "view": "raw", "description": "Short ヽ､ノ leg/root ends.", "uncertain": false}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o2", "o3", "o4"], "roles": [], "plan_functions": ["animation_frame_glyph_change"], "field_tone": [],
+   "spans": [{"row": 6, "col0": 5, "col1": 22, "text": "　　ｌ.:.:.:.:.:○.:l"}, {"row": 7, "col0": 5, "col1": 23, "text": "　　|.:.:|.:.|.:.:ﾏ|"}, {"row": 8, "col0": 5, "col1": 22, "text": "　　|.:.:∨.:.:.:.:|"}, {"row": 9, "col0": 5, "col1": 21, "text": "　 弋.:.:.:.:.:.:ノ"}, {"row": 10, "col0": 5, "col1": 12, "text": "　　　 ヽ､ノ"}],
+   "bbox_px": [63, 116, 145, 206], "size": {"rows": 5, "width_px": 82}, "glyphs": "○ ﾏ ∨ 弋 |",
+   "description": "Exact stored selection of r1 (rect x69 y123 w113 h91, rows 6-11; row 11 is empty and has no selected interval). The saved spans include the stored leading paper: row 6 cols 5-22, row 7 cols 5-23, row 8 cols 5-22, row 9 cols 5-21, row 10 cols 5-12. The operator's label is kept verbatim: 'SAME PRINCIPLE FORM PREV, SHOWING ANIMATION FRAME 1'. Reading 'PREV' as P #457 (event L1187, 13:53:23, the last labelled event before this piece's L1188 skip at 13:53:32 and L1190 yes at 13:54:03) is an inference from event order, not something the label states. What follows is the annotator's account (not operator wording) of this frame, compared directly with the P #457 native, with glyph start x. UNCHANGED: rows 0-5 are text-identical in both pieces, i.e. the chevron tuft, the ﾏﾍ stalk and the γ.:.:.:.:.:.:ヽ top of the body. CHANGED, rows 6-10: (row 6) P #457 has two ○ (x101, x123) with the right edge l at x139; here a single ○ sits at x119, one .: pair before the edge l (x141), and the .:.: run to its left is longer (x89 to the ○), so the eye stays close to the right boundary. (row 7) P #457's outward ,ｨ' kink (x73-83) and ﾑ (x113) are gone. The left edge is a straight | (x85), and two inner uprights | (x101) and | (x114) split the row's tone into short bounded runs, followed by ﾏ (x130) and the right edge | (x140). (row 8) P #457's U| / |U side marks are gone. A ∨ (x101) sits directly under the row-7 inner | at x101, between straight | edges (x85 / x141). (row 9) Where P #457 keeps straight | edges, both sides turn inward here: 弋 (x79) on the left and ノ (x131) on the right. (row 10) P #457's wide レ´￣ヽ､| (x85-142) is replaced by a narrow ヽ､ノ (x101-120) that closes the body. The .: fill continues as the same alternating pattern family in both pieces, but its run lengths change around the eye, the inner uprights and ∨, so the fill is not unchanged. The face/side/return changes therefore spread over rows 6-10 rather than being one kana swap, while the top five rows stay fixed. In the skill's terms, the fixed tuft and body top keep feature identity across the two drawings (temporal-stroke-coherence L82-83), and changes spread over several rows read as more dynamic than one-row changes (L176-177). Both lines are inference rules, not playback evidence (L179). No timing, artist process, one-to-one anatomical correspondence (eye to eye, ﾑ to ∨) or runtime playback is inferred. Original note index: annotation-transfer-index.md L83 (P #457/#458/#459: correspondence study, not inferred playback timing).", "operator_rect": "L1190:r1", "uncertain": false}
+ ],
+ "operator_links": [
+  {"ref": "L1188:note", "event_line": 1188, "verbatim": "", "verdict": "skip", "kind": "limited", "scope": "An earlier skip with no note and no rectangles, superseded 31 seconds later by L1190.", "covered_objects": [], "covered_passages": [], "interpretation": "No region, glyph or construction is endorsed or rejected by this event."},
+  {"ref": "L1190:note", "event_line": 1190, "verbatim": "", "verdict": "yes", "scope": "Verdict yes with no note and one labelled rectangle.", "covered_objects": ["o1", "o2", "o3", "o4"], "covered_passages": [], "interpretation": "Bare yes with no note, kept as piece context only; the objects are context, not approved constructions. The specific reason is in the rect label and applies only to p1's selected cells.", "kind": "limited"},
+  {"ref": "L1190:r1", "event_line": 1190, "verbatim": "SAME PRINCIPLE FORM PREV, SHOWING ANIMATION FRAME 1", "verdict": "yes", "rect_px": {"x": 69, "y": 123, "w": 113, "h": 91}, "rect_text_rows": "6-11", "scope": "rect r1 (x69 y123 w113 h91, rows 6-11) over the lower body and legs.", "covered_objects": [], "covered_passages": ["p1"], "interpretation": "Applies directly to p1's selected cells only (rows 6-10), not to the tuft or row 5. The operator says the same principle as 'PREV' applies and calls this animation frame 1. Reading PREV as P #457 (L1187 at 13:53:23) is inferred from event order. Compared directly with P #457, the change here spans several rows (eye, inner uprights and ∨, side marks, bottom return) while the tuft and body top stay identical, so this record does not claim a single minimal kana swap. No playback timing is inferred.", "kind": "retained"}
+ ],
+ "relations": [{"a": "o1", "rel": "above", "b": "o2"}, {"a": "o2", "rel": "above", "b": "o4"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["the facial roles of ○, ﾏ and ∨, and any one-to-one correspondence with P #457's face marks", "'PREV' read as P #457 (inferred from event order)"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write)", "result": "hand rewrite of earlier batch records",
+   "changes": [
+    "First root hand record for P #458; an earlier batch record exists in rect-05 and was not submitted. Root read the native PNG, the full row cells with x, operator events L1188 (skip) and L1190 (yes, one labelled rect), the reconciliation evidence and transfer-index L83. Root typed every interval by hand (scratchpad/root/L458.txt); a read-only script printed only the listed intervals' text with escapes. No script assigns ownership.",
+    "Scope/skill rework per CODEX-REWORK-SCOPE (applying the CODEX-0312 T #7 defects to pending 0324): native Edits only, no span changed. The r1 link has no wider covered objects and states its selected cells; the L1190 note link is whole-entry. p1 adds temporal-stroke-coherence.md L174-179 and L79-83, kept separate from the note index.",
+    "Standards correction (2026-12-10, root): root re-read the native PNG and printed the stored rect text. Native Edits: (1) the p1 spans now equal the operator rect's stored row texts exactly, including leading paper (the CODEX-0408 standard), and the extent is recomputed ([63,116,145,206], width 82). (2) The empty-note yes (L1190:note) is now limited with no covered passages and no whole-entry wording (the CODEX-0446 standard). Object spans, the skip note L1188 and the rect label are unchanged.",
+    "CODEX-0565 correction (2026-12-10, root): root read the full decision, verified hash 50820431, re-read the P #458 native PNG and printed (read-only) the rows of both P #457 and P #458 with glyph start x, plus the reconciliation event times for L1187/L1188/L1190. Native Edits, prose only, with no span, extent or rect changed. (D1) p1's description now gives the current saved selections including paper (row 6 cols 5-22, 7 cols 5-23, 8 cols 5-22, 9 cols 5-21, 10 cols 5-12; row 11 empty) instead of the old ink-only intervals. (D2) p1 now keeps the operator label verbatim and qualifies PREV = P #457 as an event-order inference. It compares the two natives directly. Rows 0-5 are text-identical. Rows 6-10 change: one ○ near the right edge instead of two; a straight | edge with inner | | uprights and ﾏ instead of ,ｨ' and ﾑ; ∨ under the inner |; no U side marks; a 弋/ノ return on row 9; and a narrow ヽ､ノ instead of レ´￣ヽ､|. The fill is a continuing .: pattern family with changed run lengths, not unchanged. The temporal citations are narrowed to L82-83 (feature identity) and L176-177 (several-row changes), with L179's no-playback caveat. The r1 interpretation no longer claims a minimal glyph change. The uncertain list is updated."
+   ]}
+ }
+}

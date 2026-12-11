@@ -1,0 +1,47 @@
+{
+  "request_id": "req-20261208-0084-T44",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:44",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0044.json",
+  "annotation_sha256": "e2f36a2e0ba6ed562daf3ad80e7d071ac7c58a256523de2dd7a42af50e0e6fdb",
+  "reviewed_at": "2026-12-08T19:34:15.442121+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. All three operator selections retain their distinct scope: fruit contrast, rejected dense trunk tone, and wheel exemplar. Local shape/prop identities, held oval ownership and depicted contacts remain qualified. No new operator approval or animated/LOD-transition acceptance.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0044.png",
+    "native_image_sha256": "444971618c36b6a8fe16badbac3324bc2b3cc0a2d72530f5786c50b055d28a56",
+    "directly_viewed": "Personally viewed complete650x394 native and original three-selection overlay, genuine lower3x crop, then fresh0082,0083 and final0084 exact-hash boxed images, each in a completed image call before its decision. Read all21 exact rows, all original44 objects and9 full passages, all globals/history/relations/links plus original event44. Read all changes through45-object final record: o11/o12/o16 and all new spans, uncertainty/relation/history updates; finalLOD and history read explicitly. Other bytes mapped unchanged to the complete initial review.",
+    "construction": "Field-defined crown with26 local8px asterisk accents;12-row dense vertical trunk and flare; ground band; three-edge open-bottom plane; three local characters plus stand and uncertain held oval; five-item piled load, cart bed/handle/wheel pair and leaning pusher. Diagonal/body ownership was verified in proportional pixel positions, not cross-row columns. Structural holding/support reads are inferred by eye.",
+    "operator_scope": "NICE CONTRACT FOR FRUIT and BAD EXAMPEL OF DENSE BS LINES TONAL retain exact spelling/trailing spaces. GOOD FOR WHEEL remains a wheel exemplar; caught bed/plane strokes do not broaden it. Whole-piece yes supplies no additional reason."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Actual native Read19:24:40.050Z, full rows19:24:41.202Z, full JSON19:24:43.687Z; genuine crop Read19:25:14.030Z.28 native literal Edits19:26:12.093Z..19:28:28.700Z replayed in memory from HEAD exactly to59decc7a. Every producing Bash inspected: native crop, existing-span extents and explicit manual intervals, neighbor cells, existing selection counts, read-only validators/bbox/duplicates/stale wording, render/hash and wait. No semantic generator/writer script and no Agent/Task. Correction: rejected-decision Read19:30:31.021Z; genuine lower crop re-Read19:30:37.831Z; six successful native Edits19:30:50.388Z..19:31:13.336Z exactly replayed from0082 toce669377. One failed literal Edit19:30:55.140Z made no change; root corrected its old-string match. Read-only manual-interval measure/validation/render/hash, no semantic script. Final: reject Read19:32:43.756Z, three literal native Edits19:32:47.958Z/49.610Z/52.410Z replay exactly from0083 to e2f36a2e. OnlyLOD/request-history/appended history changed. Read-only stale-size/validation/bbox/render/hash19:32:55.816Z. No semantic script writes/generation and no Claude Agent/Task."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 674,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency passes do not resolve D1."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0084-T44/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0084-T44/boxed-view.html",
+    "boxed_view_sha256": "3c8cefc86d3c8170c208e489e48ae52f902636b46c65f73a256bddc365d81645",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T44-req0084.png",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0044.operator-rects.png"
+  },
+  "next_action": "Read exact approval, native approval receipt and standalone guarded merge. Continue serial /goal with T45 then saved order, image/fullrows/currentJSON before literal hand edits; Muse only hypotheses; new hash then wait. No Claude fan-out. Codex saves stableT44 and leaves T45 draft unstaged.",
+  "resolved": [
+    "T44-D1: paw with character o12, separate48px closed oval o16 with ring/dish/folded-paw alternatives and inferred holding.",
+    "T44-D2: global character width range now41-85px and lists all four instances; stand24px/oval48px separately named."
+  ]
+}

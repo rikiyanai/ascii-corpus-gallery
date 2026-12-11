@@ -1,0 +1,67 @@
+{
+  "request_id": "req-20261208-0107-R03",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:398",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0398.json",
+  "annotation_sha256": "f32950c06ece1eba2fa7a7d4bbf16dfd02e5a74ee8740001bbf8d36d4a675a4e",
+  "reviewed_at": "2026-12-08T22:19:02.059241+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Personally opened full19-row native, original overlay(no selections), matching original R03approval panel/full sheet, five native region crops and fresh0107 boxed screenshot; read complete exact rows, all26objects/all7passages including spans, whole-picture fields, operator evidence, relations and uncertainties. Actual source production inspected and replayed.",
+  "resolved": [
+    "Band/earcup/raised-hand/forearm construction replaces the Muse hair-lock interpretation. Parallel finger-like slashes and bent7 turns read with the cup, diagonal arm course, sleeve and surrounding paper. Contact is an explicitly qualified perceptual interpretation, not a measured physical join or settled finger count. The contact-area passage includes cup tone beside hand strokes; no exclusive finger/anatomy interpretation of every mark is established.",
+    "Unequal eye words, line/dot nose, compound mouth glyph and chin hooks, cap/fringe courses, unequal hair falls and bounded cup/sleeve tone are explained as actual cooperating combinations with relevant skill comparisons. Sheet captions are explicitly agent display framing rather than operator-authored technique notes.",
+    "Profile/hair boundary, garment versus arm details, neck marks, grip and headphones versus ornament remain qualified. Original static reference approval preserved; primary archive Christina Aguilera caption remains subject attribution, not operator identity approval or photo/process proof. No source photo, LOD series or temporal behavior established.",
+    "Seven successful literal native source calls replay exactly to f32950c0. Actual scripts measured manually entered intervals, printed rows/substrings/x extents/bboxes, checked coverage/source IDs and rendered existing labels; no programmatic semantic group or label production found."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0398.png",
+    "native_image_sha256": "bfc408eef53a4e9214b403589a1971f76d0e891f177b00cfe9726d5337fb83e1",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r03_face.png",
+      "scratchpad/root/r03_hand.png",
+      "scratchpad/root/r03_low.png",
+      "scratchpad/root/r03_right.png",
+      "scratchpad/root/r03_top.png",
+      "scratchpad/root/r03_sheetpanel.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01V3ACkATd8YndYY2YoqoMkV",
+      "toolu_011FAo6juX2xHEWTWtTTCkwQ",
+      "toolu_015xhrQsvjD3Tpms2vvNt9Xy",
+      "toolu_01HiB7JjFNPVy5bzy8e3uc3n",
+      "toolu_017LyybwiuJefRUYLjLAUHec",
+      "toolu_018ybEbEY7khsDuSFvtAHJFP",
+      "toolu_01P29nMCZakQYoenToYu5QAt"
+    ],
+    "checks": [
+      "Full STATUS native Read22:08:11Z; native/overlay22:08:14/15Z and complete rows/ink/provenance22:08:20Z before source Write. Five region crops Read22:08:29–32Z and22:09:09Z; approval panel22:12:48Z.",
+      "Manual interval helper iv398.py and inline bbox computation over those lists read in full. Helpers do not write source labels or infer intervals. ivx398 is existing substring/x printer pointed at0398.",
+      "Native source Write22:15:51.815Z and six literal Edits22:16:27–50Z replay exactly, successful tool_results checked. Muse candidate actually Read22:16:40.436Z after independent inspection. Subsequent two Edits qualify agent sheet captions; no anatomy map imported."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "358 ink, 0 unowned/nonancestor sharing/child outside parent per existing read-only validation. Mechanical integrity is not visual proof."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0107-R03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0107-R03/boxed-view.html",
+    "boxed_view_sha256": "d6a445e89952cb5fd67d162e92be53191e99330bc5d8e7adbc1d377c049d994f",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R03-398-req0107.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R03-398.html"
+  },
+  "next_action": "Read this decision and perform standalone guarded merge-reviewed at this exact hash, then continue the existing serial /goal to R04. Actually inspect original native/overlay/approval/complete rows and applicable real skill sections. R04 Muse candidate has placeholder example.invalid links and contradictory shadow-side language per STATUS; do not import those claims. Source changes require fresh hash review; no worker relaunch or guard change."
+}

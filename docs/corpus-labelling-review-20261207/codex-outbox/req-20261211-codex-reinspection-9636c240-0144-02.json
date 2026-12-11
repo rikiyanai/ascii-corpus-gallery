@@ -1,0 +1,42 @@
+{
+ "request_id":"req-20261211-codex-reinspection-9636c240-0144-02",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:144",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0144.json",
+ "annotation_sha256":"6cd40f8c0d72017ce27e7e2419f8f6caca5d462abacc9069e28372d011cdc0be",
+ "annotation_bytes":25042,
+ "request_sha256":"533f44b4edb17b9b4a7dee66c59ada31654b6052a387c7fcd4bbe1c6a9527f07",
+ "author":"Codex parallel /root/author_hands_004",
+ "author_agent_id":"/root/author_hands_004",
+ "reviewer":"Codex independent /root/author_train_185",
+ "reviewed_at":"2026-12-11T15:15:11Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "independent_review":{"agent_id":"/root/author_train_185","thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","author_agent_id":"/root/author_hands_004","author_thread_id":"01a2604e-753e-7b11-90e5-04d551306d78","scope":"Genuine different-author complete retained01 source/native/legacy/23rows/92spans14extents/everyfield/currentfullrefs/operator/history review, exact two-field02 delta/native Update/replay/threepayloads/currentnative+o3/o5/freshview and actual two parentJPEG/fullAX pairs inspected before acceptance. Prior01/1058 immutable; no source edits by reviewer."},
+ "approved":{"piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:144","annotation_sha256":"6cd40f8c0d72017ce27e7e2419f8f6caca5d462abacc9069e28372d011cdc0be"},
+ "findings":[
+  "Sole01 blocker resolved: composition separates left3–16 from right2–16 and LOD now left14rows/right15rows. Left peak actualrow3 and o3 rows[3,16]/size14/bboxy62–314 agree. Recursive diff only composition/lod; all ten objects/fourpassages92strings/endpoints/boxes/sizes14extents/everyotherfield identical. No arbitrary endpoint or group change.",
+  "Full prior01 semantic/current-reference/original/source/production review retained by exact unchanged-field/evidence binding; all277priorfiles and66author02files independently verified. Complete current native/legacy/o3/o5 reopened; all14new independent panels byte-equal personally fully inspected01panels, other12 not falsely claimed new02observations. Prior1058 occurrence repairs p1/p2/p4 remain supported and original143 exact YES bad dots trailingcomma+space/rects[] remains unlocalized without specific positive approval. Caption narrative/physical-process uncertainty preserved.",
+  "Actual31041/31045 complete immutable01decision+REVIEW+277file success/native image occurs before literal native Update31051/FC31052ordinal31051/success31055. Literal two-hunk patch and completed diff replay exact6cd4…;26actualrevisionrecords originalequal, threepayloads byteequal onepreUpdate/twopost. Initial reviewer raw-wrapper assertion failed then decoded actual execJSON output verifies complete content. Genuine stored helper31052 eligibility only. OriginalAdd/two transcription corrections/manual92adoption/suppliedmeasure/34payloads/historicalWrite11Edits retained01, no repeated historical authorship claim.",
+  "Fresh independent view4dee3b49… exactregions/sourceSHA and actual parent o3/closedall calls98598/98603 with outputs98601/98606 independently bytebound/personally opened/fullAXread before verdict. Selectedtopclip/rightcard/lowerrefsclip; source/native/panels establish numericcount, not closed exactfields card. Final entire native/title/hash14extents clear/noactualcard, stale o3pinAX. ViewportJPEG not fullPage/controlledhover/everyselector/phone/runtime proof."
+ ],
+ "visual_review":{"native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0144.png","native_image_sha256":"191558dd56400b4ffb84039fa828f01cde08d63ba82c60cc87cd5848fbe11668","complete_drawing_rows":23,"spans":92,"extents":14,"objects":10,"passages":4,"relations":0,"actual_browser_selectors":["o3","closed_all"],"scope":"Complete01personalobservations retained; fresh02complete native/legacy/o3/o5 plus actual boundedUI. All14freshpanelbytes identical01; no invented repeatedall14view."},
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0144-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0144-02/boxed-view.html",
+  "boxed_view_sha256":"4dee3b495dac6121253de15f0dd8bb1d2188951eab47d2b4d43c190ffaf17b4c",
+  "review_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0144-02",
+  "review":"REVIEW.md",
+  "review_sha256":"7febc22283f34302238e97cc0ab161abfa738a645837d8c11d0e621f0e7b117c",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0144-02/files-sha256.json",
+  "snapshot_manifest_sha256":"9bcef5208d2985756fbb24bf2372959a92c443378d281291310aed09e2c6c316",
+  "files_verified":118,
+  "author_manifest_sha256":"31256759df256d12c81acfa2c5729a061acd3959b7223076f976519cf226a8b2",
+  "author_files_verified":66,
+  "prior01_manifest_sha256":"7b78482efd08093dd8b012d0d9ca4e4ad68d8d6dc6017adc7d7ea40efc03953e",
+  "prior01_files_verified":277,
+  "production":"independent-revision-production.json;actual-revision-calls-results.json;actual-native-summary-correction.patch;actual-revision-image-payloads/;prior01-production-binding.json;prior1058-production-binding.json",
+  "checks":"independent-checks.json;independent-revision-delta.json;retained-complete-context.json;current-skill-bindings.json;author-submitted/",
+  "browser":"independent-browser-audit.json;actual-browser-calls-results.json;browser-{o3,all}.{png,ax.txt};actual-browser-image-payloads/"
+ },
+ "limits":"Exact static annotation acceptance, not new humanapproval/density removal/artistprocess/LOD/motion/renderer/runtime/FPS acceptance. Actual prior01 full review/time/history preserved, no automatic acceptance from equality/helper. Current count verified fromnative/source/panels, not inventedcardtext. Missing convenience REVISION02.md and rawexecwrapper comparison failures cured and disclosed; no source/canonical/sharedmetadata/skill/guard/staging edit. Parent alone integrates unchanged guard; changedbytes need new independent review."
+}

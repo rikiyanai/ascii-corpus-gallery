@@ -1,0 +1,58 @@
+{
+  "request_id":"req-20261210-0751-490d77b2-0078",
+  "piece_id":"aahub-mlt:490d77b2635026ab95abd5fd8762aa72:78",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261208/root-queue-01/490d77b2-0078.json",
+  "annotation_sha256":"9dc625ccb1d4d156754a56202e5de6f5a2fe0cf5513e9da97b21481333209b76",
+  "reviewed_at":"2026-12-10T17:32:40Z",
+  "review_time_source":"Actual clock.curr_time returned2026-12-10 17:32:40 UTC during final review before this immutable decision.",
+  "author":"Claude root b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+  "reviewer":"Codex root",
+  "decision":"accept",
+  "status":"codex_review_approved",
+  "blocking_defects":[],
+  "scope":"Accuracy of these exact annotation bytes, not operator approval of the source artwork, a universal field treatment, actual physical illumination, motion, process or runtime acceptance. Changed bytes require fresh review.",
+  "findings":[
+    "The full native/overlay/legacy and all32 rows show the prominent central pale crossing descending toward the right and a separate lower-left pale passage. The caption and corrected tone now agree. The upper-left pale area remains present in the full scene container; this review does not invent an exhaustive partition or require every trunk to be a separate object.",
+    "P3 follows the row11 long paper run, separated ｉ/l/i on rows13–14, bordered paper on rows17/20 and isolated ｉ courses amid dotted fields on rows23–25. The account distinguishes solid-course resumption on rows11–20 from the later dotted-field context. Protected paper and interrupted/resumed courses, rather than a noun alone, support opening_paper_gap and its §4.4 item3/structural vocabulary links. A light-shaft reading remains explicitly uncertain; no highlight detector or physical-light computation is proved.",
+    "P4 and o6 now distinguish the two-upright samples from row24's dot-to-:| sample. Sparse paper/dot courses and neighboring resumed trunks are visible. The source's bare no supplies no explanation for rejecting these or any other marks, and no cloud/terrain dot judgment is imported from another artwork.",
+    "P1 describes the lower-left bark-side course widening from two i to five while its straight left side steps outward; side is supported and the unsupported return_base remains removed. P2's tapering ｘ尖ｘ, ｘ狄ミ父x, 小爻爻爻小 and 小爻狄狄狄小 groups visibly build a pointed bush with dense core and lighter end marks. Hanging upper foliage is separately retained. No requirement to force every available technique or add an independent silhouette is imposed.",
+    "P3 now names glyph origins x228/x364 and twelve paper-cell advances x232–364. These are advance coordinates, not a measured raster-ink gap. The operator interpretation scope correctly names p1–p4. Historical0737 and0718 rejected source bytes and decisions stay unchanged.",
+    "All7 objects,4 passages,76 exact spans,11 stored extents,5 part_of relations and remaining fields were read and checked against their source context. The scene container is organizational, not an assertion that its rectangular bounds form one object silhouette. Clean validation and ink ownership alone did not determine acceptance."
+  ],
+  "review_scope":{
+    "full_native_original_overlay_and_legacy_personally_viewed":true,
+    "all_complete_rows_personally_read":32,
+    "objects_personally_read":7,
+    "passages_personally_read":4,
+    "exact_spans_checked":76,
+    "stored_extents_checked":11,
+    "relations_personally_read":5,
+    "original_evidence":"Original full entry/header/reconciliation and L2621 no, empty note and rects[] are preserved alongside the native/legacy and complete text. Native/overlay contain the same visible art with no operator selection. Earlier source production and original review history remain linked in preserved0718/0737 evidence.",
+    "skills":"Full applicable art-construction, approved sources, annotation evidence/transfer, structural/sparse line, proportional-SJIS, construction examples, vegetation/ground, rounded, glyph/material/tone and corpus-routing references read in this continuing review lane; originals preserved in the snapshot. The selected occurrences are tied to actual adjacent rows, paper, turns and bounded fields, without imposing all techniques or inferring artist method. No removal experiment or temporal/runtime proof is claimed.",
+    "mechanical_validation":"Annotation/role/operator-link checks clean; all76 span strings and11 bbox/size unions exact. Full visuals and described relationships were assessed separately."
+  },
+  "production_review":{
+    "log":"/Users/rikihernandez/.claude/projects/-Users-rikihernandez-ascii-art-archive/b605988e-d6f0-4f92-b598-4b19d6d37a6f.jsonl",
+    "prior_chain":"Root's initial0718 native Write/image/manual-interval review is preserved historically. Full actual eight successful0737 Edit bodies and successful results were personally inspected and replayed from preserved0718 bytes to exact21400B9a91fc2a…. New selected intervals had been natively written before measurement; no script selected the semantic groups. The stored actual-producing-calls-results.json preserves that revision chain and its read-only measurement bodies.",
+    "current_chain":"Actual Read100808/result100809 returns the complete0737 decision. Stripping native line numbers reconstructs the same JSON with one extra terminal newline, so raw-byte equality is not claimed. Actual100821 Bash only displays existing strings, checks interpretation counts, and measures manually specified row11 glyph positions. Five native Edits100825→100828,100830→100833,100835→100838,100840→100843,100845→100848 replay literally to all current21684 bytes and requested9dc625cc…. No new author native image Read is claimed for this wording-only revision; reviewer personally reopened full current originals.",
+    "final_checks":"Actual read-only validation/render/hash100850/result100861 returns clean checks and the requested source/submitted-view hashes. Request Write100864 succeeded in the saved revision event range. Mechanical validation and actual native authorship do not themselves establish visual correctness."
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/490d77b2/0078.png",
+    "native_image_sha256":"bcbe9fd38d2e952aa106b591d74070dccf715a161dc99c4dee3bdd02de1cfcba",
+    "fresh_boxed_view_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0751-490d77b2-0078/boxed-view.html",
+    "fresh_boxed_view_sha256":"b45963be2b82f62c4500ef83b7113f3c7f94808b0b746b0ecc2c12150d733f06",
+    "annotation_hash_literal_present_in_snapshot_html":true,
+    "browser":"Actual root browser opened fresh snapshot-root HTML with literal current hash and local original image. Selecting p3/p4 displayed exact amber glyph groups, blue extents, categories/roles, uncertainty, descriptions and skill links; a separate all-boxes capture removed the context-card obstruction and showed the complete picture. Three actual image/AX pairs are preserved. No physical pointer-hover test is claimed."
+  },
+  "evidence":{
+    "snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0751-490d77b2-0078",
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0751-490d77b2-0078/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0751-490d77b2-0078/boxed-view.html",
+    "boxed_view_sha256":"b45963be2b82f62c4500ef83b7113f3c7f94808b0b746b0ecc2c12150d733f06",
+    "manifest":"files.json",
+    "manifest_sha256":"43fd76172f64433f7df842cc6b4cbd1813d98baad9d7e06cf1b84563847caed1",
+    "preservation":"57-entry manifest preserves current source/request/submitted HTML, full native/overlay/legacy/text/geometry, original entry/event/page/reconciliation, prior sources/decisions, full applicable skills and pinned roles, actual producing-call/result ranges and literal replay checks, fresh11-region interactive view and three browser image/AX pairs."
+  },
+  "integration":"Exact-hash approval only. Reviewer changed no author semantic source or guard and invented no Claude hook receipt, tmux delivery or application ACK. Guarded integration remains a separate operation."
+}

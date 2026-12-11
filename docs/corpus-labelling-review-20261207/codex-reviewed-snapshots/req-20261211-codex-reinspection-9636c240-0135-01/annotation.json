@@ -1,0 +1,142 @@
+{
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:135",
+ "aliases":["T #135","aa[135]","地形 【草原・荒野】 aa[135]"],
+ "inspected":{"media_viewed":["png","operator_overlay","rows_txt","glyphs_json","legacy_png","legacy_txt"],"crops":["complete native nearest2 enlargement","left-fork [8,8,215,200] nearest4"]},
+ "native_size":{"rows":27,"width_px":655,"height_px":484,"occupied_rows":[0,25],"ink_bbox_px":[8,9,644,475]},
+ "whole_picture":{
+  "caption":"Bare branching trees flank a pale central opening and a distant shallow mountain/ridge. Broad colon-faced trunks at the sides coexist with thinner upright and forked courses. In the center, shallow high/low punctuation courses and smaller angular spurs organize the mountain read. Low unequal foreground turns cross patterned and pale ground; whether some of these courses depict a stream or a path remains unresolved.",
+  "view":{"projection":"perspective","framing":"landscape","orientation":"uncertain","setting":"exterior","notes":"Foreground trees frame the smaller central ridge and interrupted lower ground. This supports a landscape recession read, not a measured camera elevation or a precise physical terrain model. Foreground stream/path identity is unresolved."},
+  "medium":"proportional Japanese AA in Saitamaar16; current annotation native has18px row pitch/pad8, legacy raster has17px row pitch",
+  "composition":"Four manually adopted contextual selections retain left/right upper branches, a mixed middle landscape band and a mixed foreground band. They are not exclusive physical objects or masks. Four separate annotator-selected passages expose actual fork, branch-face, ridge and foreground constructions.",
+  "tone":"Colon rows are bounded by changing trunk/branch strokes. Fine period/colon courses lie under the shallow central crest and alongside angular spurs. Lower comma/colon/semicolon patterns alternate with pale courses. These fields have different local owners and organization; no lighting source, material measurement or universal density law is inferred.",
+  "negative_space":"The broad central upper sky stays pale. Paper separates the row3 right Ｖ course from the left |::|; intervening gaps change as the left fork descends. Pale wedges among ridge courses and large lower ground intervals separate otherwise dense punctuation and upright groups.",
+  "lod":"One static655×484 native with26 drawing rows plus terminal LF; no same-subject size series, animation, renderer rule or performance acceptance is supplied.",
+  "page_heading_or_caption_text":null,"page_section":"【草原・荒野】","page_callout":"grass",
+  "subjects":["wooded landscape with bare branching trees and a distant mountain/ridge"],
+  "subjects_canonical":["nature.vegetation.forest","terrain.mountain","terrain.ground"],
+  "skill_references":["art-construction.md — §2.1/§3: scene gesture, actual meetings, positive/negative shapes and interior structure are read together.","vegetation-and-ground.md — Vegetation and landscape construction: compare branch entries, trunk turn, horizon/mountain and field courses with foreground interruptions.","glyphs-materials-tone.md — §4.4/§8: neighboring glyph ink, bounded colon faces, organized foreground fields and protected paper have occurrence-specific functions.","annotation-evidence.md; annotation-transfer-index.md — T #135 note: retain the unlocalized praise for trees and mountain lines; the selected passages below are new annotator comparisons, not original rectangles."]
+ },
+ "objects":[
+  {"oid":"o1","label":"left upper tree and fork context","canonical":"nature.vegetation","part_of":null,"bbox_px":[8,8,244,188],"rows":[0,9],
+   "spans":[
+    {"row":0,"col0":0,"col1":27,"text":"、　|:|　　　|::| |//　　　|　　 //＿＿"},
+    {"row":1,"col0":0,"col1":27,"text":"､＼|:|　 　 |::|/:/　　　 |　 ／／￣￣"},
+    {"row":2,"col0":0,"col1":27,"text":"..＼:::|　|　 |::|:::|　　　　|／:／"},
+    {"row":3,"col0":2,"col1":23,"text":"|::|　|　 Ｖ::::|　　 ／::／"},
+    {"row":4,"col0":2,"col1":20,"text":"',::∨　 /:::/　／:::／"},
+    {"row":5,"col0":3,"col1":19,"text":"|:::|　 /::/／:::／"},
+    {"row":6,"col0":3,"col1":22,"text":"|:::|: /::::::::::／"},
+    {"row":7,"col0":3,"col1":22,"text":"|:::|/:::::::／　　　　_"},
+    {"row":8,"col0":0,"col1":34,"text":".　　|:::|::::::::::|--‐‐''\"´/＼　　　 |"},
+    {"row":9,"col0":0,"col1":38,"text":"￣ :|:::|:::::::::|:::　　　／＼　＼.|　|/ ｉ　 /"}
+   ],
+   "size":{"rows":10,"width_px":236},"view":"raw",
+   "description":"Context for broad upright colon faces and several neighboring branching courses. On r3, Ｖ::::| belongs to the right course and remains separated by paper from the left |::|; it is not their meeting. The right course continues down-left through /:::/ and /::/ while the farther ／:::／ course descends toward it. By r7 |:::|/:::::::／ brings an oblique entry beside the left upright face, and r8 |:::|::::::::::| broadens the colon-filled context. Other thin posts and small angular courses at the right remain contextual; these selections do not settle a separate physical-tree identity for every line.",
+   "skill_references":["art-construction.md — §2.1/§3: preserve the actual separation before describing a later meeting; a context rectangle proves neither attachment nor object partition.","vegetation-and-ground.md — tree branch entry/trunk turn comparison.","glyphs-materials-tone.md — §4.4/§8: adjacent slants, upright bounds, colon faces and paper act jointly."],"uncertain":true},
+  {"oid":"o2","label":"right upper branching and trunk context","canonical":"nature.vegetation","part_of":null,"bbox_px":[428,8,644,188],"rows":[0,9],
+   "spans":[
+    {"row":0,"col0":56,"col1":66,"text":"＼/　　 |　 //"},
+    {"row":1,"col0":56,"col1":68,"text":"＼|　　　|/ |:|/"},
+    {"row":2,"col0":56,"col1":69,"text":"＼/　　　＼＿/　,|:|"},
+    {"row":3,"col0":54,"col1":70,"text":"|　 |　 | 　　＼〈　 //"},
+    {"row":4,"col0":46,"col1":66,"text":"＼ ＼　 | ＼|　 |｜　 |ハＶ:/"},
+    {"row":5,"col0":46,"col1":74,"text":"＿_)＼ ＼|　　|　 |/　 /　 |::::|　 /"},
+    {"row":6,"col0":53,"col1":78,"text":"＼＼ ＼ﾉ:|　 |　 / 　 |::::|　//"},
+    {"row":7,"col0":55,"col1":79,"text":"＼＼_|::|　 ＼j　　 |::::| //＿"},
+    {"row":8,"col0":60,"col1":85,"text":"＼:::::|　　 |:|　　|::::|/:/￣"},
+    {"row":9,"col0":64,"col1":82,"text":"＼＼　 ||_､ｰ|:::::::/"}
+   ],
+   "size":{"rows":10,"width_px":216},"view":"raw",
+   "description":"Thin upright courses and unequal ＼/ and ＼＿/ forks occupy the top. Lower paired ＼ strokes descend toward the colon-faced upright packets; r7 ＼＼_|::| and r8 ＼:::::| change the branch-to-face read without repeating one branch stamp. The right |::::| course is accompanied by / and /:/ entries and intervening pale slots. The isolated ＿_) at r5 has uncertain local ownership; no cloud identity is required for it. Exact physical partition among these neighboring trunks/branches remains unresolved.",
+   "skill_references":["vegetation-and-ground.md — compare branch entries and canopy/trunk gaps in the complete tree context.","glyphs-materials-tone.md — §4.4/§8: whole neighboring turns and bounded faces, not a universal slash or upright recipe."],"uncertain":true},
+  {"oid":"o3","label":"mixed middle tree and mountain context","canonical":"terrain.mountain","part_of":null,"bbox_px":[8,188,647,368],"rows":[10,19],
+   "spans":[
+    {"row":10,"col0":2,"col1":87,"text":"|:::::::::::::|　--＜＼　　＼:::|ｰ:|､_|／　　　　　　　　 _　-─-　 _　　　　　　　　　　|　＼＼||: :.::|:::::::|｀丶、"},
+    {"row":11,"col0":0,"col1":126,"text":"／ |::::::::::::|:::::|: : | ´\"'～　_|　|/ |::/´'ｰ __,,..　-‐　'' \"´.:.:.:.:.:.:.:.:.:.:.:｀\"'' ｰ-　 ___|　_､‐|\"´:::ﾍ::::|／:|::::::::|＼"},
+    {"row":12,"col0":1,"col1":114,"text":"./::::::::::::|: : :| /:|: ｉ::::::.. ＼|‐|- |/.:.::| |/｀''-､_　　　　　　　　　　　　　_,,.. -‐ ''|´　ヽ|:::::::／ﾍ::＼|:::::::::|＼"},
+    {"row":13,"col0":0,"col1":112,"text":".:/::::::::::::::|　| | |/|/|::::::.. ＼|/|　:|´''/:/　　　　￣「￣/＼_,,..　-‐　'' \"´　　　＼＼/ ||/|:::::::: l:＼:::::::::::::|:."},
+    {"row":14,"col0":0,"col1":101,"text":"/::::::::::::::/ ＼|/:/:/|::|/::::＼|　Ｖ:|∨:/ ｀\u0060～､、　く＿＼　＼ 　 　 　 ＼＼| ＼|　|/ |:|ﾉ/ |　|/　ﾞ,　:::::::|:::::..."},
+    {"row":15,"col0":0,"col1":108,"text":":::::::::::::::/ ＼/:/|/(,|/.:/:::::::..＼」:|/:/.....:::::＿／:＼＿￣＼__ ＼　　＼　＼|　 ∧/　:|:|/　|: /....::::|　:::::::| ＼"},
+    {"row":16,"col0":0,"col1":109,"text":":::::::::::::/　　 |::|//｀|Ｙ´/:::::::...... |::|/　¨￣＼:::.、　::＼￣＼　＼::＼　 ＼,| ＼/　＼/|:|/　|/＿..::::|　:::::::|:::::.."},
+    {"row":17,"col0":0,"col1":97,"text":":::::::::::/　　　|::|/＼|:|/　 ／￣ :|::|　　／　　￣＞｡,__.:.:. . .　　　 　 ＼＼|､ |:|＼/ :| | |　/￣..:／ |　:::::: |＼"},
+    {"row":18,"col0":0,"col1":111,"text":"…─'ｰ---く_|_: : :|:|: : : . .　　 .|::|　　　　.,.,..　　　　 ￣＼,.::.::.:.:.:.:,　　＼| ｀|:|ヽ|＼| |::|/　　''´..:　|　::::::::|:::"},
+    {"row":19,"col0":0,"col1":119,"text":"::::::.......　　　　　￣￣＼＿.:.:.:;:,:|::|　　　:;.:,:;.:,:;.:,　　　　　,.::;.:,:;.:,:;.:,::.: : . . ＼|::|_/　 Ｖ::/～､、／　:|　::::::: |:"}
+   ],
+   "size":{"rows":10,"width_px":639},"view":"raw",
+   "description":"A mixed display band retaining the side trunks and their lower branch entries together with the central mountain/ridge and neighboring patterned slopes. The shallow central _　-─-　 _ crest is followed by longer high/low punctuation courses and a broad pale interval; lower ￣「￣/＼ and く＿＼/＿／:＼＿ packets add distinct angular spurs. Fine .:.: courses under the crest differ from the wide colon-faced side trunks and lower semicolon-like patches. No single physical mountain boundary is equated with this full-width rectangle.",
+   "skill_references":["vegetation-and-ground.md — review horizon/mountain and field lines with foreground interruptions.","glyphs-materials-tone.md — §4.4: unequal glyph altitude and neighboring turns; §8: distinguish crest-band tone from other field owners.","art-construction.md — §2.1/§5: scene-scale gesture and recession need complete context."],"uncertain":true},
+  {"oid":"o4","label":"mixed low ground courses and patterned foreground","canonical":"terrain.ground","part_of":null,"bbox_px":[8,368,644,476],"rows":[20,25],
+   "spans":[
+    {"row":20,"col0":0,"col1":117,"text":"￣￣￣｀''-､_＿　　　　　　￣ﾆ=-　　_:;.:,:;.:,:;.:,:;.:,　　　　´':,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,|:::/　　 | ::ｌ　 　 ｀¨¨\"'| :l ::::::::|"},
+    {"row":21,"col0":0,"col1":119,"text":";';';';';' ; ; ; , , , , , ,　　　ｰｰｰ---　 ＿__　￣二ﾆ=─--　　__´'iｉ'´ ｀'ii'´´｀'::|::|.:.: : ...|::::|: : : . .　　　|.:| :::::::::|"},
+    {"row":22,"col0":0,"col1":78,"text":"～～ｰ--------ミ,､,､,,＿¨¨¨￣￣／＾＼　＿＿　　　　　　￣￣二ﾆ=‐┴'--　⊥⊥.....,,,,,,＿__ﾉ_} ::::::::::|"},
+    {"row":23,"col0":0,"col1":90,"text":": : : : : . . .　　　　　　　　　　　´\"''　‐-　 _￣｀'ｰ‐┘　　　　￣｀\u0060ｰ宀宀宀ｔ_;';';';';';';';';';';'´\"'～ - ＿｀ﾆ=--"},
+    {"row":24,"col0":0,"col1":137,"text":":; :, :; :, :; :, :; :, :; :, :; :, :; : ; : ; : ; : ; : ; : :;.:,:;.:, :、: : . ..,,__　　.　.　:　: : : : : : . ´\"''………'''\"\"´´\"''ｰ-ミミ;';';';'"},
+    {"row":25,"col0":0,"col1":168,"text":";:;:;:;:;:;::;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,.::.::.::.::.::.::.::.::.::.:: : : : : : . . . .　　　'\"~\"''　　　　　　. . . . : : : : : :´\"'''''''"}
+   ],
+   "size":{"rows":6,"width_px":636},"view":"raw",
+   "description":"Low unequal courses include a descending ￣￣￣｀''-､_＿ turn, shorter ￣ﾆ=- and ｰｰｰ---/￣二ﾆ=─-- packets, the long ～～ｰ--------ミ line and a separate small ／＾＼ above low bars. The r23 ┘ return and neighboring raised/lowered strokes leave wide paper pockets amid punctuated ground. Right-side tree bases remain contextual. Stream versus path is unresolved; the generic ground category does not identify water, banks or a specific material.",
+   "skill_references":["vegetation-and-ground.md — ground courses and field interruptions are read together; do not invent a geological or water identity.","glyphs-materials-tone.md — §4.4/§8: low/high strokes and grouped punctuation/paper have distinct contextual functions.","annotation-evidence.md — original134 note does not mention this foreground or supply a dot/removal rule."],"uncertain":true}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots"],
+   "spans":[
+    {"row":2,"col0":0,"col1":27,"text":"..＼:::|　|　 |::|:::|　　　　|／:／"},
+    {"row":3,"col0":2,"col1":23,"text":"|::|　|　 Ｖ::::|　　 ／::／"},
+    {"row":4,"col0":2,"col1":20,"text":"',::∨　 /:::/　／:::／"},
+    {"row":5,"col0":3,"col1":19,"text":"|:::|　 /::/／:::／"},
+    {"row":6,"col0":3,"col1":22,"text":"|:::|: /::::::::::／"},
+    {"row":7,"col0":3,"col1":17,"text":"|:::|/:::::::／"},
+    {"row":8,"col0":3,"col1":19,"text":"|:::|::::::::::|"}
+   ],
+   "bbox_px":[8,44,184,170],"size":{"rows":7,"width_px":176},"glyphs":"ASCII | / :; fullwidth Ｖ and ／; logical-or ∨; neighboring paper",
+   "description":"The r3 Ｖ is on the right course with a pale slot before the left |::|. Across r4–6 the separate /:::/ and ／:::／ courses approach the lower colon-faced trunk context; r7 places / immediately beside |:::| and r8 has the broad |:::|::::::::::| packet. The gap and the changing diagonal/colon envelope supply the fork read jointly. This is a contextual branch construction, not a claim that two independently identified trees meet at the row3 Ｖ. No material/light or artist-process explanation is inferred.",
+   "skill_references":["art-construction.md — §2.1 positive/negative shapes and §3 false-connection distinction: compare actual separations and later entries, not one isolated V.","construction-examples.md — Subject examples/Joins are contextual: a trunk and its branch entry are read with neighboring rows; no universal junction glyph rule.","glyphs-materials-tone.md — §4.4/§8 Mark-purpose test: bounded colon faces and the pale slot organize this particular fork.","proportional-sjis.md — §15.3–15.4/§15.1.3: judge exact advances, whole glyph ink and the occurrence in its native font.","annotation-evidence.md; annotation-transfer-index.md — T #135 note names trees, but this exact selection is mine, not a human rectangle."],"uncertain":true},
+  {"pid":"p2","depicts":["o2"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots"],
+   "spans":[
+    {"row":5,"col0":46,"col1":71,"text":"＿_)＼ ＼|　　|　 |/　 /　 |::::|"},
+    {"row":6,"col0":53,"col1":75,"text":"＼＼ ＼ﾉ:|　 |　 / 　 |::::|"},
+    {"row":7,"col0":55,"col1":75,"text":"＼＼_|::|　 ＼j　　 |::::|"},
+    {"row":8,"col0":60,"col1":85,"text":"＼:::::|　　 |:|　　|::::|/:/￣"},
+    {"row":9,"col0":64,"col1":82,"text":"＼＼　 ||_､ｰ|:::::::/"}
+   ],
+   "bbox_px":[428,98,640,188],"size":{"rows":5,"width_px":212},"glyphs":"paired fullwidth ＼; ASCII | : / _ j; halfwidth ﾉ; fullwidth ￣ and paper",
+   "description":"Paired oblique strokes descend across r5–7 into narrower colon-faced packets: ＼ﾉ:|, ＼＼_|::| and then ＼:::::|. A separate right |::::| course and the gaps beside |:| keep neighboring branches/trunks distinct. The /:/￣ return on r8 and r9 ||_､ｰ|:::::::/ combine small changes of height and direction with the broader slants. The isolated left ＿_) stays uncertain context; this passage makes no cloud identification or one-branch-per-slash assignment.",
+   "skill_references":["vegetation-and-ground.md — Vegetation and landscape construction: branch entry, trunk turn and gaps are compared together.","glyphs-materials-tone.md — §4.4 combinations/§8 bounded tone: the changing neighboring strokes and paper establish the read.","proportional-sjis.md — §15.1.3/§15.3–15.6: inspect fullwidth/halfwidth glyphs and narrow Latin j in place; codepoint family is not its semantic role.","annotation-evidence.md — the unlocalized tree praise is contextual only; no original rectangle selects p2."],"uncertain":true},
+  {"pid":"p3","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots"],
+   "spans":[
+    {"row":10,"col0":45,"col1":53,"text":"_　-─-　 _"},
+    {"row":11,"col0":47,"col1":96,"text":"__,,..　-‐　'' \"´.:.:.:.:.:.:.:.:.:.:.:｀\"'' ｰ-　 ___"},
+    {"row":12,"col0":55,"col1":85,"text":"｀''-､_　　　　　　　　　　　　　_,,.. -‐ ''"},
+    {"row":13,"col0":54,"col1":73,"text":"￣「￣/＼_,,..　-‐　'' \"´"},
+    {"row":14,"col0":43,"col1":54,"text":"｀\u0060～､、　く＿＼　＼"},
+    {"row":15,"col0":46,"col1":67,"text":".....:::::＿／:＼＿￣＼__ ＼"},
+    {"row":16,"col0":48,"col1":67,"text":"¨￣＼:::.、　::＼￣＼　＼::＼"}
+   ],
+   "bbox_px":[224,188,473,314],"size":{"rows":7,"width_px":249},"glyphs":"_ - ─ ‐ , . ' \" ´ ｀; fullwidth ￣ ＿ ／ ＼; ASCII /; paper and colon courses",
+   "description":"The short _　-─-　 _ crest sits above a longer r11 rise/fall made from low underscores/commas and higher quote/acute courses, with fine .:.: marks beneath the crest. On r12 ｀''-､_ and the separated _,,.. -‐ '' leave a broad pale middle. Lower ￣「￣/＼, く＿＼ and ＿／:＼＿￣＼__ packets provide angular spurs beside differently patterned narrow faces. These unequal courses cooperate as a distant mountain/ridge read framed by the trees; they are not one perfectly connected contour or proof of a specific geology/light direction.",
+   "skill_references":["glyphs-materials-tone.md — §4.4 shallow stair-step combinations and §8 Mark-purpose test: compare glyph altitude, punctuation band and paper in the actual ridge.","vegetation-and-ground.md — review horizon/mountain and field lines together with foreground interruptions.","art-construction.md — §2.1 scene-scale gesture and protected negative shapes; §5 perspective context.","annotation-evidence.md; annotation-transfer-index.md — T #135 mountain-line praise; which exact courses carry that read is the annotator's interpretation."],"uncertain":true},
+  {"pid":"p4","depicts":["o4"],"roles":[],"plan_functions":["contour","continuation","bounded_tone","protected_negative_space"],"field_tone":["stipple_dots"],
+   "spans":[
+    {"row":20,"col0":0,"col1":43,"text":"￣￣￣｀''-､_＿　　　　　　￣ﾆ=-　　_:;.:,:;.:,:;.:,:;.:,"},
+    {"row":21,"col0":0,"col1":54,"text":";';';';';' ; ; ; , , , , , ,　　　ｰｰｰ---　 ＿__　￣二ﾆ=─--　　__"},
+    {"row":22,"col0":0,"col1":49,"text":"～～ｰ--------ミ,､,､,,＿¨¨¨￣￣／＾＼　＿＿　　　　　　￣￣二ﾆ=‐┴'--　⊥⊥"},
+    {"row":23,"col0":0,"col1":55,"text":": : : : : . . .　　　　　　　　　　　´\"''　‐-　 _￣｀'ｰ‐┘　　　　￣｀\u0060ｰ宀宀宀ｔ_"},
+    {"row":24,"col0":0,"col1":70,"text":":; :, :; :, :; :, :; :, :; :, :; :, :; : ; : ; : ; : ; : ; : :;.:,:;.:"},
+    {"row":25,"col0":0,"col1":95,"text":";:;:;:;:;:;::;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,:;.:,.::.::.::.::.::.::"}
+   ],
+   "bbox_px":[8,368,524,476],"size":{"rows":6,"width_px":516},"glyphs":"￣ ＿ 二 ～ ミ ／ ＼; halfwidth ﾆ; box-drawing ┘ and ┴; up-tack ⊥; high/low punctuation, ASCII dashes and patterned paper",
+   "description":"The low descending r20 turn, shorter r21 dash/二ﾆ packets and longer r22 ～～ｰ--------ミ course alternate with pale gaps rather than forming one uniform stripe. The small ／＾＼ and separated low bars sit above r23 _￣｀'ｰ‐┘; another raised/lowered course runs right toward 宀宀宀ｔ_. Left semicolon/comma groups loosen into paper and the lower colon/semicolon patterns organize a broader foreground field. The selection contains several contexts, not one closed material mask. Stream versus path remains unresolved; no water-specific category, bank attachment or operator approval of these dots is inferred.",
+   "skill_references":["glyphs-materials-tone.md — §4.4 high/low combinations and §8 reading+organization+owner: distinguish low courses, intervening paper and adjacent ground fields.","vegetation-and-ground.md — landscape courses and foreground interruptions are read jointly; physical terrain identity needs its own evidence.","art-construction.md — §2.1 purposeful negative shapes and contextual hierarchy.","annotation-evidence.md — original134 note praises trees/mountain lines and does not identify this foreground or test removal of punctuation."],"uncertain":true}
+ ],
+ "operator_links":[
+  {"ref":"L134:note","event_line":134,"verbatim":"amazing terees , and mountain lines ","verdict":"yes","scope":"Whole-entry YES and a note naming trees and mountain lines, with rects[]. No exact rows or foreground/raster technique is selected.","covered_objects":["o1","o2","o3"],"covered_passages":[],"interpretation":"The named subjects are visible in the side branching constructions and central ridge. Passage p1/p2/p3 comparisons are my manually selected interpretations of those constructions, not original operator rectangles. The note supplies neither foreground stream/path identity nor a density, removal, lighting, motion, LOD or renderer rule.","kind":"retained"}
+ ],
+ "relations":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["Exact physical-tree partition among neighboring courses.","Mixed o3/o4 context bands are not object masks.","Foreground stream versus path and exact ownership of some low turns.","No measured camera, lighting/material identity, artist process, temporal or scale behavior is established."],
+ "review":{
+  "manual_reinspection":{"date":"2026-12-11","author_agent_id":"/root/author_train_185","author_thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26","status":"new separate manual source requiring independent exact-hash review","prior_source_sha256":"c3c67f5bd4bcd152101ba582aea931eb453345e3f29222a2fe590e5b5ce8030b","prior_request":"req-20261210-0524-T135","changes":["Personally inspected complete native/legacy/rows, original134 event, full0524 return and old producing bodies/results. Corrected the false row3 V meeting, removed water.river commitment and invalid forest-edge setting, and supplied occurrence-specific constructions/skill comparisons.","All36 object endpoints are deliberately adopted as contextual selections after fresh visual inspection; the handwritten manual-endpoints.json precedes supplied-only measurement. Four newly selected passages have25 further spans. This is not a rerun of historical first/last-nonspace selection.","Historical native Write68927 and four successful Edits replay to the old c3c67f5… source. Actual68909 computed lower o3/o4 endpoints; upper o1/o2 tuples were literal after segment display. The generic rectangle lookup in68895 did not execute because rects[]. No historical scripted JSON mutation is alleged. Old0487/0524/source/decisions stay unchanged.","Initial new draft retained four legacy left_of/above structured relations following parent guidance. Actual current labels.v1 registers neither, as the reviewer challenged and parent confirmed before formal submission; native Update removed them without invented physical-relation replacements. Supported left/right and upper/middle/foreground page positions remain in the composition, labels, rows and prose. No operator waiver or registered enum exception is claimed. Whole subjects/setting and passage functions/field tone use current registered values.","This single static source supplies no renderer, motion, LOD, removal/tolerance or performance acceptance. The new semantic record is handwritten through native apply_patch; measurements/rendering only consume supplied intervals."]}
+ }
+}

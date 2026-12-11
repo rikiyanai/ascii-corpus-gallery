@@ -1,0 +1,58 @@
+{
+  "request_id": "req-20261208-0104-R01",
+  "piece_id": "aahub-mlt:6d913673944b1c3b0a109e87d24c69bb:317",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/6d913673-0317.json",
+  "annotation_sha256": "5b862cf1a5d2baa6fc2e1be684942ea87084b315d1a4d7f3afd047d1500ea058",
+  "reviewed_at": "2026-12-08T21:54:46.036695+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Complete personal0102/0103 visual and semantic review retained by exact byte conservation;0104 changes exactly one operator-link ref string. Corrected source record read in full against original approval and native art. Fresh0104 boxed screenshot personally opened before decision. All17objects/7passages/rows/spans/relationships unchanged.",
+  "resolved": [
+    "0103 was visually approved but NOT merged: standalone merge refused its nonexistent source-record ID. One native literal Edit21:53:21.158Z changes only src:skill:portrait-reference-approvals.md:R01-actor-317 to existing src:skill:portrait-reference-approvals.md:R01. Full reconciliation entry confirms the same exact approval quote/static scope and candidate mapping limits; those limits are preserved. Source-id-aware validation now passes. No guard disabled or canonical bypass.",
+    "0102 scope defects corrected by three native literal Edits: nasal side/wing shading is distinguished from surviving base/upright cues, no total disappearance or inspected erasure variant claimed; sparse eye/brow ticks acknowledged. All object/relationship/span definitions and other passage descriptions are exactly unchanged from the complete personal0102 review. Fresh0103 boxed screenshot personally viewed before this decision.",
+    "The seven technique passages contain meaningful exact glyph/row/skill connections rather than subject-only tags. Hair course/paper relationships, eye-word asymmetry, mouth, jaw/neck and qualified lower groups are otherwise supported.",
+    "No script-generated semantic record found. Successful native Write21:47:52.147Z plus literal Edit21:48:13.258Z replay exactly to323ae208. Actual measurement/check scripts only display manually chosen intervals and validate; source remains hand-authored.",
+    "Initial bad bottom crop was disclosed/deleted; replacement r01_low actually shows the lower region, personally checked. Do not cite the failed crop.",
+    "Original static reference approval retained; archive subject caption attribution remains separate, photograph unresolved. No identity approval, process, LOD or motion claim accepted.",
+    "Near-frontal head/bust, unequal eye words, crown/fringe fan, three left courses and straighter right courses, dotted nose-side shading, broken lip/weighted lower return, jaw-to-neck branch and protected paper are described with source-bound technique links. Qualified lower angular groups are not forced into guessed garment parts.",
+    "Approval is the R01 panel on the original R01–R06 sheet, message01a1dd01-52d3-71c0-9021-8b0578d169f4, static reference only. Original TXT equals bundled R01 text and native render matches panel. Archive caption316 attribution is distinct; no source photo or motion acceptance."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6d913673/0317.png",
+    "native_image_sha256": "9a61a30f30ed43d18935401df852b5dcfcfdf9308ee952687ecd435251a1bd26",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/r01_face.png",
+      "scratchpad/root/r01_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "checks": [
+      "Root native full STATUS/candidate/image/overlay/approval Reads21:37Z verified; original rows,provenance/context and failed-crop repair actually inspected.",
+      "Actual producing scripts iv317.py/ivx317.py and read-only raw substring printer expanded/read; no semantic span-selection or source-writing code.",
+      "Read-only validators,bbox comparison,duplicate-key and render calls21:48:18–22Z inspected. Source Write+Edit only.",
+      "Actual native0102 decision Read21:51:06.570Z; three successful literal source Edits21:51:09.604Z/11.555Z/14.554Z; read-only validator/JSON/render/hash21:51:17.506Z inspected. Five total successful native source calls replay exactly to26742c20. No scripted source edits.",
+      "Actual failed guarded merge21:52:53.355Z and its error inspected; source/context reads21:53Z and one literal reference Edit21:53:21.158Z inspected. Byte conservation verifies all other bytes equal approved26742c20. Six successful native source calls total; fresh render/hash21:53:23.855Z."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": "annotation[],operator_links[],rect_leaks[],selection_missing[];475ink,0unowned/nonancestor-shared/child outside parent. Does not establish semantic correctness.",
+    "literal_successful_native_replay_exact": true,
+    "source_id_aware_operator_links": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0104-R01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0104-R01/boxed-view.html",
+    "boxed_view_sha256": "3d77a378195834f444e7424a94687693b7b137d477c95d07712c84eb125e066c",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/R01-317-req0104.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/R01-317.html"
+  },
+  "next_action": "Read decision; standalone merge-reviewed exact5b862cf1 source and this0104decision only. Continue serially to R02 musician473 with full native/overlay/approval/rows and full STATUS before candidate use. Include existing source-id-aware validation before future submissions. No guard changes. New bytes require fresh review."
+}

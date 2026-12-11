@@ -1,0 +1,51 @@
+{
+ "request_id":"req-20261211-codex-parallel-d0b4ab5a-0062-02",
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:62",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0062.json",
+ "annotation_sha256":"cac2a14e0d27d3f4f0979bef3b3f50536e63fdb2c57fe8fbfc6e262c1e603733",
+ "annotation_bytes":23417,
+ "author":"Codex parallel /root/author_hands_004",
+ "author_agent_id":"/root/author_hands_004",
+ "author_thread_id":"01a2604e-753e-7b11-90e5-04d551306d78",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "reviewer":"Codex independent reviewer /root/author_e168",
+ "reviewed_at":"2026-12-11T11:05:25Z",
+ "time_source":"Actual clock.curr_time returned immediately before native immutable decision Add.",
+ "supersedes_request":"req-20261211-codex-parallel-d0b4ab5a-0062-01",
+ "prior_decision_sha256":"96588384a81bcc94c3206c39fc49a0a832d8ed989fdeeaa1ac235c349556cfae",
+ "independent_review":{"agent_id":"/root/author_e168","thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","author_agent_id":"/root/author_hands_004","different_author":true,"full_source_and_visual_review":true},
+ "defects":[],
+ "findings":[
+  "Only p6.skill_references[1] changes. Current full AA004 supports pinned record bytes/raw hashes/actual codepoint preservation; unsupported caption/title policy attribution removed. All other parsed fields/73spans13extents7objects6passages3qualifiedpart_of identical. Sole01 blocker resolved.",
+  "Prior complete personal native/legacy/15rows/alloccurrences/labels/relations/source/operator/reference review is explicitly carried with immutable136file evidence, not falsely repeated. Current full annotation/request/notes/AA004 and new native/p6panels personally inspected. Qualified anatomy/action/material/alias limits and nullhuman/exact62events[] retained. No original operator approval or runtime proof supplied.",
+  "88newauthorfiles/629actualsessionevents verified; events include distinctTrain10 work. ActualAdd24981/24982/24984 plus registered-keyUpdate25015/25016/25019 plus citationUpdate25370/25372ordinal25371/25374 replay exactcurrentbytes. Handnote24949/24950 precedes suppliedmeasurement24953; all73strings match. Two newpayloads byteequal/opened;14oldpayloads carried separately. Actual prior decision/REVIEW/fullAA004 present in decoded returned bodies. Samecall archiveStopIteration then successfulretry preserved. Genuine unchangedhelper passes25372 eligibility only.",
+  "Fresh b1bc6a52 reviewerroot has literalcurrenthash/localnative/regions/correctGallery and savedfields exact. Actualparentnavigation90320/90323,p6capture90325/90328,Close90330/90333,Showallheading90335/90338 archived. BothJPEGbytes equal savedfiles/fullAXverbatim; personallyopened/read. Selectedrightcontext partlycardoccluded; finalfullnative/all13extents unobscured. Stalep6pinAX withoutcard; no controlledhover/everyselector claim.",
+  "Full REVIEW discloses continuing reads, priorline44scope, nestedreturn decoding correction, provisional builder/path failures and authorarchivefailure. No source/guard/sharedmetadata/canonical/staging/commit edits. Historical01 remains unchanged."
+ ],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0062.png",
+  "native_image_sha256":"ed8843833f30f406367af52e376c94d7a5bc929a4578272ab11b002c1bfcde81",
+  "complete_rows":15,"objects":7,"passages":6,"spans":73,"extents":13,"relations":3,
+  "fresh_boxed_view_sha256":"b1bc6a527ad21cec7f3f858f64373a9b5210ea0c47edfcceab72e848603b4ba3",
+  "browser_operator":"Parent /root iab3/tab40; different reviewer audited actualcalls/results/bytes and personallyopened bothcaptures/fullAX.",
+  "browser_selectors":["p6","closed-all"],
+  "browser_limits":"Selected right caption/context partlyfixedcardoccluded; finalclosedall complete native/all13extents/no card. StaleAXpin wording withoutpopover. No controlledphysicalhover/everyselector test. Unchanged complete visual review carried explicitly from01."
+ },
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0062-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0062-02/boxed-view.html",
+  "boxed_view_sha256":"b1bc6a527ad21cec7f3f858f64373a9b5210ea0c47edfcceab72e848603b4ba3",
+  "snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0062-02",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-d0b4ab5a-0062-02/REVIEW.md",
+  "review_sha256":"aee9faf2651770e20e39f910fed0309626eb095725c893b258ae85faf90bbf2d",
+  "request_sha256":"46875be7546d89ead94444f54454498be7e1f930a6011fec4e44139a229de597",
+  "prior_full_review":"prior-review/REVIEW.md",
+  "actual_production":"actual-revision-calls-results.json",
+  "production_audit":"independent-revision-audit.json",
+  "actual_browser":"actual-browser-calls-results.json",
+  "browser_byte_audit":"browser-byte-audit.json",
+  "scope_and_provisional_errors":"reviewer-read-scope-and-errors.json"
+ },
+ "limits":["Annotation acceptance does not create original human approval, specific digit identity, physical action, artist process, temporal/LOD/runtime/FPS proof.","Only isolated review evidence written; author source/request/support, prior decisions/snapshots and shared canonical/metadata/skills/guards remain unchanged. Parent alone integrates accepted exact bytes."]
+}

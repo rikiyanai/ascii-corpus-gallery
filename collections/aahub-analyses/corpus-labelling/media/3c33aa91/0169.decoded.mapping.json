@@ -1,0 +1,26 @@
+{
+ "schema": "aa.corpus_labelling.decoded_mapping.v1",
+ "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:169",
+ "raw_text_sha256_of_value": "0bf6297af32a9f6fa7c25df8f3cc226915d11db57590021d2065669f2a2ed876",
+ "decoded_rows_sha256": "3d9e966573024ed8044f5d8b8e4fd9d5e4907dfd0e9566982ebc2090319289d1",
+ "rows_total": 23,
+ "policy": "numeric references decoded (decimal and hex); named entities and malformed '&x2665;' left literal; references decoding to a line break, nothing or U+FFFD left literal",
+ "columns": "codepoint indices; raw columns strictly inside a reference have no decoded column",
+ "rows": [
+  {
+   "row": 17,
+   "raw_len": 188,
+   "dec_len": 181,
+   "entities": [
+    {
+     "raw0": 178,
+     "raw1": 186,
+     "dec0": 178,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  }
+ ]
+}

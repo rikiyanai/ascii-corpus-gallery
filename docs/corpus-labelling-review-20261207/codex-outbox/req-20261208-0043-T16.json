@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261208-0043-T16",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:16",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0016.json",
+  "annotation_sha256": "91ffa3d51383b9676c371dc5b94755940ab5102f4b51d3a589b033a71ba16de9",
+  "reviewed_at": "2026-12-08T16:07:00.295226+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation revision only. The original piece-level no and two BAD labels remain rejection evidence; annotation acceptance does not approve this artwork for pattern use. Spike identity, backdrop ownership, left root interpretation and mascot identity retain recorded uncertainty. No motion/LOD transition or temporal coherence is established. Prior worker process claims remain history, not certified by this decision.",
+  "resolved": [
+    "T16-D1: mascot ears/face overlap the projected paper left trunk interior at rows19-20; descriptions and negative-space fields make the exception and distinguish the lower body below contour ends. Glyph ownership remains separate; no physical attachment inferred.",
+    "T16-D2: crown fill uniform; trunk sparse-to-dense toward right edge; backdrop progressively spaced downward. Unsupported all-one-density claim removed without illumination or process inference.",
+    "T16-D3: unsupported mascot contacts ground-tick relation removed; no span extended."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0016.png",
+    "native_image_sha256": "272d64221ed7e538befdb012893cd6c2b406a34169b8c79428023b74460b5ad3",
+    "directly_viewed": "Personally opened full639x448 native, original2rectangle overlay, req0042 boxed screenshot and fresh req0043 exact-hash boxed screenshot; full native reopened for final review. Read all24complete exact rows, all12objects/11passages including every span/semantic field, original event16 and both verbatim labels and selected texts, all links/relations/globals/uncertainties/review history. For correction read every changed field and verified all object/passage spans and operator links unchanged.",
+    "construction": "Flat crown slab has uniform colon fill bounded by two walls and inward sloping flanks, interrupted by connected paper spikes above trunk. Two trunk contours enclose paper left and graded right hatching; the small mascot visibly overlaps the projected left interior at the bottom. Interleaved root/hatching foot, stepped left cluster, interrupted ground tick line and owner-uncertain backdrop remain distinct. Backdrop and ground may each be one field across both sides; whole-field size does not establish an individual unit LOD.",
+    "operator_scope": "Original event16 verdict no, BAD ROOT EXAMPLE trailing-space label and BAD EXAMPLE OF REPEAATED UNDELIBERATE BRANCH AND DOT USE trailing-space label preserved verbatim. p10/p11 retain complete original selected glyph cells including partial/context cells; root and spike/colon readings stay interpretations with context distinguished. No whole-object rejection/approval is inferred from rectangle boundaries; piece no is retained separately."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Inspected all actual producing tool calls from native image Read15:58:51.405Z through request16:01:10.816Z. Complete rows read15:58:52.505Z and whole annotation15:58:55.744Z before edits. Replayed21successful native Edits against committed source in memory; exact submitted bytes reproduced. Bash only read/measured already chosen glyphs or existing groups, validated/rendered/hashed/waited. No semantic script writer, generated candidate segmentation, Agent or Task dispatch in this pass.",
+    "correction": "Actual root Read of rejection16:04:33.404Z; read-only foot crop/rows18-23 and explicit mascot/contour position measurements16:04:40.850Z; native crop Read16:04:43.553Z;10successful native Edits16:04:57.401Z..16:05:20.516Z reproduce req0043 exactly in memory. Full native and complete rows were read at the start of this piece, not freshly reread in the correction transcript. Correction Bash only crops/reads/measures already named cells, validates, renders/hashes and waits. No script writes/chooses semantic labels, generated segmentation, Agent or Task dispatch in current root pass.",
+    "checks": "Every span/ink ownership and operator link unchanged by correction; existing cells/extent and rect validations clean. This is consistency evidence, distinct from personal visual judgment."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1789,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; does not establish spatial or tonal interpretation."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0043-T16/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0043-T16/boxed-view.html",
+    "boxed_view_sha256": "f6f9bee6ed02c155350b97653be1b511dff3648ca180f0785df165b74a5c3555",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0016.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T16-req0043.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0042-T16.json"
+  },
+  "next_action": "Read exact decision, record exact-hash approval and standalone guarded merge of this source, then next saved serial piece T17. No agents, semantic scripts or guard disabling; wait for Codex after each submission."
+}

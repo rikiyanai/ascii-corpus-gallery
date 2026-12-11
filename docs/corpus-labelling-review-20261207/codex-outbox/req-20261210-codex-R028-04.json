@@ -1,0 +1,68 @@
+{
+ "request_id":"req-20261210-codex-R028-04",
+ "piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:28",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R028.json",
+ "annotation_sha256":"3641aab6b513faaa5d30c3d9221564d7ef17ca18c330c10aad750db68889533e",
+ "reviewed_at":"2026-12-10T02:58:01Z",
+ "author":"Codex root",
+ "reviewer":"Codex independent reviewer /root/review_codex_r008",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "revision_history":"03 visual acceptance/snapshot remain immutable. Its guarded import failed without canonical mutation because p1/p2 used context as a morphology role. The earlier review validated spans/geometry and supported rect references but missed the pinned-role vocabulary check; it must not be described as successful full taxonomy validation or integration.04 changes only those two roles arrays from [context] to []; the selection-context meaning remains in descriptions and plan_functions. No taxonomy/importer/guard change, new morphology role or semantic span change occurred.01/02 format rejections also remain immutable.",
+ "scope":"Exact04 descriptive annotation of27 complete native rows,16 objects/nine passages/119 spans, all global fields, seven relations, original1264 and contextual historical evidence. No certain hut/bridge use, exact plant species/geology, exact upper dense-mi rejection mask, physical lighting, temporal/scale/removal result or artist process accepted.",
+ "findings":[
+  "Direct04-versus-preserved03 comparison finds exactly two differences: p1.roles and p2.roles become empty arrays. Every span/text/bbox, description, object label, relation, uncertainty, original selection coordinate and supported L1264:r1/r2 reference remains identical. The full source and original native evidence from this continuing review remain applicable; acceptance is separately bound to04 bytes and fresh view.",
+  "Foreground rock caps, changing brace/ハ divisions, localized ::/.. side and basal patches and low returns cooperate with pale face paper. Original r2's rocks/dots praise is preserved separately from its dense-mi-above warning. p4 remains a contextual density witness, not a newly invented rejected mask or a ban on all ﾐ. r1 remains unlabelled and supplies no fabricated rationale.",
+  "Central broad faceted mass, short rail-like post rhythm, low ｎ/|_| enclosure, right crossed-leaf clump and its divided base, winding patterned bank strip, far sea/cloud courses and right turning shore are all supported as qualified visual readings. The low form's hut/terrace/ramp identity and exact rail/base materials remain uncertain. Existing agent caption/morphology interpretations are kept distinct from original operator testimony.",
+  "Observed neighboring glyph turns, continuation, bounded punctuation and paper remain connected to the applicable full skill passages. Attribute contexts are not an exhaustive one-owner-per-glyph partition. Fresh04 p1 browser card correctly shows no context morphology tag, literal citations, original unlabelled note and group scope; the fresh independent view binds all25 saved extents and both original selection passages.",
+  "All remaining morphology roles were compared with actual origin/main taxonomy/role_extensions:31 admitted roles. Full validate_annotation now receives this actual role set and returns no problems; validate_operator_links, rect_passage_leaks and rect_selection_missing also return empty. Direct original selected-ink comparison remains r1=156/r2=167, with zero missing/outside. This supporting integrity evidence does not replace the personal visual review."
+ ],
+ "independent_review":{
+  "agent_id":"/root/review_codex_r008",
+  "thread_id":"01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+  "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+  "separate_from_author":true,
+  "method":"Continuing personal review opened full native/overlay/all four explicit native enlargements, read all27 complete rows/full source, immutablepage aa28/original1264/historical caption/morphology roles and all applicable full skill originals. Every object/passage/span/description/global field/relation/uncertainty was inspected.04 exact complete source was compared with preserved03, confirming only two empty-role arrays; actual role definitions and pinned full validator were independently read/run. Personally opened fresh04 exact-hash independent boxes and actual04 p1 browser PNG. Earlier03 p3/p9 browser images are preserved only as unchanged-geometry/construction comparisons. Actual native authoring calls/results and exact replay inspected; reviewer changed no semantic source/canonical/helper/guard.",
+  "browser_limit":"Reviewer browser attachment remains unavailable. Actual root browser screenshot and producing calls/AX inspected. No reviewer-operated browser interaction or physical pointer-hover proof claimed. Root region-picker/pinned-card action is browser interaction evidence."
+ },
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/3c33aa91/0028.png",
+  "native_image_sha256":"fe2d84192ff89939fe1ab5953278da4764b75fc96fa5b9a0a7f860197b25718d",
+  "original_overlay_sha256":"97c41e85a27a09f7283ab4a40655d0d32606a1fec738411e9bb76dce272c5a4a",
+  "full_native_and_original_overlay_personally_viewed":true,
+  "fresh_boxed_screenshot_personally_viewed":true,
+  "original_fresh_boxed_view_sha256":"e647399585db1b14c995332768a11c4ce8704570a6c763a03c97edac3df6b496",
+  "fresh_binding":"Fresh04 region data binds exact3641aab6 source/native hashes,25 groups and the two empty role arrays. Relocated approved HTML visibly embeds exact source/native hashes and resolves co-located exact assets. Original HTML preserved.",
+  "browser_capture_production":"Root opens04 URL at34442/34441/call_0712bd048cbc451a8fb0205294f2a025. Call34447/34446/call_529695997c334c8eb7a71696be4acbce selects p1, reads AX and saves/emits /tmp/R028-04-browser-p1.png; successful output34450/34449. Personally opened actual PNG: selected original r1 spans, no invented context-role tag, exact citations, empty original label and limited selection scope visible.03 p3/p9 captures retain their earlier filenames in04 snapshot and are not represented as fresh04 browser captures.",
+  "source_identity":"Immutablepage aa28 equals native.txt. Stripped final-newline SHA1870dce6e7318e1d3d87884702c36a836a5b1a1378cd1930ecc1c38c6ca16cbb matches physical1264. Both original covered_text strings and coordinates preserved. Native comparison crops remain unchanged and explicitly distinct from actual browser images."
+ },
+ "production_review":{
+  "log":"/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+  "thread_id":"01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+  "native_observation":"Initial33946 call displays native successfully, then fails at nonexistent0028.operator.png; output33949 contains exactly one image and the real missing-file error. Correct overlay opened33961 with successful image output33966; full rows separately read33953. No failed-overlay success fabricated.",
+  "native_add":"Literal native Add34106/call_0e784914d6434beeaad2adb6a31006e1 -> completed FileChange34107/34106/exec-273c40fc-7f9d-44cb-a734-000f45ece32f, exact37680 UTF-8 bytes/initial16662b7c hash. Measurement calls34068/34075/34098 use literal supplied intervals, not generated semantic choices.",
+  "reference_update":"Literal native Update34221/call_4dba8c5b064f48369381cdab7858f8a2 -> completed34222/34221/exec-000beacf-03c2-401d-b40b-8bc389e15718 changes only dictionary references to L1264:r1/r2.",
+  "role_update":"Actual full literal native Update34408/34407/call_ff5f7fd593b949a7b796df012a2073fd replaces only p1/p2 [context] with []. Completed FileChange34409/34408/exec-bb0d9e11-2de6-4ace-a04c-6ad1858d9cf9 reports success/no stderr; exact diff inspected. No source mutation by validation or rendering scripts.",
+  "replay_exact":true,
+  "checks":"Independent verify_codex_authorship returns34409/34408 for exact3641aab6 bytes in authorized root turn01a25d53-511c-7262-9d61-eeb3cbd20883. Actual native Add and both literal Updates replay exactly. No algorithmic semantic grouping/span generation, fabricated Claude receipts or guard/importer override."
+ },
+ "mechanical_validation":{
+  "annotation_sha256_verified":true,"objects":16,"passages":9,"spans":119,
+  "all_exact_span_text_matches":true,"all_twenty_five_span_extent_unions_match":true,
+  "actual_pinned_role_vocab_source":"git show origin/main:assets/glyphs/roles/role_lookup.v1.json in /Users/rikihernandez/unicode-glyph-morphology-explorer; taxonomy plus role_extensions,31 roles",
+  "full_validate_annotation_with_actual_role_set":[],"validate_operator_links":[],"rect_passage_leaks":[],"rect_selection_missing":[],
+  "selection_ink":[{"ref":"L1264:r1","original":156,"held":156,"missing":0,"outside":0},{"ref":"L1264:r2","original":167,"held":167,"missing":0,"outside":0}],
+  "qualification":"03 missed this role-vocabulary validation and failed integration without mutation.04 passes it explicitly. Validation establishes integrity, not visual correctness or expanded operator approval."
+ },
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R028-04/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R028-04/boxed-view.html",
+  "boxed_view_sha256":"fd455049cbca22e2eefded74209ca6098e83fa242c19098e691fe2ab33d74aac",
+  "boxed_screenshot_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R028-04/browser-p1.png",
+  "independent_boxed_render":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R028-04/independent-boxed.png",
+  "snapshot_assets":["native.png","operator-overlay.png","native.txt","native-rows.txt","regions.json","operator-event.json","boxed-view-original.html","lower-crop.png","central-crop.png","left-crop.png","right-crop.png","historical-agent-caption.json","historical-morphology-roles.json","earlier03-browser-p3.png","earlier03-browser-p9.png"],
+  "relocation":"Only Gallery/image/data paths and visible hash metadata differ in relocated HTML. Exact04 source/data and original HTML preserved; unchanged original media/evidence copied byte-for-byte from03. Earlier03 browser captures accurately labelled."
+ },
+ "next_action":"Guarded integration of only exact3641aab6 revision04. Preserve03 acceptance/failed-import history and01/02 rejections. No next-piece acceptance or corpus completion implied; continue after successful integration."
+}

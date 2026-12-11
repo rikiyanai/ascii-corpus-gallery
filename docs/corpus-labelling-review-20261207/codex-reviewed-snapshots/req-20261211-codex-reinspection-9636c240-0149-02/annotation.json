@@ -1,0 +1,100 @@
+{
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:149",
+  "aliases": ["T #149", "T#149", "aa-0149", "9636c2401facd04b90778f4bfea720c3/aa-0149", "地形（木・草原・荒野・砂漠・地割れ・クレーター）"],
+  "inspected": {"media_viewed": ["png", "operator_overlay", "rows_txt", "glyphs_json"], "crops": []},
+  "native_size": {"rows": 7, "width_px": 325, "height_px": 142, "occupied_rows": [0, 6], "ink_bbox_px": [8, 8, 317, 134]},
+  "whole_picture": {
+    "caption": "Three pyramid constructions step down from left to right above a broken high-bar ground course and one sparse row of dot groups. The large five-row pyramid has two outer slants, a more upright inner slash course and four local periods. The partly interrupted middle construction has a three-row extent, one explicit inner slash and two periods. The smallest is only one row of ／＼, without an interior slash or dot.",
+    "view": {"projection": "uncertain", "framing": "three pyramids and open desert ground", "orientation": "frontal", "setting": "exterior", "notes": "Size and projected overlap suggest recession; exact distances, projection and illumination are not established."},
+    "medium": "proportional Japanese AA (Saitamaar)",
+    "composition": "Large selected construction x35–198 on r0–4; middle x180–260 on r2–4; small x260–292 on r4. High￣courses with low period interruptions occupy r5; separated lower dot packets occupy r6. Contextual extents overlap and do not assert physical attachment.",
+    "tone": "Four periods in the large construction and two in the middle are local accents, not a continuous shaded plane. Both sides of the large inner slash remain largely paper. The ground has short period interruptions and a separate sparse-dot row; no lit-versus-shaded face assignment is established.",
+    "negative_space": "A widening triangular paper strip lies between the large outer／and inner / courses. Broad paper also separates the inner course from the right outer＼and spaces the lower ground accents. The one-row small apex has no interior packet to fill.",
+    "lod": "Observed five-, three- and one-row constructions coexist in this still. This is a pictorial size progression, not a tested scale transition or a measured LOD series.",
+    "page_heading_or_caption_text": "【砂漠】\n",
+    "page_section": "【砂漠】",
+    "page_callout": "grass",
+    "subjects": ["architecture > pyramids", "terrain > desert ground"],
+    "subjects_canonical": ["architecture.building", "terrain.ground"]
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "large pyramid with divergent face courses", "canonical": "architecture.building", "part_of": null,
+      "bbox_px": [35, 8, 198, 98], "rows": [0, 4],
+      "spans": [{"row": 0, "col0": 11, "col1": 13, "text": "／＼"}, {"row": 1, "col0": 9, "col1": 11, "text": "／/"}, {"row": 1, "col0": 14, "col1": 16, "text": ".＼"}, {"row": 2, "col0": 7, "col1": 11, "text": "／ ./"}, {"row": 2, "col0": 17, "col1": 18, "text": "＼"}, {"row": 3, "col0": 5, "col1": 9, "text": "／　 /"}, {"row": 3, "col0": 17, "col1": 19, "text": ".＼"}, {"row": 4, "col0": 3, "col1": 4, "text": "／"}, {"row": 4, "col0": 7, "col1": 9, "text": "./"}, {"row": 4, "col0": 18, "col1": 19, "text": "＼"}],
+      "size": {"rows": 5, "width_px": 163}, "view": "raw",
+      "description": "A fullwidth／＼apex opens into outer slants. The inner narrow / descends with a smaller horizontal offset per row than the left outer／, so the intervening paper widens downward. Four periods occur across r1–4: right of the inner course on r1/r3 and beside the left inner course on r2/r4. They do not establish a lit or shaded side.", "uncertain": false
+    },
+    {
+      "oid": "o2", "label": "partly interrupted middle pyramid", "canonical": "architecture.building", "part_of": null,
+      "bbox_px": [180, 44, 260, 98], "rows": [2, 4],
+      "spans": [{"row": 2, "col0": 21, "col1": 23, "text": "／＼"}, {"row": 3, "col0": 19, "col1": 21, "text": "／/"}, {"row": 3, "col0": 24, "col1": 26, "text": ".＼"}, {"row": 4, "col0": 24, "col1": 26, "text": ".＼"}],
+      "size": {"rows": 3, "width_px": 80}, "view": "raw",
+      "description": "A smaller／＼apex is followed by／/on r3 and a right .＼course on r3/r4. The large pyramid interrupts the lower leftward continuation; the right course adjoins the smallest apex. This has one explicit inner slash and two periods, rather than all details of the large construction. Its behind-the-large reading is pictorial overlap, not physical attachment.", "uncertain": false
+    },
+    {
+      "oid": "o3", "label": "one-row small pyramid apex", "canonical": "architecture.building", "part_of": null,
+      "bbox_px": [260, 80, 292, 98], "rows": [4, 4],
+      "spans": [{"row": 4, "col0": 26, "col1": 28, "text": "／＼"}],
+      "size": {"rows": 1, "width_px": 32}, "view": "raw",
+      "description": "Only one／＼pair is drawn, adjoining the middle construction's right slant. No interior slash or period is present; open paper and neighboring ground supply context.", "uncertain": false
+    },
+    {
+      "oid": "o4", "label": "high-bar ground course with low period interruptions", "canonical": "terrain.ground", "part_of": null,
+      "bbox_px": [8, 98, 317, 116], "rows": [5, 5],
+      "spans": [{"row": 5, "col0": 0, "col1": 25, "text": "￣￣￣￣￣..￣￣￣￣￣￣￣..￣￣￣￣...￣￣"}],
+      "size": {"rows": 1, "width_px": 309}, "view": "raw",
+      "description": "High fullwidth￣runs sit below the pyramid bases, interrupted by low .. and ... packets. Those interruptions contain period ink rather than being entirely empty gaps.", "uncertain": false
+    },
+    {
+      "oid": "o5", "label": "sparse lower ground-dot groups", "canonical": "terrain.ground", "part_of": null,
+      "bbox_px": [8, 116, 279, 134], "rows": [6, 6],
+      "spans": [{"row": 6, "col0": 0, "col1": 12, "text": "...　　..　　..."}, {"row": 6, "col0": 17, "col1": 22, "text": "..　　."}, {"row": 6, "col0": 25, "col1": 31, "text": "..　　.."}, {"row": 6, "col0": 35, "col1": 37, "text": ".."}],
+      "size": {"rows": 1, "width_px": 271}, "view": "raw",
+      "description": "One row of unequal . / .. / ... groups is separated by wide paper under the ground course. Desert context supports a sparse ground-surface reading; the marks are not counted as individual grains or a measured physical shadow.", "uncertain": false
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o1"], "roles": [], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+      "spans": [{"row": 2, "col0": 7, "col1": 11, "text": "／ ./"}, {"row": 3, "col0": 5, "col1": 9, "text": "／　 /"}],
+      "bbox_px": [51, 44, 99, 80], "size": {"rows": 2, "width_px": 48}, "glyphs": "／ ./ ; ／　 /",
+      "description": "The selected left fullwidth／and inner narrow / diverge downward; they are not parallel. From r2 to r3 the outer advance origin moves from67 to51px, while the inner origin moves from91 to83px. Their origins therefore separate24 then32px; these are placement measurements, not visible ink-gap widths. Neighboring r1/r4 continue the same different courses, widening a triangular paper face. A period sits near the inner slash on r2, while r3 leaves that strip as paper. Sparse-line-rules.md Spell a line as a run applies separately to each repeated-unit/per-row-shift course, not to an invented common slope. Glyphs-materials-tone.md §4.4 connects the actual slants, different widths and neighboring-row paper; vegetation-and-ground.md Ground forms records the original minimalism praise without supplying this geometry as the operator's explanation.",
+      "operator_rect": null, "uncertain": false
+    },
+    {
+      "pid": "p2", "depicts": ["o2", "o3", "o1"], "roles": [], "plan_functions": ["occlusion"], "field_tone": [],
+      "spans": [{"row": 2, "col0": 21, "col1": 23, "text": "／＼"}, {"row": 3, "col0": 19, "col1": 21, "text": "／/"}, {"row": 3, "col0": 24, "col1": 26, "text": ".＼"}, {"row": 4, "col0": 24, "col1": 28, "text": ".＼／＼"}],
+      "bbox_px": [180, 44, 292, 98], "size": {"rows": 3, "width_px": 112}, "glyphs": "／＼ ; ／/ ; .＼ ; .＼／＼",
+      "description": "The r2 middle apex descends to a left／/course directly beside the large right＼on r3; its lower left continuation is not separately drawn on r4. The middle right .＼course then adjoins the one-row／＼apex on r4. The five-, three- and one-row extents and these interruptions suggest a receding overlap arrangement. They establish neither attachment/contact nor exact distances, a camera model or a temporal LOD sequence. Art-construction.md §3 asks that adjacent meetings/occlusion and protected paper be read jointly; structural-line-selection.md Relationship map before glyphs and Observed depiction and mathematical predicates keep this observed overlap separate from physical attachment or a detector predicate. The selected context includes multiple forms rather than a single continuous object boundary.",
+      "operator_rect": null, "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o4", "o5"], "roles": [], "plan_functions": ["contour", "texture", "protected_negative_space"], "field_tone": ["stipple_dots"],
+      "spans": [{"row": 5, "col0": 0, "col1": 25, "text": "￣￣￣￣￣..￣￣￣￣￣￣￣..￣￣￣￣...￣￣"}, {"row": 6, "col0": 0, "col1": 12, "text": "...　　..　　..."}, {"row": 6, "col0": 17, "col1": 22, "text": "..　　."}, {"row": 6, "col0": 25, "col1": 31, "text": "..　　.."}, {"row": 6, "col0": 35, "col1": 37, "text": ".."}],
+      "bbox_px": [8, 98, 317, 134], "size": {"rows": 2, "width_px": 309}, "glyphs": "￣ .. ... ; separated . / .. / ...",
+      "description": "High￣runs across r5 lie just below the lowermost pyramid slants and are interrupted by low period packets. The ink changes height at those packets; they are not pure white gaps. R6 then distributes unequal dot clusters among wide paper and stops after this one row. Together the baseline-like course and sparse lower accents suggest open ground without filling a plane. Glyphs-materials-tone.md §4.4 compares actual in-box heights and neighboring-row separation, while §8 asks what each bounded mark group contributes. Vegetation-and-ground.md Ground forms preserves T149's minimalism praise; structural-line-selection.md Relationship map before glyphs compares ground/base relationship and protected voids. No removal experiment, obligatory dot count, shading law or numerical strata spacing is inferred.",
+      "operator_rect": null, "uncertain": false
+    },
+    {
+      "pid": "p4", "depicts": ["o1"], "roles": ["rim_cap"], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+      "spans": [{"row": 0, "col0": 11, "col1": 13, "text": "／＼"}, {"row": 1, "col0": 14, "col1": 16, "text": ".＼"}, {"row": 2, "col0": 17, "col1": 18, "text": "＼"}, {"row": 3, "col0": 17, "col1": 19, "text": ".＼"}, {"row": 4, "col0": 18, "col1": 19, "text": "＼"}],
+      "bbox_px": [99, 8, 198, 98], "size": {"rows": 5, "width_px": 99}, "glyphs": "／＼ ; .＼ / ＼ / .＼ / ＼",
+      "description": "At the top／turns into＼at the angular crest. The selected right course descends as one fullwidth＼per row; r1/r3 add a small period just inside it, while r2/r4 keep the outer slash alone. Through the unselected inner / course and its neighboring accents, this bounds a largely paper geometric face without proving which side is lit or shaded. The pinned rim_cap role permits a crest where contour direction reverses; the rounded flank role is not applied to this angular side. Sparse-line-rules.md Spell a line as a run and glyphs-materials-tone.md §4.4 connect the repeated slant, crest, local accents and intervening paper. Structural-line-selection.md Observed depiction and mathematical predicates distinguishes that visible face construction from a physical lighting conclusion.",
+      "operator_rect": null, "uncertain": false
+    }
+  ],
+  "operator_links": [
+    {"ref": "L147:note", "event_line": 147, "verbatim": "perfect minial ", "verdict": "yes", "scope": "Original physical147 whole-piece YES with exact note and rects[]. The minimalism praise does not specify a parallel-slant, lighting, attachment, numerical spacing or transition rationale.", "covered_objects": [], "covered_passages": ["p1", "p2", "p3", "p4"], "interpretation": "The four passage links are the annotator's comparisons to the whole-piece minimalism note, not four original selected regions or additional operator judgments.", "kind": "retained"}
+  ],
+  "relations": [],
+  "temporal_candidates": [],
+  "vocabulary_gaps": ["No pyramid subject entry in the pinned vocabulary; architecture.building retains that registration limit."],
+  "uncertain": ["Exact distance, projection, illumination and physical contacts remain unestablished. Relative overlap/recession is a qualified pictorial interpretation."],
+  "review": {
+    "codex_hand": {
+      "date": "2026-12-11", "worker": "Codex parallel /root", "result": "separate manual revision awaiting different-reviewer exact-hash inspection",
+      "changes": ["Personally opened complete literal native and original overlay and read all seven rows, original event/heading and full old0221 return. A native MANUAL-CHOICES note adopted36 valid saved occurrences before supplied-only measurement; the new semantic source is a native handwritten Add.", "Corrected divergent slants/placement-versus-ink distinction; removed unsupported contact_junction, rounded flank and lit_face claims; explained actual unequal three constructions, four/two/zero local periods, ground ink heights and protected paper with occurrence-specific skill connections.", "Original Claude source, exact YES note/trailing space, original heading/callout, superseded0162 and rejected0221 evidence remain unchanged. No semantic script generation, edited original drawing, removal, physical test, process, animation, LOD or runtime claim. A different reviewer must inspect this exact candidate before canonical import."]
+    }
+  }
+}

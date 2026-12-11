@@ -1,0 +1,116 @@
+{
+  "piece_id": "aahub-mlt:1861b534e0b188d3bf67802d0f337a57:143",
+  "aliases": ["res143", "aa[143]", "hooded figure res143"],
+  "inspected": {"media_viewed": ["complete current393x304native", "complete original393x288archive", "complete no-rectangle overlay", "all16complete source rows", "original category and neighboringaa142", "full current drapery reference"], "crops": []},
+  "native_size": {"rows": 16, "width_px": 393, "height_px": 304, "occupied_rows": [0,15]},
+  "whole_picture": {
+    "caption": "A frontal hooded figure shown through the upper robe, without a depicted hem. A slashed dark opening sits inside a pale hood rim, nested shoulder/neck wraps descend into broad sparse robe planes, and a separate long staff-like prop with an elaborate top stands to the right. No clear face or hand is drawn.",
+    "view": {"projection": "uncertain", "orientation": "frontal", "framing": "hood and upper robe; neither garment hem nor staff base is drawn", "notes": "Anonymous hooded figure; setting, unseen lower pose and identity of the prop top remain unresolved. Complete last-row glyphs end above bottom paper; no literal image-edge clipping or outside-source continuation is established."},
+    "medium": "proportional Japanese AA in Saitamaar; current18px and original17px row pitches are distinct rasters",
+    "composition": "Hood occupies rows0–8 near the upper centre. Wrapping bands and robe occupy rows7–15, widening toward the lower edges. The staff-like prop stays to the right on rows6–15; no drawn hand is used to assert a grip.",
+    "tone": "Repeated oblique / strokes occupy the hood opening. The surrounding hood and robe remain broad paper planes with sparse fold courses. A few dots/colons occur beside upright courses; they are not evidence of a whole-garment fill or physical material.",
+    "negative_space": "A pale hood rim separates the outer envelope from the hatch-filled opening. Narrow paper bands separate nested collar courses. Larger paper strips survive between the long lower robe folds and between the figure and the staff.",
+    "lod": "One16row static original; no observed size series, rotation, motion or runtime behavior.",
+    "page_section": "汎用AA/人間・モブ/人間・モブ11（フード）",
+    "page_heading_or_caption_text": "【フード】 — original aa[0] section heading, not a caption or approval of aa[143]",
+    "subjects": ["hooded figure", "layered robe", "staff-like prop"],
+    "subjects_canonical": ["human.figure", "human.clothing", "prop"]
+  },
+  "objects": [
+    {"oid":"o1", "label":"pale hood enclosing a dark slashed opening", "canonical":"human.clothing", "part_of":null, "bbox_px":[145,8,261,170], "rows":[0,8], "size":{"rows":9,"width_px":116}, "view":"raw", "uncertain":false,
+     "spans":[
+       {"row":0,"col0":18,"col1":21,"text":"-‐-"},
+       {"row":1,"col0":17,"col1":22,"text":"／　＿　＼"},
+       {"row":2,"col0":15,"col1":21,"text":"／　／//∧"},
+       {"row":3,"col0":18,"col1":32,"text":"/　　 |/////|　 |"},
+       {"row":4,"col0":13,"col1":27,"text":"|　│ |/////|　 |"},
+       {"row":5,"col0":13,"col1":27,"text":"|　│ |/////|　 |"},
+       {"row":6,"col0":13,"col1":24,"text":"｛　　　∨////　│"},
+       {"row":7,"col0":16,"col1":25,"text":"＼　＼∨／ノ　 }"},
+       {"row":8,"col0":17,"col1":25,"text":"＼　 ￣￣　 /"}
+     ],
+     "description":"A short -‐- crown opens into ／/＼ shoulders. The outer / then |/｛ courses enclose pale side strips beside the much darker |/////| opening. Lower ＼/∨/／/ノ and ￣￣ turn the opening and hood back toward the wrapped neck. Sparse flanks and filled opening are distinct contributions; no facial features or exact material are inferred."},
+    {"oid":"o2", "label":"nested shoulder wraps and broad hanging robe", "canonical":"human.clothing", "part_of":null, "bbox_px":[64,134,316,296], "rows":[7,15], "size":{"rows":9,"width_px":252}, "view":"raw", "uncertain":false,
+     "spans":[
+       {"row":7,"col0":14,"col1":26,"text":"/ ＼　＼∨／ノ　 }＼"},
+       {"row":8,"col0":12,"col1":28,"text":"／｛　　 ＼　 ￣￣　 /　 ｝"},
+       {"row":9,"col0":11,"col1":30,"text":"／l　 ｛＼　　 ｀二二二´　／} ＼"},
+       {"row":10,"col0":10,"col1":37,"text":"/|　 l 　 ＼＼ 　 　 　 　 ／　/　 l l"},
+       {"row":11,"col0":7,"col1":36,"text":"l :l 　 l　　　＼ 　 ‐--‐　　 ／ 　 l　l"},
+       {"row":12,"col0":9,"col1":40,"text":"ｌ　 l 　 ｌ＼　 　 　 ‐---‐ 　 　 　 l　 l"},
+       {"row":13,"col0":8,"col1":36,"text":"l　　 l 　 ｌ　＼　　　　 ／　　/ 　 / 　 ｌ"},
+       {"row":14,"col0":8,"col1":36,"text":"l　　　 l 　 l　　　　　／　 　 / 　 /　　│"},
+       {"row":15,"col0":8,"col1":35,"text":"l　　　　 l 　 l　　　／　　　／　　/　　 /|"}
+     ],
+     "description":"Nested low horizontal and turning diagonal courses below the hood describe layered wraps; their paper bands remain readable. Lower rows spread into long separated l/ｌ courses on the left and /／ courses across the body/right. These are garment folds and edges in the observed pose. The exact arm hidden within the wraps is not segmented into an invented hand or elbow."},
+    {"oid":"o3", "label":"separate upright staff-like prop with ornamented top", "canonical":"prop", "part_of":null, "bbox_px":[295,116,385,296], "rows":[6,15], "size":{"rows":10,"width_px":90}, "view":"raw", "uncertain":true,
+     "spans":[
+       {"row":6,"col0":32,"col1":36,"text":"㏄∠二)"},
+       {"row":7,"col0":28,"col1":35,"text":"∠ﾆア⌒`く＾"},
+       {"row":8,"col0":31,"col1":39,"text":"(／`'トミ ＼"},
+       {"row":9,"col0":34,"col1":39,"text":"| |　￣"},
+       {"row":10,"col0":42,"col1":46,"text":":| |"},
+       {"row":11,"col0":41,"col1":44,"text":"| |"},
+       {"row":12,"col0":44,"col1":48,"text":":| |"},
+       {"row":13,"col0":39,"col1":42,"text":"| |"},
+       {"row":14,"col0":39,"col1":42,"text":"| |"},
+       {"row":15,"col0":38,"col1":41,"text":"| |"}
+     ],
+     "description":"A compact top spreads sideways through ㏄∠二), ∠ﾆア⌒`く＾ and (／`'トミ ＼, with low ￣ at its right. A narrow paired | | shaft descends beneath it through the last source row without a drawn base. Its terminal glyphs are complete above bottom paper; no literal clipping or continuation outside the source is established. The complete image supports a staff-like prop beside the figure; whether the top is an animal, emblem, tool head or another ornament remains uncertain. No hand contact is visible."}
+  ],
+  "passages": [
+    {"pid":"p1", "depicts":["o1"], "roles":[], "plan_functions":["opening","bounded_tone","protected_negative_space"], "field_tone":["hatching","bounded_tone"], "bbox_px":[178,26,237,152], "size":{"rows":7,"width_px":59}, "glyphs":"＿ ／//∧ |/////| ∨//// ＼∨／ノ", "operator_rect":null, "uncertain":false,
+     "spans":[
+       {"row":1,"col0":19,"col1":20,"text":"＿"},
+       {"row":2,"col0":17,"col1":21,"text":"／//∧"},
+       {"row":3,"col0":22,"col1":29,"text":"|/////|"},
+       {"row":4,"col0":17,"col1":24,"text":"|/////|"},
+       {"row":5,"col0":17,"col1":24,"text":"|/////|"},
+       {"row":6,"col0":17,"col1":22,"text":"∨////"},
+       {"row":7,"col0":18,"col1":22,"text":"＼∨／ノ"}
+     ],
+     "description":"The opening begins with a low ＿ cap and next-row ／//∧ shoulders, holds three |/////| courses, then narrows through ∨//// into ＼∨／ノ. Short oblique repeats make a darker interior while the neighboring hood strips remain pale. The selected group includes its bounding/return strokes, not an exact mask of hatch pixels or proof of an unseen face. Compare glyphs-materials-tone.md§4.4 neighboring turns, in-box ink and paper, and §8 Mark-purpose for the locally bounded field. Drapery-and-folds.md res143 supplies this supplementary reference, not operator approval of its fill. The visible hood opening is distinct from the smaller cap glyphs; no physical light or artist fill process is inferred.",
+     "skill_references":["glyphs-materials-tone.md — §4.4items1–4: neighboring turns, in-box ink and separation; §8 Mark-purpose: field reading, organization and context.","drapery-and-folds.md — Supplementary cloth references, res143; Apply and falsify the transfer items2–3: preserve open planes and separate contour, fold and tone contributions."]},
+    {"pid":"p2", "depicts":["o1","o2"], "roles":[], "plan_functions":["crease_fold","continuation","protected_negative_space"], "field_tone":[], "bbox_px":[116,134,279,242], "size":{"rows":6,"width_px":163}, "glyphs":"＼∨／ノ ￣￣ ｀二二二´ ＼＼ ／ / ‐--‐ ‐---‐", "operator_rect":null, "uncertain":false,
+     "spans":[
+       {"row":7,"col0":14,"col1":26,"text":"/ ＼　＼∨／ノ　 }＼"},
+       {"row":8,"col0":12,"col1":28,"text":"／｛　　 ＼　 ￣￣　 /　 ｝"},
+       {"row":9,"col0":15,"col1":28,"text":"｛＼　　 ｀二二二´　／}"},
+       {"row":10,"col0":18,"col1":32,"text":"＼＼ 　 　 　 　 ／　/"},
+       {"row":11,"col0":18,"col1":30,"text":"＼ 　 ‐--‐　　 ／"},
+       {"row":12,"col0":24,"col1":29,"text":"‐---‐"}
+     ],
+     "description":"Below the inner hood's ＼∨／ノ, the low ￣￣ course is surrounded by an outer ＼/ return. The next ｀二二二´ run sits within another pair of turns; separated ＼＼ on the left and ／/ on the right continue the wrapping direction lower. Short ‐--‐ and ‐---‐ courses descend centrally, with paper between layers. In this image 二 belongs to a short collar-band construction, not automatically a field of hatching. Compare the exact res143 wrapping-shoulder/overlap observation in drapery-and-folds.md, its preserve-layers guidance, and construction-examples.md Cooperating joins and caps for complete neighboring courses and voids. The layering read does not prove literal ink contact, a hidden elbow location or a universal number of fold rows.",
+     "skill_references":["drapery-and-folds.md — Supplementary cloth references res143: wrapping shoulder bands, arm overlap and descending robe folds beside a staff; Apply and falsify the transfer items1–4.","construction-examples.md — Cooperating joins and caps: compare complete neighboring courses, returns and protected voids.","glyphs-materials-tone.md — §4.4items1–4: whole local combinations, continuation/turn and paper."]},
+    {"pid":"p3", "depicts":["o2"], "roles":[], "plan_functions":["crease_fold","continuation","protected_negative_space"], "field_tone":[], "bbox_px":[64,224,316,296], "size":{"rows":4,"width_px":252}, "glyphs":"ｌ l ＼ ／ / │ /|", "operator_rect":null, "uncertain":false,
+     "spans":[
+       {"row":12,"col0":9,"col1":18,"text":"ｌ　 l 　 ｌ＼"},
+       {"row":13,"col0":8,"col1":36,"text":"l　　 l 　 ｌ　＼　　　　 ／　　/ 　 / 　 ｌ"},
+       {"row":14,"col0":8,"col1":36,"text":"l　　　 l 　 l　　　　　／　 　 / 　 /　　│"},
+       {"row":15,"col0":8,"col1":35,"text":"l　　　　 l 　 l　　　／　　　／　　/　　 /|"}
+     ],
+     "description":"Three left l/ｌ courses move apart across rows12–15, leaving widening paper strips. The inner ＼ course descends from row12 to13, while a separate ／ sequence steps down-left on rows13–15. Farther right, / and ／ courses angle toward the lower edge beside a nearly upright outer edge. These separated long strokes describe hanging and oblique robe folds together; they are not one repeated vertical-column texture. The picture ends before a hem or feet, so no closing return is invented. Compare drapery-and-folds.md res143 and Apply and falsify items1–4, structural-line-selection.md's characteristic interior relationships and proportional-sjis.md§15.3–4 for actual advance spacing. No scale-change or motion behavior is established by these static rows.",
+     "skill_references":["drapery-and-folds.md — Supplementary res143 and Apply and falsify the transfer items1–4: long fold courses, supports, layers and open planes; no universal row count.","structural-line-selection.md — structural selection includes identity-bearing interior relationships, not only silhouette.","proportional-sjis.md — §15.3–4: actual glyph advances and width-bearing paper; codepoint columns are not a uniform pixel lattice."]},
+    {"pid":"p4", "depicts":["o3"], "roles":[], "plan_functions":["contour","continuation","protected_negative_space"], "field_tone":[], "bbox_px":[295,116,385,296], "size":{"rows":10,"width_px":90}, "glyphs":"㏄∠二) ∠ﾆア⌒`く＾ (／`'トミ ＼ | | ￣", "operator_rect":null, "uncertain":true,
+     "spans":[
+       {"row":6,"col0":32,"col1":36,"text":"㏄∠二)"},
+       {"row":7,"col0":28,"col1":35,"text":"∠ﾆア⌒`く＾"},
+       {"row":8,"col0":31,"col1":39,"text":"(／`'トミ ＼"},
+       {"row":9,"col0":34,"col1":39,"text":"| |　￣"},
+       {"row":10,"col0":42,"col1":46,"text":":| |"},
+       {"row":11,"col0":41,"col1":44,"text":"| |"},
+       {"row":12,"col0":44,"col1":48,"text":":| |"},
+       {"row":13,"col0":39,"col1":42,"text":"| |"},
+       {"row":14,"col0":39,"col1":42,"text":"| |"},
+       {"row":15,"col0":38,"col1":41,"text":"| |"}
+     ],
+     "description":"The top spreads left through ∠ﾆア and (／, turns over ⌒/く＾, and runs right through トミ/＼ into a low ￣ return. Repeated | | below maintain a narrow paper shaft, with isolated colon context on rows10/12. Native advance positions align the shaft despite different scalar columns across rows. Compare §4.4 complete neighboring ink/turns/paper, §15.3–4 spacing, and the drapery reference's instruction to distinguish props from cloth. The staff-like reading is supported by the full picture and supplementary source note; no exact ornament, material, grip, human hand or cylindrical volume is established from paired uprights alone.",
+     "skill_references":["glyphs-materials-tone.md — §4.4items1–4: local combinations, turns, in-box ink and separation.","proportional-sjis.md — §15.3–4: advances and width-bearing whitespace.","drapery-and-folds.md — res143 beside a staff; Apply and falsify the transfer item5: do not mistake weapons/props/fingers for cloth."]}
+  ],
+  "operator_links": [],
+  "relations": [],
+  "temporal_candidates": [],
+  "vocabulary_gaps": [],
+  "uncertain": ["exact staff-top identity and material", "hidden arm pose and any grip", "figure identity, setting and unseen lower garment"],
+  "review": {"root_hand":{"date":"2026-12-10","worker":"Codex root","result":"manual revision02 awaiting a different independent reviewer","changes":["Read the full independent01 changes-requested decision and reopened complete native/legacy images. Native Update removes unsupported literal bottom-edge/clipping/continuation wording, consistently records no depicted hem/base, and changes unregistered object to registered prop in o3 and whole-picture subjects. Preserved original aa0 heading as identification context; it supplies neither an annotation nor operator approval. All55spans/7extents/functions/tones/relations remain unchanged. No narrower prop identity is forced.","Read the full16rows, current native, original archive raster and no-rectangle overlay, original category/aa142 context, reconciliation and full drapery reference. The source is a supplementary agent-selected comparison, not a direct operator approval.","Hand-selected55spans in a native interval note and typed this semantic source through native apply_patch. A read-only script displayed the supplied addresses and measured extents; it chose no groups and wrote no semantic source.","Distinguished dark opening, wrapping bands, sparse descending folds and separate prop. Did not force a hand label, physical contact, exact facial identity, tone across the whole garment, temporal/scale behavior or artist process."]}}
+}

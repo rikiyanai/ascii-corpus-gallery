@@ -1,0 +1,1497 @@
+{
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:31",
+  "aliases": [
+    "R #31",
+    "海を臨む崖の上"
+  ],
+  "inspected": {
+    "media_viewed": [
+      "full raw native PNG",
+      "full decoded native PNG",
+      "original raw operator overlay",
+      "complete28raw rows and reversible decoded row1",
+      "original hand-label sheet",
+      "three explicitly chosen native enlargements"
+    ],
+    "crops": [
+      "decoded [295,0,689,210)",
+      "decoded [0,310,689,480)",
+      "decoded [395,180,660,340)"
+    ]
+  },
+  "native_size": {
+    "rows": 28,
+    "width_px": 689,
+    "height_px": 520,
+    "occupied_rows": [
+      0,
+      27
+    ],
+    "notes": "Raw and decoded rasters preserve distinct row1 glyph positions. Row26 is blank; row27 is the original caption. Extents below measure sampled glyph cells, not complete object silhouettes."
+  },
+  "whole_picture": {
+    "caption": "A high coastal view framed by hanging foliage: a small sailing boat on the open dotted sea at left, a large turning cliff face at right with parallel sloping courses, local i:i and punctuation bands, projecting ledges and a broad foreground surface carrying varied punctuation and blade-like marks. Two small solid-looking forms and a cut angular form interrupt the lower-left sea/surface area.",
+    "subjects": [
+      "landscape > coast and cliff",
+      "water > sea",
+      "vehicle > sailing boat",
+      "vegetation > hanging foliage and small blade-like surface patch",
+      "terrain > ledges and uncertain foreground solids"
+    ],
+    "subjects_canonical": [
+      "terrain.coast.shoreline",
+      "terrain.cliff",
+      "water.sea",
+      "vehicle.boat.sailboat",
+      "nature.vegetation"
+    ],
+    "view": {
+      "projection": "high oblique coastal view",
+      "framing": "Foliage cropped across the upper corners, cliff/surface cropped at right and bottom, one small boat fully visible; original caption below.",
+      "orientation": "Sea opens left of the cliff's descending edge.",
+      "setting": "coast",
+      "notes": "No metric camera height or physical illumination direction established."
+    },
+    "page_heading_or_caption_text": "海を臨む崖の上",
+    "medium": "Proportional Japanese AA, Saitamaar16px/18px rows/8px pad.",
+    "composition": "The boat's compact mast/sail/hull courses contrast with the broad sea paper. The steep right face bends into down-left slash passages, then longer shallow punctuation turns and a wide foreground plane. Foliage frames the top without a visible complete tree.",
+    "tone": "Spaced sea . and : courses, denser localized cliff :/i:i/;: patches, broad lower .: and ;.:, fields and a small ヾ;:ﾐ patch have different organizations and owners. Tone is not confined only to narrow shadows. No physical light map is inferred.",
+    "negative_space": "Large sea gaps surround the boat. Paper between the cliff's diagonal courses and on selected ledge faces preserves separation. The foreground surface also contains dense patterned areas, so 'everything else is empty' would be false.",
+    "scope": "Hand-chosen attribute samples can overlap or include adjacent paper/marks. They are not exhaustive glyph ownership. Original selections p1-p3 retain their mixed contents and partial rows; they are not object boundaries."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "upper-left hanging foliage mass",
+      "canonical": "nature.vegetation",
+      "part_of": null,
+      "bbox_px": [
+        96,
+        8,
+        307,
+        98
+      ],
+      "rows": [
+        0,
+        4
+      ],
+      "spans": [
+        {
+          "row": 0,
+          "col0": 9,
+          "col1": 22,
+          "text": "⌒爻爻狄狄淡淡淡淡淡淡爻<"
+        },
+        {
+          "row": 1,
+          "col0": 9,
+          "col1": 24,
+          "text": "､___从爻ン⌒つ爻狄く⌒㌻⌒",
+          "view": "decoded"
+        },
+        {
+          "row": 2,
+          "col0": 9,
+          "col1": 21,
+          "text": "つ刈(⌒　　-=筏爻ﾒリ"
+        },
+        {
+          "row": 3,
+          "col0": 8,
+          "col1": 21,
+          "text": "ｘ爻ツ⌒　　　ｙ狄(⌒ﾂ′"
+        },
+        {
+          "row": 4,
+          "col0": 16,
+          "col1": 21,
+          "text": "'⌒''′"
+        }
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 211
+      },
+      "description": "Dense 爻/狄/淡 top course, lower つ刈(⌒ and ｙ狄(⌒ﾂ′ lobes, and intervening paper organize a hanging foliage envelope. The complete supporting tree or shrub is absent. Decoded row1 uses the intended ㌻; the raw numeric spelling is not leaves.",
+      "uncertain": true,
+      "alternatives": [
+        "tree canopy fragment",
+        "shrub/branch foliage fragment"
+      ]
+    },
+    {
+      "oid": "o2",
+      "label": "small sailing boat",
+      "canonical": "vehicle.boat.sailboat",
+      "part_of": null,
+      "bbox_px": [
+        305,
+        44,
+        379,
+        170
+      ],
+      "rows": [
+        2,
+        8
+      ],
+      "spans": [
+        {
+          "row": 2,
+          "col0": 27,
+          "col1": 29,
+          "text": "|＼"
+        },
+        {
+          "row": 3,
+          "col0": 27,
+          "col1": 33,
+          "text": "|　　＼|＼"
+        },
+        {
+          "row": 4,
+          "col0": 30,
+          "col1": 42,
+          "text": "|‐-　___|__,}"
+        },
+        {
+          "row": 5,
+          "col0": 28,
+          "col1": 36,
+          "text": "|＿＿_/__/"
+        },
+        {
+          "row": 6,
+          "col0": 27,
+          "col1": 35,
+          "text": "/＿＿/__/,"
+        },
+        {
+          "row": 7,
+          "col0": 27,
+          "col1": 34,
+          "text": "┌=ﾆ＞''~"
+        },
+        {
+          "row": 8,
+          "col0": 28,
+          "col1": 29,
+          "text": "￣"
+        }
+      ],
+      "size": {
+        "rows": 7,
+        "width_px": 74
+      },
+      "description": "Upright mast strokes and two descending sail diagonals meet horizontal/underscore courses, then /＿＿/__/ and a compact ┌=ﾆ＞''~ / ￣ return suggest the hull. No separate wake motion is established. Original r1 is unlabelled and includes neighboring non-boat context."
+    },
+    {
+      "oid": "o3",
+      "label": "upper-right foliage and branch fragment",
+      "canonical": "nature.vegetation",
+      "part_of": null,
+      "bbox_px": [
+        536,
+        8,
+        638,
+        80
+      ],
+      "rows": [
+        0,
+        3
+      ],
+      "spans": [
+        {
+          "row": 0,
+          "col0": 53,
+          "col1": 64,
+          "text": "'¨つ刈::|//爻爻"
+        },
+        {
+          "row": 2,
+          "col0": 72,
+          "col1": 76,
+          "text": "＾'ｙ爻"
+        },
+        {
+          "row": 3,
+          "col0": 74,
+          "col1": 78,
+          "text": "⌒)ｙ'"
+        }
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 102
+      },
+      "description": "Twig-like |// beside 爻 and lower ＾'ｙ爻 / ⌒)ｙ' lobes frame the cropped upper-right edge. Samples include local :: beside the foliage. Tree species and complete support are unresolved.",
+      "uncertain": true
+    },
+    {
+      "oid": "o4",
+      "label": "turning layered cliff mass",
+      "canonical": "terrain.cliff",
+      "part_of": null,
+      "bbox_px": [
+        403,
+        8,
+        641,
+        314
+      ],
+      "rows": [
+        0,
+        16
+      ],
+      "spans": [
+        {
+          "row": 0,
+          "col0": 33,
+          "col1": 53,
+          "text": "＼＼ ＼::::::::::::::＼'"
+        },
+        {
+          "row": 2,
+          "col0": 42,
+          "col1": 71,
+          "text": "＼　＼:::::::::::::::ﾞi,　 /::::{"
+        },
+        {
+          "row": 5,
+          "col0": 46,
+          "col1": 74,
+          "text": "}　　:::::::::/::::::::∧_､‐''゛"
+        },
+        {
+          "row": 9,
+          "col0": 54,
+          "col1": 84,
+          "text": ":／／::／::/::::::/::i:i:i:i:／⌒¨¨"
+        },
+        {
+          "row": 13,
+          "col0": 52,
+          "col1": 76,
+          "text": "/　/ /　/....::::／〈.:.:.:／"
+        },
+        {
+          "row": 16,
+          "col0": 49,
+          "col1": 78,
+          "text": "/ / :／_,,..　-‐　'' \"´￣二ﾆ=--=ﾆ⌒"
+        }
+      ],
+      "size": {
+        "rows": 17,
+        "width_px": 238
+      },
+      "description": "Samples span upper oblique boundary, bracket/colon face, lower diagonal courses and shallow ledge turn. Neighboring courses cooperate as one turning rock face rather than separate independent scratches. This sampled extent omits some lower surface continuation. Operator rock adoption is separate from unlabelled r2 and precisely scoped r3 contour praise."
+    },
+    {
+      "oid": "o5",
+      "label": "upper cliff i:i face patch",
+      "canonical": "terrain.cliff",
+      "part_of": "o4",
+      "bbox_px": [
+        538,
+        116,
+        641,
+        188
+      ],
+      "rows": [
+        6,
+        9
+      ],
+      "spans": [
+        {
+          "row": 6,
+          "col0": 55,
+          "col1": 70,
+          "text": "{::::::::/i:i:＼"
+        },
+        {
+          "row": 7,
+          "col0": 64,
+          "col1": 80,
+          "text": ":i:i:i:i:i:i:i:＼"
+        },
+        {
+          "row": 8,
+          "col0": 58,
+          "col1": 87,
+          "text": "::::::::i:i:i:i:i:i:i:i:i:｀¨¨"
+        },
+        {
+          "row": 9,
+          "col0": 70,
+          "col1": 84,
+          "text": "::i:i:i:i:／⌒¨¨"
+        }
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 103
+      },
+      "description": "A narrow initial /i:i:＼ opens into longer i:i courses beneath a descending ＼, then the lower ／⌒¨¨ turns away. Adjacent colon and paper strips distinguish neighboring faces. Original r2 includes this construction but gives no written rationale."
+    },
+    {
+      "oid": "o6",
+      "label": "diagonal cliff courses and ledge returns",
+      "canonical": "terrain.cliff",
+      "part_of": "o4",
+      "bbox_px": [
+        385,
+        170,
+        630,
+        332
+      ],
+      "rows": [
+        9,
+        17
+      ],
+      "spans": [
+        {
+          "row": 9,
+          "col0": 54,
+          "col1": 70,
+          "text": ":／／::／::/::::::/"
+        },
+        {
+          "row": 10,
+          "col0": 52,
+          "col1": 71,
+          "text": "／:::/:／..:／::::／⌒¨´"
+        },
+        {
+          "row": 11,
+          "col0": 54,
+          "col1": 64,
+          "text": "／:/ ／:/／￣＼"
+        },
+        {
+          "row": 12,
+          "col0": 49,
+          "col1": 68,
+          "text": "//:/ /　/　　 /:::／⌒¨´"
+        },
+        {
+          "row": 13,
+          "col0": 52,
+          "col1": 69,
+          "text": "/　/ /　/....::::／〈"
+        },
+        {
+          "row": 14,
+          "col0": 50,
+          "col1": 70,
+          "text": "/　　/:: ／￣;:;:;:;:/\"⌒"
+        },
+        {
+          "row": 15,
+          "col0": 49,
+          "col1": 77,
+          "text": " /　.:／;:;:;:;:;:;:;:;:／⌒¨¨´:"
+        },
+        {
+          "row": 16,
+          "col0": 49,
+          "col1": 78,
+          "text": "/ / :／_,,..　-‐　'' \"´￣二ﾆ=--=ﾆ⌒"
+        },
+        {
+          "row": 17,
+          "col0": 45,
+          "col1": 53,
+          "text": "　/_､‐''゛"
+        }
+      ],
+      "size": {
+        "rows": 9,
+        "width_px": 245
+      },
+      "description": "Slash courses shift down-left through neighboring rows; ／￣＼, /:::／⌒¨´, ／￣;: and ／⌒¨¨´ introduce uneven ledges, bounded patches and open faces. The broad ';:' patch is wider than a tiny edge band. No exact rock stratigraphy or physical illumination is asserted."
+    },
+    {
+      "oid": "o7",
+      "label": "lower projecting ledges and patterned faces",
+      "canonical": "terrain.cliff",
+      "part_of": "o4",
+      "bbox_px": [
+        388,
+        314,
+        654,
+        386
+      ],
+      "rows": [
+        17,
+        20
+      ],
+      "spans": [
+        {
+          "row": 17,
+          "col0": 52,
+          "col1": 87,
+          "text": "゛. . . : ::;.:,:;.:,:;.:,:／⌒＞'／¨¨¨⌒"
+        },
+        {
+          "row": 18,
+          "col0": 46,
+          "col1": 106,
+          "text": "´,..:'´. . . : :.:.:.:.:.:.:.ノ／_､‐''゛／.:.:.:.: : : . . . . ."
+        },
+        {
+          "row": 19,
+          "col0": 69,
+          "col1": 115,
+          "text": ":\"\"\"\"\"_､‐''゛//く:;.:,:;.:,:;.:,:;.:,: : : : : :"
+        },
+        {
+          "row": 20,
+          "col0": 67,
+          "col1": 109,
+          "text": "'\"´.:.:.:.:.:.:＼〉:;.:,:;.:,:;.:,:;.:,:;.:,"
+        }
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 266
+      },
+      "description": "Shallow ／⌒＞ and _､‐''゛ courses turn around projecting notches; //く then ＼〉 articulate a short returning face. Patterned regions lie on either side. Precise material and which ledge is in front are only locally readable; this is not a reconstructed 3D topology."
+    },
+    {
+      "oid": "o8",
+      "label": "broad foreground ground/surface with blade-like patch",
+      "canonical": "terrain.ground",
+      "part_of": null,
+      "bbox_px": [
+        126,
+        386,
+        645,
+        476
+      ],
+      "rows": [
+        21,
+        25
+      ],
+      "spans": [
+        {
+          "row": 21,
+          "col0": 39,
+          "col1": 147,
+          "text": "／　　　＿　　　_,,..　-‐　'' \"´;';';'.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:‐=ﾆ二..,,,_:;.:,:;.:,:;.:,:;.:,.:.:.:.:.:.:.:.:"
+        },
+        {
+          "row": 22,
+          "col0": 30,
+          "col1": 142,
+          "text": "／.:.:.:, . : ' ´　. : ' ´　　. . . . : : :.:.:ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;:;.:,:;.:,:;.:,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:´′'' ｰ-　　_"
+        },
+        {
+          "row": 23,
+          "col0": 19,
+          "col1": 134,
+          "text": "/_､‐''゛　,. : ' ´　　. . . . : : : : : .:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.::;.:,:;.:,:;.:,:;.:,.:.:.:.:.:.:.:.:: : : : : :"
+        },
+        {
+          "row": 24,
+          "col0": 21,
+          "col1": 132,
+          "text": "/´).._､‐''゛. . : : .:.:.:.:.:.:.:.::;.:,:;.:,:;.:,ヾ;:ﾐ:ヾ;:ﾐ:ヾ;:ﾐ:ﾞ;ﾞ;ﾞ;:;.:,:;.:,:;.:,:;: : : : : : : : : : : :"
+        },
+        {
+          "row": 25,
+          "col0": 20,
+          "col1": 125,
+          "text": "/　/´\"':,　　. . . : :.:.:.:.:ﾞ;ﾞ;ﾞヾ;:ﾐ:ヾ;:ﾐ:ﾐ;ﾐ;ﾐ;ﾐ;ヾ;:ﾐ:ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;:;.:,:;.:,:;.:,: : : : : : : : : : : :"
+        }
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 519
+      },
+      "description": "Shallow sweeps, .: fields, ;.:, groups, ﾞ; repetitions and ヾ;:ﾐ establish a broad near surface with a small blade-like texture patch. Ground/rocky top is the contextual reading; individual plant species and exact grass/soil boundary are uncertain. The surface is not an empty remainder and is not wholly approved by r3.",
+      "uncertain": true
+    },
+    {
+      "oid": "o9",
+      "label": "open sea with spaced punctuation courses",
+      "canonical": "water.sea",
+      "part_of": null,
+      "bbox_px": [
+        74,
+        170,
+        429,
+        350
+      ],
+      "rows": [
+        9,
+        18
+      ],
+      "spans": [
+        {
+          "row": 9,
+          "col0": 8,
+          "col1": 13,
+          "text": ".　.　."
+        },
+        {
+          "row": 10,
+          "col0": 17,
+          "col1": 24,
+          "text": ".　.　.　."
+        },
+        {
+          "row": 11,
+          "col0": 6,
+          "col1": 11,
+          "text": ".　.　."
+        },
+        {
+          "row": 12,
+          "col0": 21,
+          "col1": 49,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　.　.　. "
+        },
+        {
+          "row": 16,
+          "col0": 16,
+          "col1": 49,
+          "text": ".　.　...　.　:　:　:　:　.　.　.　.　:　:　:　:"
+        },
+        {
+          "row": 18,
+          "col0": 21,
+          "col1": 34,
+          "text": ".　.　:　:　:　:　_"
+        }
+      ],
+      "size": {
+        "rows": 10,
+        "width_px": 355
+      },
+      "description": "Dots and colons occupy widely spaced rows with broad paper gaps, becoming more grouped beside the cliff. Last sample includes the start of the adjacent edge. Sea identity follows boat, cliff and original sea caption together. A single still does not establish a distance-dependent thinning law or lit-water simulation."
+    },
+    {
+      "oid": "o10",
+      "label": "lower-left domed solid with inner bars",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [
+        36,
+        332,
+        133,
+        386
+      ],
+      "rows": [
+        18,
+        20
+      ],
+      "spans": [
+        {
+          "row": 18,
+          "col0": 7,
+          "col1": 10,
+          "text": "／￣＼"
+        },
+        {
+          "row": 19,
+          "col0": 6,
+          "col1": 14,
+          "text": "／　_-ﾆﾆﾆ＼"
+        },
+        {
+          "row": 20,
+          "col0": 6,
+          "col1": 17,
+          "text": "〈___/＿＿＿__〉"
+        }
+      ],
+      "size": {
+        "rows": 3,
+        "width_px": 97
+      },
+      "description": "An angular domed cap, sloping sides, short inner bars and long divided return. It reads as a solid interrupting the surrounding dots; rock versus small shelter/roof is unresolved. No definite building parent is imposed.",
+      "uncertain": true,
+      "alternatives": [
+        "rock or boulder",
+        "small shelter/roof"
+      ]
+    },
+    {
+      "oid": "o11",
+      "label": "tiny angular solid above-left of dome",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [
+        19,
+        314,
+        45,
+        350
+      ],
+      "rows": [
+        17,
+        18
+      ],
+      "spans": [
+        {
+          "row": 17,
+          "col0": 2,
+          "col1": 3,
+          "text": "_"
+        },
+        {
+          "row": 18,
+          "col0": 1,
+          "col1": 5,
+          "text": "/__〉"
+        }
+      ],
+      "size": {
+        "rows": 2,
+        "width_px": 26
+      },
+      "description": "Short cap over a slash, double underscore and angled return. Rock-like in context; exact identity/material uncertain.",
+      "uncertain": true
+    },
+    {
+      "oid": "o12",
+      "label": "cut angular foreground solid",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [
+        8,
+        404,
+        73,
+        476
+      ],
+      "rows": [
+        22,
+        25
+      ],
+      "spans": [
+        {
+          "row": 22,
+          "col0": 2,
+          "col1": 7,
+          "text": "x‐‐‐、"
+        },
+        {
+          "row": 23,
+          "col0": 0,
+          "col1": 5,
+          "text": "／￣ ／ヽ"
+        },
+        {
+          "row": 24,
+          "col0": 4,
+          "col1": 8,
+          "text": "/ﾆﾆ{"
+        },
+        {
+          "row": 25,
+          "col0": 2,
+          "col1": 7,
+          "text": "/　ﾆﾆ}"
+        }
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 65
+      },
+      "description": "Broken top, separate upper slant and a barred side ending in { / } are cropped at the left and bottom. A near rock-like slab is plausible; exact identity remains unresolved rather than labeling the bars as a definite fence or stair.",
+      "uncertain": true
+    },
+    {
+      "oid": "o13",
+      "label": "boat mast and sail courses",
+      "canonical": "vehicle.boat.sailboat",
+      "part_of": "o2",
+      "bbox_px": [
+        310,
+        44,
+        379,
+        116
+      ],
+      "rows": [
+        2,
+        5
+      ],
+      "spans": [
+        {
+          "row": 2,
+          "col0": 27,
+          "col1": 29,
+          "text": "|＼"
+        },
+        {
+          "row": 3,
+          "col0": 27,
+          "col1": 33,
+          "text": "|　　＼|＼"
+        },
+        {
+          "row": 4,
+          "col0": 30,
+          "col1": 42,
+          "text": "|‐-　___|__,}"
+        },
+        {
+          "row": 5,
+          "col0": 28,
+          "col1": 36,
+          "text": "|＿＿_/__/"
+        }
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 69
+      },
+      "description": "Upright courses are masts/straight sail edges, not substitutes for curves. Descending ＼ sails meet lower underscores and / turns with open paper inside."
+    },
+    {
+      "oid": "o14",
+      "label": "boat compact hull and return",
+      "canonical": "vehicle.boat.sailboat",
+      "part_of": "o2",
+      "bbox_px": [
+        305,
+        116,
+        374,
+        170
+      ],
+      "rows": [
+        6,
+        8
+      ],
+      "spans": [
+        {
+          "row": 6,
+          "col0": 27,
+          "col1": 35,
+          "text": "/＿＿/__/,"
+        },
+        {
+          "row": 7,
+          "col0": 27,
+          "col1": 34,
+          "text": "┌=ﾆ＞''~"
+        },
+        {
+          "row": 8,
+          "col0": 28,
+          "col1": 29,
+          "text": "￣"
+        }
+      ],
+      "size": {
+        "rows": 3,
+        "width_px": 69
+      },
+      "description": "Long /＿＿/__/ course contracts to ┌=ﾆ＞''~ and a short ￣ below. It completes a small recognizable vessel below the larger sail geometry; the adjacent dot in original r1 is sea context, not asserted hull ink."
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": [
+        "o1",
+        "o2",
+        "o9"
+      ],
+      "roles": [],
+      "operator_rect": "L1267:r1",
+      "bbox_px": [
+        287,
+        26,
+        387,
+        170
+      ],
+      "size": {
+        "rows": 8,
+        "width_px": 100
+      },
+      "view_dependency": "Historical raw selection partly cuts the serialized numeric entity at row1. Preserve raw fragment as source evidence; it is not an anatomical or material glyph and has no exact partial-glyph counterpart in decoded art.",
+      "spans": [
+        {
+          "row": 1,
+          "col0": 25,
+          "col1": 35,
+          "text": "3115;⌒　　　　",
+          "view_dependency": "raw source-selection fragment, not depicted glyph semantics"
+        },
+        {
+          "row": 2,
+          "col0": 25,
+          "col1": 33,
+          "text": "　　|＼　　　　"
+        },
+        {
+          "row": 3,
+          "col0": 24,
+          "col1": 34,
+          "text": "　　 |　　＼|＼　"
+        },
+        {
+          "row": 4,
+          "col0": 28,
+          "col1": 42,
+          "text": "　 |‐-　___|__,}"
+        },
+        {
+          "row": 5,
+          "col0": 26,
+          "col1": 36,
+          "text": "　 |＿＿_/__/"
+        },
+        {
+          "row": 6,
+          "col0": 26,
+          "col1": 35,
+          "text": "　/＿＿/__/,"
+        },
+        {
+          "row": 7,
+          "col0": 26,
+          "col1": 34,
+          "text": "　┌=ﾆ＞''~"
+        },
+        {
+          "row": 8,
+          "col0": 27,
+          "col1": 34,
+          "text": "　￣　　　.　"
+        }
+      ],
+      "glyphs": "Original mixed selection: raw 3115; fragment, ⌒, sail/hull courses and sea dot",
+      "description": "Original unlabelled r1, including raw row1 serialization fragment and row8 sea dot. The selection mostly samples the boat but is not its boundary. No rationale or boat-specific praise was written. annotation-evidence.md and annotation-transfer-index.md R31r3 require retaining the absence of an explanation. The raw fragment is explicitly source context, not a 3115-shaped leaf or part of the boat."
+    },
+    {
+      "pid": "p2",
+      "depicts": [
+        "o4",
+        "o5",
+        "o6"
+      ],
+      "roles": [],
+      "operator_rect": "L1267:r2",
+      "bbox_px": [
+        448,
+        98,
+        647,
+        314
+      ],
+      "size": {
+        "rows": 12,
+        "width_px": 199
+      },
+      "spans": [
+        {
+          "row": 5,
+          "col0": 46,
+          "col1": 74,
+          "text": "}　　:::::::::/::::::::∧_､‐''゛"
+        },
+        {
+          "row": 6,
+          "col0": 46,
+          "col1": 85,
+          "text": "{　｛　:::::{::::::::/i:i:＼:;.:,:;.:,:;.:,"
+        },
+        {
+          "row": 7,
+          "col0": 48,
+          "col1": 88,
+          "text": "}　}　:::::::::::::i:i:i:i:i:i:i:＼.:.:.:.:"
+        },
+        {
+          "row": 8,
+          "col0": 46,
+          "col1": 87,
+          "text": ":　: / :/　}　}::::::::i:i:i:i:i:i:i:i:i:｀¨¨"
+        },
+        {
+          "row": 9,
+          "col0": 54,
+          "col1": 84,
+          "text": ":／／::／::/::::::/::i:i:i:i:／⌒¨¨"
+        },
+        {
+          "row": 10,
+          "col0": 52,
+          "col1": 83,
+          "text": "／:::/:／..:／::::／⌒¨´.:.:.:.:.:.:"
+        },
+        {
+          "row": 11,
+          "col0": 56,
+          "col1": 88,
+          "text": "/ ／:/／￣＼.:.:.:.:.:.:.: : : : : :"
+        },
+        {
+          "row": 12,
+          "col0": 54,
+          "col1": 79,
+          "text": "/　/　　 /:::／⌒¨´: : : : : :"
+        },
+        {
+          "row": 13,
+          "col0": 56,
+          "col1": 88,
+          "text": "/　/....::::／〈.:.:.:／⌒: : : : : :"
+        },
+        {
+          "row": 14,
+          "col0": 55,
+          "col1": 91,
+          "text": ": ／￣;:;:;:;:/\"⌒.:.:.:.:.:: : : : : :"
+        },
+        {
+          "row": 15,
+          "col0": 54,
+          "col1": 96,
+          "text": "／;:;:;:;:;:;:;:;:／⌒¨¨´:;.:,:;.:: : : : : :"
+        },
+        {
+          "row": 16,
+          "col0": 57,
+          "col1": 78,
+          "text": ",..　-‐　'' \"´￣二ﾆ=--=ﾆ⌒"
+        }
+      ],
+      "glyphs": "} { ::: /i:i:＼ /⌒ and shallow return",
+      "description": "Complete original r2 ink context from the upper colon/bracket face through i:i and lower shelves. Unlabelled: the h2 explanation 'i:i vertical face hatch and { shelves' is provisional agent wording, not an operator reason. The separate p5 construction comparison addresses what is visible without promoting that old wording to approval."
+    },
+    {
+      "pid": "p3",
+      "depicts": [
+        "o4",
+        "o6",
+        "o7",
+        "o8",
+        "o9"
+      ],
+      "roles": [],
+      "operator_rect": "L1267:r3",
+      "bbox_px": [
+        171,
+        206,
+        630,
+        440
+      ],
+      "size": {
+        "rows": 13,
+        "width_px": 459
+      },
+      "spans": [
+        {
+          "row": 11,
+          "col0": 21,
+          "col1": 88,
+          "text": ".　.　.　.　.　.　:　:　:　:　.　.　.　:　:　: :／:/ ／:/／￣＼.:.:.:.:.:.:.: : : : : :"
+        },
+        {
+          "row": 12,
+          "col0": 21,
+          "col1": 79,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　.　.　. //:/ /　/　　 /:::／⌒¨´: : : : : :"
+        },
+        {
+          "row": 13,
+          "col0": 21,
+          "col1": 88,
+          "text": ".　.　.　.　.　.　:　:　:　:　:　:　.　.　. ./　/ /　/....::::／〈.:.:.:／⌒: : : : : :"
+        },
+        {
+          "row": 14,
+          "col0": 17,
+          "col1": 91,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　:　.　.　.　. ./　　/:: ／￣;:;:;:;:/\"⌒.:.:.:.:.:: : : : : :"
+        },
+        {
+          "row": 15,
+          "col0": 17,
+          "col1": 92,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　:　.　.　.　 / /　.:／;:;:;:;:;:;:;:;:／⌒¨¨´:;.:,:;.:: : : :"
+        },
+        {
+          "row": 16,
+          "col0": 16,
+          "col1": 78,
+          "text": ".　.　...　.　:　:　:　:　.　.　.　.　:　:　:　:/ / :／_,,..　-‐　'' \"´￣二ﾆ=--=ﾆ⌒"
+        },
+        {
+          "row": 17,
+          "col0": 18,
+          "col1": 87,
+          "text": ".　.　.　:　:　:　.　.　.　:　:　:　.　.　/_､‐''゛. . . : ::;.:,:;.:,:;.:,:／⌒＞'／¨¨¨⌒"
+        },
+        {
+          "row": 18,
+          "col0": 21,
+          "col1": 100,
+          "text": ".　.　:　:　:　:　_,,..　-‐　'' \"´,..:'´. . . : :.:.:.:.:.:.:.ノ／_､‐''゛／.:.:.:.: : : . ."
+        },
+        {
+          "row": 19,
+          "col0": 23,
+          "col1": 107,
+          "text": "_,,..　-‐　'' \"´ 　　　　.:.:.:.:.:.:.: : : : .: .:.:\"\"\"\"\"_､‐''゛//く:;.:,:;.:,:;.:,:;.:,: :"
+        },
+        {
+          "row": 20,
+          "col0": 23,
+          "col1": 106,
+          "text": "_､‐''゛　　　　　　　　　　　　_,,..　-‐　. . . : : : : : :'\"´.:.:.:.:.:.:＼〉:;.:,:;.:,:;.:,:;.:,:;"
+        },
+        {
+          "row": 21,
+          "col0": 39,
+          "col1": 141,
+          "text": "／　　　＿　　　_,,..　-‐　'' \"´;';';'.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:‐=ﾆ二..,,,_:;.:,:;.:,:;.:,:;.:,.:.:.:.:.:"
+        },
+        {
+          "row": 22,
+          "col0": 32,
+          "col1": 142,
+          "text": ":.:.:, . : ' ´　. : ' ´　　. . . . : : :.:.:ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;:;.:,:;.:,:;.:,.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:´′'' ｰ-　　_"
+        },
+        {
+          "row": 23,
+          "col0": 23,
+          "col1": 134,
+          "text": "''゛　,. : ' ´　　. . . . : : : : : .:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.::;.:,:;.:,:;.:,:;.:,.:.:.:.:.:.:.:.:: : : : : :"
+        }
+      ],
+      "glyphs": "Mixed selected sea courses, cliff slashes, ledges and lower surface fields",
+      "description": "Original r3 is a mixed group of glyphs with exact label CONTOUR/GLYPH CHOICE GOOD (trailing space preserved in operator link). It praises contour/glyph choice without naming a particular mechanism or approving every tone field. annotation-transfer-index.md#L66 supports precisely that limit. Earlier h1 adds diagonal bedding, narrow shade and lit-ground language; those are agent interpretations. Here p4/p8 explain observed changes of direction separately; no geological or lighting explanation is attributed to the operator."
+    },
+    {
+      "pid": "p4",
+      "depicts": [
+        "o6"
+      ],
+      "roles": [
+        "side",
+        "return_base"
+      ],
+      "bbox_px": [
+        416,
+        206,
+        580,
+        296
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 164
+      },
+      "spans": [
+        {
+          "row": 11,
+          "col0": 54,
+          "col1": 64,
+          "text": "／:/ ／:/／￣＼"
+        },
+        {
+          "row": 12,
+          "col0": 49,
+          "col1": 68,
+          "text": "//:/ /　/　　 /:::／⌒¨´"
+        },
+        {
+          "row": 13,
+          "col0": 52,
+          "col1": 69,
+          "text": "/　/ /　/....::::／〈"
+        },
+        {
+          "row": 14,
+          "col0": 50,
+          "col1": 70,
+          "text": "/　　/:: ／￣;:;:;:;:/\"⌒"
+        },
+        {
+          "row": 15,
+          "col0": 49,
+          "col1": 77,
+          "text": " /　.:／;:;:;:;:;:;:;:;:／⌒¨¨´:"
+        }
+      ],
+      "glyphs": "／:/, //:/ /, ／￣＼, ／⌒¨´ and local :: / ;: patches",
+      "plan_functions": [
+        "contour",
+        "bounded_tone",
+        "protected_negative_space"
+      ],
+      "description": "Neighboring slash courses shift left as the face descends. On their right, a ／￣＼ shoulder changes next row to /:::／⌒¨´, then ／〈 and a later ／￣;: shelf. Paper beside the paired slashes keeps adjacent faces separate while dot/colon and semicolon groups occupy particular right-hand patches. Reading=turning layered cliff; organization=sloping courses with uneven returns and local tone; owner=cliff face. Compare art-construction.md#2.1-observation-construction-and-mark-hierarchy, sparse-line-rules.md and glyphs-materials-tone.md#mark-purpose-test. Original r3's contour/glyph praise is relevant context; it does not literally say 'shade only here'."
+    },
+    {
+      "pid": "p5",
+      "depicts": [
+        "o5"
+      ],
+      "roles": [
+        "side",
+        "tone_mid"
+      ],
+      "bbox_px": [
+        538,
+        116,
+        641,
+        170
+      ],
+      "size": {
+        "rows": 3,
+        "width_px": 103
+      },
+      "spans": [
+        {
+          "row": 6,
+          "col0": 55,
+          "col1": 70,
+          "text": "{::::::::/i:i:＼"
+        },
+        {
+          "row": 7,
+          "col0": 64,
+          "col1": 80,
+          "text": ":i:i:i:i:i:i:i:＼"
+        },
+        {
+          "row": 8,
+          "col0": 58,
+          "col1": 87,
+          "text": "::::::::i:i:i:i:i:i:i:i:i:｀¨¨"
+        }
+      ],
+      "glyphs": "/i:i:＼ → longer i:i courses → ｀¨¨ turn",
+      "plan_functions": [
+        "bounded_tone",
+        "surface_turn"
+      ],
+      "description": "The upper short /i:i:＼ wedge widens into longer i:i rows under the stepped ＼ boundary and ends toward ｀¨¨. Adjacent colon courses occupy the neighboring face; paper to the left keeps a separate vertical/sloping strip legible. Reading=face differentiation; organization=bounded courses changing width at the turn; owner=upper cliff. Compare glyphs-materials-tone.md#mark-purpose-test and art-construction.md#3-composition-and-layers. Agent h2 names vertical-face hatch; original r2 has no rationale. This is an observed regional comparison, not a rule that every rock must use i:i or a proof of physical shade."
+    },
+    {
+      "pid": "p6",
+      "depicts": [
+        "o8"
+      ],
+      "roles": [],
+      "bbox_px": [
+        273,
+        386,
+        409,
+        476
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 136
+      },
+      "spans": [
+        {
+          "row": 21,
+          "col0": 61,
+          "col1": 67,
+          "text": ";';';'"
+        },
+        {
+          "row": 22,
+          "col0": 73,
+          "col1": 86,
+          "text": "ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;:"
+        },
+        {
+          "row": 24,
+          "col0": 71,
+          "col1": 87,
+          "text": "ヾ;:ﾐ:ヾ;:ﾐ:ヾ;:ﾐ:ﾞ"
+        },
+        {
+          "row": 25,
+          "col0": 51,
+          "col1": 75,
+          "text": "ﾞヾ;:ﾐ:ヾ;:ﾐ:ﾐ;ﾐ;ﾐ;ﾐ;ヾ;:ﾐ:"
+        }
+      ],
+      "glyphs": ";';', ﾞ; groups and ヾ;:ﾐ / ﾐ;ﾐ patch",
+      "plan_functions": [
+        "material_pattern",
+        "surface_patch"
+      ],
+      "description": "Short ;';' and ﾞ; groups higher on the near surface give way to a wider lower ヾ;:ﾐ patch with a ﾐ;ﾐ middle. Neighboring .: paper/ink patterns remain distinct; the chosen blade-like region is not the entire foreground. Reading=small vegetation/material patch; organization=localized directional strokes and changed pattern course; owner=near surface. vegetation-and-ground.md#vegetation-and-landscape-construction and glyphs-materials-tone.md#mark-purpose-test support distinguishing patches and empty intervals. Exact plant identity and a physical light cause remain uncertain. Neither r3 nor the separate #68 dense-mass exclusion blanket-approves or rejects this patch."
+    },
+    {
+      "pid": "p7",
+      "depicts": [
+        "o9"
+      ],
+      "roles": [],
+      "bbox_px": [
+        195,
+        206,
+        429,
+        278
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 234
+      },
+      "spans": [
+        {
+          "row": 11,
+          "col0": 21,
+          "col1": 49,
+          "text": ".　.　.　.　.　.　:　:　:　:　.　.　.　:　"
+        },
+        {
+          "row": 12,
+          "col0": 21,
+          "col1": 49,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　.　.　. "
+        },
+        {
+          "row": 13,
+          "col0": 21,
+          "col1": 50,
+          "text": ".　.　.　.　.　.　:　:　:　:　:　:　.　.　."
+        },
+        {
+          "row": 14,
+          "col0": 17,
+          "col1": 50,
+          "text": ".　.　.　.　:　:　:　:　:　:　:　:　.　.　.　. ."
+        }
+      ],
+      "glyphs": "Spaced . and : courses with fullwidth paper intervals",
+      "plan_functions": [
+        "surface_pattern",
+        "protected_negative_space"
+      ],
+      "description": "Dot/colon groups change their relative horizontal positions over adjacent rows, with paper between rows and broad gaps farther left. They suggest open water beside the cliff rather than closed small objects. Reading=sea surface; organization=spaced changing courses; owner=sea. Compare glyphs-materials-tone.md#mark-purpose-test and art-construction.md#3-composition-and-layers. Earlier hand h3 samples another left-water area and calls it thinning/lit; that agent reading does not establish a measured perspective law or light direction here. Some of this sample lies inside mixed r3, whose praise names contour/glyph choice only."
+    },
+    {
+      "pid": "p8",
+      "depicts": [
+        "o4",
+        "o7",
+        "o8"
+      ],
+      "roles": [
+        "return_base"
+      ],
+      "bbox_px": [
+        175,
+        314,
+        482,
+        404
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 307
+      },
+      "spans": [
+        {
+          "row": 17,
+          "col0": 45,
+          "col1": 65,
+          "text": "　/_､‐''゛. . . : ::;."
+        },
+        {
+          "row": 18,
+          "col0": 33,
+          "col1": 53,
+          "text": "_,,..　-‐　'' \"´,..:'´"
+        },
+        {
+          "row": 19,
+          "col0": 23,
+          "col1": 37,
+          "text": "_,,..　-‐　'' \"´"
+        },
+        {
+          "row": 20,
+          "col0": 23,
+          "col1": 29,
+          "text": "_､‐''゛"
+        },
+        {
+          "row": 21,
+          "col0": 39,
+          "col1": 61,
+          "text": "／　　　＿　　　_,,..　-‐　'' \"´"
+        }
+      ],
+      "glyphs": "/_､‐''゛ and _,,.. -‐ '' \"´ turns",
+      "plan_functions": [
+        "contour",
+        "continuation",
+        "protected_negative_space"
+      ],
+      "description": "The steeper slash termination gives way to shallow _,,.. -‐ '' \"´ courses, then a lower ／ and interior short ＿. The changing strokes make a broad turn without stacking uprights; paper intervals separate neighboring courses. Reading=turning boundary between the steep coastal face and broad near surface; organization=related shallow courses across rows; owner=cliff/surface interface. Compare sparse-line-rules.md's whole-run rule, structural-line-selection.md and art-construction.md#3-composition-and-layers. This lies within r3's contour/glyph-choice context. It is not established as a cast shadow, animated surf or an exact physical contact line."
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L1267:note",
+      "event_line": 1267,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Original physical event1267 at2026-10-09T14:33:07.539Z: entry yes, no top-level written note. Only r3 has a label.",
+      "covered_objects": [],
+      "covered_passages": []
+    },
+    {
+      "ref": "L1267:r1",
+      "event_line": 1267,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "unlabelled-region",
+      "scope": "Original raw rectangle [295,41,84,124]. Mixed selected boat/neighbor context includes row1 partial serialized entity and row8 sea dot. No rationale. The rectangle is not a boat outline or a complete-object mask.",
+      "covered_objects": [],
+      "covered_passages": [
+        "p1"
+      ],
+      "context_objects": [
+        "o2",
+        "o13",
+        "o14"
+      ]
+    },
+    {
+      "ref": "L1267:r2",
+      "event_line": 1267,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "unlabelled-region",
+      "scope": "Original raw rectangle [459,105,210,199], mixed upper-face and shelf group, partial rows5-16. No label or specific reason. Agent h2 is a later interpretation.",
+      "covered_objects": [],
+      "covered_passages": [
+        "p2"
+      ],
+      "context_passages": [
+        "p5"
+      ]
+    },
+    {
+      "ref": "L1267:r3",
+      "event_line": 1267,
+      "verbatim": "CONTOUR/GLYPH CHOICE GOOD ",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Original raw rectangle [172,213,454,213], mixed sea/cliff/ledge/foreground group, partial rows11-23. Praises contour/glyph choice. Does not explicitly identify shade, density, light direction, exact strata or every enclosed mark as approved.",
+      "covered_objects": [],
+      "covered_passages": [
+        "p3"
+      ],
+      "context_passages": [
+        "p4",
+        "p7",
+        "p8"
+      ]
+    },
+    {
+      "ref": "src:y9-fl4918-reference-art:3c33aa91:31",
+      "verbatim": "31 and 68 are great for rock, 68 in particular tells us how trees should look from far awayy, 401 and 149 just reinforce the stylistic motif in 68",
+      "kind": "operator_selection",
+      "scope": "Operator message2026-10-06T06:31:47.505Z transcribed in asciicker-Y9-2@effe5e1f12 reference-art-and-vocabulary.md L6235-6237 and summarized L156. Adopts R31 for rock; not a blanket approval of foliage, boat, sea or every tone patch. Raw original chat beyond this transcription was not newly recovered.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "context_objects": [
+        "o4",
+        "o5",
+        "o6",
+        "o7"
+      ]
+    },
+    {
+      "ref": "src:y9-fl4918-reference-art:L6291:rock-fill-31",
+      "verbatim": "ok proceed",
+      "kind": "operator_decision",
+      "scope": "Operator2026-10-06T06:45:48.306Z answers the preceding agent question about sparse lit-side and denser shadow-side fills per rock slab chosen by facing, not screen colour. This authorizes that proposed approach in context, not a measured lighting or density law in this static image. The separate06:41 exclusion concerns #68's dense character masses; it is not a blanket rejection of R31 foliage or punctuation.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "context_passages": [
+        "p4",
+        "p5"
+      ]
+    }
+  ],
+  "source_evidence_notes": [
+    "Personally read original1267 full event, raw and decoded media, immutable source page, original handlabels.json R31 h1-h3 and BINDING scope, original hand-label PNG, historical render caption, and Y9 pinned operator transcript around06:31/06:41/06:45. h1/h2/h3 are agent interpretations. h3 is an added left-water box, not an operator rectangle. The handlabels.json inventory has no separate h-entry for original r1; the historical hand-label PNG does preserve r1 as the red boat rectangle. Original r1 has no stated rationale.",
+    "WORK_RECORD@0b633a47 R31 praise pointers are duplicate/second-hand references to1267, not independent new approvals. Its 'turning cliff' wording is not the verbatim original label. Historical caption's LOD/removal advice was not tested here.",
+    "Entity &#13115; at raw row1[22,30) decodes to U+333B ㌻. Semantic o1 uses decoded row1. Original raw p1 includes only the serialization tail: retain that evidence and report its non-exact decoded highlight instead of inventing a partial glyph. Raw/decoded source positions must not be conflated."
+  ],
+  "relations": [
+    {
+      "a": "o13",
+      "rel": "part_of",
+      "b": "o2"
+    },
+    {
+      "a": "o14",
+      "rel": "part_of",
+      "b": "o2"
+    },
+    {
+      "a": "o13",
+      "rel": "above",
+      "b": "o14",
+      "basis": "Sail/mast courses occupy rows2-5, hull/return rows6-8."
+    },
+    {
+      "a": "o2",
+      "rel": "overlaps",
+      "b": "o9",
+      "basis": "Compact boat interrupts the broad sea paper; exact water contact is not reconstructed."
+    },
+    {
+      "a": "o5",
+      "rel": "part_of",
+      "b": "o4"
+    },
+    {
+      "a": "o6",
+      "rel": "part_of",
+      "b": "o4"
+    },
+    {
+      "a": "o7",
+      "rel": "part_of",
+      "b": "o4"
+    },
+    {
+      "a": "o4",
+      "rel": "adjacent_to",
+      "b": "o9",
+      "basis": "Steep face and long turning edge separate from open sea courses at left."
+    },
+    {
+      "a": "o8",
+      "rel": "adjacent_to",
+      "b": "o4",
+      "basis": "Broad near patterned surface continues beside the cliff turns; exact topology unresolved."
+    },
+    {
+      "a": "o11",
+      "rel": "left_of",
+      "b": "o10"
+    },
+    {
+      "a": "o12",
+      "rel": "below",
+      "b": "o10"
+    }
+  ],
+  "uncertain": [
+    "Complete support/species of cropped foliage.",
+    "Domed o10 rock versus small shelter/roof; o11/o12 exact materials.",
+    "Exact cliff stratigraphy, physical light direction and near-surface grass/soil/rock partition.",
+    "No motion, LOD, removal tolerance or artist-process inference.",
+    "Original p1 serialized tail has no exact partial decoded-glyph counterpart; preserve the raw selection and explicit geometry warning."
+  ],
+  "review": {
+    "author": "Codex root",
+    "status": "awaiting_independent_review",
+    "notes": [
+      "Literal native Add after personally opening full raw/decoded/nativeoverlay/all28rows/original hand-sheet and three selected enlargements. All intervals were manually chosen from full rows and measured read-only as explicit triples. No pixel-box/class/regex/default-bucket/run generation selected semantic intervals. Some original selection intervals coincide with legacy records after fresh manual inspection; they are not accepted on legacy validation. A different reviewer must inspect exact bytes, full sources, originalscope, all groups, fresh hash-bound views and actual producing calls/results before guarded integration. Explicit raw entity partial-selection mapping remains a review question; do not hide geometry warnings or bypass the guard."
+    ]
+  }
+}

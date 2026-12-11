@@ -1,0 +1,359 @@
+{
+ "schema": "aa.corpus_labelling.decoded_mapping.v1",
+ "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:76",
+ "raw_text_sha256_of_value": "e7cd09e7a169b24d80f192b1f9c26b0144a7807ed2d2958fdd7c2f7536393520",
+ "decoded_rows_sha256": "72c9233736fca825a38872246aa022700fcbd2afdc713138f392010bf32bdfd0",
+ "rows_total": 27,
+ "policy": "numeric references decoded (decimal and hex); named entities and malformed '&x2665;' left literal; references decoding to a line break, nothing or U+FFFD left literal",
+ "columns": "codepoint indices; raw columns strictly inside a reference have no decoded column",
+ "rows": [
+  {
+   "row": 0,
+   "raw_len": 203,
+   "dec_len": 189,
+   "entities": [
+    {
+     "raw0": 85,
+     "raw1": 93,
+     "dec0": 85,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 111,
+     "raw1": 119,
+     "dec0": 104,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 1,
+   "raw_len": 176,
+   "dec_len": 148,
+   "entities": [
+    {
+     "raw0": 40,
+     "raw1": 48,
+     "dec0": 40,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 53,
+     "raw1": 61,
+     "dec0": 46,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 62,
+     "raw1": 70,
+     "dec0": 48,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 152,
+     "raw1": 160,
+     "dec0": 131,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "raw_len": 181,
+   "dec_len": 167,
+   "entities": [
+    {
+     "raw0": 37,
+     "raw1": 45,
+     "dec0": 37,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 95,
+     "raw1": 103,
+     "dec0": 88,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "raw_len": 184,
+   "dec_len": 156,
+   "entities": [
+    {
+     "raw0": 31,
+     "raw1": 39,
+     "dec0": 31,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 108,
+     "raw1": 116,
+     "dec0": 101,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 117,
+     "raw1": 125,
+     "dec0": 103,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 158,
+     "raw1": 166,
+     "dec0": 137,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "raw_len": 179,
+   "dec_len": 165,
+   "entities": [
+    {
+     "raw0": 9,
+     "raw1": 17,
+     "dec0": 9,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 27,
+     "raw1": 35,
+     "dec0": 20,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "raw_len": 168,
+   "dec_len": 126,
+   "entities": [
+    {
+     "raw0": 34,
+     "raw1": 42,
+     "dec0": 34,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 71,
+     "raw1": 79,
+     "dec0": 64,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 79,
+     "raw1": 87,
+     "dec0": 65,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 87,
+     "raw1": 95,
+     "dec0": 66,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 101,
+     "raw1": 109,
+     "dec0": 73,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 142,
+     "raw1": 150,
+     "dec0": 107,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "raw_len": 173,
+   "dec_len": 166,
+   "entities": [
+    {
+     "raw0": 17,
+     "raw1": 25,
+     "dec0": 17,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "raw_len": 153,
+   "dec_len": 146,
+   "entities": [
+    {
+     "raw0": 103,
+     "raw1": 111,
+     "dec0": 103,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "raw_len": 174,
+   "dec_len": 118,
+   "entities": [
+    {
+     "raw0": 40,
+     "raw1": 48,
+     "dec0": 40,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 48,
+     "raw1": 56,
+     "dec0": 41,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 72,
+     "raw1": 80,
+     "dec0": 58,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 80,
+     "raw1": 88,
+     "dec0": 59,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 119,
+     "raw1": 127,
+     "dec0": 91,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 132,
+     "raw1": 140,
+     "dec0": 97,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 140,
+     "raw1": 148,
+     "dec0": 98,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    },
+    {
+     "raw0": 149,
+     "raw1": 157,
+     "dec0": 100,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "raw_len": 211,
+   "dec_len": 204,
+   "entities": [
+    {
+     "raw0": 65,
+     "raw1": 73,
+     "dec0": 65,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "raw_len": 202,
+   "dec_len": 195,
+   "entities": [
+    {
+     "raw0": 147,
+     "raw1": 155,
+     "dec0": 147,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "raw_len": 189,
+   "dec_len": 182,
+   "entities": [
+    {
+     "raw0": 131,
+     "raw1": 139,
+     "dec0": 131,
+     "ref": "&#65374;",
+     "ref_value": 65374,
+     "codepoint": 65374
+    }
+   ]
+  }
+ ]
+}

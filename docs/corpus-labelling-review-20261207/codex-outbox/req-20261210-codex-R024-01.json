@@ -1,0 +1,79 @@
+{
+  "request_id": "req-20261210-codex-R024-01",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:24",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R024.json",
+  "annotation_sha256": "b7cf90876060f2bcc9f663e08f65d54e8dfbd99cbcb708c0cc4645eb7aac5998",
+  "reviewed_at": "2026-12-10T02:26:25Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact descriptive annotation of all27 native rows,16 objects/seven passages,126 selected spans, global fields/relations, original physical1259 and relevant historical provisional hand labels. Attribute contexts and samples do not claim exhaustive glyph ownership. Acceptance does not establish motion, scale behavior, removal results, physical lighting direction, plant species, certain slab material or an original artist process.",
+  "findings": [
+    "Full native832x502 supports the coastal identification: caption 海岸, small windowed building at left, level distant course, cloud banks and tall paper column, layered horizontal/turning shore forms, patterned coastal surface and foreground fan-like plants plus denser right vegetation. These are actual observed forms rather than labels inferred from the source page alone.",
+    "Central cloud passages describe changing ノ⌒⌒＼ / ノ⌒ヽ caps and )'⌒ / }'⌒ returns together with local lower . : ; patches and protected paper. Row8's separated patches, row9's tighter .:.:; shoulder opening into spaced marks, row10's ノ turn and lower row11 patch are visible. Different patches are bounded by their surrounding constructions without claiming every dot lies on a contour or that all cloud interiors share one density law.",
+    "The tall paper column is visible against dense patterned sky: top )/( separation, γ⌒ and 乂__ changes on the left, changing right turns and lower ノ/( /) courses lead into the bank. Its few punctuation intrusions and broad open areas remain distinct from the external sky progression. The source does not invent a measured light direction or separate physical cloud count.",
+    "Original r1 [292,108,233,133] selects mixed sky/cloud/horizon glyphs, not a whole cloud boundary. p1 preserves exactly201 original selected ink cells with zero missing or outside. p2 is explicitly contextual. Exact operator label, covered_text, original yes and empty top-level note remain intact. The volume praise does not become blanket approval for upper sky, lower surface, slabs or plants.",
+    "Historical hand-label image and complete BINDING/handlabels files were personally inspected. h1 quotes genuine operator praise but adds an agent's turned-away/lit explanation; the candidate correctly separates that interpretation. h2's rock/terrain transfer rejection is agent provisional text, not a matching human rejection of the sky. Binding text hash and preview hash match the original evidence.",
+    "The central slab's long top turn, /￣/ and brace divisions, colon face strips and lower return cooperate as shallow layered volume. Right forms similarly use long pale tops, hooked returns and darker divided fronts. Rock/ledge versus constructed slab remains uncertain. The left horizontal strip, curved lower shore turn and different surface-punctuation patches are separately described; neither punctuation alone nor cloud praise decides their physical material.",
+    "The foreground palm-like p5 is a supported neighboring-row construction: /x个x＼ spreads around a central fork, the next-row Ｖ…|＼} supplies crown/attachment context and the two lower | stems align near x114. Native5x comparison confirms the continuation and open leaf paper. Other divided crown/leaf contexts and right ヾ;:ﾐ:/vivi/,､/xX/狄/淡 masses are distinguished without assigning species or treating kanji as prose. No operator plant approval or runtime tree recipe is invented.",
+    "All16 objects, seven passages, global fields and six relations agree with the visible placement and recorded uncertainties. Applicable full rounded-envelope, mark-purpose, landscape, construction/junction, depth/overlap and annotation-scope references are connected to these exact constructions. All126 literal span texts and23 group bbox unions independently match; this integrity check supports rather than replaces visual review."
+  ],
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "method": "Personally opened full native0024.png, original rectangle overlay, original historical hand-label image, actual final browserp2/p5 PNGs, cloud/foreground enlargements and a manually chosen palm comparison crop. Read complete source/all27 complete rows/originalpage aa24/physical1259/full historical BINDING and handlabels; examined every selected span, object/passage description, global field, relation and uncertainty. Applicable full skill originals read in this continuing serial review, including rounded-constructions, glyphs-materials-tone, vegetation-and-ground, annotation-evidence/transfer-index, art-construction and construction-examples; latter two reopened in full for these joins. Independently rendered/opened fresh23-extent exact-hash view, inspected actual native producing calls/results and replayed exact source. No reviewer semantic source, canonical, helper or guard edits.",
+    "browser_limit": "Reviewer browser attachment remains unavailable. Actual root browser p2/p5 screenshots were personally opened and their producing calls inspected. Root's actual region-picker/pinned-card interaction supplies browser evidence; no reviewer-operated browser interaction or physical pointer-hover verification is claimed."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0024.png",
+    "native_image_sha256": "49a996d12d215d3fd571294c83698f5627b802d9b4b3e92b6e0e6b26f97f6ef9",
+    "original_overlay_sha256": "06dc7317adca613468976ba706f49d6fd136619092db06a7912e32d3a6cae841",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "original_fresh_boxed_view_sha256": "3d8f6795bd28f204bb5cb58a1e8738a1e8fadb092912b377426dda576052b272",
+    "fresh_binding": "Fresh region data binds exact b7cf9087 annotation/native hashes,23 groups and zero geometry warnings. Independent fresh boxed view displays all saved extents and existing p2/p5 spans. Relocated approved HTML visibly embeds exact annotation/native hashes and resolves co-located original image/data bytes.",
+    "browser_capture_production": "Root opens fresh R024-01 view at line33735/ordinal33734. Line33742/ordinal33741/call_ba3a47d9dec7463f81649d2b16e67927 selects p2, reads AX and saves/emits actual browser-p2 PNG; successful output33745/33744. Line33747/ordinal33746/call_684519f0aa2e4a409d0ffa218c37d5be selects p5 and saves/emits browser-p5; successful output33750/33749. Both personally opened after final bbox correction. No physical pointer-hover action claimed.",
+    "source_identity": "Immutable sourcepage aa24 equals native.txt including terminal newline; terminal-newline-stripped SHA c3b1b82ca30bf018f92cbc4e4c03cb2787c51410ffd478d52891d92972bd1060 equals physical1259 and historical BINDING. Historical preview SHA f5fe7d8d6f02095baddd984e79b806751d93c3ecfe51b3601b358c272895ad8e independently verified.",
+    "crop_scope": "Root cloud/foreground enlargements are native comparison crops, not browser screenshots. Reviewer palm window [85,418,155,495) enlarged5x was explicitly chosen for attachment/continuation comparison and does not author a semantic span."
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_observation": "Call33581/ordinal33580/call_4e8cf19456054c2f8d0fe024fb4e899f explicitly opens native0024.png and original overlay and reads complete rows. Successful output33586/ordinal33585 contains two actual image blocks before source Add.",
+    "manual_measurements": "Call33605/33604 prints existing codepoint addresses. Call33695/33694/call_375d1f793e584f9392918c1e6b39d705 opens the explicit cloud/foreground crops and measures a literal dictionary of manually chosen intervals. It reports text/extent for those supplied choices; it does not derive rectangle membership, semantic groups, labels or span choices.",
+    "native_add": "Call33706/ordinal33705/call_d216c446a2814640b5ea8c302e59723f contains the full explicit literal native Add, personally read in two parts. Completed FileChange33707/ordinal33706/exec-b933a028-6062-400f-8a87-f320ca6875e4 succeeds with no stderr; its35768 UTF-8 bytes exactly equal that literal patch content. Initial Add SHA47f3d3711a930cc324a193967e9c6d3052b11a64f8b457aadd749149c359b469.",
+    "bbox_update": "Call33720/ordinal33719/call_43330239a238466c930de9670d3dceb6 performs one literal native Update changing only p7 bbox bottom422to404. Completed FileChange33721/ordinal33720/exec-945a5942-842f-4ebb-83c5-01a8d98dad58 reports success/no stderr. No labels, descriptions, citations or spans change in this Update.",
+    "replay_exact": true,
+    "checks": "Independent verify_codex_authorship with absolute source/native paths returns33721/33720 for exact requested b7cf9087 bytes, authorized root turn01a25d53-511c-7262-9d61-eeb3cbd20883. Actual Add body/results and bbox Update body/results inspected. No automatic semantic generation, first-wins ownership, default remaining-glyph ownership, fabricated Claude receipts or guard override found."
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "objects": 16,
+    "passages": 7,
+    "spans": 126,
+    "all_exact_span_text_matches": true,
+    "all_twenty_three_span_extent_unions_match": true,
+    "original_operator_covered_text_matches": true,
+    "original_selected_ink_cells": 201,
+    "p1_selected_ink_cells": 201,
+    "missing_selected_ink_cells": 0,
+    "outside_selected_ink_cells": 0,
+    "geometry_warnings": [],
+    "qualification": "Read-only checks validate already authored selections, original evidence and source integrity. They do not choose semantic groups or establish visual correctness or approval scope."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R024-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R024-01/boxed-view.html",
+    "boxed_view_sha256": "96392ef65c7de300ca7f3f913a86b351a7d03db8f0f42b52d5ac8e5a386c450d",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R024-01/browser-p2.png",
+    "additional_browser_screenshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R024-01/browser-p5.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R024-01/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "native.txt", "native-rows.txt", "regions.json", "operator-event.json", "boxed-view-original.html", "cloud-volume-crop.png", "foreground-crop.png", "palm-review-crop.png", "historical-BINDING.json", "historical-handlabels.json", "historical-3c33aa91-24-handlabels.png"],
+    "relocation": "Only Gallery/image/data paths and visible hash metadata differ in relocated HTML. Original HTML, exact annotation, fresh region data, original event and complete historical source files preserved."
+  },
+  "next_action": "Guarded integration of only this exact approved descriptive hash. Preserve all original evidence, provisional historical status, physical-identity uncertainties and concurrent drafts. Refresh actual gallery after successful integration and continue serial annotation."
+}

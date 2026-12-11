@@ -1,0 +1,30 @@
+{
+ "request_id":"req-20261210-codex-parallel-d0b4ab5a-0021-02",
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:21",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0021.json",
+ "annotation_sha256":"ddf1730adacf8bf9d0420a1a24d5625c73944bb3a71d28cf11d7c474f446c272",
+ "annotation_bytes":21370,
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "reviewer":"Codex independent reviewer /root/author_e168",
+ "reviewed_at":"2026-12-10T19:05:51Z",
+ "independent_review":{"agent_id":"/root/author_e168","author_agent_id":"/root/author_hands_004","separate_from_author":true},
+ "administrative_reaffirmation":"Prior01 acceptance cf8e93746e8c338ec981076eb9aa47b11974632fd81446aa72f10bc57f767497 omitted annotation_path; unchanged guard held before canonical mutation. This02 supplies exact path binding for identical source and byte-identical approved HTML. Full native/original/rows/fields/skills/production/browser review is preserved from the immediately completed01 review. No semantic edit or repeated unchanged art/browser inspection is claimed. Original author identity is preserved; reviewer created02 only under parent's explicit instruction. Historical01 remains immutable.",
+ "defects":[],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0021-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0021-02/boxed-view.html",
+  "boxed_view_sha256":"db94e630c89a40b5449ac844a0194ed26155f3e46d091f8eca35800398534598",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0021-02/REVIEW.md",
+  "files_manifest_sha256":"510a657f45a1aa2a72116a19fe634d217bab73b4a52f8b6184870302520cc5e0",
+  "files_verified":62
+ },
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0021.png",
+  "native_image_sha256":"5c0ac6b8b09c37f34b3e2831969a68edf6cd848cf7a4274e1d45c6b8636580c4",
+  "complete_rows":31,"objects":5,"passages":3,"spans":80,"extents":8,"relations":4,
+  "browser":"Preserved actual01 p1/p2/p3 selected context and separate closed unobscured all-box view; four actual emitted JPEG payloads equal saved screenshots. Cards obscure right portions. Physical pointer hover was not tested."
+ },
+ "production_review":"Original separate native/overlay/legacy image calls, Add and three successful literal Updates cumulatively replay exactly to21370 unchanged bytes. Actual bodies/results/image byte audits are preserved. No semantic script authoring found. This is independent reviewer reaffirmation, not author self-approval.",
+ "scope":"Only exact requested bytes. Original whole-entry yes has no local reason. Named anatomy, material, camera and lower lobe remain qualified; stale aa159 naming is explicitly caveated. Changed bytes require new independent review."
+}

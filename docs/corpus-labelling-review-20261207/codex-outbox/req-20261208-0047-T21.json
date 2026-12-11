@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0047-T21",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:21",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0021.json",
+  "annotation_sha256": "1c9241af7ec4424cc54e8312fc0adcbf274ab41ebda73351d8f2c660b311beda",
+  "reviewed_at": "2026-12-08T16:24:44.559578+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Only original GOOD FLOWER EXAMPLE names retained flower construction in its selected glyph context; no blanket approval of field, tree, shapes or characters. Branch/foliage boundary, ground material, geometric shape identities, mascot pose/stock identity and upright form remain qualified interpretations with alternatives. Local sizes describe this sample, not measured cross-scale transitions or temporal coherence. Prior process claims remain history, not certified by this decision.",
+  "resolved": [
+    "T21-D1: p4/o6now distinguish tuft row15, relatively even dense field16-23 and sparse bottom24 without invented perspective/light.",
+    "T21-D2: local whole flower and sky construction sizes corrected; tilted box13nonblank glyphs over4rows; crown fabricated8-12column period removed; trunk endpoints corrected from actual stored spans.",
+    "T21-D3: o33span-free group with two intact local run children33px/22px; same original chosen cells, no per-glyph splitting.",
+    "T21-D4: mascot face retained, bent lower outline observed, crouching/seated/other pose and named identity uncertain; connected upright form alternatives retained."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0021.png",
+    "native_image_sha256": "69f55ceabc2a8ba5a81e1e263c43e128abf7a47c46612cf86fba11a4094a9c6f",
+    "directly_viewed": "Personally opened full558x466native, original single rectangle overlay and fresh exact-hash boxed screenshot; read all25complete exact rows, all47objects including local diamond/accent children and flower parts, all11passages and every exact span/semantic field, original event21including trailing-space GOOD FLOWER EXAMPLE and all selected texts, every operator link/relation/global/uncertainty/full review history. The connected upright-form cells moved from field to mascot are supported as a qualified grouping; no precise arm/pole identity is forced. Additionally personally viewed3xfield crop showing upright form, face and bent lower outline. For req0047 read every changed field and both new local-run children, verified unchanged native hash, operator source and all other spans, then personally opened fresh exact-hash boxed screenshot. Final record49objects/11passages.",
+    "construction": "Cropped tree has bark rails/knots/fill, emerging strokes and outward root splay; crown envelope carried by related ;ヾpunctuation passages. Ground remains a field bounded by tuft row and thins on bottom. Each two-row flower has whole ring, stem and leaf slashes with individual part/whole sizes. Sky forms keep complete multirow closures, including tilted box13glyphs, not isolated tangent glyph labels. Small diamonds and separate accents retain local child sizes. Two ground tick runs are intact children separated by speckle, not one82pxunit.",
+    "operator_scope": "Original event21yes/empty note, trailing-space GOOD FLOWER EXAMPLE label, rect[379,280,161,51] and every selected row15-17glyph cell are unchanged. p9includes3blooms/stems/leaves plus ground/tuft/blade/+context including boundary-overlapped cells; rectangle is selection, not whole-object mask. No unrelated object approval inferred."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full-native Read16:16:11.629Z, complete rows16:16:12.681Z, whole annotation16:16:14.984Z plus continuation16:16:17.399Z; native field crop Read16:16:46.598Z before edits. Inspected all actual producing calls through16:19:23.887Z. In-memory replay of28successful native Edits16:17:21.389Z..16:19:09.745Z against committed source reproduces exact request. Bash only crops/reads, indexes explicitly named row intervals and measures prechosen cells, validates, renders/hashes or waits. No semantic script writer/generator or new Agent/Task dispatch observed.",
+    "correction": "Actual rejection Read16:21:43.895Z and full native Read16:21:48.403Z before12native hand Edits16:22:07.143Z..16:22:47.603Z. In-memory replay reproduces exact1c9241af... . Bash measures existing selected shape/trunk spans, reads crown rows0-2, locates existing prose, validates, renders/hashes and waits. No semantic script writer/generator, class-derived candidate segmentation or new Agent/Task dispatch in current root pass.",
+    "checks": "1277ink cells accounted for; source/operator/rect consistency clean; no unrelated shared cells or child outside parent; own-span extents match. Span-free o21/o32/o33bounds equal child unions. o33children concatenate to exactly prior two selected runs; every other object/passage span, operator link and relation unchanged by correction. These checks do not alone establish visual correctness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1277,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Source consistency only; does not establish prose, pose or local LOD correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0047-T21/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0047-T21/boxed-view.html",
+    "boxed_view_sha256": "f3b19308b570b4491bcdf7e81a6eddbc422a290682f7907b7f60a1b040e98da6",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0021.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T21-req0047.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0046-T21.json"
+  },
+  "next_action": "Read exact decision, record exact-hash approval and standalone guarded merge; then next saved serial T124. No agents, semantic scripts or guard disabling. Each piece submits exact-hash request and waits for Codex."
+}

@@ -1,0 +1,57 @@
+{
+  "request_id": "req-20261208-0063-T27",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:27",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0027.json",
+  "annotation_sha256": "d5c5950b04643a4406573107fd344e9218a8786f8b4a075007c28c2b93412c72",
+  "reviewed_at": "2026-12-08T17:51:44.316969+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. The original mixed note retains contrast/branch-like outline/silhouette within the selected glyph group while rejecting its dense inner leaves as a pattern source. No whole-piece or unselected-region approval. Trunk versus branch, underside orientation, fringe versus falling marks and limb/root collar versus swirl remain uncertain. Static sizes establish no temporal or multi-scale behavior. Earlier worker process assertions remain historical, not certified.",
+  "resolved": [
+    "D1: Upper foliage edge steps right downward; lower edge steps mostly left, with both small reversals explicit. Unsupported touching-ink claim removed from active p1/o2; parent direction corrected.",
+    "D2: Curled-stroke rows begin x724,738,768 and narrow downward to the right; both object and passage now match native image. Trunk has six occupied rows within a 13-row extent.",
+    "D3: Isolated ~ child o4a is fully selected and its box lies inside r1; covered_objects now includes o4a. Crown and tick run remain partial. Exact selected spans, blank row21, partial-cell overlaps and verbatim label unchanged.",
+    "D4: Unsupported contact_junction and junction tags removed from p3; uncertain cropped-trunk/branch reading retained."
+  ],
+  "non_blocking_notes": [
+    {
+      "locator": "o1.description, rough blank-paper fraction",
+      "note": "The phrase left two-thirds is a rough composition description, not a uniform empty vertical strip or a measured crop. Authoritative native bounds and whole_picture.composition correctly put the minimum ink x at447 on an867px canvas; lower foliage reaches into x447..578. Do not use the fraction as a geometry label. Record this clarification in CODEX_APPROVALS.md without editing approved bytes; later edits require a fresh hash."
+    }
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0027.png",
+    "native_image_sha256": "fd8fdcc502314bab711c3f0e8879b1495612a67ca1964d08f2172e9fba157d59",
+    "directly_viewed": "Personally opened full 867x430 native PNG, original operator rectangle overlay and both freshly rendered exact-hash boxed screenshots. Read all23 complete rows, all7 final objects and5 complete passages including exact spans, source event27 and full annotation history. For req0063 read every changed semantic field/history and verified every unchanged span against frozen0062.",
+    "construction": "Two foliage fields form their own stepped edges without a separately traced contour. Sparse right-edge trunk fragments stay disputed, with paper gaps and no invented contact. An isolated ~ has its own7px instance; neighboring ticks are a139px run, not one139px individual leaf. Neutral horizontal strokes narrow toward the right below the mass. Large left paper is retained; no invented ground.",
+    "operator_scope": "Event27 yes with empty note and one r1 [376,294,226,99], exact mixed label including typos/trailing space retained. Selected cells cover lower-left field edge and inner density, all of ~, first two fringe marks and blank row21. o4a is fully covered; o2/o4b partial. Neither rejected density nor unselected foliage/trunk/curl receives approval."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Native PNG Read17:42:57.522Z, complete rows17:42:58.622Z and full record Read17:43:01.107Z precede11 native literal Edits; in-memory replay from HEAD exactly reproduces req0062. All Bash commands inspected: existing-cell/first-ink measurements, BMP export/pixel grids, validators, renderer/hash and wait. No semantic script writer or new Agent/Task launch.",
+    "correction": "Actual outbox Read17:49:01.689Z and native PNG Read17:49:09.944Z, then rows20-22 plus existing-span measurements17:49:11.624Z precede12 native literal Edits17:49:17.985Z..17:49:43.826Z. In-memory replay from frozen0062 exactly reproduces approved SHA. All object/passage spans unchanged; original mixed note and rect unchanged. Follow-up Bash validates, searches stale wording, renders/hashes and waits. No semantic generator/writer or agents.",
+    "checks": "866 ink cells, zero unowned/shared/outside-parent errors; four validators empty. Checks establish consistency only; visual inspection determines this decision."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 866,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0063-T27/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0063-T27/boxed-view.html",
+    "boxed_view_sha256": "a3255d5d4bec40b8c0447c8d6af6ebb834faa0c4d02805cd8ce3f1d3b4fc6e5c",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0027.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T27-req0063.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0062-T27.json"
+  },
+  "next_action": "Read decision, record exact-hash approval and nonblocking paper-fraction clarification in CODEX_APPROVALS.md without changing approved bytes; standalone guarded merge. Continue serial /goal with review-rect-09/9636c240-0031.json (T31). Personally open full native image and complete rows, hand-label one piece, submit and wait for Codex. No agents or semantic scripts. Codex saves stable T27; leave active T31 unstaged. A batch boundary is not completion."
+}

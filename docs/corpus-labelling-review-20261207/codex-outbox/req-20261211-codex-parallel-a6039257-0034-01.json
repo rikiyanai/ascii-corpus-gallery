@@ -1,0 +1,53 @@
+{
+  "request_id": "req-20261211-codex-parallel-a6039257-0034-01",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:34",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/a6039257-0034.json",
+  "annotation_sha256": "90888d6da0993c3f744db51057d8decca8664811c2e36746d4b3270cbf005851",
+  "annotation_bytes": 18531,
+  "author": "Codex parallel /root/author_e168",
+  "reviewer": "Codex independent /root/author_train_185",
+  "reviewed_at": "2026-12-11T08:12:17Z",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "independent_review": {
+    "agent_id": "/root/author_train_185",
+    "thread_id": "01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "author_agent_id": "/root/author_e168",
+    "scope": "Different actual author and reviewer. Personal full source, native/legacy/identity-overlay, complete-row, saved-span, current-skill, actual-production and fresh browser review; not validation alone."
+  },
+  "approved": {
+    "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:34",
+    "annotation_sha256": "90888d6da0993c3f744db51057d8decca8664811c2e36746d4b3270cbf005851"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0034.png",
+    "native_image_sha256": "9f6fe316b65416b5833823d66445c2730dd326ff4066bba89776ccc4e147e318",
+    "full_native_overlay_legacy_personally_opened": true,
+    "all_complete_rows_personally_read": 12,
+    "all_spans_personally_reviewed": 42,
+    "all_extents_personally_reviewed": 10,
+    "actual_browser": "Parent operated p2/p3/p5 selection/pinning and closed-all in six actual CUA calls. Reviewer personally opened all four screenshots, read full AX and audited actual calls/results plus four byte-equal JPEG payloads. Selected views clip the top and cards cover right portions; final full-page closed-all exposes the entire image and ten extents without a card. Stale p5 pin text remains in AX. No deliberate physical-pointer-hover or exhaustive-selector claim."
+  },
+  "findings": [
+    "The image independently supports a mushroom-like smoke plume: separated upper cap and curl, ring-like lower band, pale straight column and broad lower lobed mass. Separate upper horizontal punctuation remains uncertain graphic context. No explosion mechanism, physical torus, fixed depth order, active emission, ground contact or lifecycle is inferred from the title or old caption.",
+    "All five objects and five passages, 42 exact span occurrences, ten contextual extents, empty relations, functions, tones, uncertainties and skill citations were reviewed. Actual neighboring arcs, doubled side cues, high/low returns, intact graphical junction, bounded punctuation and protected paper support the descriptions. The selected junction is not asserted as physical attachment or within-glyph stroke splitting.",
+    "Original event1653 is bare whole-entry YES with empty note and no rectangles. Original aa34/current/legacy text identity and original gzip are verified against freshly fetched current owner origin/main78cadc05. Agent young-fire/aging and dispersal recipes remain unadopted history, and global aliases remain unresolved.",
+    "Actual sole native Add23482 to FileChange23483/ordinal23482 to successful output23485 replays the exact 18,531 bytes. Native hand note23457/23460 precedes same-call supplied-only measurement23462 and source Add. All 42 addresses match that note; no semantic script selection or source writing was found in the inspected render/measurement/projection chain.",
+    "All 48 selected producing records, nine lifecycle records, ten actual image payloads and 69 author support files were independently verified against originals. Seven image payloads precede the Add. Actual root-reviewer helper hold and genuine different-child retry remain distinct; helper eligibility alone did not supply acceptance. Current fourteen submitted r0 skill copies are bound separately from reviewer r1 copies and their actual differences."
+  ],
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0034-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0034-01/boxed-view.html",
+    "boxed_view_sha256": "b0ebd8923cdfdd08c12d6a24ef91464d31af1d41f0a509514bec5bbb5d5ffac6",
+    "review_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0034-01",
+    "review": "REVIEW.md",
+    "review_sha256": "2595540edf2b71a7369d060ee34f0d6f3fbae149789a10ac1e517b04af0ba3b5",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0034-01/files-sha256.json",
+    "snapshot_manifest_sha256": "f91ff454c5f7db93125e456566515c736a4af1a69b3ae4578b5ac09f32cdeea5",
+    "files_verified": 136,
+    "production": "production-review.json; actual-production/actual-producing-calls-results.json; actual-production/actual-support-lifecycle-calls-results.json",
+    "browser": "actual-browser-calls-results.json; independent-browser-audit.json",
+    "current_source_owner": "independent-current-owner.json"
+  },
+  "limits": "Exact descriptive annotation only, not a new operator verdict, full object mask, source photograph, artist process, tested removal, physical-density law, LOD or temporal family, renderer performance or runtime acceptance. Full author and reviewer display/failure limits are preserved in REVIEW.md. Source, shared metadata, canonical annotations, guards and staging were not modified by reviewer; parent alone integrates. Changed semantic bytes require a new independent exact-hash review."
+}

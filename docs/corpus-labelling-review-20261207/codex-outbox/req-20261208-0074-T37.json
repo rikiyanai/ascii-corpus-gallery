@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0074-T37",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:37",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0037.json",
+  "annotation_sha256": "838b792c8696c29082c65f98bde4243adea30aa3039b99d95fe8934f885951d1",
+  "reviewed_at": "2026-12-08T18:46:41.578884+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original ROOT EX supports the selected root exemplar, not approval of all selected grass dots, tree/crown, angler or other figures. Branch/fringe, isolated leaf/dust marks, angler lower stroke, fish/skeleton, curved tail/sway marks, note meaning and isolated dot remain qualified. Humming/sweating/crouching are drawing interpretations, not observed animation. Static sizes and repeated figures establish no timed motion or LOD transition. Historical worker assertions are not acceptance.",
+  "resolved": [
+    "Five figure instances now have local ears/face/paw-or-lower-body parts; four isolated curved marks have separate5-10px units with local alternatives. Rod and hanging line have separate cooperative units. Music note is a separate symbol, not an out-of-box body part.",
+    "Original root selection and scope preserved. Exact selected ink extent replaces rectangle-as-extent; full root o7 and partial grass membership are distinguished from box containment. Unsupported categorical contacts removed, visually inferred joins located and qualified. Wrong-row lone-dot box corrected; field-run and crown-edge prose corrected."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0037.png",
+    "native_image_sha256": "3c21bd6640d7e8b7dde66a9a8f6e47fc666cf58e061f440b03356bde7262bcee",
+    "directly_viewed": "Personally viewed full554x376 native image, original root-rectangle overlay, fresh0074 exact-hash boxed screenshot and native figures3x/angler3x crops. Read all20 complete exact rows, all43 final objects and their full spans/semantic fields, all7 passages, globals, links/relations/uncertainties/vocabulary gap and complete review history. Original event37 checked verbatim beside selected rows15-16.",
+    "construction": "191px foliage field ends near the sparse angler, while38px straight column,17px knot,21px branch/fringe stub and64px root flare cooperate across rows. Grass is one staggered texture field with locally described run counts. Angler ears/face/paw and sparse lower stroke sit beside a92px rod with curved tip and straight5row line leading to64px fish. Four bent figures have distinct instances and local body parts; separate curved marks remain tail/sway alternatives. Drawing relationships are inferred by eye rather than from literal mask contact.",
+    "operator_scope": "Original ROOT EX and yes/empty note kept. Rect[11,278,95,35] stores exact rows15-16 including edge-overlap glyph cells. All10 root ink cells selected, grass21/159 partial. The annotation explicitly does not transfer praise to crown, trunk, figures or grass field. Rectangle is a selected glyph group, not an object boundary."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Full native Read18:41:16.330Z, complete rows18:41:17.179Z, entire JSON Read18:41:17.829Z and Muse candidate Read18:41:18.380Z; native figures/angler crop Reads18:41:51.899Z/18:41:52.800Z precede23 native literal Edits18:42:40.900Z..18:44:40.320Z. Read-only in-memory replay from HEAD exactly matches approved838b792c. Every producing Bash command personally inspected: crops, existing span/cell bounds and selected-cell counts, validators/bbox checks/duplicate check, rendering/hash and wait. No script selected semantic groups or generated/wrote label spans; no Claude Agent/Task. Root treated Muse findings as hypotheses, declined its unsupported ink-abut note, and applied its own image-grounded anatomy/ownership corrections."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 564,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "duplicate_keys": [],
+    "meaning": "Consistency only; direct visual and exact-row review determines acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0074-T37/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0074-T37/boxed-view.html",
+    "boxed_view_sha256": "1ca12af6ec3091b66569ed126d6fd7bedfe79aac6721739bcb52be32feaf0134",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0037.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T37-req0074.png",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0074-T37/native-figures-3x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0074-T37/native-angler-3x.png"
+    ]
+  },
+  "next_action": "Read exact decision, record approval with ROOT EX scope, standalone guarded merge. review-rect-09 checkpoint is not completion: continue existing serial /goal with review-rect-10/9636c240-0040.json (T40), then T41 onward in saved order. Read full native, complete rows, current JSON and Muse T40 candidate as hypotheses; personally choose and native-hand-edit corrections, submit one hash and wait for Codex. Muse candidates T40/T41 are ready but not accepted. No Claude fan-out, semantic scripts or guard changes. Codex saves stable T37; active T40 stays unstaged."
+}

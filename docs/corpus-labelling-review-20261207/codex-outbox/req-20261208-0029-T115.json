@@ -1,0 +1,55 @@
+{
+  "request_id": "req-20261208-0029-T115",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:115",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0115.json",
+  "annotation_sha256": "501528ab11fd101b03626c4ed07d419db3358483feecadb41ee2e959263b9429",
+  "reviewed_at": "2026-12-08T14:23:18.074802+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation revision only. LOD measures the drawing shown, not a verified multi-size or motion transition. Cloud/slope shade, lake/terrace/cloud-sea, ledge/path/stream, small boxes and triangle identities retain explicit alternatives. Operator EXPLOSION remains authoritative source wording for its selected group; sun is an alternative interpretation.",
+  "resolved": [
+    "T115-D1: o9 now a span-free group; o19 row20 in banded field and o20 row22 in dot carpet each retain exact original two-glyph pair with own1row/20px size and neutral alternatives.",
+    "T115-D2: triangle measured as4glyphs over2rows/51px, separately from two-glyph1row boxes and two-glyph13px ｲj."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0115.png",
+    "native_image_sha256": "17d6593b0939189529220e0dcc51c0fb0418c76699b53b9b296c16f2cd629110",
+    "directly_viewed": "Personally opened full705x502 native image, original L114 rectangle overlay, three fresh3x native crops (upperleft/lowerleft/lowerright), and req0028 exact-hash boxed screenshot. Read all27 complete rows and all16 original objects/5 passages with every span/semantic field, relations, uncertainties and review metadata. For req0029 read both new child records and every changed field, verified unchanged native hash and unchanged other landscape objects/all passages/operator links, and opened updated boxed screenshot. Current annotation has18 objects and5 passages.",
+    "construction": "Radial bar-built hollow centre and long paired spokes retain open paper; lobe turns/returns and neighboring dot patches remain a composite cloud/slope interpretation rather than an automatic sky fill. The lower landscape separates rim band, plateau drop, ledge with descending sides, stepped line, little upright and continuing dash bars while preserving shared joins and dotted ground. The two separate box-like marks now have local sizes/contexts. Their uncertain identity is not inferred from the shapes alone.",
+    "operator_scope": "Original L114 yes/empty note and exact EXPLOSION compared with original selected text. p1 contains burst rows1..12 including partial-row12 overlap cells and excludes row13 lowest ray. Original selected membership/notes unchanged. Static shape selection does not establish lifecycle or whole-scene approval."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected all actual producing root calls14:13:24.318Z through14:18:25.254Z: full image/rows/record and three crop Reads before native Edits. In-memory replay of22 successful native Edits reproduces req0028 hash exactly. Shell commands only locate/read/print prior spans and extents/check/crop/render/hash or wait; no semantic script generation/writes or new agents.",
+    "correction": "Inspected all correction calls14:20:46.200Z..14:21:26.349Z. Six native Edits reproduce req0029 hash exactly in memory. Changes are the two box children, span-free parent and dependent o8 description/relations/LOD/review-history wording; all other landscape objects, every passage and all operator links unchanged. New bboxes measured against exact glyph positions; source validation rerun.",
+    "provenance_discrepancy": "req0029 inbox lists a native Read of req0028 decision. No such root Read call exists in the inspected full root tool log. Correction was delivered through the audited tmux message and applied with native Edits; do not treat the inbox claim as evidence of a file Read. This discrepancy is recorded here without rewriting the original request. No missing native-image inspection: native image and3crops were actually read before hand edits.",
+    "checks": "Source/operator/rectangle validators clean. All own-span object/passage extents match glyph map; group o9 bbox is only combined extent, distinct from child sizes. Mechanical1024-ink accounting supports source consistency, not semantic acceptance."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1024,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0029-T115/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0029-T115/boxed-view.html",
+    "boxed_view_sha256": "4ae5ee20d417b386a7d0ed062dff103a146cc24e7c08569c088d2f1bea68d37f",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T115.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T115-req0029.png",
+    "native_crops": [
+      "docs/corpus-labelling-review-20261207/visible-annotations/T115-ll-req0028.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T115-lr-req0028.png",
+      "docs/corpus-labelling-review-20261207/visible-annotations/T115-ul-req0028.png"
+    ],
+    "previous_decision": "req-20261208-0028-T115"
+  },
+  "next_action": "Merge only this exact source/decision through merge-reviewed. Continue next saved serial piece with full native image/rows, hand edits, boxed/hash request and wait. Production summaries must describe observed tool calls; preserve the original request and this discrepancy. No agents or semantic script generation/writes."
+}

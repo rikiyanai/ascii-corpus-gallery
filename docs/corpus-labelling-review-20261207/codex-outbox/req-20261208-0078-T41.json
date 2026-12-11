@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261208-0078-T41",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:41",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-10/9636c240-0041.json",
+  "annotation_sha256": "02623511606a3eab80534ee604edb385af65f775e0efb31737f816818063508d",
+  "reviewed_at": "2026-12-08T19:04:29.804134+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original approval is LateLetter only, explicitly unrelated to Shallot, and applies to the stored selected glyphs. Tree/crown and left scene remain outside it. Knot identity, branch/leaf strokes, root/mound marks, stall/pergola, skewer/arm/thin upright, folded knees/torso, bench/counter, stray marks and dotted tail/shadow/speck readings remain qualified. Poses/support/holding are eye-inferred; static size establishes no temporal or animated LOD behavior.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0041.png",
+    "native_image_sha256": "784d694ed181988a6a877a5988460ba062f77487ec2615b2cc66ee0ca39f4058",
+    "directly_viewed": "Personally viewed full627x394 native, original operator overlay, stall/cats3x native crop, first0077 boxed screenshot and fresh0078 exact-hash boxed screenshot. Read all21 complete exact rows, all63 prior final objects and all8 passages, complete global/link/relation/uncertainty/history fields; then every changed field and all four new local objects, bringing final total67. Original operator event41 read verbatim. Unchanged source image was not repeatedly reopened.",
+    "construction": "Organized speckle envelope, left-widening hatched trunk, uncertain knot and top slashes/base, beam interrupted by trunk and supported by posts, narrow dango banner, two differentiated cats, teacup and stacked-ball/skewer construction beside thin upright,26 local stray marks and separate ground rows. Four long crown strokes now have local one-row sizes and explicit branch/leaf alternatives; coherent field texture remains whole. No literal ink-contact rule decides depicted joins.",
+    "operator_scope": "GOOD FOR LATELETTER NOT RELATED TO OUR SHALLOT THOUGH preserved verbatim. Stored selection includes full right cat, sign/banner, skewer and tea, but cuts left cat and beam/plank/ground; partial-cell inclusion distinguished from box containment. No transfer to Shallot/tree/crown."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": "Full native Read18:56:00.124Z, complete rows18:56:00.925Z, JSON Read18:56:01.628Z plus remaining tail18:56:04.710Z, Muse candidate Read18:56:02.227Z and native crop Read18:56:37.431Z precede29 literal native Edits ending19:00:14.866Z. Read-only in-memory replay from HEAD exactly matches d578b421. Every producing Bash personally inspected: crops, existing spans/cell bounds, selected membership counts, validators/bbox, duplicate/stale wording check, renderer/hash/wait. No semantic-writing/generating script or Claude Agent/Task. Root declined Muse no-change recommendation and performed its own image-grounded corrections. D1 correction: native decision Read19:02:18.402Z; existing four manually specified interval measurements19:02:22.368Z; six literal native Edits19:02:34.822Z..19:02:45.719Z; read-only validators/bbox/duplicates/render/hash19:02:49.171Z. In-memory replay from frozen0077 exactly matches final02623511. No other semantic fields changed; no semantic generation/writer or new Agent/Task."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1099,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; not local semantic completeness.",
+    "duplicate_keys": []
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0078-T41/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0078-T41/boxed-view.html",
+    "boxed_view_sha256": "3351d1a1d11267c6b879b47bd9dd22eaa25d5eda0e222a9773542f1572f18524",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0041.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T41-req0078.png",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0077-T41/native-stall-cats-3x.png"
+    ]
+  },
+  "next_action": "Read exact approval, record LateLetter-only/no-Shallot scope, standalone guarded merge and continue existing serial /goal with T42 then T43 onward in saved rect10 order. Full native/rows/JSON and read-only Muse candidate as hypothesis; personal literal hand Edits, one final hash request and wait for Codex. Muse T44/T45 reports are now complete, candidate-only. T43 report uses column offsets as if pixel displacement; verify actual proportional image/advances before adopting those ownership claims. No Claude fan-out or semantic scripts. Codex saves stable T41, keeps T42 active draft unstaged.",
+  "resolved": [
+    "T41-D1: o24 now an explicit span-free parent with four one-row local units: /8px, ＼16px, ＼＼32px, ﾉﾉ16px. Both pairs remain whole; exact former span union unchanged. p8 explicitly represents a group and does not claim the176px bounding envelope as one construction size.",
+    "Separate teacup, stacked balls/bold stick and thin upright preserve the visible prop relationships with real ambiguity retained. Character ears/face/paws/knees/seat and right body parts,26 local stray marks, measured widening trunk, corrected boxes and exact operator membership are independently inspected."
+  ]
+}

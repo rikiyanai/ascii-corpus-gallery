@@ -1,0 +1,50 @@
+{
+  "request_id": "req-20261208-0095-T5",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:5",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-11/9636c240-0005.json",
+  "annotation_sha256": "ae83fbfab4e6bffe35f3f27499d0e28023b722dcc5be4c0c203342cbea206522",
+  "reviewed_at": "2026-12-08T20:34:51.050106+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full15-row native still, original selected glyph group and verbatim event, full39 objects/8 passages and exact final view/history delta, actual producing tool calls and fresh hash-bound boxed screenshot. Static interpretation only.",
+  "resolved": [
+    "0094 D1: the unsupported oblique projection tag is removed. View now describes the flat side elevation and picture-plane slope with precise projection uncertain. No object or passage span changed.",
+    "Fourteen isolated sky units (one pair), thirteen local grass patches, repeated rising ridge, right textured column/outlined character and lower-left cat are identifiable with local size records.",
+    "Original falling leaves no to trunkg (trailing space) remains a mixed approval/rejection interpretation. Rejecting the trunk style does not erase its subject. Column tone remains observed even with uncertain identity.",
+    "r1 falling leave plus fluffy grass remains the original glyph selection. p8 exact spans include partial cat/ridge marks as context; membership differs from whole-object containment.",
+    "Partial row13 ridge unit and cat-base comma retain plausible interpretations and explicit alternatives. Contacts are qualified without treating paper gaps as disproof of depicted connections."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0005.png",
+    "native_image_sha256": "9e268062463831cf0cb4a9a19dc3f0b0750220666be56d94e57a31726e49c0b5",
+    "directly_viewed": true,
+    "construction": "Sparse isolated falling accents over open paper; short ground tufts and a repeated stair-step run; cat ears/face/dotted slanted body; right outlined face/body beside dense column.",
+    "operator_scope": "Rectx90 y35 w341 h227 selects glyphs across rows1-14, including incidental cat/ridge marks. Named leaf/grass approval is not blanket approval of these neighboring forms."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "checks": [
+      "Native full image20:28:50.471Z, full source20:28:54.546Z and complete15 rows; actual4x crop20:29:21.557Z/Read20:29:22.559Z. Codex personally viewed full native, overlay and crop.",
+      "Initial14 successful literal native Edits replayed from HEAD to0094 snapshot; no scripted semantic generation/editing.",
+      "Native0094 decision Read20:33:06.671Z; two literal Edits20:33:13.165Z/15.366Z replay exactly to ae83fbfa. Only whole_picture.view and one historical line changed.",
+      "Correction Bash20:33:19.218Z expanded/read before decision; validation, wording check and boxed rendering only. Every actual prior producing Bash also inspected.",
+      "Final0095 boxed screenshot viewed in a completed tool call before decision; matching annotation/HTML SHA256 verified."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "literal_replay_exact": true,
+    "root_report": "318 ink; validators[],0 unowned/shared, child containment/bbox/duplicate-key checks clean. Supplementary to direct visual review."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0095-T5/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0095-T5/boxed-view.html",
+    "boxed_view_sha256": "ac8cc7aa464dc02a87627af9b1bc30d3dfca490873c5b248714da60ef791ea5a",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T5-req0095.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T5.html"
+  },
+  "next_action": "Standalone merge-reviewed for this file and decision only, then continue serially to T50 with its candidate treated as hypotheses. Changed bytes require fresh request; wait after each submission."
+}

@@ -1,0 +1,124 @@
+{
+ "piece_id":"aahub-mlt:a60392576bd5eefca3ed22d55606b85f:3",
+ "aliases":["E #3","resK-03","res3"],
+ "inspected":{"media_viewed":["full826x394 native","full no-rectangle operator overlay","full826x373 legacy","all21 complete rows","original compressed aa3 and heading aa0","original physical L1621 and complete legacy caption"],"crops":[]},
+ "native_size":{"rows":21,"width_px":826,"height_px":394},
+ "whole_picture":{
+  "caption":"Three staggered dome-like explosion bursts with broad punctuation bands and dense irregular streak fields below. The highest burst is interrupted by the upper-right and lower-left masses. Each shallow crown leads into a much wider pale dome; sparse marks remain inside its upper portion. Broad flattened bands extend laterally, while the lower fields change from scattered accents to dense near-vertical courses and curled ends.",
+  "subjects":["three overlapping dome-like explosion bursts","broad punctuation bands","lower dense streak fields","sparse interior accents"],
+  "subjects_canonical":["effect.explosion"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"An isolated effect composition. Staggered placement and interruptions suggest overlap, but no camera, ground plane or physical hemispheres are calibrated. No interior/exterior setting is established."},
+  "composition":"The highest crown sits near the upper middle, a second crown is rightward and lower, and a third is leftward and lower again. Their pale fields and broad punctuation bands overlap in the picture. Lower streak patches bridge much of the width but retain distinct undulating starts and returns. Selected intervals are contextual samples, not complete masks or an exhaustive decomposition of every band.",
+  "tone":"The crowns contain punctuation and equal signs; sparse accents occupy upper interiors. Flattened bands alternate dots, semicolons and raised dakuten courses. Below, i/l/| groups combine with punctuation and irregular curls. The dense lower field contrasts with paper above; no particular fire temperature, smoke material, calibrated lighting or particle simulation is established.",
+  "negative_space":"Broad paper interiors separate the rounded contours from the dense lower streaks. Small upper accents mean the cores are not literally empty. Paper around the bands and within the lower irregular starts preserves separate clusters rather than one solid black base.",
+  "lod":"One21-row still. Similar crown strings at three positions are observed repetition, not proof of copying, template authoring, animation timing, radius growth or LOD correspondence.",
+  "source_section":"Original page 爆発・煙, heading aa0 【爆発】. Page context supports identifying the effect; it is not operator approval.",
+  "source_notes":"Original physical L1621 at2026-10-09T15:13:12.007Z is whole-entry no, empty note, rects[]. The reason is unstated. These labels document that rejected original and do not promote it as an approved style target. The complete resK-03.render.json is an agent caption: its repeated-copy compositing procedure, physical ground/fire/debris identities, overwrite rule and completely empty-core claim are not operator statements or production evidence."
+ },
+ "objects":[
+  {"oid":"o1","label":"highest partly interrupted dome-like burst","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[198,8,456,116],"rows":[0,5],"size":{"rows":6,"width_px":258},"uncertain":true,
+   "spans":[
+    {"row":0,"col0":27,"col1":49,"text":"__,,:::========:::,,__"},
+    {"row":1,"col0":24,"col1":52,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."},
+    {"row":2,"col0":22,"col1":47,"text":"..‐´　　　　　　ﾞ 　　　　　　　　 ｀‐.."},
+    {"row":3,"col0":20,"col1":21,"text":"／"},
+    {"row":4,"col0":47,"col1":50,"text":"::´"},
+    {"row":5,"col0":39,"col1":41,"text":".'"}
+   ],"description":"Highest shallow crown with widening shoulders and a left descending course. Its right/lower continuation is interrupted in the combined composition. Sparse punctuation remains within the selected upper field. The sample union does not reconstruct an unseen complete sphere, independent full ring or literal image-edge clipping."},
+  {"oid":"o2","label":"upper-right dome-like burst and lower band context","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[379,62,691,242],"rows":[3,12],"size":{"rows":10,"width_px":312},"uncertain":true,
+   "spans":[
+    {"row":3,"col0":39,"col1":61,"text":"__,,:::========:::,,__"},
+    {"row":4,"col0":68,"col1":96,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."},
+    {"row":5,"col0":58,"col1":83,"text":"..‐´　　　　　　ﾞ 　　　　　　　　 ｀‐.."},
+    {"row":6,"col0":54,"col1":75,"text":"／　　　　　　　　　　　　　　　　　　　＼"},
+    {"row":8,"col0":77,"col1":78,"text":"ヽ"},
+    {"row":9,"col0":58,"col1":60,"text":"ﾞ:"},
+    {"row":10,"col0":114,"col1":116,"text":"ﾞ;"},
+    {"row":11,"col0":75,"col1":115,"text":"................................;......."},
+    {"row":12,"col0":88,"col1":95,"text":";lﾞﾞﾞﾞﾞ"}
+   ],"description":"Rightward crown and widened pale dome with a continuous-looking but glyph-varying right descent into lower punctuation. The lower-left burst interrupts its left/lower context. The right band and streak transition are included as context, not an exact complete volume boundary or a measured shock-wave surface."},
+  {"oid":"o3","label":"lower-left dome-like burst and broad low punctuation course","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[71,116,448,296],"rows":[6,15],"size":{"rows":10,"width_px":377},"uncertain":true,
+   "spans":[
+    {"row":6,"col0":25,"col1":47,"text":"__,,:::========:::,,__"},
+    {"row":7,"col0":32,"col1":60,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."},
+    {"row":8,"col0":23,"col1":49,"text":"..‐´　　　　　　ﾞ 　　　　　　　　 ｀‐..'"},
+    {"row":9,"col0":11,"col1":32,"text":"／　　　　　　　　　　　　　　　　　　　＼"},
+    {"row":10,"col0":32,"col1":61,"text":"::´ 　　　　　　　　　　　　　　　　　　　　　　ヽ.:"},
+    {"row":11,"col0":13,"col1":39,"text":".'　　　　　　　　　　　　　　　　　　　　　　　ヽ"},
+    {"row":12,"col0":8,"col1":38,"text":"/　　　　　　　　　　　　　　　　　　　　　　　　　　　ﾞ:"},
+    {"row":13,"col0":6,"col1":39,"text":";ﾞ　　　　　　　　　　　　　　　　　　　　　　 　　　 　　ﾞ;"},
+    {"row":14,"col0":21,"col1":106,"text":";............................. 　　　　　　　　　　　　　 ................................;......."},
+    {"row":15,"col0":9,"col1":115,"text":"i;ﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;ﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞ;lﾞﾞﾞﾞﾞ´"}
+   ],"description":"The lower-left rounded mass has a shallow crown, stepped shoulders, broader steep sides and a low flattened punctuation band. Its body is mostly paper with sparse upper accents. The selected lower course includes band context and does not turn the rectangle into a full anatomical/geometric mask or a closed circle."},
+  {"oid":"o4","label":"irregular lower streak fields and curled ends","canonical":"effect.explosion","part_of":null,"view":"raw","bbox_px":[46,242,690,386],"rows":[13,20],"size":{"rows":8,"width_px":644},"uncertain":true,
+   "spans":[
+    {"row":13,"col0":73,"col1":93,"text":"\u0060 ;　､　　.;　´ ;,il||iγ"},
+    {"row":14,"col0":133,"col1":166,"text":".;　　　　il,.;;.:||i　.i| :;il|l||;(ﾞ"},
+    {"row":15,"col0":115,"col1":171,"text":"i,,.;,.. 　.il　｀,　　,i|;.,l;;:\u0060ii||iil||il||il||l||i|liiﾞゝ"},
+    {"row":16,"col0":4,"col1":123,"text":"ﾉi|lli;　i　. .;,　､ 　　 .,,　　　　　　　　　　　　\u0060 ;　､　　.;　´ ;,il||iγ|iiii;ilii;lili;||i;;;,,|i;,:,i|liil||ill|||ilill|||ii||lliﾞ/｀ﾞ"},
+    {"row":17,"col0":4,"col1":132,"text":"/ﾞ||lii|li||,;,.il|i;,　; . ., ,li　　　'　;　　 .\u0060　.;　　　　il,.;;.:||i　.i| :;il|l||;(ﾞ;iill|||lli|llii:;ﾞi|||||l||ilil||i|llii;|;_ﾞι´ﾟﾞ´"},
+    {"row":18,"col0":5,"col1":95,"text":"｀;;i|l|li||lｌｌ|||il;i:ii,..,.i||l´i,,.;,..　.il　｀,　　 ,i|;.,l;;:\u0060ii||iil||il||il||l||i|liiﾞゝ"},
+    {"row":19,"col0":6,"col1":96,"text":"ﾞﾞ´\u0060´ﾞ -;il||||il|||li||i||iiii;ilii;lili;||i;;;,,|i;,:,i|liil||ill|||ilill|||ii||lliﾞ /｀ﾞ"},
+    {"row":20,"col0":10,"col1":66,"text":"´ﾞ｀ﾞ⌒ゞ;iill|||lli|llii:;ﾞi|||||l||ilil||i|llii;|;_ﾞι´ﾟﾞ´"}
+   ],"description":"Collected lower streak contexts from the right patch and the broader lower-left patch. Scattered starts lead to dense i/l/| rows, with punctuation, fullwidth/halfwidth distinctions and curved/dakuten endings. The selected union does not establish one uniform continuous flame sheet, physical ground contact, actual debris or a particle trajectory."}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o1","o2","o3"],"roles":[],"plan_functions":["contour","protected_negative_space"],"field_tone":[],"bbox_px":[159,8,590,152],"size":{"rows":8,"width_px":431},"uncertain":false,
+   "spans":[
+    {"row":0,"col0":27,"col1":49,"text":"__,,:::========:::,,__"},
+    {"row":1,"col0":24,"col1":52,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."},
+    {"row":2,"col0":22,"col1":47,"text":"..‐´　　　　　　ﾞ 　　　　　　　　 ｀‐.."},
+    {"row":3,"col0":39,"col1":61,"text":"__,,:::========:::,,__"},
+    {"row":4,"col0":68,"col1":96,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."},
+    {"row":6,"col0":25,"col1":47,"text":"__,,:::========:::,,__"},
+    {"row":7,"col0":32,"col1":60,"text":"...‐''ﾞ .　　｀　´　´､ ゝ 　 ''‐..."}
+   ],"glyphs":"__,,:::========:::,,__ with neighboring ...‐''ﾞ / ''‐... shoulders and sparse .｀´､ゝ/ﾞ interior marks",
+   "description":"The three identical22-codepoint crown strings occur at row0 x299–413, row3 x442–556 and row6 x194–308. Their row1/4/7 shoulders spread to x266–437,419–590 and159–330. Thus a short flat crest cooperates with wider punctuation shoulders rather than alone describing a full circle. The highest row2 shoulders spread farther to x244–456, with a literal interior dakuten; the corresponding sparse accents also occur beneath the other crowns. The upper cores are pale, not completely empty. Compare rounded-constructions.md 'Domed cap versus complete circle': a dome need not acquire a rounded bottom; compare glyphs-materials-tone.md §4.4 items1–4 for neighboring continuation, separation, ink position and weight. Proportional-sjis.md §15.3–4 requires measured advances/paper rather than a monospaced column count. Repeated original strings do not establish that the artist copied a template, and original L1621 no has no stated local reason.",
+   "skill_references":["rounded-constructions.md — Domed cap versus complete circle; retain actual shoulder/flank/return context.","glyphs-materials-tone.md — §4.4 items1–4, cooperating neighboring forms, ink position, paper and weight.","proportional-sjis.md — §15.3–4, per-glyph advances and width-bearing paper."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[71,152,434,278],"size":{"rows":7,"width_px":363},"uncertain":true,
+   "spans":[
+    {"row":8,"col0":23,"col1":49,"text":"..‐´　　　　　　ﾞ 　　　　　　　　 ｀‐..'"},
+    {"row":9,"col0":11,"col1":32,"text":"／　　　　　　　　　　　　　　　　　　　＼"},
+    {"row":10,"col0":32,"col1":61,"text":"::´ 　　　　　　　　　　　　　　　　　　　　　　ヽ.:"},
+    {"row":11,"col0":13,"col1":39,"text":".'　　　　　　　　　　　　　　　　　　　　　　　ヽ"},
+    {"row":12,"col0":8,"col1":38,"text":"/　　　　　　　　　　　　　　　　　　　　　　　　　　　ﾞ:"},
+    {"row":13,"col0":6,"col1":39,"text":";ﾞ　　　　　　　　　　　　　　　　　　　　　　 　　　 　　ﾞ;"},
+    {"row":14,"col0":21,"col1":106,"text":";............................. 　　　　　　　　　　　　　 ................................;......."}
+   ],"glyphs":"..‐´ / ／ / ::´ / .' / / / ;ﾞ against ｀‐..' / ＼ / ヽ.: / ヽ / ﾞ: / ﾞ; and low dotted courses",
+   "description":"The lower-left dome widens from the row8 shoulder to row9 ／…＼, then changes its side vocabulary through ::´ and ヽ.: at the lateral band, .' and ヽ on row11, / and ﾞ: on row12, ;ﾞ and ﾞ; on row13. The right selected course is irregular in exact x position, not a uniform row shift or a strictly monotonic arc. Row14 puts dotted courses low on both sides of a wide paper interval. These neighboring turns and purposeful gaps carry the dome read without replacing its flank with stacked uprights or forcing a closed circular bottom. Compare rounded-constructions.md on open/interrupted rounded envelopes, sparse-line-rules.md on contextual direction and selective ink, and glyphs-materials-tone.md §4.4 items2–3 on endpoint continuation/turn and protected negative shape. The glyphs are complete and padded; these open courses are not claims of literal clipping. No separate geometric hemisphere or tested removal is established.",
+   "skill_references":["rounded-constructions.md — Domed cap versus complete circle; open/interrupted envelope distinctions.","sparse-line-rules.md — Runs, contextual direction and selective strokes; do not substitute repeated uprights for a rounded course.","glyphs-materials-tone.md — §4.4 items2–3, neighboring endpoints/turn and protected paper."]},
+  {"pid":"p3","depicts":["o1","o2","o3"],"roles":[],"plan_functions":["contour","continuation","bounded_tone"],"field_tone":["bounded_tone"],"bbox_px":[24,80,748,296],"size":{"rows":12,"width_px":724},"uncertain":true,
+   "spans":[
+    {"row":4,"col0":8,"col1":50,"text":".................;;;;;;;;;;;;;;;;;;;;;;::´"},
+    {"row":6,"col0":2,"col1":13,"text":";;;;;;ﾞﾞﾞﾞﾞ"},
+    {"row":7,"col0":2,"col1":27,"text":"ﾞﾞﾞﾞﾞ;;;;;;;;............"},
+    {"row":7,"col0":60,"col1":72,"text":";;;;;;;;;::´"},
+    {"row":7,"col0":94,"col1":136,"text":"ヽ.:;;;;;;;;;;;;;;;;;;;;;;................."},
+    {"row":10,"col0":58,"col1":100,"text":"ヽ.:;;;;;;;;;;;;;;;;;;;;;;................."},
+    {"row":12,"col0":53,"col1":95,"text":"ﾞﾞﾞﾞﾞ;;;;;;ﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞ;lﾞﾞﾞﾞﾞ"},
+    {"row":14,"col0":98,"col1":132,"text":";.......;;;;;;;;;;;;;;;;;ﾞﾞﾞﾞﾞﾞﾞﾞﾞ"},
+    {"row":15,"col0":9,"col1":115,"text":"i;ﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;ﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞﾞ;lﾞﾞﾞﾞﾞ´"}
+   ],"glyphs":"dots→semicolons→::´; ;;;;;;ﾞﾞﾞﾞﾞ / ﾞﾞﾞﾞﾞ;;;;;;;;............; ヽ.: plus long punctuation bands; low i;…;l returns",
+   "description":"The broad bands combine distinct punctuation courses. Row4 changes from low dots into denser semicolons and ::´ at the left descending dome course; far-left row6/7 samples turn through raised dakuten and a returning semicolon/dot run. At row7 the middle ;;;;;;;;;::´ approaches the right dome's left slant, while its right ヽ.: expands into a wide semicolon/dot course. Row10 repeats that latter transition beside the lower-left dome. Lower row12 and row14/15 courses change again between raised dakuten, dots, semicolons and short l/i endings. Reading=flattened surrounding effect bands; organization=thin repeated punctuation courses changing height and density around the pale masses; owner=the combined explosion context, with exact ownership of interrupted portions uncertain. Compare glyphs-materials-tone.md §8 Mark-purpose test and §4.4 combination/weight; art-construction.md §3 connection versus overlap. Visible interruptions support picture overlap, not the old caption's executable overwrite/compositing algorithm or a calibrated physical shock wave. No glyph is split or erased by this annotation. Original no is retained without a reason.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose test, reading/organization/owner; §4.4 items1–4.","art-construction.md — §3 Composition and layers, visual overlap versus actual joined ownership.","proportional-sjis.md — §15.7 items2–3: state the tone group's function, owner and organization, and inspect its contextual boundaries/transitions. The changing punctuation bands and interrupted courses are the observed connection; this section does not establish glyph ownership or original production."]},
+  {"pid":"p4","depicts":["o4"],"roles":[],"plan_functions":["bounded_tone","texture","protected_negative_space"],"field_tone":["hatching"],"bbox_px":[46,242,690,386],"size":{"rows":8,"width_px":644},"uncertain":true,
+   "spans":[
+    {"row":13,"col0":73,"col1":93,"text":"\u0060 ;　､　　.;　´ ;,il||iγ"},
+    {"row":14,"col0":133,"col1":166,"text":".;　　　　il,.;;.:||i　.i| :;il|l||;(ﾞ"},
+    {"row":15,"col0":115,"col1":171,"text":"i,,.;,.. 　.il　｀,　　,i|;.,l;;:\u0060ii||iil||il||il||l||i|liiﾞゝ"},
+    {"row":16,"col0":4,"col1":123,"text":"ﾉi|lli;　i　. .;,　､ 　　 .,,　　　　　　　　　　　　\u0060 ;　､　　.;　´ ;,il||iγ|iiii;ilii;lili;||i;;;,,|i;,:,i|liil||ill|||ilill|||ii||lliﾞ/｀ﾞ"},
+    {"row":17,"col0":4,"col1":132,"text":"/ﾞ||lii|li||,;,.il|i;,　; . ., ,li　　　'　;　　 .\u0060　.;　　　　il,.;;.:||i　.i| :;il|l||;(ﾞ;iill|||lli|llii:;ﾞi|||||l||ilil||i|llii;|;_ﾞι´ﾟﾞ´"},
+    {"row":18,"col0":5,"col1":95,"text":"｀;;i|l|li||lｌｌ|||il;i:ii,..,.i||l´i,,.;,..　.il　｀,　　 ,i|;.,l;;:\u0060ii||iil||il||il||l||i|liiﾞゝ"},
+    {"row":19,"col0":6,"col1":96,"text":"ﾞﾞ´\u0060´ﾞ -;il||||il|||li||i||iiii;ilii;lili;||i;;;,,|i;,:,i|liil||ill|||ilill|||ii||lliﾞ /｀ﾞ"},
+    {"row":20,"col0":10,"col1":66,"text":"´ﾞ｀ﾞ⌒ゞ;iill|||lli|llii:;ﾞi|||||l||ilil||i|llii;|;_ﾞι´ﾟﾞ´"}
+   ],"glyphs":"scattered punctuation→il/||/i/l streaks; γ /(ﾞ /ﾞゝ /｀ﾞ /_ﾞι´ﾟﾞ´ endings and low⌒ゞ return",
+   "description":"At the right, sparse row13 accents lead into il||iγ, row14 includes shorter separated streak groups and a (ﾞ end, and row15 grows into the denser ii||iil… field with ﾞゝ at its right end. Across the lower-left portion, row16 still has large paper intervals among small i/punctuation starts; row17 adds taller-looking |/l/i groups beneath that sparse entry. Rows18/19 carry broader dense bands with irregular left punctuation and right curls, before row20 contracts to a shorter field with ⌒ゞ at the left and _ﾞι´ﾟﾞ´ at the right. The distribution is not one uniform vertical fill across the whole drawing. Reading=lower streaked effect mass; organization=near-vertical repeated ink, irregular starts/returns and retained paper; owner=lower explosion context. Compare glyphs-materials-tone.md §8 mark-purpose and bounded regional contribution, §4.4 line-weight/separation, art-construction.md §2.1 whole-part and positive/negative relationships. Construction-examples.md Split-stroke ownership requires a specific identified occurrence, assigned parts and surrounding separation cues for a within-glyph binding; none is supplied here. Glyphs-materials-tone.md §4.4 says to transfer observed turns, paper and bounded tone rather than an assumed artist workflow. No physical fire sheet, ground contact, actual debris, artist stroke order or animation is established. Original whole-entry no remains unchanged.",
+   "skill_references":["glyphs-materials-tone.md — §8 Mark-purpose test; §4.4 line/material combinations, weight and separation, and observed construction rather than an assumed artist workflow.","art-construction.md — §2.1 relationships among regional contribution, paper and the whole read.","construction-examples.md — Split-stroke ownership: an occurrence-specific perceptual assignment needs identified parts and surrounding separation cues; no such assignment is supplied for these streak groups."]}
+ ],
+ "relations":[{"a":"o2","rel":"overlaps","b":"o1"},{"a":"o3","rel":"overlaps","b":"o1"},{"a":"o3","rel":"overlaps","b":"o2"}],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["exact physical meaning of the pale dome interiors and broad bands","depth and ownership of every interrupted band portion","smoke/fire/debris material identities in the lower streak field","physical ground plane, illumination and dynamics","unstated reason for original operator whole-entry no","artist procedure, copying, glyph stroke splitting, removal behavior and animation/LOD"],
+ "review":{"codex_hand":{"date":"2026-12-10","worker":"Codex parallel /root/author_e168","result":"manual candidate requiring a different independent exact-hash reviewer","changes":["Exact canonical/all continuation/inbox and actual Claude Write/Edit ownership checks found no E3 author conflict. E3 exclusively reserved; E4 remains separate and unstarted.","Personally opened full826x394 native/no-rectangle overlay and826x373 legacy; read all21complete rows, original compressed page/heading, exact L1621 and full legacy caption. Actual source context identifies an explosion composition, while its NO verdict and unstated rationale are preserved.","Groups/endpoints were manually recorded via native apply_patch before read-only measurements. All semantic labels, spans, prose, relations and links hand-typed via native apply_patch after literal native image observation. Scripts only render, measure supplied addresses and validate/project saved choices.","Applicable full current-owner source/art/construction, rounded, sparse/structural, annotation evidence/transfer, glyph/material/tone, proportional and falsifier references read in the continuing lane. No style approval, exact artist process, physical hemispheres/shock wave, ground/fire/debris identity or tested motion is inferred from the still or old agent caption."]}}
+}

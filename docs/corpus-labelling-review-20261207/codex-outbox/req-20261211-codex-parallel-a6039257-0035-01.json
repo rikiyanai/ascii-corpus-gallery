@@ -1,0 +1,53 @@
+{
+  "request_id": "req-20261211-codex-parallel-a6039257-0035-01",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:35",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/a6039257-0035.json",
+  "annotation_sha256": "aa1247a1100619f2c7780ed20adfab535eeba30a3f29f2a8079b75cca6fac486",
+  "annotation_bytes": 20683,
+  "author": "Codex parallel /root/author_e168",
+  "reviewer": "Codex independent /root/author_train_185",
+  "reviewed_at": "2026-12-11T08:38:27Z",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "independent_review": {
+    "agent_id": "/root/author_train_185",
+    "thread_id": "01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "author_agent_id": "/root/author_e168",
+    "scope": "Different actual author and reviewer. Personal complete native/legacy/identity-overlay/source/rows/spans/skills/producing-call/fresh-box and bounded browser review; no acceptance from validation alone."
+  },
+  "approved": {
+    "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:35",
+    "annotation_sha256": "aa1247a1100619f2c7780ed20adfab535eeba30a3f29f2a8079b75cca6fac486"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0035.png",
+    "native_image_sha256": "cef7ccd3043088bb5fac7ab5cf60712d388e765ce2ab9a0cce0592e41bd74e89",
+    "full_native_overlay_legacy_personally_opened": true,
+    "all_complete_rows_personally_read": 18,
+    "all_spans_personally_reviewed": 69,
+    "all_extents_personally_reviewed": 11,
+    "actual_browser": "Parent operated navigation, p2/p4 selection/pinning, Close and Show-all in five actual CUA calls. Reviewer personally opened all three screenshots/read full AX and decoded three actual byte-equal JPEG payloads. Selected fullPage screenshots retain the header but right cards occlude right ink and lower card text. Final all exposes complete native/eleven extents/lettering with no card; stale p4 pin AX remains without a card container. No controlled physical-pointer-hover or exhaustive-selector claim."
+  },
+  "findings": [
+    "The native supports a mushroom-like plume with loose open cap, broad ring-like band and interrupted narrow stem, surrounded by small building-like forms and a broad pale opening. Separate horizontal punctuation and readable sound-effect lettering retain their different functions. Exact crater, ruin, dust, material, physical event, emission and depth claims remain unresolved rather than inherited from the heading or historical agent caption.",
+    "All six objects/five passages, 69 literal span occurrences and eleven contextual extents were reviewed against all eighteen complete rows and fresh native panels. Changing cap/shoulders/returns, doubled side arcs and paper, interrupted straight stem and graphical meeting, finite lower punctuation edge and horizontal background contrast support the saved functions and explanations. No unsupported rounded-flank, thinning-band, material-boundary, physical attachment, component-splitting or temporal role is asserted.",
+    "Original physical1654 is whole SKIP with empty note/no rectangles. It supplies neither a local reason nor approval; descriptive acceptance preserves it unchanged. Original/current/legacy text equality and original gzip identity are independently verified against freshly fetched current owner origin/main and actual remote78cadc05. Global aliases remain unresolved.",
+    "Actual sole native Add24143→FileChange24144/ordinal24143→success24146 replays all20683 bytes. Native hand note24125/completed24128 precedes supplied-only same-call measurement24130 and Add; all69 addresses match. Four actual pre-Add image payloads and two post-Add boards are byte-equal. Render/address display and saved-field projection do not choose semantic groups or write labels in this inspected chain.",
+    "All32 selected producing records/eight lifecycle records and63 author support files were independently verified. Original genuine Hands helper remains frozen; separate genuine Train routing/current helper is preserved without treating eligibility as acceptance. Full current r1 passages and continuing applicable readings, submitted r0 copies and their actual differences are explicitly bound. Read-only reviewer convenience failures and corrected assumptions are disclosed in REVIEW.md; no author source/support mutation occurred."
+  ],
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0035-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0035-01/boxed-view.html",
+    "boxed_view_sha256": "fd28aaaf33dca1d7249695867751404455acbb487a50d3dca4836467e4eae353",
+    "review_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0035-01",
+    "review": "REVIEW.md",
+    "review_sha256": "a9fae92703d8f7a743c790b9b6a111a8267c81ff03d1229c76e824ae25434249",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-parallel-a6039257-0035-01/files-sha256.json",
+    "snapshot_manifest_sha256": "1705e434244442b86dbc1e75950f82c06bb78f4d48fc0333b075f1297900de41",
+    "files_verified": 125,
+    "production": "production-review.json; actual-production/actual-producing-calls-results.json; actual-production/actual-support-lifecycle-calls-results.json; routing-addendum",
+    "browser": "actual-browser-calls-results.json; independent-browser-audit.json",
+    "current_source_owner": "reviewer-original-owner.json"
+  },
+  "limits": "Exact descriptive annotation only, not a new operator verdict, complete object mask, source photograph, artist process, controlled removal, measured physical-density law, LOD/temporal correspondence, training admission, renderer performance or runtime acceptance. Long executor output truncation and current/continuing skill-read scope are disclosed. Source, shared metadata, canonical annotations, guards and staging unchanged by reviewer; parent alone integrates. Changed semantic bytes require new exact-hash independent review."
+}

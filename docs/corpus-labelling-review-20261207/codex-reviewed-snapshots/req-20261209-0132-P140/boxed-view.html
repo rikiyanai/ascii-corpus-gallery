@@ -1,0 +1,989 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:39813187550a6a2c814e7b4caa7fb874:140</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A head-and-shoulders portrait with a hand raised to the chin. A short bob of hair, outlined at the crown and sides, is filled with dense patterned dot tone down to a fringe that ends just above the brows. Brows and eye words with ﾟ pupils sit in open paper, and below are a small nose underside, a two-row mouth and a chin line. A hand rises from the lower left with curled fingers under the chin. Its forearm is edged with dots, and dot shading lies beside the fingers. Shoulder lines run out to both sides, and two parallel diagonals run down from the right cheek toward the hand.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/39813187-0140.json · SHA256 551cd95f571a36513827f7793c0844b4db2b627a705beb5d114663633c077e40 · raw view · PNG 370×448</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:740px;max-width:100%" viewBox="0 0 370 448" xmlns="http://www.w3.org/2000/svg"><image width="370" height="448" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="24" y="8" width="338" height="432"/><text x="26" y="17">o1</text><g class="cells"></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="46.0" y="8" width="297.0" height="252"/><text x="48.0" y="17">o2</text><g class="cells"><rect x="129.0" y="8" width="152.0" height="18"/><rect x="107.0" y="26" width="27.0" height="18"/><rect x="156.0" y="26" width="32.0" height="18"/><rect x="265.0" y="26" width="42.0" height="18"/><rect x="90.0" y="44" width="16.0" height="18"/><rect x="139.0" y="44" width="32.0" height="18"/><rect x="281.0" y="44" width="27.0" height="18"/><rect x="74.0" y="62" width="241.0" height="18"/><rect x="62.0" y="80" width="261.0" height="18"/><rect x="57.0" y="98" width="272.0" height="18"/><rect x="52.0" y="116" width="282.0" height="18"/><rect x="46.0" y="134" width="291.0" height="18"/><rect x="46.0" y="152" width="296.0" height="18"/><rect x="46.0" y="170" width="71.0" height="18"/><rect x="270.0" y="170" width="73.0" height="18"/><rect x="46.0" y="188" width="73.0" height="18"/><rect x="279.0" y="188" width="61.0" height="18"/><rect x="52.0" y="206" width="61.0" height="18"/><rect x="276.0" y="206" width="64.0" height="18"/><rect x="63.0" y="224" width="61.0" height="18"/><rect x="255.0" y="224" width="78.0" height="18"/><rect x="104.0" y="242" width="26.0" height="18"/><rect x="272.0" y="242" width="44.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="87" y="170" width="216" height="162"/><text x="89" y="179">o3</text><g class="cells"></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="117.0" y="170" width="34.0" height="18"/><text x="119.0" y="179">o4</text><g class="cells"><rect x="117.0" y="170" width="34.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="211.0" y="170" width="59.0" height="18"/><text x="213.0" y="179">o5</text><g class="cells"><rect x="211.0" y="170" width="59.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="113.0" y="188" width="67.0" height="36"/><text x="115.0" y="197">o6</text><g class="cells"><rect x="124.0" y="188" width="56.0" height="18"/><rect x="113.0" y="206" width="58.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="203.0" y="188" width="76.0" height="36"/><text x="205.0" y="197">o7</text><g class="cells"><rect x="207.0" y="188" width="72.0" height="18"/><rect x="203.0" y="206" width="62.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#21b21a"><rect class="bounds" x="168.0" y="242" width="41.0" height="36"/><text x="170.0" y="251">o8</text><g class="cells"><rect x="168.0" y="242" width="3.0" height="18"/><rect x="168.0" y="260" width="41.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a4d"><rect class="bounds" x="214.0" y="260" width="14.0" height="18"/><text x="216.0" y="269">o9</text><g class="cells"><rect x="214.0" y="260" width="14.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1a79b2"><rect class="bounds" x="163.0" y="278" width="55.0" height="36"/><text x="165.0" y="287">o10</text><g class="cells"><rect x="163.0" y="278" width="55.0" height="18"/><rect x="166.0" y="296" width="48.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#a6b21a"><rect class="bounds" x="154.0" y="296" width="99.0" height="36"/><text x="156.0" y="305">o11</text><g class="cells"><rect x="219.0" y="296" width="34.0" height="18"/><rect x="154.0" y="314" width="70.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#921ab2"><rect class="bounds" x="87.0" y="260" width="74.0" height="54"/><text x="89.0" y="269">o12</text><g class="cells"><rect x="87.0" y="260" width="3.0" height="18"/><rect x="101.0" y="260" width="29.0" height="18"/><rect x="88.0" y="278" width="48.0" height="18"/><rect x="96.0" y="296" width="65.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#1ab266"><rect class="bounds" x="237.0" y="242" width="66.0" height="36"/><text x="239.0" y="251">o13</text><g class="cells"><rect x="237.0" y="242" width="24.0" height="18"/><rect x="255.0" y="260" width="48.0" height="18"/></g></g><g class="object" data-id="o14" style="--color:#b23a1a"><rect class="bounds" x="195.0" y="278" width="99.0" height="126"/><text x="197.0" y="287">o14</text><g class="cells"><rect x="240.0" y="278" width="19.0" height="18"/><rect x="275.0" y="296" width="19.0" height="18"/><rect x="235.0" y="314" width="43.0" height="18"/><rect x="227.0" y="332" width="17.0" height="18"/><rect x="249.0" y="332" width="11.0" height="18"/><rect x="211.0" y="350" width="19.0" height="18"/><rect x="235.0" y="350" width="19.0" height="18"/><rect x="206.0" y="368" width="8.0" height="18"/><rect x="219.0" y="368" width="19.0" height="18"/><rect x="195.0" y="386" width="27.0" height="18"/></g></g><g class="object" data-id="o15" style="--color:#1a27b2"><rect class="bounds" x="24.0" y="242" width="80.0" height="72"/><text x="26.0" y="251">o15</text><g class="cells"><rect x="74.0" y="242" width="30.0" height="18"/><rect x="46.0" y="260" width="30.0" height="18"/><rect x="24.0" y="278" width="37.0" height="18"/><rect x="52.0" y="296" width="12.0" height="18"/></g></g><g class="object" data-id="o16" style="--color:#53b21a"><rect class="bounds" x="292.0" y="278" width="70.0" height="36"/><text x="294.0" y="287">o16</text><g class="cells"><rect x="292.0" y="278" width="46.0" height="18"/><rect x="338.0" y="296" width="24.0" height="18"/></g></g><g class="object" data-id="o17" style="--color:#b21a80"><rect class="bounds" x="35" y="314" width="168" height="126"/><text x="37" y="323">o17</text><g class="cells"></g></g><g class="object" data-id="o18" style="--color:#1aacb2"><rect class="bounds" x="35.0" y="314" width="90.0" height="126"/><text x="37.0" y="323">o18</text><g class="cells"><rect x="35.0" y="314" width="47.0" height="18"/><rect x="35.0" y="332" width="35.0" height="18"/><rect x="41.0" y="350" width="19.0" height="18"/><rect x="35.0" y="368" width="14.0" height="18"/><rect x="41.0" y="386" width="21.0" height="18"/><rect x="46.0" y="404" width="27.0" height="18"/><rect x="106.0" y="404" width="19.0" height="18"/><rect x="52.0" y="422" width="56.0" height="18"/></g></g><g class="object" data-id="o19" style="--color:#b28c1a"><rect class="bounds" x="82.0" y="314" width="121.0" height="108"/><text x="84.0" y="323">o19</text><g class="cells"><rect x="82.0" y="314" width="42.0" height="18"/><rect x="86.0" y="332" width="53.0" height="18"/><rect x="109.0" y="350" width="52.0" height="18"/><rect x="115.0" y="368" width="53.0" height="18"/><rect x="122.0" y="386" width="62.0" height="18"/><rect x="169.0" y="404" width="34.0" height="18"/></g></g><g class="object" data-id="o20" style="--color:#5f1ab2"><rect class="bounds" x="124.0" y="314" width="48.0" height="54"/><text x="126.0" y="323">o20</text><g class="cells"><rect x="124.0" y="314" width="30.0" height="18"/><rect x="139.0" y="332" width="33.0" height="18"/><rect x="161.0" y="350" width="6.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · head-and-shoulders portrait with a hand at the chin</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;head-and-shoulders portrait with a hand at the chin&quot;,
+  &quot;canonical&quot;: &quot;human.figure&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    24,
+    8,
+    362,
+    440
+  ],
+  &quot;rows&quot;: [
+    0,
+    23
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 24,
+    &quot;width_px&quot;: 338
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. The figure consists of the hair (o2), the face (o3), the two right diagonals (o14), the shoulder lines (o15, o16) and the raised arm with its hand (o17). The group box spans them and is not the size of any one.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · short bob of hair with patterned dot tone</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;short bob of hair with patterned dot tone&quot;,
+  &quot;canonical&quot;: &quot;human.hair&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    46,
+    8,
+    343,
+    260
+  ],
+  &quot;rows&quot;: [
+    0,
+    13
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;...;;,‐\&quot;＾￣~゛!\&quot;~￣゛`.ｰ,,､.&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;,-‐\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;／／&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;＼&#x27;ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;／／&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;ヽ;ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;,;/　/　　/ ;i&#x27;　　　　i　i　;　; ;; ;ヾ　,;ヾ;;i;,&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;,ノ　//　 ;/ /;;　;　;,,,　,　　ii　i i i;;:; : ; 　ヾi:,&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;&#x27;/&#x27;　i,i&#x27;　　,//;: ; :; : :;:;: 从;; :　;　:;:i;　:;　ii:;:　゛!&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 75,
+      &quot;text&quot;: &quot;,;i　;;i.i　.;;;:i;i;&#x27;: ; :; : :　;;;/;i;;;i　: ; :; : :;:;: ; :; : :;:;　i,&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 82,
+      &quot;text&quot;: &quot;,i　　;ii&#x27; .;;;;;i.i&#x27;: ; :; : :;:; ;;/.;&#x27;i i;l : ; :; : :;:;: ; :; : :;:;i i ii;&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 68,
+      &quot;text&quot;: &quot;|　　..ii.;;;;:::i.i\&quot;&#x27;&#x27;‐-;_;;_,/　&#x27;;.i i.i ; ;　;　;;i:　;;　;　i.ii　!i,&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;| 　;　i;; ; ;:i.i&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 60,
+      &quot;text&quot;: &quot;;　;:　:.i : ;:; .i&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;&#x27;ｉ,　;　!;:　;:.!!&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;､/;;i&#x27;;;　; ;;i&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;＼ :　;;: :i;,&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 58,
+      &quot;text&quot;: &quot;〉/;;::.i ;;i i/&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;;&#x27;`-､,,_;;ゞ_&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;_.,,;&#x27;&#x27;/ノ;ノ:;／&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;ヾﾐ`&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;&#x27;゛／;&#x27;&#x27;\&quot;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 14,
+    &quot;width_px&quot;: 297
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 0-13, x 46-343. A crown line ...;;,‐\&quot;＾￣~゛!\&quot;~￣゛`.ｰ,,､. and the cap edges ,-‐\&quot; and ＼&#x27;ヽ、 enclose the head. ／／ strands fall from the crown (rows 1-2). Below them, a dense field of ; : i &#x27; / 从 dots with paper flecks fills the bob down to the fringe edge &#x27;&#x27;‐-;_;;_,/ on row 8. The sides fall in ,ノ, |, &#x27;ｉ, and ＼ at the left and i, ii, 〉/ at the right, ending in ;&#x27;`-､,,_;;ゞ_, ヾﾐ` and _.,,;&#x27;&#x27;/ノ;ノ:;／ and &#x27;゛／;&#x27;&#x27;\&quot; at rows 12-13. The dot tone is bounded by the outer contour and the fringe edge; the face below it is paper.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · face</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;face&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    87,
+    170,
+    303,
+    332
+  ],
+  &quot;rows&quot;: [
+    9,
+    17
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 9,
+    &quot;width_px&quot;: 216
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only. The face is open paper carried by its features:\n- the brows o4 and o5 and the eyes o6 and o7;\n- the nose underside o8 with a small mark o9 beside it;\n- the mouth o10 and the chin and right jaw line o11;\n- the left cheek shading o12 and the right cheek contour o13.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · left brow (viewer&#x27;s left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;left brow (viewer&#x27;s left)&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    117,
+    170,
+    151,
+    188
+  ],
+  &quot;rows&quot;: [
+    9,
+    9
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;‐-､,,_&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 34
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 9, x 117-151: ‐-､,,_ just under the fringe edge, read as the left eyebrow.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;left eyebrow&quot;,
+    &quot;lower edge of the fringe&quot;
+  ]
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · right brow (viewer&#x27;s right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;right brow (viewer&#x27;s right)&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    211,
+    170,
+    270,
+    188
+  ],
+  &quot;rows&quot;: [
+    9,
+    9
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;゛&#x27;\&quot;&#x27; ,,_;ゞ､&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 59
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 9, x 211-270: ゛&#x27;\&quot;&#x27; ,,_;ゞ､ under the fringe, read as the right eyebrow.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;right eyebrow&quot;,
+    &quot;lower edge of the fringe&quot;
+  ]
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · left eye (viewer&#x27;s left)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;left eye (viewer&#x27;s left)&quot;,
+  &quot;canonical&quot;: &quot;human.face.eye&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    113,
+    188,
+    180,
+    224
+  ],
+  &quot;rows&quot;: [
+    10,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;.,,,=;;､;゛&#x27;:..&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;゛”;;&#x27;ゝﾟ&#x27;ｨ`&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 67
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;An upper-lid run with lashes, .,,,=;;､;゛&#x27;:.. (row 10, x 124-180), over the eye word ゛”;;&#x27;ゝﾟ&#x27;ｨ` (row 11, x 113-170). The ﾟ is the pupil.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · right eye (viewer&#x27;s right)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;right eye (viewer&#x27;s right)&quot;,
+  &quot;canonical&quot;: &quot;human.face.eye&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    203,
+    188,
+    279,
+    224
+  ],
+  &quot;rows&quot;: [
+    10,
+    11
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 55,
+      &quot;text&quot;: &quot;..;;;&#x27;&#x27;;\&quot;,;,､.,,:ヾ&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 42,
+      &quot;text&quot;: &quot;:::.ｒ&#x27;ゝﾟ&#x27;ｨ`゛&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 76
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;An upper-lid run ..;;;&#x27;&#x27;;\&quot;,;,､.,,:ヾ (row 10, x 207-279) over the eye word :::.ｒ&#x27;ゝﾟ&#x27;ｨ`゛ (row 11, x 203-264). The ::: at its inner corner is shading, and the ﾟ is the pupil. It is wider than the left eye.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #21b21a">o8 · nose underside</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;nose underside&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    168,
+    242,
+    209,
+    278
+  ],
+  &quot;rows&quot;: [
+    13,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;,&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;ゝ..__,.､&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 41
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;A , on row 13 (x 168-171) and ゝ..__,.､ on row 14 (x 168-209): the nose tip and the underside line with the nostrils. No bridge is drawn.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a4d">o9 · small mark &#x27;。 right of the nose</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;small mark &#x27;。 right of the nose&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    214,
+    260,
+    228,
+    278
+  ],
+  &quot;rows&quot;: [
+    14,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;&#x27;。&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 14
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 14, x 214-228: &#x27;。 just right of the nose underside.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;mole&quot;,
+    &quot;light on the cheek&quot;,
+    &quot;right nostril&quot;
+  ]
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1a79b2">o10 · mouth</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;mouth&quot;,
+  &quot;canonical&quot;: &quot;human.face.mouth&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    163,
+    278,
+    218,
+    314
+  ],
+  &quot;rows&quot;: [
+    15,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;_._,.;_.,,_.._.&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;`&#x27;&#x27;--”&#x27;\&quot;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 55
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;An upper-lip run _._,.;_.,,_.._. (row 15, x 163-218) over the lower lip `&#x27;&#x27;--”&#x27;\&quot; (row 16, x 166-209).&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;closed mouth&quot;,
+    &quot;slightly parted lips&quot;
+  ]
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #a6b21a">o11 · chin line and right jaw corner</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;chin line and right jaw corner&quot;,
+  &quot;canonical&quot;: &quot;human.face&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    154,
+    296,
+    253,
+    332
+  ],
+  &quot;rows&quot;: [
+    16,
+    17
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;,.,.;;\&quot;〉&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;`;.､.＿,..,-&#x27;\&quot;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 99
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Row 17, x 154-216: `;.､.＿,..,-&#x27;\&quot; under the mouth, the chin&#x27;s lower contour. Row 16, x 219-253: ,.,.;;\&quot;〉 right of the lower lip, the jaw turning at the right. The curled fingers (o19) sit just below and left of the chin line.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;chin and jaw contour&quot;,
+    &quot;chin shadow&quot;
+  ]
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #921ab2">o12 · left cheek shading above the hand</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;left cheek shading above the hand&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    87,
+    260,
+    161,
+    314
+  ],
+  &quot;rows&quot;: [
+    14,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 11,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;;;人`&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;ゝ,;;;;&#x27;&#x27;ゝ.&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;`i;;,::　;ヽ.、&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 74
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 14-16, x 87-161: i, ;;人`, ゝ,;;;;&#x27;&#x27;ゝ. and `i;;,:: ;ヽ.、, dot runs with ゝ and ヽ turns below the left hair, just above the hand. They read as shading on the left cheek and jaw; the hand&#x27;s top touching the cheek is an alternative.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;left cheek and jaw shading&quot;,
+    &quot;top of the hand touching the cheek&quot;,
+    &quot;lock end of the hair&quot;
+  ]
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #1ab266">o13 · right cheek contour ＜,_ and `&gt;&quot;`~&quot;i</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;right cheek contour ＜,_ and `&gt;\&quot;`~\&quot;i&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o3&quot;,
+  &quot;bbox_px&quot;: [
+    237,
+    242,
+    303,
+    278
+  ],
+  &quot;rows&quot;: [
+    13,
+    14
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;＜,_&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;`&gt;\&quot;`~\&quot;i&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 66
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;＜,_ on row 13 (x 237-256) and `&gt;\&quot;`~\&quot;i on row 14 (x 255-303), below the right hair end. They read as the right cheek&#x27;s contour turning in toward the jaw.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;right cheek contour&quot;,
+    &quot;right hair tips&quot;
+  ]
+}</pre></details></section><section><button data-select="o14" style="border-left:6px solid #b23a1a">o14 · two parallel diagonals from the right cheek down toward the hand</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14&quot;,
+  &quot;label&quot;: &quot;two parallel diagonals from the right cheek down toward the hand&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    195,
+    278,
+    294,
+    404
+  ],
+  &quot;rows&quot;: [
+    15,
+    21
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;.／&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;.／&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 39,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;/／,／&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;,i&#x27;\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;./&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;./\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;.／&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;;／&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;./／&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 99
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 15-21, x 195-294: two parallel lines of ／ / strokes run down and left from under the right cheek, ending near the lower edge of the hand at row 21. On the 3x crop (scratchpad/root/p140_hand.png) they read as the right side of the neck with a collar or garment edge beside it.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;neck side and collar edge&quot;,
+    &quot;garment front edges&quot;
+  ]
+}</pre></details></section><section><button data-select="o15" style="border-left:6px solid #1a27b2">o15 · left shoulder line</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o15&quot;,
+  &quot;label&quot;: &quot;left shoulder line&quot;,
+  &quot;canonical&quot;: &quot;human.body&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    24,
+    242,
+    104,
+    314
+  ],
+  &quot;rows&quot;: [
+    13,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;_,,-‐.&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;.,-‐\&quot;&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;-‐\&quot;&#x27;i､&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;ゝ&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 80
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 13-16, x 24-104: _,,-‐., .,-‐\&quot; and -‐\&quot;&#x27;i､ stepping down and out to the left from under the hair, ending in a ゝ: the left shoulder&#x27;s outline.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;left shoulder line&quot;,
+    &quot;garment shoulder seam&quot;
+  ]
+}</pre></details></section><section><button data-select="o16" style="border-left:6px solid #53b21a">o16 · right shoulder line</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o16&quot;,
+  &quot;label&quot;: &quot;right shoulder line&quot;,
+  &quot;canonical&quot;: &quot;human.body&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    292,
+    278,
+    362,
+    314
+  ],
+  &quot;rows&quot;: [
+    15,
+    16
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 53,
+      &quot;text&quot;: &quot;ﾉ`ｰ-､,.&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 49,
+      &quot;text&quot;: &quot;゛＼&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 70
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 15-16, x 292-362: ﾉ`ｰ-､,. and ゛＼ running out to the right: the right shoulder&#x27;s outline.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;right shoulder line&quot;,
+    &quot;garment shoulder seam&quot;
+  ]
+}</pre></details></section><section><button data-select="o17" style="border-left:6px solid #b21a80">o17 · raised arm with the hand at the chin</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o17&quot;,
+  &quot;label&quot;: &quot;raised arm with the hand at the chin&quot;,
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    35,
+    314,
+    203,
+    440
+  ],
+  &quot;rows&quot;: [
+    17,
+    23
+  ],
+  &quot;spans&quot;: [],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 168
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Group only: the forearm with a cuff-like edge (o18), the hand with curled fingers (o19) and the dot shading beside the fingers (o20). The arm rises from the lower left and the hand rests under the chin.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o18" style="border-left:6px solid #1aacb2">o18 · forearm and cuff edge</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o18&quot;,
+  &quot;label&quot;: &quot;forearm and cuff edge&quot;,
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;part_of&quot;: &quot;o17&quot;,
+  &quot;bbox_px&quot;: [
+    35,
+    314,
+    125,
+    440
+  ],
+  &quot;rows&quot;: [
+    17,
+    23
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;,-=\&quot;ゝ&gt;&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;~ゝ／&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;,/’&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;〈::&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;&#x27;i:::..&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;i;::::...&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;.／&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;i,;;;:::_,-‐\&quot;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 90
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 17-23, x 35-125. At the top, ,-=\&quot;ゝ&gt; and ~ゝ／ form a chevroned edge, read as a sleeve cuff at the wrist. Below, ,/’, 〈::, &#x27;i:::.., i;::::... and i,;;;:::_,-‐\&quot; draw the forearm&#x27;s outer contour with dot shading inside, rising from the bottom left. A .／ (row 22) marks its inner edge.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;forearm with a sleeve cuff&quot;,
+    &quot;forearm with a wristband&quot;
+  ]
+}</pre></details></section><section><button data-select="o19" style="border-left:6px solid #b28c1a">o19 · hand with curled fingers under the chin</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o19&quot;,
+  &quot;label&quot;: &quot;hand with curled fingers under the chin&quot;,
+  &quot;canonical&quot;: &quot;human.hand&quot;,
+  &quot;part_of&quot;: &quot;o17&quot;,
+  &quot;bbox_px&quot;: [
+    82,
+    314,
+    203,
+    422
+  ],
+  &quot;rows&quot;: [
+    17,
+    22
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;-ｰ&#x27;\&quot;＾)&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;ｰ&#x27;&#x27;\&quot;､)ヽ)&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;･\&quot;~ゞ_,,〉&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;･\&quot;~゛_,:)､&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;,,､‐~-､,丶&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;￣゛~&#x27;&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 6,
+    &quot;width_px&quot;: 121
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 17-22, x 82-203: the back of the hand -ｰ&#x27;\&quot;＾) and the curled knuckles ｰ&#x27;&#x27;\&quot;､)ヽ) under the chin (rows 17-18). Two fingers ･\&quot;~ゞ_,,〉 and ･\&quot;~゛_,:)､ have ･ fingertips or nails (rows 19-20). The palm&#x27;s lower edge ,,､‐~-､,丶 and ￣゛~&#x27; close the hand (rows 21-22). The finger count and the exact joints are not resolved at this size.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;hand curled under the chin&quot;,
+    &quot;loose fist propping the chin&quot;
+  ]
+}</pre></details></section><section><button data-select="o20" style="border-left:6px solid #5f1ab2">o20 · dot shading beside the fingers</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o20&quot;,
+  &quot;label&quot;: &quot;dot shading beside the fingers&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o17&quot;,
+  &quot;bbox_px&quot;: [
+    124,
+    314,
+    172,
+    368
+  ],
+  &quot;rows&quot;: [
+    17,
+    19
+  ],
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;;;;:::::..&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;;;;::::....&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;::&quot;
+    }
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 48
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;description&quot;: &quot;Rows 17-19, x 124-172: dot runs right of the knuckles, under the chin line. They read as shadow between the fingers and the jaw.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;shadow under the jaw&quot;,
+    &quot;shading on the back of the fingers&quot;
+  ]
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

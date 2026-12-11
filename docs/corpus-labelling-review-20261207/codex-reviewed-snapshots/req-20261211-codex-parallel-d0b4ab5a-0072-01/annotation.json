@@ -1,0 +1,133 @@
+{
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:72",
+ "aliases":["resK-72","res72"],
+ "inspected":{"media_viewed":["complete current258x232 RGB native","complete current516x464 nearest2x","complete actual258x220 legacy","all12 original rows and scalar addresses","complete unmarked overlay nearest2x"],"preview_limit":"Initial L native and duplicate overlay previews abbreviated; a separately observed literal canonical RGB native and complete overlay nearest2x cure those previews. Original72 has no operator event or rectangle. RGB conversion preserved every pixel and original L bytes."},
+ "native_size":{"rows":12,"width_px":258,"height_px":232},
+ "whole_picture":{
+  "caption":"Two clasped hand-like masses form a seal-like gesture with a pointed raised finger-like packet, central crossing courses and unequal rounded lower returns. Separated lateral and lower courses suggest partial wrist/forearm context. The literal source title is 者「シャ」. Exact digit identities/count, handedness and physical interlock remain unresolved.",
+  "subjects":["paired clasped hands","raised finger-like packet","interlaced hand-contour context","partial wrist/forearm-like context","linguistic title"],
+  "subjects_canonical":["human.hand","human.hand.finger","lettering.title"],
+  "view":{"projection":"uncertain","orientation":"uncertain","notes":"An isolated front-like gesture presentation is an annotator reading; no measured camera, palm/back assignment or complete limb arrangement is established."},
+  "composition":"A short linguistic title sits above an unequal pointed packet. Its small internal fork/Y/person-shaped drawing marks lead toward broad alternating shallow and diagonal courses. Changing outer turns surround pale hand interiors; distinct lower returns and lateral stubs frame the clasp without determining an exclusive anatomical partition.",
+  "tone":"Predominantly line-led, with extensive paper interiors. Small dots, commas, quotes and mixed horizontal marks articulate local contour steps and creases; no all-over shading field, material, light direction or measured tone law is established.",
+  "negative_space":"Paper within the raised packet and between the central crossing courses helps distinguish the clasp's internal forms. Side and lower gaps remain part of the drawing. Contextual extents include paper and neighboring construction, not exclusive closed physical masks.",
+  "source_section":"Original hand-page aa0【格闘・破壊】 and aa68【陰陽道 「九字」】 supply source context. Original71闘「トウ」 and73皆「カイ」 are distinct adjacent drawings, not frames, approved pose variants or anatomy authorities for72.",
+  "source_notes":"Definite original d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:72, raw text SHA1b292459a4f1f586a357fdc2ac32cf59b1b375304dd29604c113ecafa78eda11. Original/current native TXT and actual te-ude-03/resK-72 TXT are byte-equal; original gzip equals checked origin/main. Existing reconciliation queue7214 retains aliases resK-72/res72 and human_decisions null. Both checked verdict owners have no exact72 event. Global original-text equality census finds only this original; no other original alias or human approval is invented.",
+  "legacy_caption_limit":"The old agent caption names index fingers and a hooked thumb, asserts physical interlacing/front view and prescribes a stamp/renderer/scale recipe. It is historical agent evidence, not operator or original-artist testimony. The current account records the paired-hand gesture, raised packet and crossing construction while retaining uncertainty about exact digits, physical overlap and process.",
+  "lod":"One static12-row original. Adjacent titled gestures do not establish a size or temporal sequence, tested contact, removal, renderer, training, runtime or FPS result."
+ },
+ "objects":[
+  {"oid":"o1","label":"whole paired-hand seal-like gesture context","canonical":"human.hand","part_of":null,"bbox_px":[8,26,250,224],"rows":[1,11],"size":{"rows":11,"width_px":242},"view":"raw","uncertain":true,
+   "spans":[
+    {"row":1,"col0":9,"col1":15,"text":"／'T~ヽ、"},
+    {"row":2,"col0":7,"col1":17,"text":"／　　,ﾊ._　.ヽ"},
+    {"row":3,"col0":6,"col1":22,"text":"i´　,.．\"ﾞY¨`‐=､ヽ."},
+    {"row":4,"col0":5,"col1":25,"text":",∠･'´　　 ,人__　　 ｀.ﾞ＝､"},
+    {"row":5,"col0":2,"col1":29,"text":"_r'r‐-．_,.．',亠､.i´二ヽ／`i　ﾞ)＿"},
+    {"row":6,"col0":0,"col1":28,"text":"￣　!､ヽ、__,＞'´　　|　　｀＼ノ_ .｛ 　 ￣"},
+    {"row":7,"col0":4,"col1":23,"text":"｝　　　　　 ／,〉 、　　　　　.}"},
+    {"row":8,"col0":5,"col1":24,"text":"l、　＿,,,.／￣　　,>‐-―　/"},
+    {"row":9,"col0":4,"col1":21,"text":"ヽ　　　-=ﾆ､¨´７　　 　 ﾉ"},
+    {"row":10,"col0":5,"col1":27,"text":"ヽ-‐-．..,,ﾉ{￣ __,,,...／"},
+    {"row":11,"col0":2,"col1":30,"text":"_,．-‐''''\"´　　　　￣　　￣¨¨＝= ..,,"}
+   ],
+   "description":"The pointed upper packet and changing fork/cap cues feed into broad opposing inner courses, unequal outer flanks and shallow lower returns. Together with pale interiors and partial side courses these support a paired clasped-hand gesture. This contextual whole-hand selection does not determine each digit's identity, a unique partition between the two hands, complete arm extent, physical pressure or a specific contact mechanism.",
+   "skill_references":["R1 art-construction.md §2.1/§3 — read gesture, internal identity cues, neighboring turns and protected paper together.","R1 construction-examples.md contextual joins and Split-stroke ownership — perceptual meeting differs from physical attachment; a whole contextual group does not prove within-glyph ownership.","R1 rounded-constructions.md — changing unequal flanks and lower returns can carry a rounded envelope without forcing closure or symmetry."]},
+  {"oid":"o2","label":"raised finger-like packet with spreading shoulder context","canonical":"human.hand.finger","part_of":"o1","bbox_px":[49,26,207,98],"rows":[1,4],"size":{"rows":4,"width_px":158},"view":"raw","uncertain":true,
+   "spans":[
+    {"row":1,"col0":9,"col1":15,"text":"／'T~ヽ、"},
+    {"row":2,"col0":7,"col1":17,"text":"／　　,ﾊ._　.ヽ"},
+    {"row":3,"col0":6,"col1":22,"text":"i´　,.．\"ﾞY¨`‐=､ヽ."},
+    {"row":4,"col0":5,"col1":25,"text":",∠･'´　　 ,人__　　 ｀.ﾞ＝､"}
+   ],
+   "description":"A short ／'T~ヽ、 crest sits above unequal outer obliques and a small inner ,ﾊ._ packet. The next Y-like drawing cue and lower ,人__ occur among high/low punctuation and spreading shoulder strokes. Their surrounding paper supports a raised finger-like read in the clasp; no named index/thumb, exact finger count, nail boundary or exclusive single-part mask is established.",
+   "skill_references":["R1 glyphs-materials-tone.md §4.4/§4.6 — judge complete neighboring ink heights, turns and gaps instead of one character name.","R1 proportional-sjis.md §15.1.3/§15.3–6 — preserve ASCII T/~, halfwidthﾊ and exact punctuation/advances in their drawing occurrences.","R1 construction-examples.md — anatomical identification belongs to the actual source; AA159's pinky correction does not name digits in72."]},
+  {"oid":"o3","label":"central opposing and crossing hand-contour packet","canonical":"human.hand","part_of":"o1","bbox_px":[30,80,197,188],"rows":[4,9],"size":{"rows":6,"width_px":167},"view":"raw","uncertain":true,
+   "spans":[
+    {"row":4,"col0":13,"col1":17,"text":",人__"},
+    {"row":5,"col0":2,"col1":25,"text":"_r'r‐-．_,.．',亠､.i´二ヽ／`i"},
+    {"row":6,"col0":2,"col1":21,"text":"!､ヽ、__,＞'´　　|　　｀＼ノ_"},
+    {"row":7,"col0":11,"col1":16,"text":"／,〉 、"},
+    {"row":8,"col0":8,"col1":22,"text":"＿,,,.／￣　　,>‐-―"},
+    {"row":9,"col0":8,"col1":15,"text":"-=ﾆ､¨´７"}
+   ],
+   "description":"The ,人__ cue lies above an irregular shallow left course and the separate 亠､.i´二ヽ／`i packet. Below, the left fullwidth ＞'´ course and right ｀＼ノ_ are divided by a narrow | and paper; subsequent ／,〉/、 and ＿,,,.／￣ courses change into a lower -=ﾆ､¨´７ return. These cooperating internal cues help the interlaced/clasped read. They do not establish which digit crosses which, a shared anatomical joint or a measured front/back order.",
+   "skill_references":["R1 construction-examples.md contextual joins — 人/亠/Y-like shapes require their surrounding rows and paper; their glyph identity alone proves no physical junction.","R1 art-construction.md §2.1/§3 — internal passages and separation can carry the gesture even with a readable outer silhouette.","R1 proportional-sjis.md §15.1.3/§15.3–6 — exact spans, native pen positions and anatomical stroke ownership are separate claims."]},
+  {"oid":"o4","label":"separated side stubs and lower wrist/forearm-like context","canonical":null,"part_of":null,"bbox_px":[8,116,250,224],"rows":[6,11],"size":{"rows":6,"width_px":242},"view":"raw","uncertain":true,
+   "spans":[
+    {"row":6,"col0":0,"col1":2,"text":"￣　"},
+    {"row":6,"col0":23,"col1":28,"text":"｛ 　 ￣"},
+    {"row":10,"col0":5,"col1":27,"text":"ヽ-‐-．..,,ﾉ{￣ __,,,...／"},
+    {"row":11,"col0":2,"col1":30,"text":"_,．-‐''''\"´　　　　￣　　￣¨¨＝= ..,,"}
+   ],
+   "description":"Two separated high horizontal side stubs occur around the middle of the clasp, while changing lower returns lead toward longer shallow courses below. The right side span includes the adjacent ｛ context rather than a clean arm boundary. These marks suggest partial wrist/forearm framing but do not identify complete limbs, sleeves, material or unseen continuation beyond the drawing.",
+   "skill_references":["R1 art-construction.md §2.1/§3 — relate peripheral courses to the whole gesture while retaining uncertain ownership.","R1 glyphs-materials-tone.md §4.4/§4.6 — the lower shallow courses rely on mixed ink heights and protected intervals.","R1 proportional-sjis.md §15.3–6 — differing widths and ink altitudes cannot be replaced with scalar-column or generic straight-line reasoning."]},
+  {"oid":"o5","label":"literal source title 者「シャ」","canonical":"lettering.title","part_of":null,"bbox_px":[96,8,155,26],"rows":[0,0],"size":{"rows":1,"width_px":59},"view":"raw","uncertain":false,
+   "spans":[{"row":0,"col0":8,"col1":13,"text":"者「シャ」"}],
+   "description":"The exact linguistic title above the gesture. It supplies original context, not an anatomical identification, human verdict or evidence of a physical or supernatural process.",
+   "skill_references":["R1 proportional-sjis.md §15.1.3 — linguistic context distinguishes lettering from drawing use.","R1 aa004-corpus-routing.md — preserve exact original record/codepoints and width-bearing spacing."]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2","o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[49,26,207,98],"size":{"rows":4,"width_px":158},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":1,"col0":9,"col1":15,"text":"／'T~ヽ、"},
+    {"row":2,"col0":7,"col1":17,"text":"／　　,ﾊ._　.ヽ"},
+    {"row":3,"col0":6,"col1":22,"text":"i´　,.．\"ﾞY¨`‐=､ヽ."},
+    {"row":4,"col0":5,"col1":25,"text":",∠･'´　　 ,人__　　 ｀.ﾞ＝､"}
+   ],
+   "glyphs":"／'T~ヽ、; ／ with inner ,ﾊ._ and .ヽ; i´/,.．/quotes/Y¨`‐=､ヽ.; ,∠･'´, ,人__ and ｀.ﾞ＝､",
+   "description":"The short raised crest, unequal outer obliques and smaller inner fork/Y-like cues cooperate across four rows. The next ,人__ and spreading punctuation/slant courses provide lower shoulder context, with paper between those marks and the outer paths. This is a source-specific finger-like packet rather than a universal cap, repeated upright pair or proven named-digit construction.",
+   "skill_references":["R1 art-construction.md §2.1/§3 — read the complete gesture-bearing passage and its negative shapes.","R1 glyphs-materials-tone.md §4.4/§4.6 — compare adjacent rows, cap/shoulder ink heights and intentional gaps.","R1 proportional-sjis.md §15.1.3/§15.3–6 — Latin, kana and punctuation occurrences are drawing cues here, with exact widths retained."]},
+  {"pid":"p2","depicts":["o3","o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[30,80,197,188],"size":{"rows":6,"width_px":167},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":4,"col0":13,"col1":17,"text":",人__"},
+    {"row":5,"col0":2,"col1":25,"text":"_r'r‐-．_,.．',亠､.i´二ヽ／`i"},
+    {"row":6,"col0":2,"col1":21,"text":"!､ヽ、__,＞'´　　|　　｀＼ノ_"},
+    {"row":7,"col0":11,"col1":16,"text":"／,〉 、"},
+    {"row":8,"col0":8,"col1":22,"text":"＿,,,.／￣　　,>‐-―"},
+    {"row":9,"col0":8,"col1":15,"text":"-=ﾆ､¨´７"}
+   ],
+   "glyphs":",人__; shallow _r'r/亠/二ヽ／`i; fullwidth＞'´ and ｀＼ノ_ around |; ／,〉/、; ＿,,,.／￣ and ASCII>‐-―; -=ﾆ､¨´７",
+   "description":"Irregular shallow courses alternate with central narrow cues and diagonal returns rather than repeating one uniform joint symbol. The high quote/accent and low comma/underscore steps connect different parts of the visible inner construction through paper; r6's fullwidth ＞ and r8's ASCII > are distinct occurrences. The lower fullwidth７ is a bent drawing cue. The complete arrangement supports a clasp/interlaced-contour reading, without uniquely assigning digits, pressure, physical contact or a within-glyph anatomical split.",
+   "skill_references":["R1 construction-examples.md contextual joins/Split-stroke ownership — compare the whole native relationship; character shape alone is not proof of attachment.","R1 glyphs-materials-tone.md §4.4/§4.6 — shallow steps, unequal diagonals and gaps must be read in place.","R1 proportional-sjis.md §15.1.3/§15.3–6 — preserve exact fullwidth/ASCII distinctions and actual pen positions."]},
+  {"pid":"p3","depicts":["o1","o3"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[30,98,232,206],"size":{"rows":6,"width_px":202},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":5,"col0":2,"col1":6,"text":"_r'r"},
+    {"row":5,"col0":25,"col1":29,"text":"　ﾞ)＿"},
+    {"row":6,"col0":2,"col1":6,"text":"!､ヽ、"},
+    {"row":6,"col0":22,"col1":24,"text":".｛"},
+    {"row":7,"col0":4,"col1":5,"text":"｝"},
+    {"row":7,"col0":21,"col1":23,"text":".}"},
+    {"row":8,"col0":5,"col1":7,"text":"l、"},
+    {"row":8,"col0":22,"col1":24,"text":"　/"},
+    {"row":9,"col0":4,"col1":5,"text":"ヽ"},
+    {"row":9,"col0":20,"col1":21,"text":"ﾉ"},
+    {"row":10,"col0":5,"col1":15,"text":"ヽ-‐-．..,,ﾉ"},
+    {"row":10,"col0":15,"col1":27,"text":"{￣ __,,,...／"}
+   ],
+   "glyphs":"_r'r/ﾞ)＿; !､ヽ、/.｛; fullwidth｝ and ASCII}; l、/ASCII slash; ヽ/halfwidthﾉ; ヽ-‐-．..,,ﾉ and {￣ __,,,...／",
+   "description":"Two separated side selections change from short curved/angled entries through different braced or narrow cues into unequal lower turns. The left uses ｝, l、 and ヽ before its mixed punctuation return; the right uses .｛, .}, / and halfwidthﾉ before a separate {￣/low-punctuation/slash course. The space around these marks preserves pale hand interiors and the central construction. The contextual selections do not prove mirrored hands, continuous closed contours or an exact physical hand boundary.",
+   "skill_references":["R1 rounded-constructions.md — unequal changing flanks, interrupted envelope and lower returns are compared with surrounding paper, not forced circle closure.","R1 glyphs-materials-tone.md §4.4/§4.6 — actual local ink heights and neighboring paths explain the turns.","R1 proportional-sjis.md §15.1.3/§15.3–6 — fullwidth braces, ASCII braces and halfwidthﾉ retain distinct occurrence roles and advances."]},
+  {"pid":"p4","depicts":["o4","o1"],"roles":[],"plan_functions":["contour","continuation","protected_negative_space"],"field_tone":[],"bbox_px":[8,116,250,224],"size":{"rows":6,"width_px":242},"operator_rect":null,"uncertain":true,
+   "spans":[
+    {"row":6,"col0":0,"col1":2,"text":"￣　"},
+    {"row":6,"col0":23,"col1":28,"text":"｛ 　 ￣"},
+    {"row":10,"col0":5,"col1":27,"text":"ヽ-‐-．..,,ﾉ{￣ __,,,...／"},
+    {"row":11,"col0":2,"col1":30,"text":"_,．-‐''''\"´　　　　￣　　￣¨¨＝= ..,,"}
+   ],
+   "glyphs":"separated￣ side stubs with ｛ context; ヽ-‐-．..,,ﾉ{￣ __,,,...／; _,．-‐''''\"´ and separated￣/￣¨¨＝= ..,,",
+   "description":"The middle-height ￣ stubs are separated from each other and read with their neighboring clasp context. Below, different shallow punctuation returns flank the ﾉ{ meeting; the last row contrasts a low-to-high left punctuation course with separated high horizontals and a lower dot/comma tail at right. These are partial lateral/lower framing cues, suggesting wrist or forearm context without proving complete arms, a continuous bottom closure or extension beyond the original frame.",
+   "skill_references":["R1 glyphs-materials-tone.md §4.4/§4.6 — shallow courses depend on native high/low ink and gaps, not one uniform horizontal fill.","R1 art-construction.md §2.1/§3 — peripheral returns and paper contribute to the whole gesture without forcing uncertain anatomical ownership.","R1 proportional-sjis.md §15.3–6 — preserve fullwidth＝ versus ASCII= and the distinct punctuation/space advances."]},
+  {"pid":"p5","depicts":["o5"],"roles":[],"plan_functions":[],"field_tone":[],"bbox_px":[96,8,155,26],"size":{"rows":1,"width_px":59},"operator_rect":null,"uncertain":false,
+   "spans":[{"row":0,"col0":8,"col1":13,"text":"者「シャ」"}],
+   "glyphs":"者「シャ」",
+   "description":"Exact original linguistic title above the actual drawing. Its presence does not turn this genuine artwork into a title-only entry or establish an anatomical or operator-approved interpretation.",
+   "skill_references":["R1 proportional-sjis.md §15.1.3 — linguistic context distinguishes this lettering from the surrounding drawing kana/kanji.","R1 aa004-corpus-routing.md — preserve exact original bytes and width-bearing codepoints; title/artwork retention policy belongs to FULL-CORPUS-GOAL Inventory/Recognition."]}
+ ],
+ "relations":[],
+ "operator_links":[],
+ "temporal_candidates":[],
+ "vocabulary_gaps":[],
+ "uncertain":["Individual digits/count, handedness, palm/back division and unique assignment of the central courses to one hand.","Exact physical interlock, contact, pressure, unseen complete limbs, material, illumination and original artist process.","Whether any intact glyph has distinct anatomical owners; no unique perceptual split is established.","No original72 human verdict, written note, selected rectangle or approval. No tested motion/LOD/renderer/runtime result."],
+ "review":{"codex_manual":{"date":"2026-12-11","worker":"Codex parallel /root/author_hands_004 native handwritten apply_patch","status":"candidate_awaiting_independent_review","method":"Complete native/legacy/nearest2x/unmarked overlay cure/all12rows/full original headings and oldcaption personally inspected. Native handwritten group endpoints precede supplied-only substring/advance measurement. Existing reconciliation derives and asserts exact current source/legacy/TXT/caption bindings before copying. Fresh canonical/allcontinuation/inbox/outbox/exclusion/currentClaude/globaltext census clear; no metadata classifier or script chooses labels/groups/endpoints. Full current R1 applicable references personally read, with separate cures for truncated combined/index output; copies retain the actual R1 owner and do not claim R0 equality. No shared changes, source approval or self-acceptance."}}
+}

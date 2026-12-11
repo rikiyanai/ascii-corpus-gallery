@@ -1,0 +1,58 @@
+{
+  "request_id": "req-20261211-codex-reinspection-9636c240-0073-02",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:73",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0073.json",
+  "annotation_sha256": "ba5a5be4f9a125461d48d77f58d3d3fa7ab55a5b892f3745d05774bf0db155b0",
+  "annotation_bytes": 26448,
+  "author": "Codex parallel /root/author_e168",
+  "reviewer": "Codex independent /root/author_train_185",
+  "reviewed_at": "2026-12-11T07:59:38Z",
+  "original_full_review_at": "2026-12-11T07:55:41Z",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "independent_review": {
+    "agent_id": "/root/author_train_185",
+    "thread_id": "01a2604e-f9d0-75e3-8c82-169db53dda26",
+    "author_agent_id": "/root/author_e168",
+    "scope": "Administrative reaffirmation of my completed independent full visual, source, skill, production and browser review under request01. No repeated image observation or new semantic authoring is claimed."
+  },
+  "administrative_reaffirmation": {
+    "prior_request_id": "req-20261211-codex-reinspection-9636c240-0073-01",
+    "prior_decision_sha256": "119a628f265cc9f41fcb02f469497f9f2c006e018c868b9b411d0a497a256268",
+    "reason": "I caught the same snapshot-locator placement error before parent ran the T73 guard. This decision corrects only that metadata placement and binds a separately frozen copy of the same reviewed evidence. Original01 remains immutable; source, native image, boxed view, author and reviewer are unchanged."
+  },
+  "approved": {
+    "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:73",
+    "annotation_sha256": "ba5a5be4f9a125461d48d77f58d3d3fa7ab55a5b892f3745d05774bf0db155b0"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0073.png",
+    "native_image_sha256": "ff38b31f705f4631a5ea89ea8f2ab3fa26294619fb83154750ad066b2de5c513",
+    "full_native_overlay_legacy_personally_opened": true,
+    "all_complete_rows_personally_read": 22,
+    "all_spans_personally_reviewed": 66,
+    "all_extents_personally_reviewed": 8,
+    "actual_browser": "Original01 review: parent operated p1, p2 and p4 selection/pinning plus Close/Show-all. I personally opened four screenshots, read full AX, and audited six actual calls and four byte-equal payloads. Selected views clip the top and fixed cards occlude right portions. Closed-all shows the complete image and eight extents without a card; stale p4 pin text remains in AX. No deliberate physical hover was tested."
+  },
+  "findings": [
+    "The full original01 review remains valid for exactly these bytes. Fresh manual note22661/22662 and supplied measurement establish o4 row10[23,113) and row13[0,124) as supported ground, paper and grove choices. Historical Bash64868 semantic span-input edits and the original0649 acceptance and1066 return remain accurately preserved.",
+    "All four objects, four passages, 66 spans, eight extents, empty relations, original operator links and current roles, functions and tones were reviewed. Removing p1.side is supported for the curved cloud arcs while p3.side remains supported for straight trunk courses. Sparse outer tone and repeated grass rhythm do not imply a strict monotone gradient or universal construction law.",
+    "Actual Add22676/22677/22679 plus transcription Update22748/22749/22752 and role Update22828/22829/22832 cumulatively replay these exact bytes. Two failed native attempts made no mutation. Nine actual image payloads and full actual production history were audited; old board headers remain distinct from final-hash boards."
+  ],
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0073-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0073-02/boxed-view.html",
+    "boxed_view_sha256": "2a9f555c90d0ad223624770ef5d7bb4c41c410434c62b35078c1b9e14033a8bc",
+    "review_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0073-02",
+    "review": "REVIEW.md",
+    "review_sha256": "9b5592002ba4218cfb743405373dbd65043d373ae33f713b41af0eb9aa680039",
+    "administrative_review": "ADMIN-REVIEW.md",
+    "administrative_review_sha256": "da70818944668e92d92f4a3b826b299a178c38fa71ed71115558f071a655d95e",
+    "snapshot_manifest": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0073-02/files-sha256.json",
+    "snapshot_manifest_sha256": "1b1fdd3e7e44aad35a977009d5560d0ded547b50dc29a627e0c4979ef12618f9",
+    "files_verified": 163,
+    "production": "production-review.json; actual-production/actual-producing-calls-results.json; actual-production/actual-support-lifecycle.json; actual-production/actual-historical-scratch-and-initial-native-records.json",
+    "browser": "actual-browser-calls-results.json; independent-browser-audit.json"
+  },
+  "limits": "Exact descriptive annotation acceptance only. Original physical72 YES, mixed note and unresolved cloud, dot and grove ownership remain distinct from this review. No new operator verdict, exclusive mask, tested removal, artist process, universal sky or grass law, LOD, animation or runtime acceptance. Reviewer did not modify source, canonical annotations, guards or staging. Parent alone integrates. Changed bytes require fresh independent review."
+}

@@ -1,0 +1,49 @@
+{
+ "request_id":"req-20261210-codex-parallel-d0b4ab5a-0250-02",
+ "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:250",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-parallel/d0b4ab5a-0250.json",
+ "annotation_sha256":"77c679b54395b1d9ce863c676365d1df54a5e8f281d19d8b76e6bd4b61398ab3",
+ "author":"Codex parallel /root/author_train_185",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "reviewer":"Codex independent reviewer /root/author_e168",
+ "reviewed_at":"2026-12-10T22:04:26Z",
+ "original_full_review_at":"2026-12-10T21:59:46Z",
+ "administrative_only":true,
+ "supersedes":"req-20261210-codex-parallel-d0b4ab5a-0250-01",
+ "supersedes_scope":"Integration author metadata only; original01 decision/evidence remain immutable. This decision explicitly names the actual train author rather than allowing an incorrect importer default.",
+ "prior_decision_sha256":"51ce83ecaa4b4dd24f9d6586279a218ac6c6aa61d18e45828491b7eda454a522",
+ "independent_review":{"agent_id":"/root/author_e168","author_agent_id":"/root/author_train_185","different_author":true},
+ "findings":[
+  "Verified request02 exact0a257cf0… and unchanged25395-byte source77c679b5… against original01 snapshot; all102 prior evidence hashes, original01 decision and identical2467fc01… boxed view remain valid. No new source, labels, spans or authoring calls exist for this administrative request.",
+  "Prior full independent review at21:59:46UTC remains the visual basis: complete451x214 native/original451x203 legacy/full2xoverlay/all11rows,6objects/5passages/63spans/11extents/part_of fields/empty explicit relations, labels/roles/functions/tones/uncertainties/current full skills, original operator64013/request-only scope and actual producing calls/results were inspected personally.",
+  "Actual native Add8784/completed8785/ordinal8784/success8787 plus citation-only Update8855/completed8856/ordinal8855/success8858 and four image payloads8775 remain exact. Full source construction accounts preserve uncertain digit identities, motion, material, contact and split ownership. No semantic script or fabricated receipt was found.",
+  "Prior actual browser p1–p5 and closed Showall calls64922/64927/64932, results64925/64930/64935 and six byte-exactJPEGs/fullAX remain preserved. Right cards occlude targets; separate closed all view shows complete native/all11extents. No repeated unchanged image/browser inspection or physical hover test is claimed now.",
+  "The only corrected defect is my01 decision's absent top-level author. Explicit author Codex parallel /root/author_train_185 prevents the unchanged importer from misattributing this source to Claude. Guards/source/canonical remain unchanged."
+ ],
+ "visual_review":{
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0250.png",
+  "native_image_sha256":"9e66a7fe81a0576a58595397d6a636d4fd7ffc82356c226c986b778ecbc80fb2",
+  "complete_rows":11,"objects":6,"passages":5,"spans":63,"extents":11,"relations":0,
+  "fresh_boxed_view_sha256":"2467fc01737daa15fb56d04f0147d45f90db3efc368c7f1e99f47eb088a546ca",
+  "review_scope":"Identical source and previously personally inspected exact-hash projection/evidence, retained for metadata-only author reaffirmation. No fresh image observation claimed."
+ },
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0250-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0250-02/boxed-view.html",
+  "boxed_view_sha256":"2467fc01737daa15fb56d04f0147d45f90db3efc368c7f1e99f47eb088a546ca",
+  "snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0250-02",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-parallel-d0b4ab5a-0250-02/REVIEW.md",
+  "original_full_review":"PRIOR-REVIEW.md",
+  "prior_decision":"prior-decision.json",
+  "administrative_verification":"administrative-verification.json",
+  "production":"actual-producing-calls-results.json",
+  "native_replay":"native-production-replay.json",
+  "browser":"actual-browser-calls-results.json"
+ },
+ "limits":[
+  "Metadata-only same-hash reaffirmation; original full visual review and its time remain distinct from this administrative decision time.",
+  "Exact-hash independent annotation acceptance is not original operator endorsement, physical contact/material/process, tested motion/LOD/runtime or physical-hover proof.",
+  "Digit names/count/handedness/palm-back, motion/static state and within-glyph anatomical ownership remain unresolved. No source159 named-pinky claim transfers to250."
+ ]
+}

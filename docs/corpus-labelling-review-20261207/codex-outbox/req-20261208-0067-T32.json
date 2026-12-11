@@ -1,0 +1,53 @@
+{
+  "request_id": "req-20261208-0067-T32",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:32",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0032.json",
+  "annotation_sha256": "3b38dcc46c7f938872ff99025368fd6205c133104cc498f444ac0d5da4340e32",
+  "reviewed_at": "2026-12-08T18:09:49.810391+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original source verdict is SKIP with empty note and unlabelled rectangle: this acceptance establishes review of labels, NOT operator retention/rejection or permission to use a selected region as an approved pattern. Branch/bough versus crown-edge, root versus tuft, sky mark identity, knot/scar identity and structural joins remain qualified interpretations. Static sizes supply no temporal or size-transition proof. Earlier worker process assertions remain historical only.",
+  "resolved": [
+    "T32-D1: o6 is a span-free aggregate of three cooperating local constructions (32px/1row slash pair,43px/6row bough column,41px/2row right stacked strokes); o7 is a span-free aggregate of separate32px and25px foot constructions. Existing exact cells preserved; local sizes no longer hidden in259px/135px aggregate leaves. Crown field and all45 sky children unchanged.",
+    "T32-D2: Active caption/o1/o6b/o7/p3/p6/uncertainty distinguish visually inferred structural joins from literal pixel-mask contact. Bough/trunk meeting is located and qualified in p3. The selected pr1 cells exclude that inferred junction; pr1 role/plan-function tags removed. Pixel grids do not determine depicted attachment."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0032.png",
+    "native_image_sha256": "4110177a0968a0f2bc65bc010bbb8e10e1219e1ae08ec0accb3d452005220265",
+    "directly_viewed": "Personally opened full582x322 native image, original operator rectangle overlay and both fresh exact-hash boxed screenshots; read all17 complete rows, all59 final objects with exact spans and semantic fields including all45 sky children, all7 passages, globals, links/relations/uncertainties and complete review history. Personally viewed the enlarged native top3x and foot4x crops used for correction. For req0067 read every changed field/history; verified every unaffected object and all original passage spans/links unchanged.",
+    "construction": "Trunk tone runs and side edges cooperate with knot/scar, three local bough/twig constructions, foliage-defined crown edge, two foot flares and ground texture. A6row43px column is a plausible single bough construction under stated separate-twig alternatives; it is not split per glyph or per whitespace. Inferred bough/root joins remain recognizable even with paper between native glyph masks.45 local sky units include43 singles/two adjacent text pairs; physical contact is not asserted.",
+    "operator_scope": "Event32 skip/empty note, one unlabelled r1 [173,84,138,126]. Exact selected rows4-11 including blank and partial-cell overlaps retained. Eight sky units wholly located; crown20/208 ink cells partly, bough column only /ヽ and right stacked strokes only __;::/. No trunk, foot, upper slash pair or inferred trunk junction selected. Selection is location only, not approval/rejection."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Full native Read18:00:34.202Z, complete rows18:00:35.307Z and full-record Read18:00:37.741Z precede19 native literal Edits18:02:30.472Z..18:03:31.684Z. In-memory replay from HEAD exactly reproduces req0066. All Bash commands inspected: measurements of existing o8 spans/selection and named cells/row2 run, BMP export/pixel grids, validators, renderer/hash and wait. No semantic script writer/generator or Agent/Task launch.",
+    "correction": "Actual rejection Read18:06:03.900Z followed by enlarged native top/foot crop Reads18:06:17.824Z/18:06:18.674Z and existing o6/o7 span measurements precede12 native literal Edits18:07:02.347Z..18:07:45.236Z. In-memory replay from frozen0066 exactly reproduces approved SHA. o6/o7 child cell unions exactly equal prior parents; other58-minus-new objects unchanged except o1 prose. All passage exact spans and original operator links unchanged. Follow-up Bash only checks boxes/validators, locates stale wording, renders/hashes or waits. No semantic script writer or agents."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 665,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; direct visual inspection determines correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0067-T32/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0067-T32/boxed-view.html",
+    "boxed_view_sha256": "04b9c1f51f1a5821bef4f1f0e0950aa0947cafa3eb7ddf23ba0e39951b5701d0",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0032.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T32-req0067.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0066-T32.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0066-T32/native-top-3x.png",
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0066-T32/native-foot-4x.png"
+    ]
+  },
+  "next_action": "Read decision, record exact-hash approval in CODEX_APPROVALS.md with SKIP/no-operator-approval scope; standalone guarded merge. Continue saved serial /goal with review-rect-09/9636c240-0033.json (T33): full native image and complete rows before native hand Edits, one submission then wait for Codex. No agents or semantic scripts. Codex saves stable T32; leave active T33 unstaged. Batch boundary is not completion."
+}

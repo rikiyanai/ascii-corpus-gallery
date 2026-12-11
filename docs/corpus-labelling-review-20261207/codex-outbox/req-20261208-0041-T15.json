@@ -1,0 +1,55 @@
+{
+  "request_id": "req-20261208-0041-T15",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:15",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0015.json",
+  "annotation_sha256": "9788240f60dc8d8523b5ed0cbf8e5055b118c86e52eb2141ae71222357a44e7a",
+  "reviewed_at": "2026-12-08T15:58:34.858115+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation revision only. Nuts/leaves/seed pods, adjacent dust/caps/falling ticks, trunk-side bark chips/leaves/dust and the crown stroke pair retain the recorded alternatives. The operator names falling leaf/fruit in r1; the static sample does not independently establish motion, trajectories or temporal coherence. Grass is one patch field with visible repeated runs and intervals; its field size is not an individual tuft LOD. Crown texture constructs its occupied envelope and paper gaps without a separate traced outline; no blanket tone prohibition follows. Back-reference remains unresolved/candidate-only with no inherited approval or labels. Earlier provisional review/process claims remain history, not certified by this decision.",
+  "resolved": [
+    "T15-D1: o1, composition and negative_space now describe paper left of the crown, below the crown and left of the trunk before the ground objects, right-side paper and internal gaps. The crown spreading left of the trunk is explicit. No crown/ground cells, spans, boxes or operator source changed."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0015.png",
+    "native_image_sha256": "2f0729874c110c2efd3358106612d28a8598739998a6f4c175e31a6ada1a88a3",
+    "directly_viewed": "Personally opened full546x538 native image, original3rectangle overlay and fresh exact-hash boxed screenshot. Read all29complete exact rows, all37objects and every stored span/semantic field, all11passages and every span, original event15 and all3verbatim labels/selected glyph texts, operator links, relations, unresolved back-reference, uncertainties, global fields and complete review history. For req0041 read every changed field, compared all unchanged objects/spans/passages/links/relations, verified unchanged native hash and personally opened fresh exact-hash boxed screenshot.",
+    "construction": "The crown is a loose field of cooperating ;\"ヾ marks, not background tone automatically carved by glyph class; its occupied envelope and intervening paper carry the read. Separated vertical trunk strokes continue into the spread foot. Five trunk-side ticks, seven three-glyph bracket units, seven nearby 、 marks and eight small quotes have local child sizes/positions rather than a group-wide object LOD. Grass runs remain a repeated patch field with deliberate paper intervals. The large opening below the crown remains distinct from occupied crown space.",
+    "operator_scope": "All original L15 labels/verbatims, rects and exact recorded selected glyph cells are preserved. r1 names falling leaf/fruit; selected grass/quotes remain context. r2 names the root spread; selected trunk/ticks/grass are context. r3 names patchy grass, including a cut run at its left edge; source does not approve every full context object. Partial-cell overlap is explicitly distinguished from whole containment. The ANOTEHR reference remains unresolved and cannot transfer approval to candidates."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual native image Read15:52:16.735Z, complete rows15:52:17.837Z and whole record Read15:52:20.186Z precede first Edit15:53:17.130Z. Inspected every actual Bash command through submission15:54:10.814Z. The measurement command uses explicitly enumerated prechosen intervals, prints their positions/text/rect overlap and does not choose groups by a character class, generate candidate ranges or write labels. Other commands only read, validate/measure, render/hash or wait. No semantic script writer/generator or new Agent/Task dispatch. In-memory replay of7successful native Edits against committed pre-pass source exactly reproduces906e100f... .",
+    "correction": "Actual rejection Read15:56:23.853Z and full native image Read15:56:28.764Z precede the5native hand Edits15:56:34.434Z..15:56:42.993Z. Complete rows were read at the start of the piece; no new rows Read is claimed. In-memory replay of those5successful Edits exactly reproduces9788240f... . Grep locates existing prose; the only Bash calls validate/measure, render/hash and wait. No semantic generator/script writer or new agent dispatch.",
+    "checks": "494ink cells accounted for, source/operator/rect checks clean, no unrelated ink sharing or child outside parent. Every own-span extent matches, and span-free o7/o8/o9/o11 bounds equal their child unions. All37objects/11passages retain exact spans and all original operator selections after the prose correction. These are consistency checks, not visual acceptance by themselves."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 494,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "span_free_group_unions": [
+      "o7",
+      "o8",
+      "o9",
+      "o11"
+    ],
+    "meaning": "Source consistency only; not semantic correctness of empty-space claims."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0041-T15/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0041-T15/boxed-view.html",
+    "boxed_view_sha256": "7f6e6846f342f92435e4d7818b47b0b04e89cc8b0ca4d3ed7d23f384af2a55a4",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T15.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T15-req0041.png",
+    "previous_decision": "req-20261208-0040-T15"
+  },
+  "next_action": "Merge only this exact source/decision via standalone merge-reviewed. Continue saved serial /goal to T16 with native image/full rows, hand labels, exact hash/boxed request and wait for Codex. No agents, semantic scripts, class/regex span proposals, guard disabling or acceptance by mechanical checks."
+}

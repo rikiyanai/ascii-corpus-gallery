@@ -1,0 +1,45 @@
+{
+  "request_id": "req-20261208-0024-T103",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:103",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-07/9636c240-0103.json",
+  "annotation_sha256": "454606c0eb1a0e2a72945afca29c8758ae695939ca760f36018429b63eae66b4",
+  "reviewed_at": "2026-12-08T14:02:30.778337+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. Plain/field/shore edge, trees/scrub/buildings and flower/snail/sparkle alternatives remain explicit. PDF inset binding remains candidate context, not independently accepted here. This pose supplies no temporal or scale-transition proof.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0103.png",
+    "native_image_sha256": "6e4bdda828a48c68569f3885a86b013f91811e2cb04c0c42f9dcc4312cacd96c",
+    "directly_viewed": "Personally opened full native604x376 image, original L102 rectangle overlay,3x native right-side crop and exact-hash boxed screenshot. Read all20 exact rows and every field/span in all7 objects,6 passages, relations, uncertainties and operator links. Compared original reconciliation event verbatim, coordinates and selected text.",
+    "construction": "Two differently sized clouds use stacked outline lobes over flat return bases with paper interiors. The mixed-glyph horizon is a continuing broken line whose central peak rises one row above its main run; it is distinct from the heavier lower baseline. Tiny upright/tuft marks form a diagonal strip on the right, separate from scattered ground dashes. The lower-right spiral over psi is retained as an uncertain tiny flower construction. Broad paper across ground and sky carries the spacing; no fabricated monotonic dash-size gradient remains.",
+    "operator_scope": "Original L102 yes/empty note and exact PERFECT HORIZON MOUNTAIN LINE EXAMPLE AND CLOUD EXAMPLE including trailing space preserved. One p1 retains the complete selected glyph group across clouds/horizon/baseline and incidental tree/dash cells; right cloud row0 cap is outside selection. No whole-object approval inferred from the rectangle, and incidentally selected tree/ground glyphs are not given a written endorsement."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Inspected every actual root producing call13:59:32.194Z through14:00:48.490Z. Full native/rows/record Reads and3x crop Read precede15 successful native Edits. All shell calls locate/read/check/crop/render/hash or await the decision. Exact in-memory replay of15 Edits against committed pre-pass bytes reproduces approved SHA. No new agents and no script choosing/writing semantic groups or spans in this root pass.",
+    "retained_work": "Personally reviewed all retained semantic groups/spans rather than accepting older worker review. Also inspected prior reviewer IR07a native image/overlay/rows/crop Reads, direct annotation Write, and the full relevant crop/selection-print/measurement/validation shell scripts: selection printing derives recorded operator cells and writes no labels. Historical bulk doubts are not cleared generally by this one-piece decision.",
+    "checks": "Own-span bounding boxes and widths all match exact native glyph map. All source spans/operator links and rectangle membership validated read-only;470 ink cells accounted for. Mechanical checks only support source consistency."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 470,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "object_and_passage_extent_differences": 0
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0024-T103/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0024-T103/boxed-view.html",
+    "boxed_view_sha256": "6569e880579934a2b019aa7cad0ce813d4a25c2c450dcbdf2f622e89d2b21614",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/T103.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T103-req0024.png",
+    "right_crop_path": "docs/corpus-labelling-review-20261207/visible-annotations/T103-right-req0024.png"
+  },
+  "next_action": "Merge only this exact source/decision through merge-reviewed; continue next pending piece in the saved serial plan with native full image/rows and hand edits. Submit boxed/hash request and wait. No agents or semantic script generation/writes."
+}

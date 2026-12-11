@@ -1,0 +1,63 @@
+{
+  "request_id": "req-20261210-codex-R013-01",
+  "piece_id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:13",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R013.json",
+  "annotation_sha256": "876b0ef9aebd8a144c33cfcce79584609ba0bd873bcd10f770cd13732b19eb1a",
+  "reviewed_at": "2026-12-10T00:58:20Z",
+  "author": "Codex root",
+  "reviewer": "Codex independent reviewer /root/review_codex_r008",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact submitted descriptive annotation: all11 native rows, five objects, three passages, every selected span/global field/relation/operator link. Original whole-entry yes and explicit sun/horizon spatial-paper explanation retained. No invented artist process, all-tone approval, physical illumination law, motion or scale behavior.",
+  "findings": [
+    "The native353x214 shows a small low sun and six paired horizontal water courses. Its short -‐…‐- cap, lone left accent versus wider right ｀ヽ shoulder, absent right2, reappearing right :. and braces in row4 are accurately described without imposing a closed symmetric disc.",
+    "Row4 underscores occur outside and between the two braces. The central horizon separates the upper sun paper from the lower reflection. Pictorial level/adjacency is distinguished from literal contact of every native mask.",
+    "The six manually selected all-space intervals are x112-252,112-248,117-240,122-231,132-220 and138-214. Their widths140,136,123,109,88,76 narrow downward; the earlier uniform-column reading is not retained. Full native image and fresh selected-span comparison visually support this taper.",
+    "Heavy outer 三/Ξ/ﾆ words change into shorter inner dashes/underscores. The left/right words differ, including right 二, ニ and 三三 variants. These positive surrounding marks establish the lower paper as reflection; actual combinations, neighboring-row changes and paper are linked to the applicable mark-purpose, glyph-combination, rounded-construction and observation/construction passages.",
+    "PhysicalL1248 explicitly identifies sunrise/setting over water and praises negative space's spatial role. The annotation connects that exact note to the actual sun/horizon/reflection relationship and transfer-index R13 locator. Three peripheral periods remain uncertain; no new specific approval or imported dot rejection is supplied.",
+    "All selected texts and all eight group extent unions independently match. Original page aa13 text matches native.txt exactly, and excluding its terminal newline matches physicalL1248 text hash. Correct geometry alone was not the visual acceptance basis."
+  ],
+  "independent_review": {
+    "agent_id": "/root/review_codex_r008",
+    "thread_id": "01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author": true,
+    "method": "Personally opened full native0013.png and original no-rectangle overlay, read all11 complete rows, complete five-object/three-passage candidate and all spans/relations/global fields, physicalL1248 and original immutable page aa13. Applicable full construction/round/tone/annotation originals were read in this serial review; the full annotation-transfer index was reread for exact R13 connection. Personally opened actual root browser p3 screenshot and independently rendered/opened hash-labelled all-eight-extents/p3-span view at2x. Actual successful native Add/Update and image output inspected. Reviewer did not edit semantic source, guards or canonical records.",
+    "browser_limit": "Own browser attachment remains unavailable. Actual root browser p3 capture was personally opened; no reviewer-operated R013 browser interaction or physical pointer-hover proof is claimed."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/3c33aa91/0013.png",
+    "native_image_sha256": "d4530b53d85221d929ef1a3291107e4156bdad9f2456cc859b1807a9772cd26d",
+    "original_overlay_sha256": "dab5af0232186a8230d7a3327848ffcd07e8c64da9c953f9580e0377320107c1",
+    "full_native_and_original_overlay_personally_viewed": true,
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "original_fresh_boxed_view_sha256": "d61c703dce36b863c1afc337244d7c277cea7df24380b9a5b57c823be6aee99b",
+    "fresh_binding": "Region data binds the exact submitted annotation and native hashes,8 regions and zero geometry warnings. Actual selected p3 card shows exact taper account. Self-contained approved snapshot co-locates exact region/native bytes and displays annotation/native hashes.",
+    "browser_capture_production": "Author log line31761/ordinal31760/call_435c9d9d44c44cd5aadafc43864640a7 selects p3, reads AX state and saves actual screenshot. Reviewer personally opened saved PNG.",
+    "source_identity": "Original immutable page aa13 value equals native.txt, including terminal newline. Without final newline its SHA is d7cb1a3e16cff0f8590990d32360e86378accb7d3ded37e44fa1c50279bdddd3, matching physical1248."
+  },
+  "production_review": {
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "native_observation_call": "line31695/ordinal31694/call_5b7546ea97b24019b8155097106b4dd2 literal full native and overlay views",
+    "native_observation_result": "line31700/ordinal31699 successful matching output contains two actual input_image blocks and source-row output",
+    "native_add_call": "line31719/ordinal31718/call_3505fcc43b4747ab9ed0bd5468c11ab1 literal full source Add",
+    "native_add_result": "line31720/ordinal31719/FileChange exec-6efdc04f-0482-4454-a2b5-1b1e9c6cf74a completed successfully with actual added content",
+    "native_update_call": "line31735/ordinal31734/call_7c6559552aaf4402a8eb242929b50934 literal whitespace-transcription corrections via native Update",
+    "native_update_result": "line31736/ordinal31735/FileChange exec-9534eda7-db23-4e59-b5ce-317691050690 completed with successful stdout, empty stderr and actual unified diff",
+    "replay_exact": true,
+    "checks": "Actual Add/Update bodies and successful results inspected. Independent verify_codex_authorship invocation on requested source/native bytes and authorized root thread returns line31736/ordinal31735 after native image output. Hand-chosen intervals precede measurement/render/validation scripts; no automatic semantic ownership/run generation found. No fabricated Claude receipts or mechanical-only visual acceptance."
+  },
+  "mechanical_validation": {"annotation_sha256_verified": true, "all_exact_span_text_matches": true, "all_eight_span_extent_unions_match": true, "geometry_warnings": [], "qualification": "Integrity/production checks support but do not replace personal construction and visual review."},
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R013-01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R013-01/boxed-view.html",
+    "boxed_view_sha256": "23e2d26737d40efd67d2be24ca8452211de6ee169af56b96f5b4d1213b0d7695",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R013-01/browser-p3.png",
+    "independent_boxed_render": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R013-01/independent-boxed.png",
+    "snapshot_assets": ["native.png", "operator-overlay.png", "native.txt", "native-rows.txt", "regions.json", "operator-event.json", "boxed-view-original.html"],
+    "relocation": "Snapshot HTML changes only Gallery/image/data paths and visible hash metadata. Exact annotation/region bytes and original HTML preserved."
+  },
+  "next_action": "Guarded integration of only this exact approved descriptive hash, preserving original evidence, prior pending history and concurrent drafts. Refresh actual gallery after successful integration and continue serial annotation."
+}

@@ -1,0 +1,49 @@
+{
+  "request_id": "req-20261208-0058-T23",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:23",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0023.json",
+  "annotation_sha256": "dccd03e81a98c10318791bfc0da4b2a831b6da7fd530d7ac9bff8259a8b712a5",
+  "reviewed_at": "2026-12-08T17:26:13.383577+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Original event 23 retains the piece and specifically names structural/contour lines, roots, deliberate dots/dithering and patchy grass at two LODs in two selected glyph groups. These labels are not generalized to other pieces. Glyph membership is distinguished from box containment; the still image does not establish animation or a measured LOD transition. Knot/crack/hollow identities, lower bark grouping and grass depth remain qualified. Earlier worker production claims remain history, not independently certified.",
+  "resolved": [
+    "T23-D1: o3 is a span-free group with four local bark constructions: one row/6 px, one row/7 px, one row/7 px, and two rows/12 px. Complete old chosen spans are preserved exactly. The aligned lower {ﾘ and r form one qualified local reading, with possible relation to the hollow retained as an alternative."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0023.png",
+    "native_image_sha256": "63b48de868a9e6c6250801f71bc663f9a843797ccfb3bb44fa686dc8b8f84ea8",
+    "directly_viewed": "Personally opened full 462×304 native image, original two-rectangle overlay, both fresh exact-hash boxed screenshots and independent nearest-neighbour native crops: full ground at 4× and full trunk at 5×. Read all 16 complete exact rows, all 19 final objects and six passages, every exact span and semantic field, all globals, links, relations, uncertainties and complete history. Compared swipe event 23 verbatim. For req-0058, read every changed field and every child and viewed the new exact-hash boxed screenshot.",
+    "construction": "Parallel trunk rails and sparse bounded punctuation continue into an asymmetric root flare. Four local bark constructions and the qualified hollow keep whole hooks and pairs. Four detached dot patches, two root-side patches and the blade tuft have individual sizes and retain the broad paper gaps. The larger blade glyphs do not prove the tuft is nearer. Root-tail contact with the right patch is qualified as diagonal pixel-corner adjacency; independent native crop agrees. Parent spans on o1/o2/o8 retain their exact member unions.",
+    "operator_scope": "Event 23 has yes and empty note, with r1 [1,11,205,290] and r2 [203,208,277,91]. Exact labels and selected rows are unchanged, including DITEHRING and trailing space. All tree and root-side patch glyphs are selected by r1, whose top crosses row 0 cell boxes. R2 selects all four detached dot patches and the blade tuft, but only part of grass parent o8. Source rectangles are selections, not whole-object boundaries."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual native Read 17:18:56.989Z, complete rows 17:18:58.041Z, whole record Read 17:19:03.281Z and ground-crop Read 17:19:38.966Z precede 14 native Edits. In-memory replay exactly reproduces req-0057 bytes. Bash crops, indexes existing rows, prints native pixel grids, validates, renders/hashes or waits. No semantic script writer or class/regex segmentation and no Agent/Task dispatch.",
+    "correction": "Actual rejection Read 17:23:36.654Z and native trunk-crop Read 17:23:43.326Z precede five native hand Edits 17:24:00.669Z–17:24:16.144Z. Replay exactly reproduces approved hash. The crop-making Bash command at 17:23:40.149Z also measures the five pre-existing o3 intervals before the crop Read; it neither chooses new intervals nor writes labels. The source history claim about measuring only after grouping is not certified as chronology. Final grouping was authored by native Edit after the image Read. No agent or semantic writer script.",
+    "checks": "351 ink cells accounted for, no unrelated shared ink or child outside parent; empty validation results and no own-span extent mismatch. All six passages and selected cells unchanged. Four bark children concatenate exactly to the old o3 spans. Grass children retain the original o6/o29 spans. Other semantic changes are the reviewed local-size, depth and selection-scope corrections."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 351,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only, independent of visual correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0058-T23/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0058-T23/boxed-view.html",
+    "boxed_view_sha256": "effbea4e36e6325b5bc68b655ab764975f7e95dadb3589a813de796eee7a058c",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0023.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T23-req0058.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0057-T23.json"
+  },
+  "next_action": "Read this decision, record exact-hash approval and run the standalone guarded merge. Continue saved serial /goal with review-rect-09/9636c240-0024.json (T24). Read its native image and complete exact rows before native hand edits, submit one piece and wait for Codex. No agents, semantic scripts or guard changes. A batch boundary is not completion."
+}

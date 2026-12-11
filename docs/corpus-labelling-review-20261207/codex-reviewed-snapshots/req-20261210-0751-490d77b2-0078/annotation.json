@@ -1,0 +1,165 @@
+{
+ "piece_id": "aahub-mlt:490d77b2635026ab95abd5fd8762aa72:78",
+ "aliases": ["aa-0078", "地形（森林） aa[78]"],
+ "inspected": {"media_viewed": ["png", "rows_txt", "glyphs_json"], "crops": []},
+ "native_size": {"rows": 32, "width_px": 564, "height_px": 592, "occupied_rows": [0, 31], "ink_bbox_px": [8, 8, 556, 584]},
+ "whole_picture": {
+  "caption": "Titled 木漏れ日 (one of several consecutive entries with this title on the page; no ordering is claimed), a tall picture: a forest of many upright trunks drawn as paired | strokes with :: and : : fill. A pale passage crosses the trunks from the upper middle (a long opening around row 11) down toward the right (isolated ｉ marks around rows 23-26), and a separate pale passage opens at the lower left; in both, the trunk courses break into separated ｉ / l / ￤ marks and paper. Small 爻 and 亥 kanji with ミ and 辷 marks hang among the upper trunks as leaves. At the bottom the trunks thicken with |i:i:i: bark courses at the left, and a small bush of 小爻狄 kanji sits at the bottom centre with ﾐ;ﾐ; and ヾ;:ﾐ: leaves running right from it.",
+  "view": {"projection": "uncertain", "framing": "scene", "orientation": "frontal", "setting": "dense forest with a diagonal band of light", "notes": "Row 1 is blank."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Title x 8-72 (row 0); forest x 8-556 (rows 2-31); hanging foliage x 311-409 (rows 4-8); lower-left bark course x 64-99 (rows 26-31); bottom bush x 223-319 (rows 28-31); central pale crossing x 194-493 (rows 11-25); lower-left pale passage x 8-157 (rows 20-24).",
+  "tone": "Mid-dark trunk columns throughout; a lighter central crossing that descends from the upper middle toward the right, a separate lighter passage at the lower left, and darker kanji accents at the bottom.",
+  "negative_space": "The light band is mostly fullwidth paper and sparse dots.",
+  "lod": "32 rows, 564 px wide.",
+  "page_heading_or_caption_text": "木漏れ日",
+  "page_section": "地形（森林）",
+  "page_callout": "see-through meshes (forest)",
+  "subjects": ["forest", "trunks", "foliage", "bush", "title"],
+  "subjects_canonical": ["nature.vegetation.forest", "nature.vegetation.tree.trunk", "nature.vegetation.tree.crown", "nature.vegetation.shrub", "lettering.title"]
+ },
+ "objects": [
+  {"oid": "o0", "label": "title above the picture", "canonical": "lettering.title", "part_of": null, "bbox_px": [8, 8, 72, 26], "rows": [0, 0],
+   "spans": [{"row": 0, "col0": 0, "col1": 4, "text": "木漏れ日"}],
+   "size": {"rows": 1, "width_px": 64}, "view": "raw", "description": "Title: sunlight filtering through leaves.", "uncertain": false},
+  {"oid": "o1", "label": "forest of upright trunks (whole picture below the title)", "canonical": "nature.vegetation.forest", "part_of": null, "bbox_px": [8, 44, 556, 584], "rows": [2, 31],
+   "spans": [
+    {"row": 2, "col0": 0, "col1": 95, "text": "ミ|i::::|爻^|i:i::::::::|　;'|:::::::|ミミ|::::::|ミ|::::|ﾆ|:|爻 |::廴　|:| 　 ,ﾐ|::爻　　 _|:|　　⌒小ﾐ;|::|爻<⌒"},
+    {"row": 3, "col0": 0, "col1": 95, "text": "‐|i:ｉ::|ミ^ |:::::: :！　|:::::: |;＾:‐| : ::|: :|ミﾐ '|:辷^:|::|＾'ﾎﾐ辷　ミ|:::|ﾐ 　 ,ﾆ|:|　　　ノ　^'|::|ミ辷__"},
+    {"row": 4, "col0": 0, "col1": 90, "text": "_|:　：　　| : .　　　 ゜　 :|: :　| :::::|ミ|::::|: :| |⌒ﾞ|::|　´'亥爻ｘ |::j|i　　 ^'|:|　　i　　'''ﾆ|::|て⌒__"},
+    {"row": 5, "col0": 0, "col1": 74, "text": "j　 ‘　　　　　　 　 　 　 　 |:::::::|　|::::|,ﾝ|ミ　^|::|　　|:|^亥爻爻 　　　|:|　　|‐　　　|::|㌻⌒"},
+    {"row": 6, "col0": 0, "col1": 79, "text": ":　￤: .　　　　　　　　　　　| : :::|:‐|.:.:|''`|::|´　|::|　　|:|__つうミ爻　　_j|:|　　|　 　 ｰ|::|ｰ--"},
+    {"row": 7, "col0": 0, "col1": 80, "text": ".　 |‐: : |: : . .　　　　　　　｜: :::|　|::::|　:|::|　‐|::|　　|:ミ爻＾卞ミ辷__´'|:|　　|　　 二|::廴__"},
+    {"row": 8, "col0": 1, "col1": 81, "text": "￤　 ：: : 　 | __ｉ: .　　 　 |: : : 　 !　l　 |::|　 ,|::|　　|:|　　爻|::::辷⌒__|ﾋ冖 |　　''⌒|::|ミ"},
+    {"row": 9, "col0": 0, "col1": 94, "text": ".　ｉ　　‘　 . :￤.::|: : ....　　 |: : : |　| : |　 |::|　＾|::|‐　:|:| 　 ;';';'|:::::|<￣　|:|　ミ| 　 　 ‐|::|"},
+    {"row": 10, "col0": 1, "col1": 73, "text": "ｉ　　　　　　　　　　　　　;: : :　　|: ::|　 |｜ ＾|｜　 |:|　 　 ‐| : :|ミ　 ^|:|　　|　　　 ‐|::|ﾆ"},
+    {"row": 11, "col0": 0, "col1": 80, "text": ". ｉ　　　　 　 　 　 　 　 　 ;:::::::::|　|: ::|　　　　　　　　　　　　￤　|辷,,　|:|ミ: :|　 ;';';';'ﾐ|::|"},
+    {"row": 12, "col0": 0, "col1": 105, "text": "￤ 　 :　　　　　　　　．: :.:|::::::: 　 |: ::l　 :|｜ ‐|｜　_|:|　 　 ﾆ|.:.:.:|:;.:,: :.:|:|: :: :|: : : ;';';';'|::|;';'"},
+    {"row": 13, "col0": 0, "col1": 107, "text": ":ｉ　　 :　 . . :ｉ: : |: :　　|: : ::|:::::::::|　ｉ　 l　 :|::|　 :|::|　　|:|　　 爻|::::::|　 ＼|:|: :: :|: : : :爻;'|::|;'"},
+    {"row": 14, "col0": 0, "col1": 133, "text": "i. . : ::ｉ: : : :::|: : |:::: : : |: : ..| ::::::::|　ｉ　 i　　 .|　 :|::|　‐:|:|:;.:, : : ＾|::::::|;';' :;'::|:|: : ::|: : : ' ;';';'|::|;"},
+    {"row": 15, "col0": 0, "col1": 124, "text": ";';': : :|:::::::::::|: : |:::: : : |: .　| : ::::::|　|: . ｉ 　 　 　 |::|　　|:|:;.:,:; : ミ|::::::|爻:ﾞ.:,|:|: : ::|爻: : : : :|::|"},
+    {"row": 16, "col0": 0, "col1": 118, "text": "ﾐ.: : :|:::::::::::|: : |: : : .　　　| :::::::::|　|: : |:..: .　　　　|　　|:|　 . . : ::|::::::|爻爻|:|‐ :.:|:;.:,:; ,ﾞ; ; ;|::|"},
+    {"row": 17, "col0": 0, "col1": 118, "text": ": : :‐|:::::::::::|‐: |: .　　　　 |:::::::::::|. :|: :::|: :: :|:.　　 　 　 |:|　　. . ..:|::::::|￢爻|:|爻.:|ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ;ﾞ|::|"},
+    {"row": 18, "col0": 0, "col1": 125, "text": ";'; : :|:::::::::::|: :　　　 　 　 | : :::::::|: :|: :::|.: :.::|::|:. .　 　 　 |　 　 . . |::::::|: : ;ﾞ;';|:|ﾞ;ﾞ;; |ﾐ;ﾐ;ﾐ;ﾐ;ﾞ;ﾞ;|::"},
+    {"row": 19, "col0": 0, "col1": 116, "text": "爻j:|:: : : ::|: . 　　　　　. :| ::::::::::|: :|: :::|: : : |::|: : :|:.　　　 　 . . : : |::::::|ﾞ;ﾞ;ﾞ;ﾞ;ﾞ|:|;;‐‐|二;';';' 爻|"},
+    {"row": 20, "col0": 0, "col1": 123, "text": ":ｰ=|: : ..　|　　 　 　 . : : |::::::::::::|: :|: :::|: : :::|::|: : :|::|: .. 　 　 　 . . |::::::|: : ;ﾞ;';|:|;ﾞ;ﾞ; ヒ⌒ ';';';';'|"},
+    {"row": 21, "col0": 0, "col1": 126, "text": ";爻|: .　　　 　 　 ..:ｉ: : : :| : ::::::::|: :|: :::|;';'.:. |::|: : :|::|: : ::|: .　　　　　. ::|: : : : |:|; ; ;;|:;.:,:;.:,';ﾞ;ﾞ;ﾞ;|"},
+    {"row": 22, "col0": 0, "col1": 127, "text": ".:. :|　　　　　 . . : ::|: : : :|:::::::::::::|: :|: :::|' : : :|::|: : :|::|: : ::|:| : : .　　 　 　 　 . .|:|: : ::|: : : : : ,:;.:,|"},
+    {"row": 23, "col0": 0, "col1": 127, "text": ": ！　 　 　 ｉ:::: : : |: : : :| ::::::::::::|: :|: :::|: :;';' |::|: : :|::|: : ::|:| : : : . .　　　　　　 ｉ.|. . ::| : : : :.:.:;';';|"},
+    {"row": 24, "col0": 0, "col1": 129, "text": ".　 　 　 . . :|:::::::::::|ｰ - |::::::::::::::|: :|: :::|: :;':;';|::|: : :|::|: : ::|:|ミ : : : : ::|: : ..　 　 ｉ.ｉ　　ｉ 　. . . : : ::"},
+    {"row": 25, "col0": 4, "col1": 135, "text": ". : ｉ: : |:::::::::::|:;.:,:;. | : ::::::::::|｀:|: :::|;';';';';'|::|: : :|::|;';ﾞ;';|:|ミ;';' ; : : :|::::::|: : 　 ｉ.ｉ　　ｉ　　　. . . :"},
+    {"row": 26, "col0": 1, "col1": 133, "text": ". . : : :|;';ﾞ;|i:i::::::::|ﾞ;ﾞ;ﾞ; ;|i:i::::::::::::|ﾞ;ﾞ|: :::|爻;';';|::|: : :|::|ミ;' |:|ミ;';';';' ; ; |::::::| : : : :|.ｉ　　ｉ　　　　. ."},
+    {"row": 27, "col0": 0, "col1": 121, "text": ".:i: : : : :|ミ |i:i:i::::::|ミﾞ;ﾞ/|i:ｉ::::::::::::|ﾞ;ﾞ|: :::|爻爻|::|ミ :|::|ミ; ;|:|ミ;';';';';'; ; |::::::|: : : : |:|: : ..|"},
+    {"row": 28, "col0": 0, "col1": 134, "text": ":|:::::::::: |; ; |i:i:i:i::::|爻｀､|ｉ:ｉ::::::::::::|ミ|: :::|;';';';ｘ尖ｘ ; |::|ミ; ;|:|ミ;';';';';';';' |::::::|:;.:,: :.:|:|: : ::|: : . ."},
+    {"row": 29, "col0": 0, "col1": 137, "text": "|::::::::::::|; ; |i:i:i:i:i::|｀:､｀:,|i:i:i:::::::::::|; ;|: :::|　ｘ狄ミ父x :|ﾐ;ﾐ;ﾐ;ﾐ;ﾐ;;';';';';';';'|i:i:::|:;.:,:;.: |:|: : ::|: : : : . ."},
+    {"row": 30, "col0": 0, "col1": 125, "text": "::::::::::: |: : |i:i:i:i:ｉ::|｀:､｀:,|i:i:ｉ:::::::::::|; ;|: :::|小爻爻爻小ﾐ;ﾐ;ﾐ;ﾐ;ヾ;:ﾐ:ヾﾐ: |i:i:::|ミ:;.:,:;|:|: : ::|: : : : : : :"},
+    {"row": 31, "col0": 0, "col1": 121, "text": "::::::::::::|; : |ｉ:i:i:i:i::|ミ;､｀ﾞ|i:ｉ:ｉ:::::::::::|ミ|: :小爻狄狄狄小ﾐ;ﾐ;ﾐ;ﾐ;ﾐ;ﾐ;ヾ;:ﾐ:;|i:i:::|ミ:;.:,:;|:|: : ::|: : : : : : :"}
+   ],
+   "size": {"rows": 30, "width_px": 548}, "view": "raw", "description": "Container for the forest: the trunk columns, the rest of the pale areas, scattered 爻 accents and the bottom leaf runs are held here; the hanging foliage, the lower-left bark course, the bottom bush and the selected rows across the two pale passages are its children.", "uncertain": false},
+  {"oid": "o2", "label": "small kanji bush at the bottom centre", "canonical": "nature.vegetation.shrub", "part_of": "o1", "bbox_px": [223, 512, 319, 584], "rows": [28, 31],
+   "spans": [
+    {"row": 28, "col0": 66, "col1": 69, "text": "ｘ尖ｘ"},
+    {"row": 29, "col0": 66, "col1": 71, "text": "ｘ狄ミ父x"},
+    {"row": 30, "col0": 64, "col1": 69, "text": "小爻爻爻小"},
+    {"row": 31, "col0": 58, "col1": 64, "text": "小爻狄狄狄小"}
+   ],
+   "size": {"rows": 4, "width_px": 96}, "view": "raw", "description": "A pointed top of ｘ尖ｘ, widening to ｘ狄ミ父x, then 爻 and 狄 rows each closed by 小 at both ends.", "uncertain": false},
+  {"oid": "o3", "label": "foliage hanging among the upper trunks", "canonical": "nature.vegetation.tree.crown", "part_of": "o1", "bbox_px": [311, 80, 409, 170], "rows": [4, 8],
+   "spans": [
+    {"row": 4, "col0": 55, "col1": 58, "text": "亥爻ｘ"},
+    {"row": 5, "col0": 51, "col1": 54, "text": "亥爻爻"},
+    {"row": 6, "col0": 53, "col1": 57, "text": "つうミ爻"},
+    {"row": 7, "col0": 54, "col1": 62, "text": "ミ爻＾卞ミ辷__"},
+    {"row": 8, "col0": 56, "col1": 57, "text": "爻"}
+   ],
+   "size": {"rows": 5, "width_px": 98}, "view": "raw", "description": "亥 and 爻 kanji with つう, ミ, 卞 and 辷 marks, set between trunk lines and ending in a single 爻 on row 8.", "uncertain": false},
+  {"oid": "o4", "label": "bark course of the lower-left trunk", "canonical": "nature.vegetation.tree.trunk", "part_of": "o1", "bbox_px": [64, 476, 99, 584], "rows": [26, 31],
+   "spans": [
+    {"row": 26, "col0": 16, "col1": 20, "text": "|i:i"},
+    {"row": 27, "col0": 15, "col1": 21, "text": "|i:i:i"},
+    {"row": 28, "col0": 18, "col1": 26, "text": "|i:i:i:i"},
+    {"row": 29, "col0": 18, "col1": 28, "text": "|i:i:i:i:i"},
+    {"row": 30, "col0": 17, "col1": 27, "text": "|i:i:i:i:ｉ"},
+    {"row": 31, "col0": 17, "col1": 27, "text": "|ｉ:i:i:i:i"}
+   ],
+   "size": {"rows": 6, "width_px": 35}, "view": "raw", "description": "A | edge followed by an i:i course that grows from two i on row 26 to five on rows 29-31.", "uncertain": false},
+  {"oid": "o5", "label": "rows across the central pale crossing", "canonical": "atmosphere.light.ray", "part_of": "o1", "bbox_px": [194, 206, 493, 476], "rows": [11, 25],
+   "spans": [
+    {"row": 11, "col0": 37, "col1": 51, "text": "|　　　　　　　　　　　　￤"},
+    {"row": 13, "col0": 41, "col1": 47, "text": "|　ｉ　 l"},
+    {"row": 14, "col0": 51, "col1": 57, "text": "|　ｉ　 i"},
+    {"row": 17, "col0": 60, "col1": 71, "text": "|:.　　 　 　 |"},
+    {"row": 20, "col0": 68, "col1": 85, "text": "|: .. 　 　 　 . . |"},
+    {"row": 23, "col0": 91, "col1": 102, "text": ".　　　　　　 ｉ.|"},
+    {"row": 25, "col0": 119, "col1": 125, "text": "ｉ.ｉ　　ｉ"}
+   ],
+   "size": {"rows": 15, "width_px": 299}, "view": "raw", "description": "Selected rows across the pale crossing, each from one bordering mark to the next: a 12-cell paper opening on row 11, upright courses broken into separate ｉ / l / i marks on rows 13-14, paper between two | on rows 17 and 20, and isolated ｉ marks on rows 23-25.", "uncertain": true},
+  {"oid": "o6", "label": "rows across the lower-left pale passage", "canonical": "atmosphere.light.ray", "part_of": "o1", "bbox_px": [8, 368, 157, 458], "rows": [20, 24],
+   "spans": [
+    {"row": 20, "col0": 3, "col1": 26, "text": "|: : ..　|　　 　 　 . : : |"},
+    {"row": 22, "col0": 5, "col1": 21, "text": "|　　　　　 . . : ::|"},
+    {"row": 23, "col0": 2, "col1": 10, "text": "！　 　 　 ｉ"},
+    {"row": 24, "col0": 0, "col1": 13, "text": ".　 　 　 . . :|"}
+   ],
+   "size": {"rows": 5, "width_px": 149}, "view": "raw", "description": "Selected rows across the lower-left pale passage: paper and sparse dots between two | strokes (rows 20 and 22), a row of only ！ and ｉ marks (row 23), and a course that starts with a dot and runs over paper and dots to :| (row 24).", "uncertain": true}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o4"], "roles": ["side"], "plan_functions": ["contour", "texture"], "field_tone": ["wood"],
+   "spans": [
+    {"row": 26, "col0": 16, "col1": 20, "text": "|i:i"},
+    {"row": 28, "col0": 18, "col1": 26, "text": "|i:i:i:i"},
+    {"row": 29, "col0": 18, "col1": 28, "text": "|i:i:i:i:i"},
+    {"row": 31, "col0": 17, "col1": 27, "text": "|ｉ:i:i:i:i"}
+   ],
+   "bbox_px": [64, 476, 99, 584], "size": {"rows": 6, "width_px": 35}, "glyphs": "| i ｉ :",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x and counts. The trunk's left edge is a single | that steps a little to the left on each lower row (x 74 on row 26, 70 on row 28, 68 on row 29, 64 on row 31), so the trunk flares toward its foot. Behind that edge the i:i bark course lengthens from two i (row 26) to four (row 28) and five (rows 29-31), so the bark band thickens as the trunk widens at the base. One fullwidth ｉ appears on rows 30 and 31 within the course (vegetation-and-ground.md L20-22; structural-line-selection.md §'Vocabulary' L52-53).",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p2", "depicts": ["o2"], "roles": ["tone_core", "rim_cap"], "plan_functions": ["silhouette", "contour"], "field_tone": ["foliage_texture"],
+   "spans": [
+    {"row": 28, "col0": 66, "col1": 69, "text": "ｘ尖ｘ"},
+    {"row": 29, "col0": 66, "col1": 71, "text": "ｘ狄ミ父x"},
+    {"row": 30, "col0": 64, "col1": 69, "text": "小爻爻爻小"},
+    {"row": 31, "col0": 58, "col1": 64, "text": "小爻狄狄狄小"}
+   ],
+   "bbox_px": [223, 512, 319, 584], "size": {"rows": 4, "width_px": 96}, "glyphs": "ｘ 尖 x 小 爻 狄",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x. The bush is shaped like a small cone. Its top is 尖 (a kanji whose own shape is small over large) between two ｘ (row 28, x 254-286). Each lower row is wider (x 244-302, 233-313, 223-319), and on rows 30-31 the row is closed by 小 at both ends, so the bush has narrow, light sides around a solid 爻/狄 core. The ｘ and 小 at the ends act as its edge; there is no line outline (glyphs-materials-tone.md §4.4 'Line and material combinations' L56-66, item 4).",
+   "operator_rect": null, "uncertain": false},
+  {"pid": "p3", "depicts": ["o5"], "roles": ["opening_paper_gap"], "plan_functions": ["protected_negative_space", "lost_and_found_edge"], "field_tone": [],
+   "spans": [
+    {"row": 11, "col0": 37, "col1": 51, "text": "|　　　　　　　　　　　　￤"},
+    {"row": 13, "col0": 41, "col1": 47, "text": "|　ｉ　 l"},
+    {"row": 14, "col0": 51, "col1": 57, "text": "|　ｉ　 i"},
+    {"row": 17, "col0": 60, "col1": 71, "text": "|:.　　 　 　 |"},
+    {"row": 20, "col0": 68, "col1": 85, "text": "|: .. 　 　 　 . . |"},
+    {"row": 23, "col0": 91, "col1": 102, "text": ".　　　　　　 ｉ.|"},
+    {"row": 25, "col0": 119, "col1": 125, "text": "ｉ.ｉ　　ｉ"}
+   ],
+   "bbox_px": [194, 206, 493, 476], "size": {"rows": 15, "width_px": 299}, "glyphs": "| ￤ ｉ l i . :",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x. The central pale passage is a series of paper runs that sit further right on lower rows, so it descends to the right. On row 11 a | at x 228 is followed by twelve fullwidth paper cells and then ￤ at x 364, the twelve fullwidth paper cells occupying glyph advances x 232-364 between the | (origin x 228) and the ￤ (origin x 364); these are advance positions, not a measured raster gap. On rows 13-14, just left of that opening, an upright course is no longer a solid |::| but a | followed by separate ｉ and l / i marks with paper between them (x 194-232). On row 17 the paper sits between a | at x 255 and the next | at about x 320. On row 20 it is between | at x 301 and | at about x 385. On row 23 a dot at x 378 opens six paper cells before ｉ.| (to x 463). On row 25 only isolated ｉ.ｉ  ｉ marks remain (x 456-493). On rows 11-20 solid |::| trunk courses resume on both sides of the selected span, so the trunks are interrupted where the passage crosses them and pick up again beyond it; on rows 23-25 the selected marks are bordered by dotted fields rather than by solid courses (glyphs-materials-tone.md §4.4 L56-66, item 3 in-box ink position and protected negative shape; structural-line-selection.md §'Vocabulary' L51-53: a deliberately omitted and resumed edge; §8 'Dithering' L186: field ownership by banded regions). Whether it depicts a shaft of light is left open.",
+   "operator_rect": null, "uncertain": true},
+  {"pid": "p4", "depicts": ["o6"], "roles": ["opening_paper_gap"], "plan_functions": ["protected_negative_space"], "field_tone": [],
+   "spans": [
+    {"row": 20, "col0": 3, "col1": 26, "text": "|: : ..　|　　 　 　 . : : |"},
+    {"row": 22, "col0": 5, "col1": 21, "text": "|　　　　　 . . : ::|"},
+    {"row": 23, "col0": 2, "col1": 10, "text": "！　 　 　 ｉ"},
+    {"row": 24, "col0": 0, "col1": 13, "text": ".　 　 　 . . :|"}
+   ],
+   "bbox_px": [8, 368, 157, 458], "size": {"rows": 5, "width_px": 149}, "glyphs": "| ！ ｉ . :",
+   "description": "Annotator's construction account (the operator's no has no note), with glyph x. At the lower left a second pale passage opens between trunk courses. On row 20 a | at x 29 is followed by sparse : and .. marks, another | and paper, and the next trunk | at about x 150. On row 22 a | at x 25 is followed by five paper cells and then dots that thicken (. . : ::) into the next | at about x 118. Row 23 holds only a ！ and an ｉ with paper between them (x 16-84), and row 24 is dots and paper ending in :| (to x 82). The dots grow denser just before each right-hand |, so the passage is bounded on its right by the resuming trunk courses rather than by an outline (glyphs-materials-tone.md §4.4 L56-66, item 3 protected negative shape; structural-line-selection.md §'Vocabulary' L50 Negative shape).",
+   "operator_rect": null, "uncertain": true}
+ ],
+ "operator_links": [
+  {"ref": "L2621:note", "event_line": 2621, "verbatim": "", "verdict": "no", "scope": "verdict no with an empty note and no rectangles.", "covered_objects": [], "covered_passages": [], "interpretation": "A no with no stated reason. It supplies no rationale and attaches to no specific marks; the accounts in p1-p4 are the annotator's and do not say what was rejected.", "kind": "limited"}
+ ],
+ "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}, {"a": "o4", "rel": "part_of", "b": "o1"}, {"a": "o5", "rel": "part_of", "b": "o1"}, {"a": "o6", "rel": "part_of", "b": "o1"}],
+ "temporal_candidates": [],
+ "vocabulary_gaps": [],
+ "uncertain": ["whether the pale passages depict shafts of light", "the operator's reason for no"],
+ "review": {
+  "root_hand": {"date": "2026-12-10", "worker": "root (main thread, native hand Write and Edit)", "result": "second revision, after the req-20261210-0737 rejection",
+   "changes": [
+    "Revision for req-20261210-0737 (rejected). Native Edits only. whole_picture.tone now names the central right-descending crossing and the separate lower-left passage, consistent with the caption and p3/p4. o6's description separates row 24's dot-to-:| course from the two-| rows. p3 no longer calls 136 px a measured opening: it gives the | and ￤ origins (x 228 and 364) and the paper-cell advances (x 232-364), re-measured from glyph geometry. The operator link's scope now names p1-p4.",
+    "Revision for req-20261210-0718 (rejected). Root re-Read the native PNG for this revision and printed rows 5-27 with column and x markers (display only). New intervals were recorded by hand in scratchpad/root/L78c.txt and measured by a read-only script that printed each span's neighbours. Changes by native Edit: the caption now says the central pale passage descends to the right and names the separate lower-left passage, and the version ordinal is removed. New o5 (selected rows across the central crossing) with p3, and new o6 (rows across the lower-left passage) with p4, explain where solid |:: courses break into ｉ / l / ￤ marks and paper and where they resume. p1's unsupported return_base role is removed.",
+    "First submission (0718): Root wrote the brief from reconciliation.jsonl (L2621 no, empty note, no rects), natively Read the PNG, printed all rows with column markers (display only), and recorded every object interval by hand in scratchpad/root/L78b.txt before any measuring script. A read-only script then measured only those supplied intervals (text, x, paper ends) and displayed the trimmed rows for transcription. No glyph-class scan proposed groups. Root checked passage vocabulary against labels.v1 and typed the record by hand."
+   ]}
+ }
+}

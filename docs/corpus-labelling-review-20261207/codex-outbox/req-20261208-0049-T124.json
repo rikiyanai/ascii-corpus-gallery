@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261208-0049-T124",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:124",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-08/9636c240-0124.json",
+  "annotation_sha256": "30875f5290f28f2230e3d85525c2f6737ee325d45ec34ab4974f03601e6f16c6",
+  "reviewed_at": "2026-12-08T16:40:08.579236+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. The unlabelled original rectangle establishes selected glyphs, not a whole-object boundary or a reason for approval. Cloud/band identity, small marks, foreground material and ambiguous ledges retain alternatives. Sizes describe this sample, not cross-scale or temporal performance. Prior production claims remain history, not certified by this decision.",
+  "resolved": [
+    "T124-D1: complete selected glyph membership is distinguished from partial cell-box height overlap for o8 and o5t01-o5t07; only o3 box fits fully. Original rectangle and all selected cells unchanged.",
+    "T124-D2: band continuations into rows11-14 correctly described as lower-left tails relative to upper-right rise; named row12 run preserved.",
+    "T124-D3: adjacent text glyphs no longer assert ink contact; seven multi-glyph units and73single glyphs stated consistently.80chosen children unchanged; truthful history clarification appended."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0124.png",
+    "native_image_sha256": "90e44021a9d49c395036401993eda76c1118ba2c48e9e9f717af2f256bfd83cb",
+    "directly_viewed": "Personally opened full579x484native, original rectangle overlay and fresh exact-hash boxed views. Read all26complete exact rows, every89object including all80children, all8passages with complete spans, original event123and selected cells, links, relations, globals, uncertainties and history. Viewed enlarged native adjacency crop, original selection bottom-edge crop and foreground crop. For correction read all changed fields, confirmed unchanged spans/boxes/local sizes/relations and original operator data, viewed fresh0049boxed screenshot and enlarged ::;__;; patch; underscore ink also has paper gaps.",
+    "construction": "Sky lattice and uneven rising ragged bands remain separate constructions with uncertain subject. Peak chain has cooperating apex/slopes/interior dots and connected horizon. Foreground mound clusters retain flat caps, rounded shoulders, sloping returns and bounded dotted bases without forced material identity. Span-free plain-mark group has80local children with individual sizes,73single glyphs and7intact adjacent-text units.",
+    "operator_scope": "Original yes event123with empty note and unlabelled rectangle[29,208,559,120], L123:r1 and all exact selected rows11-17unchanged. All o3/o8/row17child glyphs selected; o8/row17cell boxes extend below328to332. o2/o4only selected subsets. No written rationale inferred."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Actual full native Read16:25:05.252Z, complete rows16:25:06.302Z, whole annotation16:25:12.079Z;3crop Reads16:26:08.791Z..16:26:10.834Z before edits. Inspected producing calls through16:31:52.105Z. In-memory replay25successful native Edits exactly reproduces0048. Explicit manually enumerated intervals measured read-only; no script chooses semantic groups, writes labels or generates spans. No Agent/Task dispatch.",
+    "correction": "Actual rejection Read16:34:52.392Z, full-native Read16:34:56.500Z, rows11-18and6xrow17crop16:34:58.585Z, native crop Read16:35:01.201Z before14successful native Edits16:35:17.022Z..16:35:48.077Z. In-memory replay exactly reproduces0049. Later Bash only validates/extents/grep/render/hash/wait. No semantic script writer/generator or new agents. The new6xcrop shows row17only; personal additional crop separately checks patch punctuation.",
+    "checks": "2045ink cells accounted for, no unrelated shared ink, no child outside parent, no own-span extent differences. o5bound equals80child union. Correction unchanged all object/passage spans, boxes, sizes and relations; original source fields unchanged except corrected scope prose. These are consistency checks, not visual correctness."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 2045,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; does not prove visual interpretation or ink connectivity."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0049-T124/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0049-T124/boxed-view.html",
+    "boxed_view_sha256": "01b4dcd56b0863cebc0bbcc5327ff4876584a1b2e53bd3ced072611e246c2364",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0124.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T124-req0049.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0048-T124.json"
+  },
+  "next_action": "Read exact decision, record exact-hash approval and standalone guarded merge; then next saved serial T138. No agents, semantic scripts or guard disabling. Each piece submits exact-hash request and waits for Codex."
+}

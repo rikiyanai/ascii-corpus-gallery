@@ -1,0 +1,32 @@
+{
+  "request_id": "req-20261210-0713-490d77b2-0055-admin02",
+  "piece_id": "aahub-mlt:490d77b2635026ab95abd5fd8762aa72:55",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/root-queue-01/490d77b2-0055.json",
+  "annotation_sha256": "313030f7c7ac61a1f909d3784a8911825a09a4861c59c2d7fc2c68e25ba371d4",
+  "reviewed_at": "2026-12-10T16:21:34Z",
+  "reviewer": "Codex root, independent of Claude author",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "findings": [
+    "The full personal exact-hash review and its specific findings remain immutable in req-20261210-0713-490d77b2-0055.json. Same18282 source bytes, native, all16 complete rows,4 objects,3 passages,43 spans,7 extents,2 relations, original operator evidence and actual native producing calls remain preserved and unchanged.",
+    "The prior guarded merge was held before mutation because the reviewed HTML occupied a nested fresh-view path instead of the guard's required snapshot-root boxed-view.html. This administrative request corrects snapshot presentation only, preserving the original decision and full evidence. No annotation edit or replacement Claude receipt is asserted.",
+    "Personally inspected the new root boxed-view.html in the real browser: full literal source hash, native image, all7 extents and closed card are visible in the all capture. After correcting only the Gallery navigation target, reloaded and inspected p1 with exact selected rows, context, category, skills and uncertainty. Actual AX verifies the Gallery target now resolves to browse/index.html. Region payload and saved semantic fields remain identical. No physical pointer-hover test is claimed; selected card obscures right-side art and the separate all view is unobscured.",
+    "The original no has no reason or rectangles. Wood-versus-shore band, water-versus-mist and illumination interpretations remain qualified. Exact annotation acceptance is not artwork approval or runtime/temporal/process evidence."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/490d77b2/0055.png",
+    "native_image_sha256": "f502b5809c0b359a1af150d8940fa1c43d133bdddad0f66e425c8553efbfbfc5",
+    "full_native_personally_viewed": true,
+    "original_overlay_personally_viewed": true,
+    "all_complete_rows_personally_read": true,
+    "fresh_hash_bound_boxed_view_personally_viewed": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0713-490d77b2-0055-admin02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-0713-490d77b2-0055-admin02/boxed-view.html",
+    "boxed_view_sha256": "b53d355cc7e991d5475750cdd5645a690aff707117f410d53482a2da0c178826",
+    "full_review_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261210-0713-490d77b2-0055.json"
+  },
+  "limits": "Same exact source hash only. Original0696 rejection and0713 decision remain immutable. No tmux delivery or application ACK invented."
+}

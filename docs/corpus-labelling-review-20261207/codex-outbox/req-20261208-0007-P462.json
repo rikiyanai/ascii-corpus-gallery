@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261208-0007-P462",
+  "piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:462",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-06/7a9ec108-0462.json",
+  "annotation_sha256": "4c0f3e9396aa5761c291ee0c8eba8d36a602e25f8cd1981b8c681002960d7b0c",
+  "reviewed_at": "2026-12-08T12:42:57.181389+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "This exact static annotation only. No demonstrated playback coherence or LOD transition; semantic alternatives remain interpretations.",
+  "resolved": [
+    "P462-D1: o6/p5 advance bbox79..144 and width65 now agree with their exact body spans.",
+    "P462-D2: o11/p9 advance bbox73..86 and width13 now agree with the shoulder/U group."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/7a9ec108/0462.png",
+    "native_image_sha256": "231eebe7517523bc0bf2866cf6539b4526e4db94ceb4aa746b6f7c347745e89d",
+    "directly_viewed": "Full native P462 and exact-hash boxed req0006 and req0007 views. All11 source rows and complete record read; this revision preserves source, objects, spans and selected groups. Crown, tuft, taper, cap, two ringeyes, ambiguous central mark, left/right side strokes and lower edge match the drawing. Bboxes shown by the viewer enclose the actual stored spans.",
+    "operator_scope": "Read original L1194 empty note/label and exact selected rows4..9. pr1 retains the selected group, including partially overlapped cells; no object boundary was imposed from the rectangle. Raw461/462 source comparison supports the stated static row changes only."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "finding": "Personally inspected root native image, fullJSON/row Reads, every native Edit and Bash check through request0007. Read v.py and new bb.py: both print validations of existing labels; neither writes semantic groups or spans. Actual source changes were native hand Edits.",
+    "revision_integrity": "Reversed every successful root Edit in memory and recovered exact previously reviewed req0006 hash d1a6aa77b133e08a266cc154a5756ff5c54c015c6bef499ce98ee169fbb84731. Two ambiguous Edit attempts failed without changing bytes. Only the specified dimensions and correction note changed; no hidden boundary changes. Annotation/HTML/native hashes bound."
+  },
+  "mechanical_validation": {
+    "ink_cells": 146,
+    "unowned_ink_cells": 0,
+    "shared_cells": [],
+    "child_outside_parent": [],
+    "meaning": "Source consistency support only; direct visual review supplies the judgement."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0007-P462/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0007-P462/boxed-view.html",
+    "boxed_view_sha256": "d885957e51f6f1b01e2af07c99be044692583f148841c5b3471e3e30755b6d14",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/P462.html",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/P462-req0007.png",
+    "previous_decision": "req-20261208-0006-P462"
+  },
+  "next_action": "Merge only this piece through merge-reviewed, then read measurement-amendments-20261208.json and amend P474, submit and wait; then P459 separately. No agents or script label writes."
+}

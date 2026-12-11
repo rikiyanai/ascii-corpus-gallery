@@ -1,0 +1,52 @@
+{
+  "request_id": "req-20261208-0065-T31",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:31",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0031.json",
+  "annotation_sha256": "96fdb2fe2beb83a86d89007a9c9860372aa0421e70c694919bfa8f1be9ca7e7f",
+  "reviewed_at": "2026-12-08T18:00:14.822424+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation. Both operator notes approve branch constructions within their selected glyph groups; they supply no separate approval of dots/rings or unselected regions. Trunk/branch/stem identity, crown-tail versus drifting marks/dust, round-mark identity, limb versus ground and both lens identities remain uncertain. Static sizes supply no temporal or multi-scale behavior. Earlier worker production claims remain historical, not certified.",
+  "resolved": [
+    "T31-D1: Lower four-row stem has two roughly parallel flanks ending in parallel down-left ／ ／ strokes. Twig stubs spread at the top; active caption/view/o1/o6/p2/r1 now agree. False bottom-fork description removed. contact_junction removed; retained junction plan function explicitly located inside the single ﾚ glyph, not a contact between separate strokes.",
+    "Nonblocking lens prose also corrected: neither lens is asserted closed; o9 left-side ＞ vertex points right, not left."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0031.png",
+    "native_image_sha256": "b8a0f1957adbf21363437d6fcd21dcdc4e071af253918ebac60f7846229864bc",
+    "directly_viewed": "Personally opened full482x646 native image, original two-rectangle operator overlay, both freshly rendered exact-hash boxed screenshots, and independent nearest-neighbour native-trunk6x crop. Read all35 complete rows, all14 final objects and3 passages with exact spans, globals, operator links, relations, uncertainties and complete old/new review history. For req0065 read every changed field and verified all unaffected exact spans against frozen0064.",
+    "construction": "Sparse field stays one thinning foliage/particle interpretation without arbitrary glyph-class ownership. Seven separate local branch constructions have their own1-8row/13-84px sizes; aggregate17row box is not an individual stroke. Row7 ヽ and row20 ヽ/| cooperate with nearby branch runs under declared alternatives. Horizontal limb, four-row paired stem sides, neutral open lens outlines and intervening paper retain their construction. No invented bottom fork or ground contact.",
+    "operator_scope": "Original event31 yes/empty note and exact r1 OK BRANCH EXMAPLE /r2 OK BRANCH EXAMPLE including trailing spaces preserved. r1 [16,543,74,86] selected rows29-34 cover all o6 despite bottom cell-box overhang. r2 [10,236,51,174] selected rows12-22 cover all o4c/o4g, only part of branch aggregate/crown/limb. o4g box is inside, o4c crosses edges. Original selected cells and verbatim notes unchanged; no widening to entire tree or separate endorsement of round marks."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Full-native Read17:52:02.497Z, complete rows17:52:03.598Z, full-record Read17:52:06.004Z and branch/full-width-row crop Reads17:52:36.586Z/17:52:51.098Z precede17 native literal Edits17:53:53.487Z..17:55:10.231Z. In-memory replay from HEAD exactly reproduces req0064. All Bash calls inspected: native crops, existing-span extents, named full-row/cell indexes, validators, renderer/hash and wait. No semantic generator/writer or new Agent/Task dispatch.",
+    "correction": "Actual rejection Read17:57:19.506Z, enlarged native-trunk crop Read17:57:22.935Z and affected complete-row/cell-position measurements17:57:25.787Z precede14 native literal Edits17:57:46.502Z..17:58:20.513Z. In-memory replay from frozen0064 exactly reproduces approved hash. All object/passage spans, original selections and verbatims unchanged. Follow-up Bash only locates wording, validates, renders/hashes or waits. No semantic writer or agents."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 1005,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; visual inspection determines correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0065-T31/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0065-T31/boxed-view.html",
+    "boxed_view_sha256": "e2249993a255a6a591a7da20f37c88157e5e31686594c8be359dfc63d0c131f4",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0031.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T31-req0065.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0064-T31.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0064-T31/native-trunk-6x.png"
+    ]
+  },
+  "next_action": "Read decision, record exact-hash approval in CODEX_APPROVALS.md, standalone guarded merge. Continue saved serial /goal with review-rect-09/9636c240-0032.json (T32). Personally read full native image and complete rows before literal hand edits; submit one piece and wait for Codex. No agents or semantic scripts. Codex saves stable T31; leave active T32 unstaged. Batch boundary is not completion."
+}

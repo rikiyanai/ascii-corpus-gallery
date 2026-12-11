@@ -1,0 +1,41 @@
+{
+ "request_id":"req-20261211-codex-reinspection-9636c240-0142-02",
+ "revises":"req-20261211-codex-reinspection-9636c240-0142-01",
+ "piece_id":"aahub-mlt:9636c2401facd04b90778f4bfea720c3:142",
+ "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-reinspection/9636c240-0142.json",
+ "annotation_sha256":"94e304e749c147b14b260699c2d8565092d53f5abac82819c2ee5867db89f5fd",
+ "annotation_bytes":25072,
+ "request_sha256":"4501c825ff6b3412d0efb06aaca70f679633628a509e080c84191345454a7b1f",
+ "author":"Codex parallel /root/author_train_185",
+ "author_agent_id":"/root/author_train_185",
+ "author_thread_id":"01a2604e-f9d0-75e3-8c82-169db53dda26",
+ "author_turn_id":"01a26597-885d-76f0-aea6-c7be16149697",
+ "reviewer":"Codex independent /root/author_e168",
+ "reviewed_at":"2026-12-11T15:04:53Z",
+ "decision":"accept",
+ "status":"codex_review_approved",
+ "blocking_defects":[],
+ "independent_review":{"agent_id":"/root/author_e168","thread_id":"01a2602c-593e-7022-9d91-a8126661a6d4","source_author_agent_id":"/root/author_train_185","separate_from_author":true},
+ "visual_review":{"native_image_path":"collections/aahub-analyses/corpus-labelling/media/9636c240/0142.png","native_image_sha256":"4dde57a52155025101a34080aca01a1cd278941ee7b837fe5712359a9f7cc978","rows":24,"objects":4,"passages":5,"spans":55,"extents":9,"relations":0,"continuity":"Complete source reread/new native and p4 panel personally reopened for02; full unchanged native/overlay/legacy/all24rows/everyfield/allninepanels personally inspected in01, preserved in immutable-review01. No repeated observation invented.","browser_operator":"Parent root actual CUA, reviewer independently recovered calls/results, byte-compared and personally reopened both JPEGs/read both full AX states.","browser_scope":"p4 selected card and Close/Showall/up-scroll only. Selected top clipping/right-card/lower-section occlusion retained; final complete native/title/hash/nine extents without actual card, stale AX p4 pin wording. Initial asynchronous controls empty then populated. No controlled physical hover/everyselector/fullPage API/phone claim."},
+ "findings":[
+  "Sole01 defect resolved: p4.glyphs separates halfwidthﾉ/ｱ/ｨ from fullwidthィ/ノ/７/／/＼. Native row17col117 remainsｨ U+FF68/H and row18col117 remainsィ U+30A3/W. Parsed diff is only this glyph-summary field; all55spans/nineextents/everyotherfield unchanged and exact, no normalization or endpoint change.",
+  "Full revised source/everyfield reread. Prior full semantic/source/operator/skill/production review remains preserved with254 verified files. Original141 YES contour praise and amount qualification/no rectangles/trailing space stay scoped; no specific rejected field/all-fill ban/numeric threshold/artist process/commercial attribution/new human approval inferred. New manual adoption and occurrence accounts address prior1069 defects; old selector remains historical.",
+  "Actual literal native Update31468→completedFC31469ordinal31468→success31471 replays from frozen01 to exact94e304…/25072B. All205 author files verify. All13 revision records match actual train log: six unrelated T144 context and seven relevant T142 source/image/correction events. Separate actual full01 read31405→31408 independently recovered with both full bodies verbatim; actual31460→31464 fullnative payload equals canonical bytes. OriginalAdd/fourUpdates/twofailedpatches/18images remain immutable; genuine helper31469 is eligibility only.",
+  "All34 R0/R1 reference bindings remain current-owner equal; distinct installations retained. Full reading continuity and fresh applicable R1/core/reference readings are stated in REVIEW without inventing a fresh whole executor/council read. Fresh196c786e…root/localregions exactly match current saved fields.",
+  "Actual parent navigation98302/populatedAX, p4 capture98314→98317 and closedall98319→98322 independently archived. Both JPEG payloads equal saved.png bytes and both fullAX strings are verbatim in actual results; both personally opened/read. Corrected glyph groups shown in actual card; final complete native/allnineextents unobscured. Reviewer path/manifest-shape failures are disclosed, no author/shared source mutation."
+ ],
+ "evidence":{
+  "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0142-02/annotation.json",
+  "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0142-02/boxed-view.html",
+  "boxed_view_sha256":"196c786e7b84dd1c6ff18a3a2cea7fc7f7a6a5d9dfe1d9e5856b42e9d95e8b0d",
+  "review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0142-02/REVIEW.md",
+  "review_sha256":"9d78b29a88c6fa0f251092232b0cef14867e39278051457d33e3f6016a4eaf1e",
+  "snapshot_manifest":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261211-codex-reinspection-9636c240-0142-02/files-sha256.json",
+  "snapshot_manifest_sha256":"91fcfd1487e311126068482db93f846522ab3f241b47cf10b3e65cb10072be0d",
+  "files_verified":499,
+  "checks":"independent-checks.json;independent-build.py;regions.json",
+  "production":"actual-revision-records.json;independently-recovered-full01-read.json;new-native-image-byte-audit.json;author-submitted/;immutable-review01/",
+  "browser":"actual-browser-calls-results.json;browser-byte-audit.json;browser-{p4,all}.{png,ax.txt}"
+ },
+ "limits":"Exact separate annotation acceptance only; immutable01 and original1069 stay unchanged. No source/shared canonical/metadata/skills/guards/staging/commit edits by reviewer. No physical material/weather/contact/artist-process/density-removal/LOD/motion/runtime/FPS/new operator approval. Parent alone integrates. Own E48 remains separately authored and independently reviewed by Hands004."
+}

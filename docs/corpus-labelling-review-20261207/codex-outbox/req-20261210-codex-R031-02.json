@@ -1,0 +1,69 @@
+{
+  "request_id":"req-20261210-codex-R031-02",
+  "piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:31",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261209/codex-manual/R031-final.json",
+  "annotation_sha256":"6d4bf661be724e710d060d469fc3a94bee7671b13b7b0158e40206ccfb3d4e6d",
+  "reviewed_at":"2026-12-10T03:35:45Z",
+  "author":"Codex root",
+  "reviewer":"Codex independent reviewer /root/review_codex_r008",
+  "decision":"accept",
+  "status":"codex_review_approved",
+  "blocking_defects":[],
+  "revision_history":"01 rejection and exact00982cf4 snapshot remain immutable.02 changes only source_evidence_notes[0]: absent separate JSON h-entry is distinguished from the historical PNG's preserved red r1 boat rectangle. The absence of an r1 written rationale remains explicit. Independent exact parsed comparison confirms every other value unchanged; this is a fresh exact-hash acceptance, not conversion of01's mechanical results into approval.",
+  "scope":"Descriptive annotation of28 complete rows,14 objects/eight passages/119 spans, all global fields and11 relations, with uncertain foliage support/species and lower-left solid identities. Attribute extents are sampled contexts, not exhaustive silhouettes or glyph ownership. No physical lighting, exact geological strata, wake motion, LOD/removal tolerance, artist process or runtime result accepted.",
+  "findings":[
+    "The corrected provenance now agrees with the personally opened original hand-label PNG and JSON inventory. The red r1 rectangle exists on the PNG; h3 is the later blue left-water selection. h1/h2/h3 descriptions remain agent interpretations. No historical evidence bytes changed and no boat-specific operator rationale is invented.",
+    "Full raw689x520 and decoded662x520 native images, original overlay, all28 raw/decoded rows and supplied upper/lower/bend enlargements support a small sailing boat beside open sea and a large turning coastal cliff. Mast/sail courses cooperate with lower underscore/slash courses and compact hull return. Hanging foliage envelopes, upper i:i face, shifting diagonal cliff courses, shallow ledges, broad near patterned surface and localized blade-like patch are separately described. The three lower-left solid readings remain uncertain rather than asserted buildings/fences.",
+    "p4 follows neighboring down-left slash courses and unequal returns, with paper between faces and local dot/colon/semicolon patches. p5's short i:i wedge grows into longer bounded courses under the stepped right boundary. p8 changes steep termination into shallow punctuation courses with separating paper. These are observed construction relationships linked to actual skill passages; no universal rock recipe or narrow-shade-only claim is accepted. Broader foreground tone is retained explicitly.",
+    "Open sea samples use changing dot/colon courses and broad paper intervals, not a measured thinning or illumination law. Original1267 r3 praises contour/glyph choice only; original r1/r2 are unlabelled and top-level note empty. Whole-event yes is not converted into blanket per-object approval. Y9 pinned transcript rock adoption and ok proceed are kept in their actual proposal context, separate from the #68 dense-mass exclusion. Later agent notes are not new operator testimony.",
+    "p1's original raw row1[25,35) serialization tail is source-selection evidence, explicitly not depicted ink semantics. Raw entity [22,30) decodes to U+333B; the partial selection cannot define an exact partial decoded glyph. Fresh02 data marks p1 geometry warning/unmapped row1, and actual02 browser image highlights only seven mapped rows. Raw selection text, raster and original overlay are co-located in the snapshot. This honest non-exact mapping is acceptable; no fake partial glyph or deletion is authorized.",
+    "Personally reread the complete final source, all descriptions/relations and exact spans against the native art and complete rows. All119 selected texts match their declared raw/decoded views; all22 saved extents equal their selected glyph advance-box unions. All actual31-role taxonomy checks and original selection/link checks pass. This integrity evidence supports, and does not replace, the independent visual/evidence review."
+  ],
+  "independent_review":{
+    "agent_id":"/root/review_codex_r008",
+    "thread_id":"01a25d27-3261-7e53-86b8-4e7affe3f5a6",
+    "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/09/rollout-2026-12-09T18-32-59-01a25d27-3261-7e53-86b8-4e7affe3f5a6.jsonl",
+    "separate_from_author":true,
+    "method":"Continuing personal full native/overlay/crop/row/source/original-selection/historical-handlabel/transcript review under applicable full construction, line selection, tone, terrain, proportional metric and evidence skills.02 source delta and full remaining labels/relations were independently inspected. Actual native production calls/results and replay inspected; personally opened actual02 browser p1 PNG and a newly rendered exact02 hash-bound all22 saved-extent view. Reviewer wrote no semantic source/canonical/helper/guard changes.",
+    "browser_limit":"Reviewer browser attachment unavailable. Actual root browser screenshot, producing calls and pinned-card interaction inspected; no reviewer-operated browser interaction or physical pointer-hover claim. Independent boxed PNG is an explicitly separate rendering of existing saved intervals."
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/3c33aa91/0031.png",
+    "native_image_sha256":"ec9512b7025fd931f817974125b9981163b5b639deccb8df8ecd8bdb1195e0ca",
+    "decoded_native_image_sha256":"1b27ffefc9b1765309f4d2d7085225f5bf27341972ffd8b87cd5083cc382cb9c",
+    "original_overlay_sha256":"c45ddd17793e3cd6041b640cd9e51952fb3b18db86b79e8e26385db0fed396e4",
+    "full_native_and_original_overlay_personally_viewed":true,
+    "fresh_boxed_screenshot_personally_viewed":true,
+    "original_fresh_boxed_view_sha256":"caedf5ff0106b81d215d5cde5fff4a635ca1919c4f745c96cc7371c308c763ae",
+    "fresh_binding":"Fresh02 HTML visibly names exact6d4bf661 hash. Region data binds that source, decoded image hash and22 groups with p1 raw row1 explicitly unmapped. Relocated snapshot visibly names raw and decoded native hashes and resolves co-located assets; original HTML preserved byte-for-byte.",
+    "browser_capture_production":"Root opens02 URL at35285/35284/call_4318d6ae4f0b421d828db8d371ad7555. Actual35290/35289/call_b257221bc5a24f6b8ffaa394f5727f78 selects p1, reads AX, saves/emits /tmp/R031-02-browser-p1.png. Personally opened exact screenshot: visible02 hash, seven mapped amber rows, original unlabelled scope, literal skills and explicit raw-fragment qualification. No partial decoded glyph highlight inferred.",
+    "source_identity":"Native raw rows retain originalphysical1267 stripped-newline text SHAa2135cba1268a1fb6a8eaf619e16debd0501d9349b0a0bf304f0bf8be1883dfe and caption. Original hand-label PNG SHA335e35e4753a83d1b717f2a6d196db520eec5113bebebe1bc1fd345ad80eb198 retained. Y9 effe5e1f12 reference-art-and-vocabulary.md SHA303344cf2ecc9931deab77e6d2c2f490659fe2f469f0a18e687853a711250cee retained; its transcribed operator/context sections were personally read, without claiming newly recovered raw chat."
+  },
+  "production_review":{
+    "log":"/Users/rikihernandez/.codex/sessions/2026/12/03/rollout-2026-12-03T11-11-40-01a23cac-ffdd-7851-bc1d-5fbd63924b81.jsonl",
+    "thread_id":"01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "original_chain":"Original successful R031.json FileChanges34876,34914,34921,34938,34964,34980,35008 independently replay to00982cf4.34938 changes layout only with parsed values independently equal;34980 empty diff changes no bytes. Failed exact-match attempts are not mutations.35006 uses fetched old-line context and a manually literal replacement;35008 completes it. Initial constructed-path image loop is not misrepresented as a narrow-helper observation.",
+    "final_path_replay":"Actual literal raw+decoded image call35040 and ImageView outputs35041/35042 precede35055 exact recorded-byte replay; final-path native Add35058/35057/exec-3ed9e081-6334-4ebe-8f1f-89c6293b2afa preserves identical00982cf4 bytes. Replaying recorded native bytes selects no new semantic groups; original path/history remain.",
+    "revision02":"Parent personally reopens historical image35241/call_0cd12225b3fa4f9ca14ec221ddbeecca, then native literal Update35247/call_837e7749bdf74ca2ad0b144570f45831. Actual completed FileChange35249/ordinal35248/exec-1d4fea54-8624-4768-8224-fffa7cda05b1 has only source_evidence_notes[0] replacement, success and empty stderr. Independently inspected exact call/diff/result and source delta. No semantic script generation, original-source edit, guard change or fabricated Claude receipt.",
+    "replay_exact":true,
+    "verify_codex_authorship":{"line":35249,"ordinal":35248,"turn_id":"01a25d53-511c-7262-9d61-eeb3cbd20883"}
+  },
+  "mechanical_validation":{
+    "annotation_sha256_verified":true,"objects":14,"passages":8,"spans":119,
+    "all_exact_span_text_matches":true,"all_twenty_two_span_extent_unions_match":true,
+    "actual_pinned_role_count":31,"validate_annotation_with_actual_roles":[],
+    "validate_operator_links":[],"rect_passage_leaks":[],"rect_selection_missing":[],
+    "selection_ink":[{"ref":"L1267:r1","original":48,"held":48,"missing":0,"outside":0},{"ref":"L1267:r2","original":351,"held":351,"missing":0,"outside":0},{"ref":"L1267:r3","original":788,"held":788,"missing":0,"outside":0}],
+    "qualification":"Raw serialized tail is counted only as preserved historical selection evidence. All checks read existing manually authored intervals; they neither choose semantic ownership nor establish expanded approval. Guarded integration remains a separate action."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R031-02/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R031-02/boxed-view.html",
+    "boxed_view_sha256":"698cabac8a9c9074e6d4f03af1b8bb8b6bfeb35d19b193fec809b2cc102bb074",
+    "boxed_screenshot_path":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R031-02/browser-p1.png",
+    "independent_boxed_render":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-codex-R031-02/independent-boxed.png",
+    "snapshot_assets":["request.json","native.png","native-decoded.png","operator-overlay.png","native.txt","native-rows.txt","native-decoded.txt","native-decoded-rows.txt","glyphs.json","decoded-glyphs.json","decoded-mapping.json","regions.json","operator-event.json","boxed-view-original.html","original-handlabels.png","historical-handlabels.json","historical-BINDING.json","historical-y9-reference-art-and-vocabulary.md"],
+    "relocation":"Only Gallery/image/data paths and visible review/hash metadata differ in relocated HTML. Original view bytes and exact02 source/data preserved; unchanged raw/decoded media and historical evidence copied byte-for-byte from independently verified01 snapshot.02 actual browser and independent render are fresh."
+  },
+  "next_action":"Guarded integration of only exact6d4bf661 revision02. Preserve01 rejection/snapshot, raw partial selection and both source-path production histories. No guard bypass, altered original evidence, physical-hover/runtime claim or corpus completion implied."
+}

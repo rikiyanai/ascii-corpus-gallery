@@ -1,0 +1,68 @@
+{
+  "request_id": "req-20261209-0130-H350",
+  "piece_id": "aahub-mlt:583e4e76dc7d1a4dc0e558e7fe7bbb9a:350",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/priority-01-portraits/583e4e76-0350.json",
+  "annotation_sha256": "f59d5d038146d4d6fe975beed21b857e343502e75bc66a6fff88679a9e154459",
+  "reviewed_at": "2026-12-09T00:56:36.568496+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Full30-row native/original no-selection overlay/original history approval board, all29objects/sixpassages/global fields/complete exact rows/spans/relations/operator evidence and three enlarged crops reviewed; revised p3 and review compared against immutable0129, exact relevant skill passages checked, fresh0130boxed screenshot personally opened.",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/583e4e76/0350.png",
+    "native_image_sha256": "3a21b6ab08f23c8d4beb8c4a106418cd7481ea63c9a7b618b551d34a96a5fbe3",
+    "full_native_original_overlay_and_approval_personally_viewed": true,
+    "crops_personally_viewed": [
+      "scratchpad/root/h350_head.png",
+      "scratchpad/root/h350_face.png",
+      "scratchpad/root/h350_low.png"
+    ],
+    "fresh_boxed_screenshot_personally_viewed": true,
+    "notes": [
+      "Hair/crown/temple/back and nape groups, shared fた eye cores with iris uncertainty, explicit nose bridge/base, cheek tone and ear, collar/cravat/badge and patterned coat reviewed directly.",
+      "History350/348 mark ambiguity and archive-caption-only identity are preserved. No new painting/photo registration or artist-process claim established."
+    ]
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "successful_native_replay_exact": true,
+    "source_calls": [
+      "toolu_01K8YcBTX4FoMVVQ3pRWK2nu",
+      "toolu_01DAs8BQgDM26bRV9pQ9UWFM",
+      "toolu_01DzxbHGv8pRPJr8U1mwgU1H",
+      "toolu_01CUwjsnMEbmCN19p7sFUJxP",
+      "toolu_01Mx6Cwm6FU3Ggg8cFQWXGGN",
+      "toolu_01CX3LiqTQEE3ccjTyaXfd89",
+      "toolu_01R56HHZavnBD5bxqkHXPYw1"
+    ],
+    "checks": [
+      "One successful native source Write plus6successful literal Edits replay exactly to requested0130bytes; all producing calls/results reviewed.",
+      "Full actual run/cell address displays and iv350.py/iv350b.py bodies/results inspected: manually typed intervals measured/displayed/coverage checked only. Revised helper separates temple/back/nape hair, ear and cheek tone; no semantic script editing found.",
+      "Full actual validator/source-id/bbox/duplicate-key/render commands and results inspected. Actual complete STATUS native Reads and successful image Read blocks verified. Candidate itself not imported; STATUS warnings triggered independent reinspection.",
+      "Full actual revalidation/render call toolu_01Uky3u6p6h46zEGF6DeuizE and successful results inspected. Source-aware operator-link validation independently repeated using actual reconciliation source_record IDs."
+    ]
+  },
+  "mechanical_validation": {
+    "annotation_sha256_verified": true,
+    "boxed_view_sha256_verified": true,
+    "validators": {
+      "annotation": [],
+      "operator_links_source_record_aware": []
+    },
+    "coverage": "699ink,0unowned/shared unrelated ink/child outside parent per actual checks; not visual acceptance."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0130-H350/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261209-0130-H350/boxed-view.html",
+    "boxed_view_sha256": "65050f9de0595286927161a997768112d6aa0609e4e5aeb7e2dac39feeda6112",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/H350-350-req0130.png",
+    "original_boxed_view_path": "docs/corpus-labelling-review-20261207/visible-annotations/H350-350.html"
+  },
+  "next_action": "Read decision; standalone guarded merge exactly0130. Preserve0129 rejection/snapshot and sources. Continue existing serial /goal with P140/P441/T50 manual technique enrichments and then remaining skill-priority corpus, one exact-hash review at a time. Batch completion is not corpus completion. Guards remain enabled; retired workers remain retired.",
+  "resolved": [
+    "p3 now explains distinct / j{ | {_ shapes continuing and turning one contour; the repeated-unit claim was removed and replaced with applicable joint-continuation and gesture-grouping skill passages. Collar repeated-fold discussion remains separately scoped.",
+    "Revised only p3 description and review. All objects/spans/bboxes/relations/operator evidence and other passages unchanged. Actual successful native rejection Read, face reinspection, source-skill lookup and three literal source Edits verified.",
+    "Hair field/locks/paper channels, unequal eye surrounds sharing fた, nose bridge/base, mouth/chin, cheek/ear/neck, collar/cravat/badge joins and coat weave/dense shoulder explained with specific glyphs and relevant skill. Genuine interpretive alternatives retained.350/348 mark ambiguity remains explicit; no painting registration or process inference."
+  ]
+}

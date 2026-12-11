@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261208-0071-T35",
+  "piece_id": "aahub-mlt:9636c2401facd04b90778f4bfea720c3:35",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/review-rect-09/9636c240-0035.json",
+  "annotation_sha256": "d5c19b0dddf1b79d47fd21803848f7bd6e63269171f53fa0e06911f896835f2d",
+  "reviewed_at": "2026-12-08T18:29:57.104739+00:00",
+  "reviewer": "Codex root, direct personal review",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "scope": "Exact static annotation interpretation, not a new operator art approval. Original GOOD ROOT EXAMPLE applies to selected root construction only, not crown/mascot/cup/tufts. Lower body versus pot, spiral tail versus small object, and tuft alternatives remain locally qualified. Recorded static dimensions establish no animation or scale-transition correspondence. Earlier worker assertions remain historical only.",
+  "resolved": [
+    "T35-D1: o8 is a span-free aggregate of32px round lower body o8a and16px spiral mark o8b, with local alternatives. Separate19px/two-row cup o12 combines visible steam ∬ above 旦. and prop.vessel identity. Globals and local-size prose updated. Existing cells and all passage span arrays preserved; original root selection untouched."
+  ],
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0035.png",
+    "native_image_sha256": "5d937ca98647eeb6a4109a3d662679c25cd6b05733957e9a332fba13be87e0f0",
+    "directly_viewed": "Personally viewed full422x304 native, original operator root box, fresh exact-hash boxed screenshots0070 and0071, and native cup6x crop. Read all16 complete rows, all29 final objects/exact spans and semantic fields, all6 passages, globals, links/relations/uncertainties and complete review history. For0071 read all changed fields and verified unchanged passage spans/operator links.",
+    "construction": "333px foliage field defines soft crown envelope over55px trunk and80px one-row root flare. Fifteen ground units have local sizes with two plausible tuft-run alternatives. Mascot ears/face,32px round lower body and16px spiral coexist with19px steaming cup; wavy upper glyph and cup/saucer glyph below cooperate across rows. Three-sided slanted mat is not a shadow. Inferred joins judged visually and qualified, not inferred from pixel gaps.",
+    "operator_scope": "Original event35 yes/empty note and exact GOOD ROOT EXAMPLE trailing space preserved. Rect[165,219,82,23], stored rows11-12 includes full root o4 and tuft o11t05, partial trunk row11 and first comma of o11t06. Physical selection and operator praise have distinct scopes; no broader approval transferred."
+  },
+  "production_review": {
+    "session": "b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+    "first_revision": "Native image Read18:20:27.062Z, complete rows18:20:28.163Z and full record18:20:30.522Z precede22 literal native Edits. In-memory replay from HEAD exactly reproduces0070 SHA. All producing Bash inspected: crop/Read, existing span and row11 coordinates, selection membership checks, validators/render/hash/wait. No semantic script writer/generator or agents.",
+    "correction": "Rejection Read18:26:48.323Z, enlarged native cup crop Read18:26:54.621Z and existing row12/13 coordinates precede11 literal native Edits18:27:54.740Z..18:28:17.893Z. Exact in-memory replay from frozen0070 matches approvedd5c19b0d SHA. Additional Bash only canonical-ID lookup, crop/coordinates, validators, render/hash and wait. No semantic script writer/generator or Agent/Task. All original ink cells retained."
+  },
+  "mechanical_validation": {
+    "validate_annotation": [],
+    "validate_operator_links": [],
+    "rect_passage_leaks": [],
+    "rect_selection_missing": [],
+    "ink_cells": 368,
+    "unowned_ink_cells": 0,
+    "non_ancestor_shared_cells": [],
+    "child_outside_parent": [],
+    "own_span_extent_differences": 0,
+    "meaning": "Consistency only; direct visual review determines correctness."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0071-T35/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0071-T35/boxed-view.html",
+    "boxed_view_sha256": "c12988c3f98fdf1cf568913ad1db4cc39127aa990cbb7d56ec613bbefb96e73d",
+    "original_boxed_view_path": "collections/aahub-analyses/corpus-labelling/media/9636c240/0035.operator-rects.png",
+    "boxed_screenshot_path": "docs/corpus-labelling-review-20261207/visible-annotations/T35-req0071.png",
+    "previous_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261208-0070-T35.json",
+    "analytical_native_crops": [
+      "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261208-0071-T35/native-cup-6x.png"
+    ]
+  },
+  "next_action": "Read decision, record approval with root-only scope, standalone guarded merge, continue existing serial /goal T36. Codex has parallel Muse CLI candidate reports at docs/corpus-labelling-review-20261207/muse-parallel-20261208/T36-candidate.md and T37-candidate.md. Read the relevant report as hypotheses; still personally inspect full native/complete rows and exact JSON, hand-edit literal corrections, submit one final hash and wait for Codex. Reports have explicitly incomplete source reads and unverified claims; do not copy/accept mechanically. Retired Claude workers stay retired; Muse workers only read/search with shell/writes disabled. Keep existing guards. Codex saves stable T35 and operational Muse/remote-session notes; active T36 stays unstaged."
+}

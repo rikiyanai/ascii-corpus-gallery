@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261210-reaffirm-forest75-0740-02",
+  "piece_id": "aahub-mlt:490d77b2635026ab95abd5fd8762aa72:75",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261208/root-queue-01/490d77b2-0075.json",
+  "annotation_sha256": "7ac546a0c73962b49a6a5e06d6469c2ab4d58b8cb72f02452c9f0b90423244ff",
+  "reviewed_at": "2026-12-10T17:30:33Z",
+  "review_time_source": "Actual clock.curr_time returned 2026-12-10 17:30:33 UTC immediately before this native administrative decision.",
+  "author": "Claude root b605988e-d6f0-4f92-b598-4b19d6d37a6f",
+  "reviewer": "Codex independent reviewer /root/author_hands_004",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "blocking_defects": [],
+  "administrative_reaffirmation": {
+    "prior_decision": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261210-0740-490d77b2-0075.json",
+    "prior_decision_sha256": "0a51057d8721bb734a07d29792c7100f707da7542b320a4223ca46f5245a1944",
+    "correction": "The prior independent acceptance incorrectly used status accepted. The reviewer directly read unchanged corpus_guard.py:442, which requires decision accept and literal status codex_review_approved. This decision corrects that receipt field through a new request and matching root snapshot; it does not alter source semantics, native image, boxed HTML, guard or historical decision.",
+    "unchanged_review": "The full independent0740 review is reaffirmed for identical20312-byte annotation and native/view bytes. It personally covered the complete native/overlay/legacy, all23 complete rows,8 objects,3 passages,55 spans,11 extents,6 relations, all source/operator/history/skill evidence and actual original Write plus11 successful native Edits replaying exactly. Its specific visual findings, limits and actual p2/p3/all browser call/result/image/AX evidence are preserved in the copied prior decision and evidence. No repeated image or browser inspection is newly claimed."
+  },
+  "independent_review": {
+    "agent_id": "/root/author_hands_004",
+    "thread_id": "01a2604e-753e-7b11-90e5-04d551306d78",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/10/rollout-2026-12-10T09-14-44-01a2604e-753e-7b11-90e5-04d551306d78.jsonl",
+    "separate_from_author": true
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/490d77b2/0075.png",
+    "native_image_sha256": "7a841b06cba9bd0008fbb3b08f199c63e74826b6958cf42313b4cf9ec230059d",
+    "fresh_boxed_view_path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-forest75-0740-02/boxed-view.html",
+    "fresh_boxed_view_sha256": "930ae66fb2c6a41c78e9d5d3f859fdfff3074741a1eaa99c7eed101e1d8738b5",
+    "annotation_hash_literal_present_in_snapshot_html": true,
+    "browser": "Original0740 actual fresh p2/p3/all emitted images, complete saved AX and call/results were personally inspected and byte-compared in the semantic review. Identical HTML/local assets copied here retain that evidence. Selected cards occluded right-side sites; separate all view was unobscured. Physical pointer-hover remains untested; no new browser exercise is claimed for this schema-only reaffirmation."
+  },
+  "evidence": {
+    "snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-forest75-0740-02",
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-forest75-0740-02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261210-reaffirm-forest75-0740-02/boxed-view.html",
+    "boxed_view_sha256": "930ae66fb2c6a41c78e9d5d3f859fdfff3074741a1eaa99c7eed101e1d8738b5",
+    "manifest": "files.sha256.json",
+    "manifest_sha256": "c509dff6e3bc73e44bf664a87befb806604e6138577449ff902d58a6995a75df",
+    "preservation": "67 files including66-entry manifest copy all exact semantic-review evidence and add the new request, original request, immutable prior acceptance and administrative explanation. Root boxed HTML contains the literal annotation hash; local native/region assets and Gallery target were checked."
+  },
+  "integration": "Exact-hash acceptance reaffirmed; original0740 acceptance and all prior rejections remain immutable. No source/canonical/guard/staging/commit change, tmux delivery, application ACK, author hook receipt or guarded merge is invented by this reviewer."
+}
