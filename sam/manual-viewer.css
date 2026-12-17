@@ -13,7 +13,8 @@
 .region-status{font:12px/1.4 system-ui!important;color:#596475;min-height:2.8em}
 .review-state{display:inline-block;font:600 12px/1.4 system-ui;padding:3px 7px;border-radius:5px;background:#e4f3e9;color:#205b35;vertical-align:middle}
 .review-state.pending{background:#fff0d7;color:#854500}
-#annotation-popover{position:fixed;z-index:10000;width:min(440px,calc(100vw - 24px));max-height:75vh;overflow:auto;box-sizing:border-box;background:#fff;color:#152236;border:1px solid #a9b7ca;border-radius:10px;box-shadow:0 8px 35px #10203040;padding:15px;font:13px/1.5 system-ui}
+#annotation-popover{position:fixed;z-index:10000;width:min(360px,calc(100vw - 24px));max-height:75vh;overflow:auto;box-sizing:border-box;background:#fff;color:#152236;border:1px solid #a9b7ca;border-radius:10px;box-shadow:0 8px 35px #10203040;padding:15px;font:13px/1.5 system-ui}
+#annotation-popover.inline-inspector{position:relative;left:auto;top:auto;width:100%;max-height:50vh;margin:12px 0;box-shadow:none}
 #annotation-popover[hidden]{display:none}
 #annotation-popover h2{font-size:16px;margin:7px 0}
 #annotation-popover p{font-size:13px;margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}

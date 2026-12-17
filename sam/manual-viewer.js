@@ -93,11 +93,25 @@
     if (!popover.contains(event.target) && !event.target.closest('.annotation-card')) close();
   });
   function place(clientX, clientY) {
+    const stage = active?.stage;
+    if (!stage) return;
+    popover.classList.remove('inline-inspector');
+    document.body.append(popover);
+    const image = stage.getBoundingClientRect();
     const gap = 16, width = popover.offsetWidth, height = popover.offsetHeight;
-    const right = clientX + gap;
-    const left = right + width <= window.innerWidth - 12 ? right : clientX - width - gap;
-    popover.style.left = Math.max(12, Math.min(left, window.innerWidth - width - 12)) + 'px';
-    popover.style.top = Math.max(12, Math.min(clientY + gap, window.innerHeight - height - 12)) + 'px';
+    let left;
+    if (image.right + gap + width <= window.innerWidth - 12) left = image.right + gap;
+    else if (image.left - gap - width >= 12) left = image.left - gap - width;
+    else {
+      // Narrow screens get a panel in document flow, below the artwork.
+      // The active image and its exact highlights are never under the panel.
+      popover.classList.add('inline-inspector');
+      popover.style.left = popover.style.top = '';
+      stage.insertAdjacentElement('afterend', popover);
+      return;
+    }
+    popover.style.left = left + 'px';
+    popover.style.top = Math.max(12, Math.min(image.top, window.innerHeight - height - 12)) + 'px';
   }
 
   function renderInfo(controller, region, matches) {
@@ -171,6 +185,7 @@
     const picker = card.querySelector('.region-picker'), toggle = card.querySelector('.show-boxes');
     const status = card.querySelector('.region-status');
     const controller = {
+      stage,
       data: null, pending: null, current: null, allBoxes: false, lastPointer: null,
       async load() {
         if (this.data) return this.data;
