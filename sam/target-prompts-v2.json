@@ -1,0 +1,39 @@
+{
+  "schema": "aa.sam_prompt_plan.v2",
+  "status": "queued_supplement_not_yet_executed",
+  "purpose": "Additional cross-category model queries for every available saved reference image; never accepted labels.",
+  "additional_global_prompts": ["gun", "fish", "statue", "tree", "grass", "building", "fire", "explosion"],
+  "additional_category_prompts": {
+    "魚類": ["fin", "tail"],
+    "軍事兵器（ドイツ）": ["tank", "barrel"],
+    "鉄道背景": ["railway track", "railway station"],
+    "JR・国鉄": ["carriage", "window"],
+    "民鉄・公営（近畿以西）・その他": ["carriage", "window"],
+    "民鉄・公営（中部以東）": ["carriage", "window"],
+    "架空車両": ["carriage", "window"],
+    "神具・仏具・民芸品・像": ["robe", "drapery"],
+    "食器・調理器具": ["bowl", "plate", "cup", "bottle", "pot", "spoon", "fork", "knife"],
+    "その他植物": ["leaf", "stem", "flower"],
+    "花": ["flower", "leaf", "stem"],
+    "地形（森林）": ["leaf", "trunk", "branch"],
+    "地形（木・草原・荒野・砂漠・地割れ・クレーター）": ["hill", "rock"],
+    "地形（山・鉱山・桟道）": ["mountain", "rock", "bridge"],
+    "地形（川・川岸・湖・沼・滝）": ["water", "river", "waterfall"],
+    "地形（洞窟）": ["rock", "cave"],
+    "犬": ["dog", "paw", "tail"],
+    "奇蹄類（ウマ目）": ["horse", "hoof"],
+    "ロボット02（パーツ）": ["robot", "joint"],
+    "爆発・煙": ["debris"],
+    "煙草": ["cigarette"],
+    "バリア・六角形エフェクト": ["hexagon", "shield"],
+    "手・腕03（攻撃・技・負傷・特殊な手）": ["fist", "palm", "knuckle"]
+  },
+  "policy": {
+    "apply_global_additions_to_every_available_scope_image": true,
+    "category_is_only_a_query_hint": true,
+    "skip_queries_already_executed_or_queued_for_that_record": true,
+    "input_is_rendered_image_not_glyph_text": true,
+    "canonical_annotation_writes": false,
+    "captions_and_skill_explanations_are_not_generated_by_sam": true
+  }
+}
