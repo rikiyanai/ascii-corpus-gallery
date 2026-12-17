@@ -1,0 +1,33 @@
+{
+  "schema": "aa.sam_prompt_plan.v1",
+  "purpose": "Cross-category model proposals from rendered images; these are query targets, not asserted labels.",
+  "global_prompts": [
+    "hand", "finger", "person", "face", "arm",
+    "smoke", "cloud", "train", "machine", "wheel",
+    "cylinder", "sphere", "circle", "clothing"
+  ],
+  "category_additions": {
+    "野菜・果物": ["vegetable", "fruit", "leaf", "stem"],
+    "地形（海・砂浜・島）": ["wave", "rock", "boat", "beach"],
+    "地形（木・草原・荒野）": ["tree", "grass", "hill", "rock"],
+    "人間・モブ11（フード）": ["hood", "robe", "cloak"],
+    "宗教施設（教会・その他）": ["building", "arch", "column", "statue"],
+    "実在人物パロディ歌手・ミュージシャン": ["head", "hair", "microphone"]
+  },
+  "policy": {
+    "global_prompts_apply_to_every_image": true,
+    "category_is_a_hint_not_a_gate": true,
+    "category_additions_use_exact_saved_category_names": true,
+    "do_not_send_txt_or_glyph_strings_to_sam": true,
+    "preserve_original_image_and_actual_model_input": true,
+    "empty_result": "no_detection; never evidence that the depicted feature is absent",
+    "output_status": "unreviewed_model_proposal",
+    "canonical_annotation_writes": false
+  },
+  "calibration": {
+    "completed_pilot": "Three rendered images, five text queries; all five returned zero masks at the existing 0.5 output threshold.",
+    "next_comparison": "Compare short prompts with drawing-specific wording and inspect lower-threshold proposals before large-scale inference.",
+    "confidence_is_not_acceptance": true,
+    "captioning": "SAM supplies prompt-conditioned localization. Object discovery, captions, glyph construction explanations and skill links require a separate interpretation stage."
+  }
+}
