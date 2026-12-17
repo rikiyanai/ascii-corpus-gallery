@@ -1,0 +1,15 @@
+{
+  "schema": "aa.sam_prompt_plan.v3",
+  "status": "queued_not_yet_executed",
+  "additional_global_prompts": ["eye", "nose", "mouth", "ear", "eyebrow", "hair", "teeth", "leg", "foot", "elbow", "knee", "wrist", "shoulder", "ankle", "palm", "fist", "thumb", "fingertip", "open hand", "clenched fist", "bird", "dog", "cat", "fish", "horse", "insect", "wing", "beak", "paw", "tail", "horn", "fin", "tree", "flower", "leaf", "branch", "tree trunk", "grass", "root", "gun", "gun barrel", "gear", "pipe", "tire", "axle", "train carriage", "railway track", "bottle", "cup", "bowl", "ball", "ring", "dome", "column", "sleeve", "hood", "robe", "cloak", "draped cloth", "skirt", "rock", "mountain", "wave", "fire", "explosion", "smoke plume", "waterfall", "statue", "arch", "window", "door", "roof", "stairs", "bridge", "human eye"],
+  "first_additions": ["eye", "nose", "mouth", "ear", "leg", "foot", "bird", "dog", "cat", "fish", "tree", "flower", "leaf", "gun", "statue", "fire", "explosion", "bottle"],
+  "policy": {
+    "all_prompts_on_every_scope_image_including_previously_processed": true,
+    "deduplicate_exact_queries_already_saved_or_queued": true,
+    "category_is_only_a_query_hint": true,
+    "input_is_rendered_image": true,
+    "anatomical_identity_pose_and_fingers_are_tentative": true,
+    "canonical_annotation_writes": false,
+    "wording_comparison": "eye / human eye and hand / open hand are separate model queries; visual comparison remains pending until actual outputs exist"
+  }
+}
