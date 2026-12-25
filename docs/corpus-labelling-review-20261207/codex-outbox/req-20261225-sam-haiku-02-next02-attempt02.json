@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261225-sam-haiku-02-next02-attempt02",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:42",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/haiku-02-next02/annotation.json",
+  "annotation_sha256": "511141d8b9d0087cc95165cd79526a0132e7ac02a3e46f7b9a8741263ec968aa",
+  "author": "Claude Sonnet high-effort continuation of original Haiku author session",
+  "author_session_id": "b79af63b-5dfb-418d-8a71-4b2a9baecadb",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T04:43:01.070262+00:00",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-02-next02-attempt02/independent-review.md",
+    "report_sha256": "f5a6e188f6403739006194fffc7f426b6d84f59d121277a8e7b14f05b875cb8c",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-02-next02-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-02-next02-attempt02/boxed-view.html",
+    "boxed_view_sha256": "93630da08e9754aa8b997f3ec7a9bc110bea29ab4f5d6752620955f11fd88259",
+    "boxed_png_sha256": "1218a62ed8df0392e4f6530c669f3285bf7e5702bba77e7dad94c608ad8ca75b"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/af2d0567/0042.png",
+    "native_image_sha256": "6c8b93508f857f312c17226a7bc1c0d84870c9d34005a11f64aa73f3f5ce9696",
+    "full_native_and_operator_overlay_viewed_by": ["/root/review_sonnet_120_132", "Codex root"],
+    "complete_rows_reviewed": 5,
+    "objects_reviewed": 3,
+    "passages_reviewed": 4,
+    "all_fields_spans_labels_relations_personally_reviewed_by": ["/root/review_sonnet_120_132", "Codex root"],
+    "root_review_scope": "Full native/overlay, entire exact annotation and all five rows personally read; both positive SAM overlays, fresh exact-hash boxed PNG, original verdict236 and complete independent review personally inspected.",
+    "browser_limit": "Fresh boxed PNG inspected; no new live hover or phone interaction claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "b79af63b-5dfb-418d-8a71-4b2a9baecadb",
+    "history": "All three actual logs replayed: initial Haiku, Haiku repair, then Sonnet upgrade. Old rejected and pre-switch bytes remain distinct and preserved.",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-02-next02-attempt02/production-replay.json",
+    "production_replay_sha256": "4e561c6929cc16f01ca854bce0854fdba5a3eedf19bc0dd91465694e70797964",
+    "Sonnet_native_png_Read_call_result": [14, 53],
+    "Sonnet_annotation_Write_call_result": [638, 646],
+    "Sonnet_annotation_Edits_call_result": [[654, 662], [657, 670]],
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false
+  },
+  "findings": "The multi-row gamma/cap/right turn over left ゝ and right ノ return, stalk tuft with central paper slot, qualified lower root-tip course, and isolated margin periods are supported. Exact occurrence-level skill comparisons are present. All12 stored spans, boxes, vocabulary, note link and relations validate. All three SAM proposals are correctly kept as false positives; zero-size period points are not circles.",
+  "source_approval_boundary": "Original whole-entry yes and exact note YES LOD EXMAPEL with its trailing space are preserved at L236:note, with no rectangles or invented rationale. The heading is a source clue, and the grass callout is metadata. No same-subject scale series or tested transition was inspected.",
+  "limits": "Exact static interpretation only; species, tuft identity and root-tip alternative remain qualified. No artist-process, removal, photograph, animation, measured LOD-series or runtime proof."
+}

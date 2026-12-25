@@ -1,0 +1,50 @@
+{
+  "request_id": "req-20261225-sam-haiku-01-next03-attempt01",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:48",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/haiku-01-next03/annotation.json",
+  "annotation_sha256": "1a34a7a7967b295877938151c72ded3aa6fade9be41332a400fafbd4aef6f4eb",
+  "author": "Claude Sonnet high-effort rewrite in original Haiku session",
+  "author_session_id": "0f7d9e78-ad13-49e6-9cba-1dc6d3057532",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T04:47:48.355619+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-01-next03-attempt01/REVIEW.md",
+    "report_sha256": "7e3967eb9c2b54fb783c37c60c9b6fad6566ebaa665348a1c8c71f0cb8eb01d1",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-01-next03-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-01-next03-attempt01/boxed-view.html",
+    "boxed_view_sha256": "dbbe8ba762b2bd7ef0695340e49c7c21117ba3bebc52d227e18366295b8bc1c5"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/af2d0567/0048.png",
+    "native_image_sha256": "32529b6c2d26abf1b8ff448a024c82a9dc0f8bd212629bf94d3bd51933426129",
+    "full_native_and_operator_overlay_viewed_by": ["/root/review_church73_new", "Codex root"],
+    "complete_rows_reviewed": 10,
+    "objects_reviewed": 5,
+    "passages_reviewed": 10,
+    "all_fields_spans_labels_relations_personally_reviewed_by": ["/root/review_church73_new", "Codex root"],
+    "root_review_scope": "Full current annotation and all10 exact rows, full native/overlay, object and passage boxed PNGs, original verdict242, original preceding heading47 and complete independent review personally inspected. The initially truncated o3/o4/o5 output was separately reread in full.",
+    "browser_limit": "Fresh selected-cell boxed PNGs viewed; no new live hover or phone verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "0f7d9e78-ad13-49e6-9cba-1dc6d3057532",
+    "production_audit": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-01-next03-attempt01/production-audit.json",
+    "production_audit_sha256": "f2debc83db54067292393be34c2cee8e7b63dc0131fe530ed774862036e429e7",
+    "Sonnet_native_png_Read_call_result": [11, 30],
+    "Sonnet_annotation_Write_call_result": [688, 695],
+    "Sonnet_annotation_Edit_count": 0,
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "prior_Haiku_phase_preserved": true,
+    "scripted_semantic_generation_found": false
+  },
+  "findings": "The squat ribbed fruit, short capped stem, broad centre and narrower side lobes, changing outer flanks, scalloped lower returns, bounded colon fill and protected paper are supported by actual neighboring-row glyphs. All115 spans, boxes, sizes, vocabulary and note links pass. P5/P6 carry an explicit paired comparison; p7's shared termination is not promoted to measured split-ink proof. All18 SAM outputs are empty, not absence evidence.",
+  "source_approval_boundary": "Original whole-entry yes plus exact BAD DOT USE note with trailing space and no rectangles remain mixed. No regional approval or rejection is invented, and annotation acceptance does not endorse the criticized dot use as a style target. Secondary skill/Y9 copies are not additional operator decisions.",
+  "limits": "Static source-bound interpretation only. Species and some early-rib/stem readings remain qualified. No measured ink contact, lighting, artist-process, removal, scale-series, animation or runtime proof."
+}

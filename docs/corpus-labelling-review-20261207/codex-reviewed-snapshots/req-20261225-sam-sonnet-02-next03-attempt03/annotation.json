@@ -1,0 +1,787 @@
+{
+ "schema": "aa.corpus_labelling.annotation.v1",
+ "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:121",
+ "aliases": ["operator-curve-crop-03", "03 — γ⌒ヽ'´ cap over {　　　 } brace sides (church 121)", "church aa[121]", "operator crop 03 (rows 2–3)"],
+ "locator": {
+  "collection": "aahub-mlt",
+  "page": "2f0353dc8e23bde120d1c050746f937c",
+  "index": 121,
+  "entry": "aa[121].value",
+  "page_url": "https://aahub.org/mlt/2f0353dc8e23bde120d1c050746f937c",
+  "page_name": "宗教施設（教会・その他）",
+  "page_path": "汎用AA/背景・風景/店舗・施設/宗教施設（教会・その他）",
+  "source_file": "collections/aahub-mlt/2f/2f0353dc8e23bde120d1c050746f937c.json.gz",
+  "source_file_sha256": "bb7373264e8c33236eacbaef381c21df9074b2dd857d5ddefa7ab34732d1fa78"
+ },
+ "native": {
+  "text_sha256_of_value": "0258857b05f4ecee2a58928f748c21445647763ec366dbdab6758fffab2c31e6",
+  "rows": 26,
+  "codepoints": 3037,
+  "native_text": "available",
+  "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+  "decoded_view": "identical_to_raw"
+ },
+ "native_sha256": "0258857b05f4ecee2a58928f748c21445647763ec366dbdab6758fffab2c31e6",
+ "text_sha256": null,
+ "media": {
+  "png": "media/2f0353dc/0121.png",
+  "png_sha256": "de44f9961d688810e33d7d410ec1176f4dc1f2e1a7e7f96b95105ea0f0bc76fc",
+  "txt": "media/2f0353dc/0121.txt",
+  "txt_sha256": "0258857b05f4ecee2a58928f748c21445647763ec366dbdab6758fffab2c31e6",
+  "rows_txt": "media/2f0353dc/0121.rows.txt",
+  "rows_txt_sha256": "9bab55bc333f79431d67cfce1dbc6ac08500b465ad26835512b1128213ebc6a9",
+  "glyphs": "media/2f0353dc/0121.glyphs.json",
+  "glyphs_sha256": "0af8e0419ab28502cd26e9ea546a9c334333ce19731463479cd2ec3b8f71b7e1",
+  "operator_overlay": "media/2f0353dc/0121.operator-rects.png",
+  "operator_overlay_sha256": "b543a4f12812dfc640535b2ab30843745ce8bbe29702ae44c6b3824362255430"
+ },
+ "render_recipe": {
+  "font": "collections/aahub/Saitamaar.ttf",
+  "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+  "px": 16,
+  "line_px": 18,
+  "pad_px": 8,
+  "advances": "PIL ImageFont.getlength per codepoint, float pen",
+  "y": "PAD + row*LINE + 1, anchor la",
+  "ink": "#111 on white",
+  "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+ },
+ "provenance": {
+  "assertion_status": "visually_inspected_interpretation",
+  "annotator": "Claude Sonnet 5.6 (claude-sonnet-5-6), job sonnet-02-next03, session 96f441f6-1f78-48c7-a990-75eedf435d4c",
+  "batch": "batch03",
+  "date": "2026-12-24",
+  "sources": [
+   "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/sonnet-02-next03/original-reconciliation.json",
+   "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/sonnet-02-next03/original-glyph-geometry-readable.json",
+   "docs/corpus-labelling-review-20261207/sam31-20261216/batch03/queue-020/source.json",
+   "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/sonnet-02-next03/queries.json",
+   "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02-next03/INTERVALS.md"
+  ],
+  "crops": "No new crops made. Operator crop-03.png was opened as source evidence.",
+  "authority": "semantic readings are interpretations; operator selections are linked in operator_links and remain the only operator judgments",
+  "exposure": "The author opened an earlier root annotation of this source (continuation-20261208/priority-01-skill/2f0353dc-0121.json) before choosing intervals. Its regions and spans were not copied, but independence from it cannot be claimed."
+ },
+ "inspected": {
+  "media_viewed": ["png", "operator_overlay", "rows_txt", "txt", "sam_q03_overlay", "original_glyph_geometry_readable (selected rows and endpoints, not every line)"],
+  "crops": ["unicode-glyph-morphology-explorer/assets/glyphs/contextual/operator-constructions/crop-03.png"],
+  "native_text_checked": true
+ },
+ "native_size": {"rows": 26, "width_px": 806, "height_px": 484, "occupied_rows": [0, 25], "ink_bbox_px": null},
+ "whole_picture": {
+  "caption": "A mirrored hall of worship seen along its axis. Thick curved bands come down from the upper sides and meet in low nested courses around a small γ⌒ヽ'´ crown with straight lines beneath it. Columns, arched windows and smaller arches recede on both sides. A row of panelled bays with a small altar-like stand crosses the middle, and a dotted aisle runs to the front between railings and floor bands. Row 0 names it 聖堂 (sanctuary).",
+  "subjects": ["architecture > sanctuary interior", "architecture > domed or vaulted ceiling", "architecture > columns", "architecture > arched windows", "architecture > altar-like stand", "architecture > aisle"],
+  "subjects_canonical": ["architecture.building.church"],
+  "view": {"projection": "perspective", "framing": "full interior, looking ahead and up", "orientation": "frontal", "setting": "interior", "notes": "Perspective is read from the smaller arches toward the centre and the aisle edges that spread toward the bottom. No vanishing point or camera was measured."},
+  "medium": "proportional Japanese AA (Saitamaar)",
+  "composition": "Heading on row 0. Left and right halves mirror each other about x of roughly 405. The ceiling structure fills rows 1-13, side columns and windows rows 1-16, panelled bays rows 16-20, floor and aisle rows 21-25.",
+  "tone": "Colon stipple on the upper walls and in the column shafts, i:i: hatching in the lower side panels, a .: and : dot field on the aisle, flat 三 二 ￣ bands on the floor.",
+  "negative_space": "Open paper separates the thick bands from the inner lines and keeps the centre light.",
+  "lod": "26 rows, 806 px wide.",
+  "page_heading_or_caption_text": "相州戦神館學園 八命陣（聖堂）",
+  "page_section": "汎用AA/背景・風景/店舗・施設/宗教施設（教会・その他）",
+  "page_callout": null,
+  "source_notes": "Row 0 and the page category support the church reading; the forms alone show a symmetrical interior. Role entry sa-church121-brace-oculus (agent_reviewed_interpretation, not an operator note) gives rows 2-5 one-based, x 290-520, roles rim_cap, flank, contact_junction. Some source records carry native text_sha256 0a82bca5ebc665cf56c0cde77d2e65ac78c60ce4ad43c8218ba00845d132e38d beside raw 0258857b05f4ecee2a58928f748c21445647763ec366dbdab6758fffab2c31e6; this record uses the raw hash."
+ },
+ "objects": [
+  {"oid": "o1", "label": "heading naming the sanctuary", "canonical": "lettering.title", "part_of": null, "bbox_px": [8, 8, 221, 26], "rows": [0, 0], "size": {"rows": 1, "width_px": 213}, "view": "raw",
+   "spans": [{"row": 0, "col0": 0, "col1": 15, "text": "相州戦神館學園 八命陣（聖堂）"}],
+   "description": "Heading text above the drawing.", "uncertain": false},
+
+  {"oid": "o2", "label": "upper left wall with stepped courses", "canonical": "architecture.wall", "part_of": null, "bbox_px": [8, 26, 188, 224], "rows": [1, 11], "size": {"rows": 11, "width_px": 180}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 0, "col1": 21, "text": ": : : ≧s｡/:::::::::::"},
+    {"row": 2, "col0": 0, "col1": 22, "text": ": : : : : : : : :≧s｡.,"},
+    {"row": 3, "col0": 0, "col1": 32, "text": ": : : : : : : : : : : : : ::≧s｡」"},
+    {"row": 4, "col0": 0, "col1": 32, "text": "＾^'=-　_: : : : : : : : : : : : ＼"},
+    {"row": 5, "col0": 0, "col1": 13, "text": ": : : : : : :"},
+    {"row": 5, "col0": 21, "col1": 29, "text": ": : : :＼"},
+    {"row": 6, "col0": 0, "col1": 12, "text": ": : : : : ::"},
+    {"row": 7, "col0": 0, "col1": 8, "text": ": : : ::"},
+    {"row": 8, "col0": 0, "col1": 5, "text": ": : :"},
+    {"row": 9, "col0": 0, "col1": 3, "text": ":::"},
+    {"row": 10, "col0": 0, "col1": 1, "text": ":"},
+    {"row": 11, "col0": 0, "col1": 2, "text": "::"}
+   ],
+   "description": "Colon field whose right edge steps down toward the centre through ≧s｡, ≧s｡」 and ＼. The stipple shortens row by row from row 5 until only :: remains on row 11, leaving paper above the window.", "uncertain": false},
+
+  {"oid": "o3", "label": "upper right wall with stepped courses", "canonical": "architecture.wall", "part_of": null, "bbox_px": [606, 26, 797, 206], "rows": [1, 10], "size": {"rows": 10, "width_px": 191}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 109, "col1": 115, "text": "_」L斗r≦"},
+    {"row": 2, "col0": 102, "col1": 124, "text": "｡s≦: : : : : : : : : :"},
+    {"row": 3, "col0": 87, "col1": 119, "text": ",.｡o≦: : : : : : : : : : : : : :"},
+    {"row": 4, "col0": 82, "col1": 114, "text": ": : : : : : : : : : : : :_,.　-=≦"},
+    {"row": 5, "col0": 72, "col1": 108, "text": ": : : : _: : -‐ェ≡'\"~: : : : : ::::::"},
+    {"row": 6, "col0": 81, "col1": 89, "text": ": : ,.｡o"},
+    {"row": 6, "col0": 104, "col1": 118, "text": ": : : : ::::::"},
+    {"row": 7, "col0": 105, "col1": 116, "text": ": : : : :::"},
+    {"row": 8, "col0": 114, "col1": 122, "text": ": : : ::"},
+    {"row": 9, "col0": 116, "col1": 123, "text": ": : : :"},
+    {"row": 10, "col0": 119, "col1": 124, "text": ": : :"}
+   ],
+   "description": "Mirror of o2 with ｡s≦ and ,.｡o≦ courses sloping down toward the centre and a stipple that thins to paper by row 10.", "uncertain": false},
+
+  {"oid": "o4", "label": "left near column with capital and base", "canonical": "architecture", "part_of": null, "bbox_px": [59, 98, 159, 296], "rows": [5, 15], "size": {"rows": 11, "width_px": 100}, "view": "raw",
+   "spans": [
+    {"row": 5, "col0": 13, "col1": 21, "text": "￣弋二f:┬s｡"},
+    {"row": 6, "col0": 15, "col1": 23, "text": "|:::::il"},
+    {"row": 7, "col0": 13, "col1": 21, "text": "|:::::i|"},
+    {"row": 8, "col0": 11, "col1": 19, "text": "|:::::i|"},
+    {"row": 9, "col0": 11, "col1": 19, "text": "|:::::i|"},
+    {"row": 10, "col0": 9, "col1": 17, "text": "|:::::i|"},
+    {"row": 11, "col0": 8, "col1": 16, "text": "|:::::i|"},
+    {"row": 12, "col0": 8, "col1": 16, "text": "|:::::ｉ圦"},
+    {"row": 13, "col0": 16, "col1": 24, "text": "|:::::i|"},
+    {"row": 14, "col0": 13, "col1": 21, "text": "|:::::i|"},
+    {"row": 15, "col0": 8, "col1": 21, "text": "|:::jI斗r‐‐=ﾐ|"}
+   ],
+   "description": "A shaft drawn by one repeated |:::::i| word at the same x (81 to 106) under a ￣弋二f:┬s｡ capital, spreading into a jI斗r‐‐=ﾐ base on row 15. Codepoint columns differ row to row because the text to the left changes width.", "uncertain": false},
+
+  {"oid": "o5", "label": "right near column with capital", "canonical": "architecture", "part_of": null, "bbox_px": [696, 116, 727, 296], "rows": [6, 15], "size": {"rows": 10, "width_px": 31}, "view": "raw",
+   "spans": [
+    {"row": 6, "col0": 99, "col1": 102, "text": "{＿}"},
+    {"row": 7, "col0": 95, "col1": 102, "text": "|:::::|"},
+    {"row": 8, "col0": 103, "col1": 110, "text": "|:::::|"},
+    {"row": 9, "col0": 104, "col1": 111, "text": "|:::::|"},
+    {"row": 10, "col0": 107, "col1": 114, "text": "|:::::|"},
+    {"row": 11, "col0": 100, "col1": 107, "text": "|:::::|"},
+    {"row": 12, "col0": 97, "col1": 104, "text": "|:::::|"},
+    {"row": 13, "col0": 113, "col1": 122, "text": "|:::::|:|"},
+    {"row": 14, "col0": 107, "col1": 116, "text": "|:::::|:|"},
+    {"row": 15, "col0": 98, "col1": 106, "text": "|:::::|」"}
+   ],
+   "description": "Mirror shaft: |:::::| repeated at x 696 under a {＿} capital, closing with 」 on row 15.", "uncertain": false},
+
+  {"oid": "o6", "label": "left farther pier", "canonical": "architecture", "part_of": null, "bbox_px": [103, 26, 204, 296], "rows": [1, 15], "size": {"rows": 15, "width_px": 101}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 21, "col1": 37, "text": "| | | :|:::ｉ| i|"},
+    {"row": 2, "col0": 22, "col1": 34, "text": "| | :|　ｉ| i|"},
+    {"row": 3, "col0": 33, "col1": 35, "text": "i|"},
+    {"row": 6, "col0": 23, "col1": 35, "text": ": : |　「^'ト.．"},
+    {"row": 7, "col0": 21, "col1": 35, "text": ": : |　'. 弋ﾆ〕ト．"},
+    {"row": 8, "col0": 19, "col1": 36, "text": ": : {　 ', :| : i|"},
+    {"row": 9, "col0": 19, "col1": 35, "text": "',: :',　 Ⅵ::::i|"},
+    {"row": 10, "col0": 18, "col1": 35, "text": "',: :',　 ',| : i|"},
+    {"row": 11, "col0": 16, "col1": 30, "text": "', V:ﾊ　 | : i|"},
+    {"row": 12, "col0": 16, "col1": 26, "text": "／＼ | : i|/"},
+    {"row": 13, "col0": 25, "col1": 35, "text": "/ ／ヽヽ:::i|"},
+    {"row": 14, "col0": 22, "col1": 38, "text": "| {::::::::::| Ⅵ"},
+    {"row": 15, "col0": 22, "col1": 26, "text": "|i|/"}
+   ],
+   "description": "Upright strokes and filled strips between the near column and the slants. The right edge i| holds x 174-181 from row 8 to row 13 while the fill changes. 「^'ト and 弋ﾆ〕ト on rows 6-7 make a capital that reaches right of that edge. Rows 1-3 carry the uprights into the ceiling.", "uncertain": true, "alternatives": ["several narrow colonnettes rather than one pier"]},
+
+  {"oid": "o7", "label": "right farther pier", "canonical": "architecture", "part_of": null, "bbox_px": [612, 26, 700, 296], "rows": [1, 15], "size": {"rows": 15, "width_px": 88}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 91, "col1": 107, "text": ",j{　|　 | :|: | |"},
+    {"row": 2, "col0": 90, "col1": 102, "text": "∥　|　 | :|: |"},
+    {"row": 6, "col0": 89, "col1": 98, "text": "「 {　l : |"},
+    {"row": 7, "col0": 79, "col1": 94, "text": "{￣_,} l{　ｌ :::|"},
+    {"row": 8, "col0": 87, "col1": 102, "text": "i|￣ | j{　l : :|"},
+    {"row": 9, "col0": 84, "col1": 103, "text": "i|:::::::|∥ l : ::|"},
+    {"row": 10, "col0": 87, "col1": 106, "text": "i|:::::::|/　; : : |"},
+    {"row": 11, "col0": 81, "col1": 99, "text": "i|:::::::|　/: : /|"},
+    {"row": 12, "col0": 80, "col1": 96, "text": "i|:::::::|/^ヽ//|"},
+    {"row": 13, "col0": 98, "col1": 112, "text": "i|::::::/ /ヽ Ⅵ"},
+    {"row": 14, "col0": 88, "col1": 106, "text": "i|:::/ /::::: }　l|"},
+    {"row": 15, "col0": 84, "col1": 97, "text": "i|:::|_」ィ≠ミ_|"}
+   ],
+   "description": "Mirror of o6: left edge i| at x 612 from row 8, a {￣_,} capital on row 7, filled face narrowing on rows 13-14 into a base on row 15. Not a glyph-for-glyph copy of the left side.", "uncertain": true, "alternatives": ["several narrow colonnettes rather than one pier"]},
+
+  {"oid": "o8", "label": "left arched window or niche", "canonical": "architecture.opening", "part_of": null, "bbox_px": [8, 206, 96, 314], "rows": [11, 16], "size": {"rows": 6, "width_px": 88}, "view": "raw",
+   "spans": [
+    {"row": 11, "col0": 3, "col1": 6, "text": "／＾＼"},
+    {"row": 12, "col0": 0, "col1": 7, "text": "./　ｨ癶　ヽ"},
+    {"row": 13, "col0": 0, "col1": 15, "text": "{　/::::::::',　}"},
+    {"row": 14, "col0": 0, "col1": 13, "text": "|- |＿::: |　|:"},
+    {"row": 15, "col0": 0, "col1": 7, "text": ",. ┴┴=ミ"},
+    {"row": 16, "col0": 0, "col1": 9, "text": "｡s≦≧s｡｀ヽ/"}
+   ],
+   "description": "Pointed head ／＾＼ with a ｨ癶 inner crest, filled pane, jambs and a ┴┴=ミ sill over a ≦≧ footing.", "uncertain": true, "alternatives": ["window", "statue niche"]},
+
+  {"oid": "o9", "label": "right arched window or niche", "canonical": "architecture.opening", "part_of": null, "bbox_px": [693, 206, 798, 314], "rows": [11, 16], "size": {"rows": 6, "width_px": 105}, "view": "raw",
+   "spans": [
+    {"row": 11, "col0": 109, "col1": 112, "text": "／^＼"},
+    {"row": 12, "col0": 105, "col1": 112, "text": "/　,ｨ癶 ヽ"},
+    {"row": 13, "col0": 123, "col1": 135, "text": "/::::::::}　}"},
+    {"row": 14, "col0": 117, "col1": 130, "text": "{:::::::::廴|_"},
+    {"row": 15, "col0": 107, "col1": 113, "text": "ﾉ⌒⌒ヽ､`"},
+    {"row": 16, "col0": 91, "col1": 101, "text": "｀ヽ／,｡o≦≧s｡"}
+   ],
+   "description": "Mirror of o8, with the sill spelled ﾉ⌒⌒ヽ､ rather than ┴┴.", "uncertain": true, "alternatives": ["window", "statue niche"]},
+
+  {"oid": "o10", "label": "left receding arches", "canonical": "architecture.arcade", "part_of": null, "bbox_px": [191, 224, 338, 296], "rows": [12, 15], "size": {"rows": 4, "width_px": 147}, "view": "raw",
+   "spans": [
+    {"row": 12, "col0": 29, "col1": 31, "text": ",癶"},
+    {"row": 13, "col0": 38, "col1": 54, "text": "ｨ癶 ＼＼ 〉 }::::::＼"},
+    {"row": 14, "col0": 39, "col1": 55, "text": "／ ,ハ ヽ∨/_／ヽ: : }"},
+    {"row": 15, "col0": 27, "col1": 49, "text": "{　{:::: }　| |/:| |/＼∨／"}
+   ],
+   "description": "Smaller ｨ癶 and ,ハ heads over filled panes, stepping toward the centre. The number of separate arches is not settled.", "uncertain": true},
+
+  {"oid": "o11", "label": "right receding arches", "canonical": "architecture.arcade", "part_of": null, "bbox_px": [473, 224, 612, 296], "rows": [12, 15], "size": {"rows": 4, "width_px": 139}, "view": "raw",
+   "spans": [
+    {"row": 12, "col0": 73, "col1": 80, "text": "／癶 　 `:"},
+    {"row": 13, "col0": 76, "col1": 98, "text": "/:::::: : |: :|／／ｨ癶　　:"},
+    {"row": 14, "col0": 69, "col1": 88, "text": "{::／ヽ{: :|／ / /`ヽ＼:"},
+    {"row": 15, "col0": 64, "col1": 84, "text": "∨/癶|: :|ヽ/　{:::＿} }`"}
+   ],
+   "description": "Mirror of o10.", "uncertain": true},
+
+  {"oid": "o12", "label": "far central arches", "canonical": "architecture.arcade", "part_of": null, "bbox_px": [325, 260, 473, 296], "rows": [14, 15], "size": {"rows": 2, "width_px": 148}, "view": "raw",
+   "spans": [
+    {"row": 14, "col0": 55, "col1": 67, "text": "／｀ヽ､ ／ 　 ＼　／"},
+    {"row": 15, "col0": 49, "col1": 64, "text": "⌒ヽ/　 ,ハ 　Ｖ:,'⌒ヽ"}
+   ],
+   "description": "Smallest arch heads and crossing slopes on the far wall behind the altar.", "uncertain": true},
+
+  {"oid": "o13", "label": "left outer slants by the pier", "canonical": "architecture", "part_of": null, "bbox_px": [179, 116, 336, 242], "rows": [6, 12], "size": {"rows": 7, "width_px": 157}, "view": "raw",
+   "spans": [
+    {"row": 6, "col0": 35, "col1": 39, "text": ": :ヽ"},
+    {"row": 7, "col0": 35, "col1": 36, "text": "＼"},
+    {"row": 8, "col0": 36, "col1": 45, "text": "',ﾟ｡ヽ: :＼"},
+    {"row": 9, "col0": 35, "col1": 46, "text": "∧ﾟ。＼ : :､ ＼"},
+    {"row": 10, "col0": 35, "col1": 46, "text": "Vﾍ ゝ　ヽ: :＼､"},
+    {"row": 11, "col0": 31, "col1": 41, "text": "∨＼＼ ＼: :ヽ＼"},
+    {"row": 12, "col0": 31, "col1": 42, "text": "＼ ＼ ∨ヘs｡.,｀"}
+   ],
+   "description": "Parallel slants with : between them, starting beside the pier and falling toward the centre under the thick band.", "uncertain": true, "alternatives": ["rib bundle of the vault", "drapery or gallery edge"]},
+
+  {"oid": "o14", "label": "right outer slants by the pier", "canonical": "architecture", "part_of": null, "bbox_px": [435, 62, 645, 242], "rows": [3, 12], "size": {"rows": 10, "width_px": 210}, "view": "raw",
+   "spans": [
+    {"row": 3, "col0": 81, "col1": 87, "text": "/　/　 /"},
+    {"row": 4, "col0": 77, "col1": 82, "text": "/　/　／"},
+    {"row": 5, "col0": 68, "col1": 72, "text": "/　/／"},
+    {"row": 6, "col0": 78, "col1": 81, "text": "/　／"},
+    {"row": 7, "col0": 73, "col1": 79, "text": "／／: :／"},
+    {"row": 8, "col0": 77, "col1": 87, "text": "／／／: ::／ /"},
+    {"row": 9, "col0": 74, "col1": 83, "text": "／／: :／ //"},
+    {"row": 10, "col0": 73, "col1": 87, "text": ",../: :,ｲ′//　/"},
+    {"row": 11, "col0": 65, "col1": 80, "text": ",xｉ〔/: ://　//ヘ/"},
+    {"row": 12, "col0": 55, "col1": 73, "text": ",.､丶` ,xi〔ﾍ､/: ://"}
+   ],
+   "description": "Mirror bundle of rising slants. It begins higher than o13 and is spelled with more separate / strokes; the difference is recorded, not corrected.", "uncertain": true, "alternatives": ["rib bundle of the vault", "drapery or gallery edge"]},
+
+  {"oid": "o15", "label": "left thick curved band", "canonical": "architecture", "part_of": null, "bbox_px": [193, 26, 341, 224], "rows": [1, 11], "size": {"rows": 11, "width_px": 148}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 40, "col1": 53, "text": "{ {////,|　:|ｉ"},
+    {"row": 2, "col0": 37, "col1": 46, "text": "', '////{"},
+    {"row": 3, "col0": 38, "col1": 44, "text": "ﾊ Ⅶ//ｌ"},
+    {"row": 4, "col0": 35, "col1": 40, "text": "∧ V/ﾊ"},
+    {"row": 5, "col0": 31, "col1": 35, "text": "∧ ∨∧"},
+    {"row": 6, "col0": 41, "col1": 46, "text": "ﾍ ﾞ寸ム"},
+    {"row": 7, "col0": 37, "col1": 43, "text": "'､　寸>､"},
+    {"row": 8, "col0": 46, "col1": 51, "text": "ゝ　ヾ心､"},
+    {"row": 9, "col0": 47, "col1": 55, "text": "`'マﾐs｡.."},
+    {"row": 10, "col0": 46, "col1": 51, "text": "`ヽ､`'"},
+    {"row": 11, "col0": 42, "col1": 48, "text": "｀ヽ､ `'"}
+   ],
+   "description": "A band of dense strokes that is nearly upright at the top and turns inward row by row until it feeds the low courses. Its thickness comes from stacked strokes, not from an outline pair.", "uncertain": true, "alternatives": ["rim of a dome seen from below", "arch of a vault seen end-on"]},
+
+  {"oid": "o16", "label": "right thick curved band", "canonical": "architecture", "part_of": null, "bbox_px": [453, 26, 610, 224], "rows": [1, 11], "size": {"rows": 11, "width_px": 157}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 77, "col1": 90, "text": "| 　 |///,ﾘ　i}"},
+    {"row": 2, "col0": 81, "col1": 89, "text": "}////　,'"},
+    {"row": 3, "col0": 75, "col1": 80, "text": "j//'/"},
+    {"row": 4, "col0": 73, "col1": 76, "text": "ﾊ//"},
+    {"row": 5, "col0": 63, "col1": 67, "text": "/'//"},
+    {"row": 6, "col0": 73, "col1": 77, "text": ",ｲ/ｱ"},
+    {"row": 7, "col0": 67, "col1": 72, "text": ",ｲ'/ｱ"},
+    {"row": 8, "col0": 73, "col1": 77, "text": ",.イ/"},
+    {"row": 9, "col0": 70, "col1": 74, "text": "ィ升ア´"},
+    {"row": 10, "col0": 67, "col1": 72, "text": "/＞'´／"},
+    {"row": 11, "col0": 58, "col1": 65, "text": "''´,､丶`"}
+   ],
+   "description": "Mirror of o15, spelled with ｲ/ｱ, ｲ'/ｱ, イ and ィ升ア where the left uses 寸ム, 寸>, 心 and マﾐ.", "uncertain": true, "alternatives": ["rim of a dome seen from below", "arch of a vault seen end-on"]},
+
+  {"oid": "o17", "label": "low nested courses", "canonical": "architecture", "part_of": null, "bbox_px": [311, 170, 465, 224], "rows": [9, 11], "size": {"rows": 3, "width_px": 154}, "view": "raw",
+   "spans": [
+    {"row": 9, "col0": 56, "col1": 67, "text": "≧=-　　　　 -=≦"},
+    {"row": 10, "col0": 51, "col1": 67, "text": "＜ミs｡.,　＿＿＿　,.｡o≦"},
+    {"row": 11, "col0": 48, "col1": 58, "text": "＜≧=----=≦＞"}
+   ],
+   "description": "Three shallow courses that dip toward the centre and join the two thick bands. The top two are broken in the middle; the third is continuous.", "uncertain": true, "alternatives": ["drum rings of a dome", "steps of an arch soffit"]},
+
+  {"oid": "o18", "label": "inner curve segments", "canonical": "architecture", "part_of": null, "bbox_px": [257, 26, 528, 170], "rows": [1, 8], "size": {"rows": 8, "width_px": 271}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 53, "col1": 57, "text": "｀`丶､"},
+    {"row": 1, "col0": 72, "col1": 76, "text": ",､丶`"},
+    {"row": 4, "col0": 41, "col1": 46, "text": "八,､丶`"},
+    {"row": 4, "col0": 65, "col1": 70, "text": "｀ヽ､,'"},
+    {"row": 5, "col0": 37, "col1": 38, "text": "ﾍ"},
+    {"row": 5, "col0": 60, "col1": 61, "text": "/"},
+    {"row": 6, "col0": 48, "col1": 51, "text": "ゝ＿／"},
+    {"row": 6, "col0": 66, "col1": 71, "text": "＼＿_,/"},
+    {"row": 7, "col0": 45, "col1": 46, "text": "＼"},
+    {"row": 7, "col0": 65, "col1": 66, "text": "／"},
+    {"row": 8, "col0": 53, "col1": 54, "text": "ゝ"},
+    {"row": 8, "col0": 68, "col1": 72, "text": ",､丶`"}
+   ],
+   "description": "Short mirrored curve pieces between the thick bands and the straight lines. They suggest a second, interrupted inner ring; they do not form a closed curve.", "uncertain": true},
+
+  {"oid": "o19", "label": "straight lines under the crown", "canonical": "architecture", "part_of": null, "bbox_px": [315, 62, 485, 170], "rows": [3, 8], "size": {"rows": 6, "width_px": 170}, "view": "raw",
+   "spans": [
+    {"row": 3, "col0": 56, "col1": 57, "text": "ノ"},
+    {"row": 3, "col0": 61, "col1": 63, "text": "'､"},
+    {"row": 4, "col0": 51, "col1": 52, "text": "／"},
+    {"row": 4, "col0": 59, "col1": 60, "text": "＼"},
+    {"row": 5, "col0": 43, "col1": 44, "text": "／"},
+    {"row": 5, "col0": 53, "col1": 54, "text": "＼"},
+    {"row": 6, "col0": 55, "col1": 62, "text": "/〉 　 〈ﾊ"},
+    {"row": 7, "col0": 46, "col1": 47, "text": "{"},
+    {"row": 7, "col0": 51, "col1": 59, "text": "/ /　　　Vﾊ"},
+    {"row": 7, "col0": 63, "col1": 64, "text": "}"},
+    {"row": 8, "col0": 57, "col1": 67, "text": "/ /　　　　 Vﾊ"}
+   ],
+   "description": "One mirrored pair of strokes steps apart from x 371/420 on row 3 to the side braces on row 7, and a narrow inner pair descends from row 6 to row 8.", "uncertain": true, "alternatives": ["radial divisions of a dome", "a hanging ornament or cross-like fixture"]},
+
+  {"oid": "o20", "label": "small round crown", "canonical": "architecture", "part_of": null, "bbox_px": [364, 26, 431, 62], "rows": [1, 2], "size": {"rows": 2, "width_px": 67}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 61, "col1": 67, "text": "ヽγ⌒ヽ'´"},
+    {"row": 2, "col0": 61, "col1": 67, "text": "{　　　 }"}
+   ],
+   "description": "Cap and brace sides around open paper at the top centre, with a small ヽ flick at its left.", "uncertain": false},
+
+  {"oid": "o21", "label": "ledges beside the crown", "canonical": "architecture", "part_of": null, "bbox_px": [260, 26, 532, 80], "rows": [1, 3], "size": {"rows": 3, "width_px": 272}, "view": "raw",
+   "spans": [
+    {"row": 1, "col0": 58, "col1": 61, "text": "＿＿＿"},
+    {"row": 1, "col0": 67, "col1": 70, "text": "＿＿_"},
+    {"row": 2, "col0": 48, "col1": 60, "text": "|ｉ──┘`ー‐‐--'"},
+    {"row": 2, "col0": 68, "col1": 78, "text": "──‐'　└─‐ }"},
+    {"row": 3, "col0": 46, "col1": 52, "text": "|i￣￣￣＞"},
+    {"row": 3, "col0": 67, "col1": 72, "text": "＜￣￣ j"}
+   ],
+   "description": "Mirrored flat ledges with stepped outer ends and pointed inner ends ＞ ＜ on both sides of the crown.", "uncertain": true},
+
+  {"oid": "o22", "label": "lowest course with centre mark", "canonical": "architecture", "part_of": null, "bbox_px": [329, 224, 474, 260], "rows": [12, 13], "size": {"rows": 2, "width_px": 145}, "view": "raw",
+   "spans": [
+    {"row": 12, "col0": 45, "col1": 55, "text": "..,`'＜＿＞'´"},
+    {"row": 13, "col0": 55, "col1": 76, "text": "≧s｡.,_`ｰ(　 )‐'\"_,.｡o≦"}
+   ],
+   "description": "A small '＜＿＞' tie over a shallow course centred on (　 ).", "uncertain": true, "alternatives": ["keystone or boss", "hanging pendant"]},
+
+  {"oid": "o23", "label": "bay and niche heads", "canonical": "architecture.arcade", "part_of": null, "bbox_px": [101, 296, 682, 314], "rows": [16, 16], "size": {"rows": 1, "width_px": 581}, "view": "raw",
+   "spans": [
+    {"row": 16, "col0": 10, "col1": 29, "text": "／,ィ=ミ ｀ヽi|／＞_--ミ|_|"},
+    {"row": 16, "col0": 30, "col1": 73, "text": "|/ ( ) ヽ| :||⌒|_|　　|〉〈| 　:| |⌒|__∨ (::) Ⅵ |"},
+    {"row": 16, "col0": 73, "col1": 90, "text": "|,ィ⌒__｀ヽ､i|／　,ィ≠ﾐ"}
+   ],
+   "description": "Arched and pointed heads that cap the panels and bays below.", "uncertain": false},
+
+  {"oid": "o24", "label": "left hatched panels", "canonical": "architecture", "part_of": null, "bbox_px": [8, 314, 274, 368], "rows": [17, 19], "size": {"rows": 3, "width_px": 266}, "view": "raw",
+   "spans": [
+    {"row": 17, "col0": 0, "col1": 60, "text": "i:i:i:i:i:i:i:i:i:i|　 |_//i:i:i:i:i:i:i｀Y　|_/,ｨi(i:)is｡ |_|⌒"},
+    {"row": 18, "col0": 0, "col1": 71, "text": "i:i:i:i:i:i:i:i:i:i|　 | |:|i:i:i:i:i:i:i:i:i:|　:| ||i:i:i:i:i:i:i:| | |"},
+    {"row": 19, "col0": 0, "col1": 56, "text": "「li:i「li:「li:i|　 | |:|i:「li:「li:「l:|　:| ||i:「i:「i:「| | |"}
+   ],
+   "description": "i:i: hatching held between upright posts, changing to 「l units on row 19.", "uncertain": true, "alternatives": ["panelled wall", "pews or screens seen end-on"]},
+
+  {"oid": "o25", "label": "right hatched panels", "canonical": "architecture", "part_of": null, "bbox_px": [542, 314, 792, 368], "rows": [17, 19], "size": {"rows": 3, "width_px": 250}, "view": "raw",
+   "spans": [
+    {"row": 17, "col0": 95, "col1": 156, "text": "|_|ィ「i:i:i〕x|‐|　 /i:i:i:i:i:i:i:｀|_,,|　 |i:i:i:i:i:i:i:i:i:i:"},
+    {"row": 18, "col0": 122, "col1": 192, "text": "| |i:i:i:i:i:i:i:i:| :|　 |i:i:i:i:i:i:i:i:i:|　|　 |i:i:i:i:i:i:i:i:i:i:"},
+    {"row": 19, "col0": 105, "col1": 156, "text": "| |i:「i:「i:「i:| :|　 |i:「l 「l:「|│ |　 |i:「li:「li:「li:"}
+   ],
+   "description": "Mirror of o24.", "uncertain": true, "alternatives": ["panelled wall", "pews or screens seen end-on"]},
+
+  {"oid": "o26", "label": "central bays around the altar", "canonical": "architecture.opening", "part_of": null, "bbox_px": [274, 314, 542, 368], "rows": [17, 19], "size": {"rows": 3, "width_px": 268}, "view": "raw",
+   "spans": [
+    {"row": 17, "col0": 60, "col1": 71, "text": "|／＼|⌒||八| |"},
+    {"row": 17, "col0": 78, "col1": 95, "text": ":| |八| l´`||ｨ癶l|⌒"},
+    {"row": 18, "col0": 73, "col1": 92, "text": "||::::::::||　 ||　 |"},
+    {"row": 18, "col0": 102, "col1": 120, "text": "|　 | |　:||::: : ||"},
+    {"row": 19, "col0": 58, "col1": 78, "text": "||::::::::||　_||＿|_|"},
+    {"row": 19, "col0": 83, "col1": 103, "text": ":|_|＿|_|　:||::: : ||"}
+   ],
+   "description": "Posts, pointed tops and ::::-filled leaves on both sides of the altar, leaving the middle open.", "uncertain": true, "alternatives": ["doors", "choir screen"]},
+
+  {"oid": "o27", "label": "altar-like stand with two Ψ", "canonical": "prop.ritual_object", "part_of": null, "bbox_px": [363, 314, 436, 368], "rows": [17, 19], "size": {"rows": 3, "width_px": 73}, "view": "raw",
+   "spans": [
+    {"row": 17, "col0": 73, "col1": 76, "text": "|∧|"},
+    {"row": 18, "col0": 93, "col1": 101, "text": "|Ψ..￣　Ψ|"},
+    {"row": 19, "col0": 78, "col1": 83, "text": "~￣￣￣~"}
+   ],
+   "description": "A pointed middle piece over two Ψ and a flat ￣ top with wavy ends, at the centre of the far wall.", "uncertain": true, "alternatives": ["altar with candelabra", "lectern or font"]},
+
+  {"oid": "o28", "label": "base course", "canonical": "architecture", "part_of": null, "bbox_px": [8, 368, 796, 386], "rows": [20, 20], "size": {"rows": 1, "width_px": 788}, "view": "raw",
+   "spans": [{"row": 20, "col0": 0, "col1": 93, "text": "───‐廴_|_|:|───┴‐|_||二二二l|_|￣|￣￣|‐ |≧≦|_,,,|￣￣|,,_|≧≦|‐‐|￣~~|￣|_|ニニニl|_,|ｰ┴──┴|_,,|--|--------"}],
+   "description": "One continuous row of flats, post feet and ≧≦ blocks under all panels and bays.", "uncertain": false},
+
+  {"oid": "o29", "label": "top step across the floor", "canonical": "architecture.rail", "part_of": null, "bbox_px": [8, 386, 776, 404], "rows": [21, 21], "size": {"rows": 1, "width_px": 768}, "view": "raw",
+   "spans": [{"row": 21, "col0": 0, "col1": 48, "text": "三三三三三三三三三三三三三三三三三三┐───────────┌厂广三三三三三三三三三三三三三三三"}],
+   "description": "三 bands with a ┐───┌厂广 lip at the head of the aisle.", "uncertain": false},
+
+  {"oid": "o30", "label": "dotted central aisle", "canonical": "architecture", "part_of": null, "bbox_px": [233, 404, 567, 476], "rows": [22, 25], "size": {"rows": 4, "width_px": 334}, "view": "raw",
+   "spans": [
+    {"row": 22, "col0": 22, "col1": 78, "text": "'\"ｨ少:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.＼＼"},
+    {"row": 23, "col0": 25, "col1": 93, "text": ",ｨ少'´.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.＼＼"},
+    {"row": 24, "col0": 25, "col1": 106, "text": ",ィ少'.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.: ＼＼"},
+    {"row": 25, "col0": 20, "col1": 94, "text": ",.ィ少': : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: ＼＼"}
+   ],
+   "description": "Dot field between a ｨ少 edge and a ＼＼ edge that spread toward the bottom. The bottom row is spaced : : while rows above are tighter .: .", "uncertain": true, "alternatives": ["carpet runner", "paved aisle"]},
+
+  {"oid": "o31", "label": "left railing and floor bands", "canonical": "architecture.rail", "part_of": null, "bbox_px": [8, 404, 298, 476], "rows": [22, 25], "size": {"rows": 4, "width_px": 290}, "view": "raw",
+   "spans": [
+    {"row": 22, "col0": 0, "col1": 22, "text": "二二二二二二二二二二二二二二Tー||__」┤"},
+    {"row": 23, "col0": 0, "col1": 25, "text": "二二二二二二二二二二二二 ',＿| |‐ｨ_|'┘"},
+    {"row": 24, "col0": 0, "col1": 25, "text": "￣￣￣￣￣￣￣￣￣ | ||＿　| | ,ィｉ「┘"},
+    {"row": 25, "col0": 0, "col1": 19, "text": "￣￣￣￣￣￣￣|　　　| ||-┤丁「"}
+   ],
+   "description": "Post and rail pieces at the inner end of each floor band, stepping left row by row with the aisle edge.", "uncertain": false},
+
+  {"oid": "o32", "label": "right railing and floor bands", "canonical": "architecture.rail", "part_of": null, "bbox_px": [514, 404, 795, 476], "rows": [22, 25], "size": {"rows": 4, "width_px": 281}, "view": "raw",
+   "spans": [
+    {"row": 22, "col0": 78, "col1": 114, "text": "」├厂/──‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_‐_"},
+    {"row": 23, "col0": 93, "col1": 113,"text": "」」‐||＿//￣￣二二二二二二二二二二"},
+    {"row": 24, "col0": 106, "col1": 126, "text": "「「┬j|　 ＿||￣￣￣￣￣￣￣￣￣￣"},
+    {"row": 25, "col0": 94, "col1": 113, "text": "┘丁├-||　　　　||￣￣￣￣￣￣￣"}
+   ],
+   "description": "Mirror of o31.", "uncertain": false}
+ ],
+ "passages": [
+  {"pid": "p1", "depicts": ["o20"], "roles": ["rim_cap"], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 61, "col1": 67, "text": "ヽγ⌒ヽ'´"},
+    {"row": 2, "col0": 61, "col1": 67, "text": "{　　　 }"}
+   ],
+   "bbox_px": [364, 26, 431, 62], "size": {"rows": 2, "width_px": 67}, "glyphs": "γ⌒ヽ'´ over { }",
+   "description": "γ rises into ⌒ and falls through ヽ'´; on the next row { and } continue the two sides downward around three ideographic spaces of paper. No lower return is spelled, so it reads as a cap with sides, not a closed circle. Skill: recovered-aa-tools.md L40-46 (crop 03 is this cap and brace enclosure; not a universal circle spelling). Note scope: crop 03 selects one-based lines 2-3 with no words.",
+   "operator_rect": null, "operator_context_refs": ["src:morph:operator_reference_sources.v1.json:operator-curve-crop-03", "src:skill:aahub-reference-index.md:inv:2f0353dc:121:operator-curve-crop-03", "src:receipts:graveyard-maria-tall-dome:BINDING:aa121"], "uncertain": false},
+
+  {"pid": "p2", "depicts": ["o15"], "roles": ["arch_band"], "plan_functions": ["contour", "continuation"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 40, "col1": 49, "text": "{ {////,|"},
+    {"row": 2, "col0": 37, "col1": 46, "text": "', '////{"},
+    {"row": 3, "col0": 38, "col1": 44, "text": "ﾊ Ⅶ//ｌ"},
+    {"row": 4, "col0": 35, "col1": 40, "text": "∧ V/ﾊ"},
+    {"row": 5, "col0": 31, "col1": 35, "text": "∧ ∨∧"},
+    {"row": 6, "col0": 41, "col1": 46, "text": "ﾍ ﾞ寸ム"},
+    {"row": 7, "col0": 37, "col1": 43, "text": "'､　寸>､"},
+    {"row": 8, "col0": 46, "col1": 51, "text": "ゝ　ヾ心､"},
+    {"row": 9, "col0": 47, "col1": 55, "text": "`'マﾐs｡.."}
+   ],
+   "bbox_px": [193, 26, 328, 188], "size": {"rows": 9, "width_px": 135}, "glyphs": "//// Ⅶ V/ﾊ 寸ム 寸> 心 マﾐ",
+   "description": "Rows 1-3 are steep //// runs; rows 4-5 compact ∧ V pieces; rows 6-9 寸ム, 寸>, 心, マﾐ start at x 218, 231, 242 and 277, turning the band inward. Skill: rounded-constructions.md L42 (thick turning arch band with 寸ム and Ⅵ-family glyphs; the thickness belongs to architecture). Note scope: only the BINDING phrase 'upper vault/column incidence' touches this, as a whole-source aspect.",
+   "operator_rect": null, "operator_context_refs": ["src:receipts:graveyard-maria-tall-dome:BINDING:aa121"], "uncertain": false},
+
+  {"pid": "p3", "depicts": ["o16"], "roles": ["arch_band"], "plan_functions": ["contour", "continuation"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 81, "col1": 90, "text": "|///,ﾘ　i}"},
+    {"row": 2, "col0": 81, "col1": 89, "text": "}////　,'"},
+    {"row": 3, "col0": 75, "col1": 80, "text": "j//'/"},
+    {"row": 4, "col0": 73, "col1": 76, "text": "ﾊ//"},
+    {"row": 5, "col0": 63, "col1": 67, "text": "/'//"},
+    {"row": 6, "col0": 73, "col1": 77, "text": ",ｲ/ｱ"},
+    {"row": 7, "col0": 67, "col1": 72, "text": ",ｲ'/ｱ"},
+    {"row": 8, "col0": 73, "col1": 77, "text": ",.イ/"},
+    {"row": 9, "col0": 70, "col1": 74, "text": "ィ升ア´"}
+   ],
+   "bbox_px": [473, 26, 610, 188], "size": {"rows": 9, "width_px": 137}, "glyphs": "//// ﾊ// ｲ/ｱ ｲ'/ｱ イ ィ升ア",
+   "description": "The mirror turn: //// runs above, then ｲ/ｱ, ｲ'/ｱ, イ, ィ升ア step left toward the centre. Skill: rounded-constructions.md L42 (ｲﾆア-family and /ﾆｱ-family glyphs cooperate with the 寸ム side in a turning band). Note scope: as p2.",
+   "operator_rect": null, "operator_context_refs": ["src:receipts:graveyard-maria-tall-dome:BINDING:aa121"], "uncertain": false},
+
+  {"pid": "p4", "depicts": ["o17"], "roles": ["periodic_band"], "plan_functions": ["cross_contour", "continuation"], "field_tone": [],
+   "spans": [
+    {"row": 9, "col0": 56, "col1": 67, "text": "≧=-　　　　 -=≦"},
+    {"row": 10, "col0": 51, "col1": 67, "text": "＜ミs｡.,　＿＿＿　,.｡o≦"},
+    {"row": 11, "col0": 48, "col1": 58, "text": "＜≧=----=≦＞"}
+   ],
+   "bbox_px": [311, 170, 465, 224], "size": {"rows": 3, "width_px": 154}, "glyphs": "≧=- -=≦ / ＜ミs｡ ＿＿＿ o≦ / ≧=----=≦",
+   "description": "Three courses, each using a turned end pair around flat glyphs. Row 9 is only two ends with paper between, row 10 adds a ＿＿＿ middle, row 11 closes into ----. Each course is narrower-gapped than the one above; no vertical glyph crosses them. Skill: art-construction.md L118-120 (meetings and continuations are judged across rows). Note scope: the BINDING phrase 'drum rings' plausibly refers here; the binding marks no rows.",
+   "operator_rect": null, "operator_context_refs": ["src:receipts:graveyard-maria-tall-dome:BINDING:aa121"], "uncertain": true},
+
+  {"pid": "p5", "depicts": ["o19"], "roles": ["flank"], "plan_functions": ["contour", "continuation"], "field_tone": [],
+   "spans": [
+    {"row": 3, "col0": 56, "col1": 57, "text": "ノ"},
+    {"row": 3, "col0": 61, "col1": 63, "text": "'､"},
+    {"row": 4, "col0": 51, "col1": 52, "text": "／"},
+    {"row": 4, "col0": 59, "col1": 60, "text": "＼"},
+    {"row": 5, "col0": 43, "col1": 44, "text": "／"},
+    {"row": 5, "col0": 53, "col1": 54, "text": "＼"},
+    {"row": 6, "col0": 55, "col1": 62, "text": "/〉 　 〈ﾊ"},
+    {"row": 7, "col0": 46, "col1": 47, "text": "{"},
+    {"row": 7, "col0": 51, "col1": 59, "text": "/ /　　　Vﾊ"},
+    {"row": 7, "col0": 63, "col1": 64, "text": "}"},
+    {"row": 8, "col0": 57, "col1": 67, "text": "/ /　　　　 Vﾊ"}
+   ],
+   "bbox_px": [315, 62, 485, 170], "size": {"rows": 6, "width_px": 170}, "glyphs": "ノ '､ ／ ＼ { } /〉〈ﾊ / / Vﾊ",
+   "description": "From row 3 to row 5 the outer pair moves apart: the left stroke starts at x 371, 349, 332 and the right ＼ at x 430 then 447. The side braces on row 7 are its widest points (x 315 to 485). The inner pair starts on row 6. One stroke per side per row keeps the paper open. Skill: sparse-line-rules.md L36-38 (one unit with a per-row shift). Note scope: the BINDING phrase 'radial divisions' plausibly refers here.",
+   "operator_rect": null, "operator_context_refs": ["src:receipts:graveyard-maria-tall-dome:BINDING:aa121"], "uncertain": true},
+
+  {"pid": "p6", "depicts": ["o4"], "roles": ["flank"], "plan_functions": ["silhouette", "bounded_tone"], "field_tone": ["bounded_tone"],
+   "spans": [
+    {"row": 6, "col0": 15, "col1": 23, "text": "|:::::il"},
+    {"row": 7, "col0": 13, "col1": 21, "text": "|:::::i|"},
+    {"row": 8, "col0": 11, "col1": 19, "text": "|:::::i|"},
+    {"row": 9, "col0": 11, "col1": 19, "text": "|:::::i|"},
+    {"row": 10, "col0": 9, "col1": 17, "text": "|:::::i|"},
+    {"row": 11, "col0": 8, "col1": 16, "text": "|:::::i|"},
+    {"row": 12, "col0": 8, "col1": 15, "text": "|:::::ｉ"},
+    {"row": 13, "col0": 16, "col1": 24, "text": "|:::::i|"},
+    {"row": 14, "col0": 13, "col1": 21, "text": "|:::::i|"}
+   ],
+   "bbox_px": [81, 116, 106, 278], "size": {"rows": 9, "width_px": 25}, "glyphs": "|:::::i|",
+   "description": "Upright edges hold x 81 and about x 103 for nine rows and bound a narrow colon strip. Skill: sparse-line-rules.md L68 (uprights suit a straight vertical post repeated over its rows). Note scope: no source note covers the column beyond the whole-source 'column incidence' phrase.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p7", "depicts": ["o5"], "roles": ["flank"], "plan_functions": ["silhouette", "bounded_tone"], "field_tone": ["bounded_tone"],
+   "spans": [
+    {"row": 7, "col0": 95, "col1": 102, "text": "|:::::|"},
+    {"row": 8, "col0": 103, "col1": 110, "text": "|:::::|"},
+    {"row": 9, "col0": 104, "col1": 111, "text": "|:::::|"},
+    {"row": 10, "col0": 107, "col1": 114, "text": "|:::::|"},
+    {"row": 11, "col0": 100, "col1": 107, "text": "|:::::|"},
+    {"row": 12, "col0": 97, "col1": 104, "text": "|:::::|"}
+   ],
+   "bbox_px": [696, 134, 719, 242], "size": {"rows": 6, "width_px": 23}, "glyphs": "|:::::|",
+   "description": "The mirror shaft holds x 696 and 715. Skill: sparse-line-rules.md L68. Note scope: as p6.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p8", "depicts": ["o8"], "roles": ["rim_cap", "return_base"], "plan_functions": ["contour", "opening"], "field_tone": [],
+   "spans": [
+    {"row": 11, "col0": 3, "col1": 6, "text": "／＾＼"},
+    {"row": 12, "col0": 0, "col1": 7, "text": "./　ｨ癶　ヽ"},
+    {"row": 13, "col0": 0, "col1": 15, "text": "{　/::::::::',　}"},
+    {"row": 14, "col0": 0, "col1": 12, "text": "|- |＿::: |　|"},
+    {"row": 15, "col0": 0, "col1": 7, "text": ",. ┴┴=ミ"}
+   ],
+   "bbox_px": [8, 206, 78, 296], "size": {"rows": 5, "width_px": 70}, "glyphs": "／＾＼ ｨ癶 { } ┴┴=ミ",
+   "description": "The head opens from ／＾＼ into ./ and ヽ, widens to { } around a /::::::::', pane, drops into | jambs and closes on a ┴┴=ミ sill. The turn is built across five rows. Skill: art-construction.md L118-120. Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p9", "depicts": ["o30"], "roles": ["tone_mid"], "plan_functions": ["bounded_tone", "texture"], "field_tone": ["stipple_dots"],
+   "spans": [
+    {"row": 22, "col0": 22, "col1": 78, "text": "'\"ｨ少:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.＼＼"},
+    {"row": 23, "col0": 25, "col1": 93, "text": ",ｨ少'´.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.＼＼"},
+    {"row": 24, "col0": 25, "col1": 106, "text": ",ィ少'.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.:.: ＼＼"},
+    {"row": 25, "col0": 20, "col1": 94, "text": ",.ィ少': : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: ＼＼"}
+   ],
+   "bbox_px": [233, 404, 567, 476], "size": {"rows": 4, "width_px": 334}, "glyphs": ".: and : dot field",
+   "description": "A bounded dot field that widens downward; the nearest row is coarser than the ones behind. It marks the floor surface and its recession. Skill: glyphs-materials-tone.md L189-207 (name reading, organisation and owner of a dot field). Note scope: none.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p10", "depicts": ["o30", "o31", "o32"], "roles": ["flank", "contact_junction"], "plan_functions": ["contour", "junction"], "field_tone": [],
+   "spans": [
+    {"row": 22, "col0": 22, "col1": 26, "text": "'\"ｨ少"},
+    {"row": 22, "col0": 76, "col1": 78, "text": "＼＼"},
+    {"row": 23, "col0": 25, "col1": 30, "text": ",ｨ少'´"},
+    {"row": 23, "col0": 91, "col1": 93, "text": "＼＼"},
+    {"row": 24, "col0": 25, "col1": 29, "text": ",ィ少'"},
+    {"row": 24, "col0": 104, "col1": 106, "text": "＼＼"},
+    {"row": 25, "col0": 20, "col1": 25, "text": ",.ィ少'"},
+    {"row": 25, "col0": 92, "col1": 94, "text": "＼＼"}
+   ],
+   "bbox_px": [233, 404, 567, 476], "size": {"rows": 4, "width_px": 334}, "glyphs": "ｨ少 stair and ＼＼",
+   "description": "Both aisle edges step outward row by row beside the rail ends: the left uses an ｨ少 cluster with a ' tail, the right a doubled ＼. The two sides are not glyph mirrors. Skill: art-construction.md L118-120. Note scope: none.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p11", "depicts": ["o24", "o25"], "roles": ["tone_mid", "periodic_band"], "plan_functions": ["texture", "bounded_tone"], "field_tone": ["hatching"],
+   "spans": [
+    {"row": 17, "col0": 0, "col1": 60, "text": "i:i:i:i:i:i:i:i:i:i|　 |_//i:i:i:i:i:i:i｀Y　|_/,ｨi(i:)is｡ |_|⌒"},
+    {"row": 17, "col0": 95, "col1": 156, "text": "|_|ィ「i:i:i〕x|‐|　 /i:i:i:i:i:i:i:｀|_,,|　 |i:i:i:i:i:i:i:i:i:i:"},
+    {"row": 18, "col0": 0, "col1": 71, "text": "i:i:i:i:i:i:i:i:i:i|　 | |:|i:i:i:i:i:i:i:i:i:|　:| ||i:i:i:i:i:i:i:| | |"},
+    {"row": 18, "col0": 122, "col1": 192, "text": "| |i:i:i:i:i:i:i:i:| :|　 |i:i:i:i:i:i:i:i:i:|　|　 |i:i:i:i:i:i:i:i:i:i:"},
+    {"row": 19, "col0": 0, "col1": 56, "text": "「li:i「li:「li:i|　 | |:|i:「li:「li:「l:|　:| ||i:「i:「i:「| | |"},
+    {"row": 19, "col0": 105, "col1": 156, "text": "| |i:「i:「i:「i:| :|　 |i:「l 「l:「|│ |　 |i:「li:「li:「li:"}
+   ],
+   "bbox_px": [8, 314, 792, 368], "size": {"rows": 3, "width_px": 784}, "glyphs": "i: alternation, 「l",
+   "description": "Alternating i and : make an even band split into panels by | posts. Skill: glyphs-materials-tone.md L179-187 (a band by alternating two glyphs) and L189-207 (mark purpose). Note scope: none.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p12", "depicts": ["o27"], "roles": [], "plan_functions": ["contour", "emphasis"], "field_tone": [],
+   "spans": [
+    {"row": 17, "col0": 73, "col1": 76, "text": "|∧|"},
+    {"row": 18, "col0": 93, "col1": 101, "text": "|Ψ..￣　Ψ|"},
+    {"row": 19, "col0": 78, "col1": 83, "text": "~￣￣￣~"}
+   ],
+   "bbox_px": [363, 314, 436, 368], "size": {"rows": 3, "width_px": 73}, "glyphs": "∧ Ψ ￣ ~",
+   "description": "A small isolated arrangement in an otherwise open bay draws the eye to the axis. Skill: art-construction.md L118-120 (read with its neighbouring rows). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p13", "depicts": ["o2", "o3"], "roles": [], "plan_functions": ["contour"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 6, "col1": 10, "text": "≧s｡/"},
+    {"row": 2, "col0": 17, "col1": 22, "text": "≧s｡.,"},
+    {"row": 2, "col0": 102, "col1": 105, "text": "｡s≦"},
+    {"row": 3, "col0": 28, "col1": 32, "text": "≧s｡」"},
+    {"row": 3, "col0": 87, "col1": 92, "text": ",.｡o≦"},
+    {"row": 4, "col0": 0, "col1": 7, "text": "＾^'=-　_"},
+    {"row": 4, "col0": 107, "col1": 114, "text": "_,.　-=≦"}
+   ],
+   "bbox_px": [8, 26, 793, 98], "size": {"rows": 4, "width_px": 785}, "glyphs": "≧s｡ / ｡s≦ / o≦",
+   "description": "Short stepped courses cross the colon fields and slope toward the centre on both sides, separating bands of wall. Skill: art-construction.md L118-120. Note scope: none.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p14", "depicts": ["o13", "o14"], "roles": ["flank"], "plan_functions": ["contour", "cross_contour"], "field_tone": [],
+   "spans": [
+    {"row": 6, "col0": 35, "col1": 39, "text": ": :ヽ"},
+    {"row": 7, "col0": 35, "col1": 36, "text": "＼"},
+    {"row": 8, "col0": 36, "col1": 45, "text": "',ﾟ｡ヽ: :＼"},
+    {"row": 9, "col0": 35, "col1": 46, "text": "∧ﾟ。＼ : :､ ＼"},
+    {"row": 10, "col0": 35, "col1": 46, "text": "Vﾍ ゝ　ヽ: :＼､"},
+    {"row": 11, "col0": 31, "col1": 41, "text": "∨＼＼ ＼: :ヽ＼"},
+    {"row": 12, "col0": 31, "col1": 42, "text": "＼ ＼ ∨ヘs｡.,｀"},
+    {"row": 3, "col0": 81, "col1": 87, "text": "/　/　 /"},
+    {"row": 4, "col0": 77, "col1": 82, "text": "/　/　／"},
+    {"row": 5, "col0": 68, "col1": 72, "text": "/　/／"},
+    {"row": 6, "col0": 78, "col1": 81, "text": "/　／"},
+    {"row": 7, "col0": 73, "col1": 79, "text": "／／: :／"},
+    {"row": 8, "col0": 77, "col1": 87, "text": "／／／: ::／ /"},
+    {"row": 9, "col0": 74, "col1": 83, "text": "／／: :／ //"},
+    {"row": 10, "col0": 73, "col1": 87, "text": ",../: :,ｲ′//　/"},
+    {"row": 11, "col0": 65, "col1": 80, "text": ",xｉ〔/: ://　//ヘ/"},
+    {"row": 12, "col0": 55, "col1": 73, "text": ",.､丶` ,xi〔ﾍ､/: ://"}
+   ],
+   "bbox_px": [179, 62, 645, 242], "size": {"rows": 10, "width_px": 466}, "glyphs": "parallel ＼ runs and / ／ runs spaced by paper and :",
+   "description": "Each side runs several parallel slants at once, kept apart by paper or : so that no two merge into one heavy stroke. The left side uses ＼ with ヽ and ∨; the right uses / and ／, starting three rows higher. Skill: sparse-line-rules.md L36-38 (a run is a repeated unit shifted row by row) and L68 (a slanted edge takes slant glyphs, not uprights). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p15", "depicts": ["o21"], "roles": [], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 58, "col1": 61, "text": "＿＿＿"},
+    {"row": 1, "col0": 67, "col1": 70, "text": "＿＿_"},
+    {"row": 2, "col0": 48, "col1": 60, "text": "|ｉ──┘`ー‐‐--'"},
+    {"row": 2, "col0": 68, "col1": 78, "text": "──‐'　└─‐ }"},
+    {"row": 3, "col0": 46, "col1": 52, "text": "|i￣￣￣＞"},
+    {"row": 3, "col0": 67, "col1": 72, "text": "＜￣￣ j"}
+   ],
+   "bbox_px": [260, 26, 532, 80], "size": {"rows": 3, "width_px": 272}, "glyphs": "＿ ── ￣￣＞ ＜￣￣",
+   "description": "Flats at three heights (＿ on row 1, ── on row 2, ￣ on row 3) step outward from the crown. The row 3 ledges end in ＞ and ＜ that point inward, and the paper between them leaves the crown's sides and the lines below readable. Skill: art-construction.md L66-69 (protected shapes are chosen with the positive marks). Note scope: crop 03 covers the crown on rows 1-2 as a selection; it says nothing about these ledges.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p16", "depicts": ["o22"], "roles": [], "plan_functions": ["contour", "protected_negative_space"], "field_tone": [],
+   "spans": [
+    {"row": 12, "col0": 45, "col1": 55, "text": "..,`'＜＿＞'´"},
+    {"row": 13, "col0": 55, "col1": 76, "text": "≧s｡.,_`ｰ(　 )‐'\"_,.｡o≦"}
+   ],
+   "bbox_px": [329, 224, 474, 260], "size": {"rows": 2, "width_px": 145}, "glyphs": "＜＿＞ over ≧s｡ ( ) o≦",
+   "description": "Row 12 puts a small ＜＿＞ piece above the middle. Row 13 carries the course down from ≧s｡ and up to ｡o≦ on either side of an open (　 ). Skill: art-construction.md L118-120 (the two rows are read together). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p17", "depicts": ["o31", "o32"], "roles": ["flank"], "plan_functions": ["contour", "material_boundary"], "field_tone": [],
+   "spans": [
+    {"row": 22, "col0": 14, "col1": 22, "text": "Tー||__」┤"},
+    {"row": 23, "col0": 13, "col1": 25, "text": "',＿| |‐ｨ_|'┘"},
+    {"row": 24, "col0": 10, "col1": 25, "text": "| ||＿　| | ,ィｉ「┘"},
+    {"row": 25, "col0": 7, "col1": 19, "text": "|　　　| ||-┤丁「"},
+    {"row": 22, "col0": 78, "col1": 82, "text": "」├厂/"},
+    {"row": 23, "col0": 93, "col1": 101, "text": "」」‐||＿//"},
+    {"row": 24, "col0": 106, "col1": 116, "text": "「「┬j|　 ＿||"},
+    {"row": 25, "col0": 94, "col1": 106, "text": "┘丁├-||　　　　||"}
+   ],
+   "bbox_px": [120, 404, 683, 476], "size": {"rows": 4, "width_px": 563}, "glyphs": "| | posts with 」┤┘「┬├ joints",
+   "description": "The joint pieces between each floor band and the aisle move outward on every row down, on both sides: the left pieces end at x 298, 283, 260, 222 and the right pieces begin at x 514, 535, 551, 567. Box-drawing corners and short | pairs turn the flat bands into stepped posts beside the aisle. Skill: art-construction.md L197-202 (observed distance rhythm; no camera claim). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p18", "depicts": ["o9"], "roles": ["rim_cap", "return_base"], "plan_functions": ["contour", "opening"], "field_tone": [],
+   "spans": [
+    {"row": 11, "col0": 109, "col1": 112, "text": "／^＼"},
+    {"row": 12, "col0": 105, "col1": 112, "text": "/　,ｨ癶 ヽ"},
+    {"row": 13, "col0": 123, "col1": 135, "text": "/::::::::}　}"},
+    {"row": 14, "col0": 117, "col1": 130, "text": "{:::::::::廴|_"},
+    {"row": 15, "col0": 107, "col1": 113, "text": "ﾉ⌒⌒ヽ､`"}
+   ],
+   "bbox_px": [724, 206, 798, 296], "size": {"rows": 5, "width_px": 74}, "glyphs": "／^＼ ｨ癶 { } ﾉ⌒⌒ヽ",
+   "description": "The counterpart of p8: a ／^＼ head widens to / and ヽ around the ｨ癶 crest, a :::: pane fills the body and a ﾉ⌒⌒ヽ､ sill closes it. The sill is spelled differently from the left one. Skill: art-construction.md L118-120. Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p19", "depicts": ["o6", "o7"], "roles": ["flank"], "plan_functions": ["silhouette"], "field_tone": [],
+   "spans": [
+    {"row": 8, "col0": 34, "col1": 36, "text": "i|"},
+    {"row": 9, "col0": 33, "col1": 35, "text": "i|"},
+    {"row": 10, "col0": 33, "col1": 35, "text": "i|"},
+    {"row": 11, "col0": 28, "col1": 30, "text": "i|"},
+    {"row": 12, "col0": 23, "col1": 25, "text": "i|"},
+    {"row": 13, "col0": 33, "col1": 35, "text": "i|"},
+    {"row": 8, "col0": 87, "col1": 89, "text": "i|"},
+    {"row": 9, "col0": 84, "col1": 86, "text": "i|"},
+    {"row": 10, "col0": 87, "col1": 89, "text": "i|"},
+    {"row": 11, "col0": 81, "col1": 83, "text": "i|"},
+    {"row": 12, "col0": 80, "col1": 82, "text": "i|"},
+    {"row": 13, "col0": 98, "col1": 100, "text": "i|"},
+    {"row": 14, "col0": 88, "col1": 90, "text": "i|"},
+    {"row": 15, "col0": 84, "col1": 86, "text": "i|"}
+   ],
+   "bbox_px": [174, 152, 619, 296], "size": {"rows": 8, "width_px": 445}, "glyphs": "i| repeated",
+   "description": "The same i| unit holds one x position down each pier (174 on the left for six rows, 612 on the right for eight) while the codepoint column and the fill beside it change. Skill: sparse-line-rules.md L68 (an upright repeated over the rows of a straight vertical feature). Note scope: none.",
+   "operator_rect": null, "uncertain": false},
+
+  {"pid": "p20", "depicts": ["o10", "o11", "o12"], "roles": ["arch_band"], "plan_functions": ["contour", "continuation"], "field_tone": [],
+   "spans": [
+    {"row": 12, "col0": 29, "col1": 31, "text": ",癶"},
+    {"row": 13, "col0": 38, "col1": 54, "text": "ｨ癶 ＼＼ 〉 }::::::＼"},
+    {"row": 14, "col0": 39, "col1": 55, "text": "／ ,ハ ヽ∨/_／ヽ: : }"},
+    {"row": 15, "col0": 27, "col1": 49, "text": "{　{:::: }　| |/:| |/＼∨／"},
+    {"row": 12, "col0": 73, "col1": 80, "text": "／癶 　 `:"},
+    {"row": 13, "col0": 76, "col1": 98, "text": "/:::::: : |: :|／／ｨ癶　　:"},
+    {"row": 14, "col0": 69, "col1": 88, "text": "{::／ヽ{: :|／ / /`ヽ＼:"},
+    {"row": 15, "col0": 64, "col1": 84, "text": "∨/癶|: :|ヽ/　{:::＿} }`"},
+    {"row": 14, "col0": 55, "col1": 67, "text": "／｀ヽ､ ／ 　 ＼　／"},
+    {"row": 15, "col0": 49, "col1": 64, "text": "⌒ヽ/　 ,ハ 　Ｖ:,'⌒ヽ"}
+   ],
+   "bbox_px": [191, 224, 612, 296], "size": {"rows": 4, "width_px": 421}, "glyphs": "癶 ,ハ ⌒ヽ heads over { : } bodies",
+   "description": "Short pointed and rounded heads recur above filled or upright bodies; the ones nearest the centre take only rows 14-15. The repetition reads as a receding row of arches; the glyphs do not settle how many there are. Skill: art-construction.md L197-202 (distance rhythm in the observed projection). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p21", "depicts": ["o23", "o26"], "roles": ["rim_cap"], "plan_functions": ["contour", "opening"], "field_tone": [],
+   "spans": [
+    {"row": 16, "col0": 10, "col1": 29, "text": "／,ィ=ミ ｀ヽi|／＞_--ミ|_|"},
+    {"row": 16, "col0": 30, "col1": 73, "text": "|/ ( ) ヽ| :||⌒|_|　　|〉〈| 　:| |⌒|__∨ (::) Ⅵ |"},
+    {"row": 16, "col0": 73, "col1": 90, "text": "|,ィ⌒__｀ヽ､i|／　,ィ≠ﾐ"},
+    {"row": 17, "col0": 60, "col1": 71, "text": "|／＼|⌒||八| |"},
+    {"row": 17, "col0": 78, "col1": 95, "text": ":| |八| l´`||ｨ癶l|⌒"},
+    {"row": 18, "col0": 73, "col1": 92, "text": "||::::::::||　 ||　 |"},
+    {"row": 18, "col0": 102, "col1": 120, "text": "|　 | |　:||::: : ||"},
+    {"row": 19, "col0": 58, "col1": 78, "text": "||::::::::||　_||＿|_|"},
+    {"row": 19, "col0": 83, "col1": 103, "text": ":|_|＿|_|　:||::: : ||"}
+   ],
+   "bbox_px": [101, 296, 682, 368], "size": {"rows": 4, "width_px": 581}, "glyphs": "arch heads over | posts and :::: leaves",
+   "description": "Row 16 sets curved and pointed heads; rows 17-19 carry their sides down as | posts around :::: fills and open paper. Skill: art-construction.md L118-120 (caps and surrounding rows are judged together). Note scope: none.",
+   "operator_rect": null, "uncertain": true},
+
+  {"pid": "p22", "depicts": ["o18"], "roles": [], "plan_functions": ["contour", "lost_and_found_edge"], "field_tone": [],
+   "spans": [
+    {"row": 1, "col0": 53, "col1": 57, "text": "｀`丶､"},
+    {"row": 1, "col0": 72, "col1": 76, "text": ",､丶`"},
+    {"row": 4, "col0": 41, "col1": 46, "text": "八,､丶`"},
+    {"row": 4, "col0": 65, "col1": 70, "text": "｀ヽ､,'"},
+    {"row": 5, "col0": 37, "col1": 38, "text": "ﾍ"},
+    {"row": 5, "col0": 60, "col1": 61, "text": "/"},
+    {"row": 6, "col0": 48, "col1": 51, "text": "ゝ＿／"},
+    {"row": 6, "col0": 66, "col1": 71, "text": "＼＿_,/"},
+    {"row": 7, "col0": 45, "col1": 46, "text": "＼"},
+    {"row": 7, "col0": 65, "col1": 66, "text": "／"},
+    {"row": 8, "col0": 53, "col1": 54, "text": "ゝ"},
+    {"row": 8, "col0": 68, "col1": 72, "text": ",､丶`"}
+   ],
+   "bbox_px": [257, 26, 528, 170], "size": {"rows": 8, "width_px": 271}, "glyphs": "｀`丶､ ,､丶` ゝ＿／ ＼＿_,/",
+   "description": "Separate short curve pieces on both sides, with wide paper between them. Read together they suggest an interrupted inner ring; no closed curve is drawn. Skill: rounded-constructions.md L46 (a round envelope can be read through deliberate gaps). Note scope: the BINDING sentence does not identify an inner ring.",
+   "operator_rect": null, "uncertain": true}
+ ],
+ "operator_links": [
+  {"ref": "src:morph:operator_reference_sources.v1.json:operator-curve-crop-03", "verbatim": "", "verdict": "referenced", "kind": "retained",
+   "scope": "Operator-supplied crop 03, one-based lines 2-3 (zero-based rows 1-2). No words were given; the title text belongs to the registry.",
+   "covered_objects": ["o20"], "covered_passages": ["p1"],
+   "interpretation": "The operator picked the cap over brace sides as a curve reference. No reason or exclusion is stated."},
+  {"ref": "src:skill:aahub-reference-index.md:inv:2f0353dc:121:operator-curve-crop-03", "verbatim": "", "verdict": "referenced", "kind": "retained",
+   "scope": "Skill index row for the same crop 03, one-based lines 2-3. Not a second selection.",
+   "covered_objects": ["o20"], "covered_passages": ["p1"],
+   "interpretation": "Duplicate record of the crop-03 selection."},
+  {"ref": "src:receipts:graveyard-maria-tall-dome:BINDING:aa121", "verbatim": "Operator pasted: circular domed crown, drum rings, radial divisions and upper vault/column incidence.", "verdict": "referenced", "kind": "retained",
+   "scope": "Whole-source reference for graveyard-maria-tall-dome, group church_selected, only the stated aspect. The sentence was written by the BINDING author and is not quoted operator wording.",
+   "covered_objects": ["o15", "o16", "o17", "o19", "o20"], "covered_passages": ["p1", "p2", "p3", "p4", "p5"],
+   "interpretation": "Supports a dome reading for the crown, courses and dividing lines. It marks no rows, so the assignment to these objects is this author's."}
+ ],
+ "relations": [
+  {"a": "o15", "rel": "continues_into", "b": "o17"},
+  {"a": "o16", "rel": "continues_into", "b": "o17"}
+ ],
+ "temporal_candidates": [],
+ "vocabulary_gaps": ["column / pilaster / pier of a building (architecture.pier is a harbour pier)", "vault / dome / rib", "aisle / carpet runner", "altar"],
+ "uncertain": [
+  "Whether the central structure is a dome seen from below, a vault seen end-on, or contains a hanging fixture.",
+  "Division between the thick bands (o15, o16), inner curve pieces (o18) and outer slants (o13, o14).",
+  "Count and separation of the small receding arches (o10, o11, o12).",
+  "Function of the hatched panels and central bays.",
+  "Identity of the Ψ stand."
+ ]
+}

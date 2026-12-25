@@ -487,11 +487,11 @@
     "This is a dated snapshot. Legacy queue/state/progress files retain their old order and counts."
   ],
   "gallery": {
-    "source_checkpoint": "821311841afed4374b3a1c3de74c29ec036fd6f1",
-    "canonical_sha256": "4757995078c18b24de5a8d29c783a9f115e42fc03ddd4c8d1df3638fa7b11852",
+    "source_checkpoint": "2eb1601c56c68378ff398881008a45117e67072d",
+    "canonical_sha256": "fd936b4dfbdf827e59ea2380681ebe923bc1bee6eb9b117ec4fbae73284210ff",
     "canonical_annotation_statuses": {
-      "visually_inspected_interpretation": 385,
-      "pending_reinspection": 22
+      "pending_reinspection": 22,
+      "visually_inspected_interpretation": 391
     },
     "scope": "Only the exact allowlisted merged reviews refreshed; dated queue metadata retained."
   }

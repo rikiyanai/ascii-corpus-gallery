@@ -1,0 +1,492 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:40",
+  "aliases": ["V #40", "V#40", "#40", "af2d0567 #40", "V annotation (['note'])", "aa-0040"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "af2d0567b491b61bd90183e58b2bb1bf",
+    "index": 40,
+    "entry": "aa[40].value",
+    "page_url": "https://aahub.org/mlt/af2d0567b491b61bd90183e58b2bb1bf",
+    "page_name": "野菜・果物",
+    "page_path": "汎用AA/動植物/植物/野菜・果物",
+    "source_file": "collections/aahub-mlt/af/af2d0567b491b61bd90183e58b2bb1bf.json.gz",
+    "source_file_sha256": "b425e4c3c0c79489f241f6905cd0028468ed5fe36d0beb7b72d8624215842743"
+  },
+  "native": {
+    "text_sha256_of_value": "6e32d7b73dad3c6036563e3da0d5515110f95b18cb9de453b052436453acd410",
+    "rows": 11,
+    "codepoints": 273,
+    "native_text": "available",
+    "entities": {
+      "numeric_decoded": 0,
+      "named_or_malformed_literal": 0
+    },
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "6e32d7b73dad3c6036563e3da0d5515110f95b18cb9de453b052436453acd410",
+  "text_sha256": "d2669956a3821764016a2bc9ceb8c198f4b3370d9ec571136736178ddebda553",
+  "media": {
+    "png": "media/af2d0567/0040.png",
+    "png_sha256": "e9a0a84dd0e8b6986ac2af6a0aa927368ed9daab1bbec5d17077aa32e1434936",
+    "txt": "media/af2d0567/0040.txt",
+    "txt_sha256": "6e32d7b73dad3c6036563e3da0d5515110f95b18cb9de453b052436453acd410",
+    "rows_txt": "media/af2d0567/0040.rows.txt",
+    "rows_txt_sha256": "6bb43350933391e12f133910cc5018ab794697bfa453170a00ba134ea4e90a41",
+    "glyphs": "media/af2d0567/0040.glyphs.json",
+    "glyphs_sha256": "031526640a70feeba762771dda388f198743edb4b531e8e7864c4909e167e8f2",
+    "operator_overlay": "media/af2d0567/0040.operator-rects.png",
+    "operator_overlay_sha256": "921cc2d9c95eebb582bf6fd97738a12843ef1d47e65212f0b472d3ae4fff1eb7"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "claude-sonnet-5-6 author job sonnet-haiku-02-next03 (session 597a4b2f-d973-4d2a-be4b-26bd1acdd6ba)",
+    "batch": "sonnet-haiku-02-next03",
+    "date": "2026-12-24",
+    "sources": [
+      "collections/aahub-mlt/af/af2d0567b491b61bd90183e58b2bb1bf.json.gz#aa[40].value",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl#L234",
+      "docs/corpus-labelling-review-20261207/browse/source-headings.json#aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:39",
+      "skill:ascii-art-authoring/references/annotation-transfer-index.md#L211",
+      "skill:ascii-art-authoring/references/aahub-reference-index.md#L227"
+    ],
+    "crops": "no crops were made; the full 249x214 PNG and the two candidate overlays were viewed",
+    "authority": "semantic readings are interpretations; the operator decision is quoted verbatim in operator_links and is the only operator judgment"
+  },
+  "inspected": {
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "rows_txt",
+      "txt",
+      "glyph_geometry_readable_copy",
+      "sam_q03_overlay",
+      "sam_q12_overlay",
+      "original_operator_event_L234"
+    ],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 11,
+    "width_px": 249,
+    "height_px": 214,
+    "occupied_rows": [0, 10],
+    "ink_bbox_px": null
+  },
+  "whole_picture": {
+    "caption": "A turnip-like root vegetable: a large round body with a small pointed tip underneath, a short bundle of upright stalks on top, and rounded leaf lobes spreading to the left, upward and to the right.",
+    "subjects": [
+      "round root-vegetable body (turnip reading)",
+      "pointed root tip",
+      "leaf stalks",
+      "rounded leaves and leaf lobes"
+    ],
+    "subjects_canonical": [
+      "nature.vegetation.plant",
+      "nature.vegetation.bulb",
+      "nature.vegetation.root",
+      "nature.vegetation.stem",
+      "nature.vegetation.leaf"
+    ],
+    "view": {
+      "projection": "uncertain",
+      "orientation": "uncertain",
+      "framing": "one whole plant, upright, filling the small raster",
+      "notes": "A flat side-on symbol of a vegetable. No camera, ground plane, light or scale cue is drawn."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px, 18px rows, 8px pad review raster",
+    "composition": "The round body takes the lower half (rows 4-10). The narrow stalk bundle (rows 2-4) rises from its top centre. Leaves occupy rows 0-4: a top middle leaf, a long upper-right leaf, a long left leaf reaching furthest down-left, and two small round lobes on the right.",
+    "tone": "Almost all construction is line. Scattered colons sit inside the leaves, and a short run of double ticks marks the top of the body under the stalks. The body interior is blank.",
+    "negative_space": "Rows 6-8 are blank between the two flanks, so the body reads as one large pale round. Narrow gaps between the uprights keep the stalks separate. Small paper gaps separate the right lobes from the upper-right leaf.",
+    "lod": "One still. No size series, animation or motion is established.",
+    "page_heading_or_caption_text": "カブ（蕪）",
+    "source_notes": "The heading is the literal preceding entry :39 ('カブ（蕪）' plus newline, sha256 c8a2513547ea4c297c8b7e28c1f33c285b9d69856e49b4b712f10f7bb7019516) and is context only; the turnip reading rests on the drawn round body, tip, stalks and leaves. The swipe-audit event carries callout 'grass (稲穂 rice)', which does not match the picture. It is source metadata, not the operator's note, and is not used as an identity."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "whole turnip-like plant: root body, tip, stalks and leaves",
+      "canonical": "nature.vegetation.plant",
+      "part_of": null,
+      "bbox_px": [51, 8, 241, 206],
+      "rows": [0, 10],
+      "size": {"rows": 11, "width_px": 190},
+      "view": "raw",
+      "spans": [],
+      "spans_from_parts": true,
+      "description": "The assembled vegetable. Its parts are the root body with tip, the stalk bundle and the leaves; it has no separate glyphs of its own. The turnip species is read by eye from shape and agrees with the preceding heading.",
+      "uncertain": false
+    },
+    {
+      "oid": "o2",
+      "label": "round root body with shoulders, flanks and lower turn",
+      "canonical": "nature.vegetation.bulb",
+      "part_of": "o1",
+      "bbox_px": [83, 80, 206, 206],
+      "rows": [4, 10],
+      "size": {"rows": 7, "width_px": 123},
+      "view": "raw",
+      "spans": [
+        {"row": 4, "col0": 9, "col1": 11, "text": "＿}"},
+        {"row": 4, "col0": 18, "col1": 21, "text": "{__"},
+        {"row": 5, "col0": 8, "col1": 9, "text": "／"},
+        {"row": 5, "col0": 11, "col1": 16, "text": "\"\"\"\"\""},
+        {"row": 5, "col0": 17, "col1": 20, "text": "｀ヽ、"},
+        {"row": 6, "col0": 8, "col1": 10, "text": ",ﾞ"},
+        {"row": 6, "col0": 23, "col1": 25, "text": "ﾞ,"},
+        {"row": 7, "col0": 9, "col1": 10, "text": "{"},
+        {"row": 7, "col0": 21, "col1": 22, "text": "}"},
+        {"row": 8, "col0": 7, "col1": 8, "text": "＼"},
+        {"row": 8, "col0": 17, "col1": 18, "text": "／"},
+        {"row": 9, "col0": 9, "col1": 24, "text": "ﾞ'　、 _,.､ -''\"´"},
+        {"row": 10, "col0": 12, "col1": 14, "text": "｀´"}
+      ],
+      "description": "A broad round carried by a sparse outline: neck bars, shoulders, comma-and-mark transitions, brace flanks and a stepped lower return. The interior is left blank.",
+      "uncertain": false
+    },
+    {
+      "oid": "o3",
+      "label": "small pointed root tip",
+      "canonical": "nature.vegetation.root",
+      "part_of": "o2",
+      "bbox_px": [122, 188, 138, 206],
+      "rows": [10, 10],
+      "size": {"rows": 1, "width_px": 16},
+      "view": "raw",
+      "spans": [
+        {"row": 10, "col0": 12, "col1": 14, "text": "｀´"}
+      ],
+      "description": "Two opposed marks below the lower return make a short point under the body, left of centre.",
+      "uncertain": false
+    },
+    {
+      "oid": "o4",
+      "label": "bundle of leaf stalks at the neck",
+      "canonical": "nature.vegetation.stem",
+      "part_of": "o1",
+      "bbox_px": [123, 44, 167, 98],
+      "rows": [2, 4],
+      "size": {"rows": 3, "width_px": 44},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 14, "col1": 17, "text": "l l"},
+        {"row": 2, "col0": 17, "col1": 18, "text": "／"},
+        {"row": 3, "col0": 14, "col1": 19, "text": "l l l"},
+        {"row": 3, "col0": 19, "col1": 20, "text": "／"},
+        {"row": 4, "col0": 10, "col1": 11, "text": "}"},
+        {"row": 4, "col0": 12, "col1": 17, "text": "l l l"},
+        {"row": 4, "col0": 18, "col1": 19, "text": "{"}
+      ],
+      "description": "Parallel narrow uprights between two braces, with a two-row diagonal peeling off toward the upper right. The number of separate stalks is not stated because each gap between uprights may be a stalk or a space between stalks.",
+      "uncertain": false
+    },
+    {
+      "oid": "o5",
+      "label": "top middle leaf with scalloped upper edge",
+      "canonical": "nature.vegetation.leaf",
+      "part_of": "o1",
+      "bbox_px": [96, 8, 161, 44],
+      "rows": [0, 1],
+      "size": {"rows": 2, "width_px": 65},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 11, "col1": 21, "text": ", -､__, -､"},
+        {"row": 1, "col0": 8, "col1": 20, "text": "く, -､: : ::ノ"}
+      ],
+      "description": "A broad leaf end above the stalks: two caps on top, a pointed left side, a curved right return and colons inside.",
+      "uncertain": false
+    },
+    {
+      "oid": "o6",
+      "label": "long leaf spreading to the upper right",
+      "canonical": "nature.vegetation.leaf",
+      "part_of": "o1",
+      "bbox_px": [166, 26, 228, 80],
+      "rows": [1, 3],
+      "size": {"rows": 3, "width_px": 62},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 21, "col1": 28, "text": ", --- 、"},
+        {"row": 2, "col0": 18, "col1": 29, "text": ":__: : ´`ｰ､"},
+        {"row": 3, "col0": 20, "col1": 22, "text": "__"}
+      ],
+      "description": "A long shallow upper edge and a notched lower-right edge that falls outward, with colons between. The row 3 low bar may belong to this leaf's base or to the lobe beside it.",
+      "uncertain": true
+    },
+    {
+      "oid": "o7",
+      "label": "long leaf spreading to the left",
+      "canonical": "nature.vegetation.leaf",
+      "part_of": "o1",
+      "bbox_px": [51, 44, 140, 80],
+      "rows": [2, 3],
+      "size": {"rows": 2, "width_px": 89},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 4, "col1": 14, "text": "／⌒⌒:-: :ﾍ¨"},
+        {"row": 3, "col0": 5, "col1": 9, "text": "`ｰ､_"},
+        {"row": 3, "col0": 9, "col1": 13, "text": "／⌒ヽ:"}
+      ],
+      "description": "A leaf with a left tip, a two-cap upper edge and a falling lower edge, with a small rounded turn near the stalks. Whether that small turn is a fold of this leaf or a second lobe is not certain.",
+      "uncertain": false
+    },
+    {
+      "oid": "o8",
+      "label": "inner small round leaf lobe on the right",
+      "canonical": "nature.vegetation.leaf",
+      "part_of": "o1",
+      "bbox_px": [175, 62, 211, 98],
+      "rows": [3, 4],
+      "size": {"rows": 2, "width_px": 36},
+      "view": "raw",
+      "spans": [
+        {"row": 3, "col0": 22, "col1": 26, "text": ":⌒ヽ:"},
+        {"row": 4, "col0": 22, "col1": 26, "text": "｀ｰ ´"}
+      ],
+      "description": "A compact round made of a cap, one dot on each side and a low return. It is read as a leaf tip or lobe; which leaf it belongs to is not drawn.",
+      "uncertain": true
+    },
+    {
+      "oid": "o9",
+      "label": "outer small round leaf lobe on the far right",
+      "canonical": "nature.vegetation.leaf",
+      "part_of": "o1",
+      "bbox_px": [208, 62, 241, 98],
+      "rows": [3, 4],
+      "size": {"rows": 2, "width_px": 33},
+      "view": "raw",
+      "spans": [
+        {"row": 3, "col0": 25, "col1": 26, "text": ":"},
+        {"row": 3, "col0": 27, "col1": 31, "text": "⌒':,"},
+        {"row": 4, "col0": 27, "col1": 31, "text": "ヽ__ﾉ"}
+      ],
+      "description": "A second compact round at the right edge, sharing its left dot with the inner lobe. It is read as a leaf tip or lobe; which leaf it belongs to is not drawn.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o2"],
+      "roles": ["shoulder", "contact_junction", "opening_paper_gap"],
+      "plan_functions": ["contour", "silhouette", "continuation", "junction"],
+      "field_tone": [],
+      "spans": [
+        {"row": 4, "col0": 9, "col1": 11, "text": "＿}"},
+        {"row": 4, "col0": 18, "col1": 21, "text": "{__"},
+        {"row": 5, "col0": 8, "col1": 9, "text": "／"},
+        {"row": 5, "col0": 17, "col1": 20, "text": "｀ヽ、"},
+        {"row": 6, "col0": 8, "col1": 10, "text": ",ﾞ"},
+        {"row": 6, "col0": 23, "col1": 25, "text": "ﾞ,"}
+      ],
+      "bbox_px": [84, 80, 205, 134],
+      "size": {"rows": 3, "width_px": 121},
+      "glyphs": "＿} and {__ (row 4) → ／ and ｀ヽ、 (row 5) → ,ﾞ and ﾞ, (row 6)",
+      "description": "Each brace stands as the side of the neck, and the low bar beside it turns that side outward along the bottom of row 4. On the left the bar ends where the row 5 ／ begins, and ／ falls to the ,ﾞ below its foot. On the right the shoulder leaves the bar as the stepped ｀ヽ、, whose end sits over ﾞ, . The two sides are matched in role but spelled differently: one full diagonal on the left, a three-glyph convex step on the right. The bars use the low position inside the row to join the neck to the round, so these rows act together and no single glyph is the shoulder. Compare rounded-constructions.md 'Long, lost-and-found round envelope' (a body carried through shoulders, flanks and lower turns with deliberate gaps) and glyphs-materials-tone.md §4.4 (in-box height and endpoints). These are the author's reading; the operator note on this entry is only 'OK ' and names no construction.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o2"],
+      "roles": ["flank", "return_base", "opening_paper_gap"],
+      "plan_functions": ["contour", "silhouette", "continuation", "lost_and_found_edge", "protected_negative_space"],
+      "field_tone": [],
+      "spans": [
+        {"row": 6, "col0": 8, "col1": 10, "text": ",ﾞ"},
+        {"row": 6, "col0": 23, "col1": 25, "text": "ﾞ,"},
+        {"row": 7, "col0": 9, "col1": 10, "text": "{"},
+        {"row": 7, "col0": 21, "col1": 22, "text": "}"},
+        {"row": 8, "col0": 7, "col1": 8, "text": "＼"},
+        {"row": 8, "col0": 17, "col1": 18, "text": "／"},
+        {"row": 9, "col0": 9, "col1": 24, "text": "ﾞ'　、 _,.､ -''\"´"},
+        {"row": 10, "col0": 12, "col1": 14, "text": "｀´"}
+      ],
+      "bbox_px": [83, 116, 206, 206],
+      "size": {"rows": 5, "width_px": 123},
+      "glyphs": ",ﾞ / ﾞ, → { / } → ＼ / ／ → ﾞ'　、 _,.､ -''\"´ with ｀´ below",
+      "description": "The braces are the widest point of the body: their middle cusps push outward one row below the comma transitions and one row above the diagonals. ＼ ends where ﾞ' starts on the next row, and ／ starts where the last ´ of -''\"´ ends, so both lower diagonals hand the outline to row 9. Row 9 then completes the underside: down from ﾞ' across a gap to 、 at the tip, a short _,.､ run, and a rising -''\"´ step on the right. The gaps between these marks leave the edge open while the round still reads. The long blank rows 6-8 inside are protected paper, not missing drawing. Compare sparse-line-rules.md §3 (open brace flanks for a rounded form), art-construction.md §2.1 (negative shapes) and proportional-sjis.md §15.5 (sub-cell step spellings). Operator 'OK ' approves the entry as a whole only.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o3", "o2"],
+      "roles": ["return_base", "contact_junction"],
+      "plan_functions": ["contour", "junction"],
+      "field_tone": [],
+      "spans": [
+        {"row": 9, "col0": 12, "col1": 18, "text": "、 _,.､"},
+        {"row": 10, "col0": 12, "col1": 14, "text": "｀´"}
+      ],
+      "bbox_px": [119, 170, 153, 206],
+      "size": {"rows": 2, "width_px": 34},
+      "glyphs": "、 _,.､ over ｀´",
+      "description": "The 、 comes down into the tip from the left, the _,.､ run leaves it to the right, and ｀´ on the next row sits under that meeting to make a small point. The point is what separates a root vegetable's base from a plain circle. It is a short two-row join, not a separate hanging root. Compare proportional-sjis.md §15.5 (return and step idioms). No operator text addresses it.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o2", "o4"],
+      "roles": ["periodic_band", "contact_junction"],
+      "plan_functions": ["texture"],
+      "field_tone": ["hatching"],
+      "spans": [
+        {"row": 5, "col0": 11, "col1": 16, "text": "\"\"\"\"\""}
+      ],
+      "bbox_px": [122, 98, 162, 116],
+      "size": {"rows": 1, "width_px": 40},
+      "glyphs": "\"\"\"\"\" under the l l l bundle",
+      "description": "Five identical double ticks sit high in row 5, directly below the uprights and a little wider than them, inside the shoulders. They read as a short textured collar where the stalks leave the root. Whether they mean shade, ridged skin or cut stalk bases cannot be told from the still, so no more than a local hatch is claimed. Compare glyphs-materials-tone.md §8 (name what a mark does before keeping it). No operator text addresses it.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o4"],
+      "roles": ["side", "contact_junction", "opening_paper_gap"],
+      "plan_functions": ["contour", "continuation", "gesture"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 14, "col1": 17, "text": "l l"},
+        {"row": 2, "col0": 17, "col1": 18, "text": "／"},
+        {"row": 3, "col0": 14, "col1": 19, "text": "l l l"},
+        {"row": 3, "col0": 19, "col1": 20, "text": "／"},
+        {"row": 4, "col0": 10, "col1": 11, "text": "}"},
+        {"row": 4, "col0": 12, "col1": 17, "text": "l l l"},
+        {"row": 4, "col0": 18, "col1": 19, "text": "{"}
+      ],
+      "bbox_px": [123, 44, 167, 98],
+      "size": {"rows": 3, "width_px": 44},
+      "glyphs": "l l／ → l l l／ → } l l l {",
+      "description": "The uprights keep nearly the same horizontal positions across rows 2-4 despite different codepoint columns, so they continue as straight stalks up from the neck. The ／ in rows 2 and 3 share one x-range and together carry a side stalk up and to the right toward the upper-right leaf. The braces at row 4 close the bundle's sides and hand over to the shoulder bars (p1). Paper between the uprights keeps them from fusing. Compare sparse-line-rules.md §3 (uprights are legitimate for stems) and art-construction.md §2.2 (selected interior strokes and jointly built meetings). No operator text addresses it.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o5"],
+      "roles": ["rim_cap", "tone_fringe"],
+      "plan_functions": ["contour", "silhouette", "texture"],
+      "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 0, "col0": 11, "col1": 21, "text": ", -､__, -､"},
+        {"row": 1, "col0": 8, "col1": 20, "text": "く, -､: : ::ノ"}
+      ],
+      "bbox_px": [96, 8, 161, 44],
+      "size": {"rows": 2, "width_px": 65},
+      "glyphs": ", -､__, -､ over く, -､: : ::ノ",
+      "description": "The top edge is two small caps, each spelled , -､ , joined by a low __ that makes the dip between them. Directly under the first cap the same spelling repeats in row 1, giving a second layered scallop, while く turns the left side and ノ returns the right side. The colons after the inner cap are spaced points on the leaf surface; they do not trace the edge. Compare proportional-sjis.md §15.5 (cap idioms) and glyphs-materials-tone.md §8 (mark purpose). The dots are not claimed to be veins or light. Operator 'OK ' is entry-wide.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p7",
+      "depicts": ["o6"],
+      "roles": ["rim_cap", "return_base", "tone_fringe"],
+      "plan_functions": ["contour", "silhouette", "texture"],
+      "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 1, "col0": 21, "col1": 28, "text": ", --- 、"},
+        {"row": 2, "col0": 18, "col1": 29, "text": ":__: : ´`ｰ､"},
+        {"row": 3, "col0": 20, "col1": 22, "text": "__"}
+      ],
+      "bbox_px": [166, 26, 228, 80],
+      "size": {"rows": 3, "width_px": 62},
+      "glyphs": ", --- 、 → :__: : ´`ｰ､ → __",
+      "description": "Row 1 lays a long shallow upper edge that turns down at 、. Row 2 carries the far side: ´` makes a small notch and ｰ､ falls away to the outer tip beyond the upper edge. The __ bars and colons inside give a low inner line and light speckle. The leaf is open toward the stalk side, where the p5 diagonal supplies the join. Which inner mark is edge and which is surface is partly uncertain. Compare rounded-constructions.md (contour carried with gaps) and vegetation-and-ground.md (leaf masses need not be filled). Operator 'OK ' is entry-wide.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p8",
+      "depicts": ["o7"],
+      "roles": ["shoulder", "rim_cap", "return_base", "fold_crease"],
+      "plan_functions": ["contour", "silhouette", "gesture", "texture"],
+      "field_tone": ["stipple_dots"],
+      "spans": [
+        {"row": 2, "col0": 4, "col1": 14, "text": "／⌒⌒:-: :ﾍ¨"},
+        {"row": 3, "col0": 5, "col1": 9, "text": "`ｰ､_"},
+        {"row": 3, "col0": 9, "col1": 13, "text": "／⌒ヽ:"}
+      ],
+      "bbox_px": [51, 44, 140, 80],
+      "size": {"rows": 2, "width_px": 89},
+      "glyphs": "／⌒⌒:-: :ﾍ¨ over `ｰ､_／⌒ヽ:",
+      "description": "The row 2 ／ and the row 3 ` begin almost at the same x, so together they make the leaf's left tip. The upper edge rises through ／ and runs as two caps; the lower edge falls through ｰ､_ . After the low _ the ／⌒ヽ: makes a small inner arch, read as a turned-up fold or a lower lobe. The :-: and ﾍ¨ lead the eye back to the stalk tops. The inner-fold reading is the least certain part. Compare proportional-sjis.md §15.5 (the ⌒ヽ convex lobe) and rounded-constructions.md (cooperating cap and return). Operator 'OK ' is entry-wide.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p9",
+      "depicts": ["o8", "o9"],
+      "roles": ["whole_circle", "rim_cap", "flank", "return_base"],
+      "plan_functions": ["contour", "silhouette", "lost_and_found_edge"],
+      "field_tone": [],
+      "spans": [
+        {"row": 3, "col0": 22, "col1": 26, "text": ":⌒ヽ:"},
+        {"row": 4, "col0": 22, "col1": 26, "text": "｀ｰ ´"},
+        {"row": 3, "col0": 27, "col1": 31, "text": "⌒':,"},
+        {"row": 4, "col0": 27, "col1": 31, "text": "ヽ__ﾉ"}
+      ],
+      "bbox_px": [175, 62, 241, 98],
+      "size": {"rows": 2, "width_px": 66},
+      "glyphs": ":⌒ヽ: over ｀ｰ ´ ; ⌒':, over ヽ__ﾉ",
+      "description": "Two small rounds built side by side in the same two rows. The inner one is a ⌒ヽ cap, a single colon as each side and a ｀ｰ ´ return. The outer one is a ⌒ cap turning down through ':, and a ヽ__ﾉ return; its left side is the inner lobe's right-hand colon. Here the colons are sides of the form, unlike the colons scattered inside the leaves, so a colon is not tone everywhere in this picture. Compare rounded-constructions.md 'Overlapping fruit rounds' as a comparison of shared and open flanks only (these are leaf lobes, not fruit) and proportional-sjis.md §15.5 (ヽ_ / _ノ base turns). Operator 'OK ' is entry-wide.",
+      "operator_rect": null,
+      "uncertain": false
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L234:note",
+      "event_line": 234,
+      "verbatim": "OK ",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Whole-entry yes with the written note 'OK ' and no rectangles. No rationale is given and no construction, part or glyph choice is singled out.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "The entry was retained. Every construction reading here is the annotator's own."
+    }
+  ],
+  "relations": [
+    {"a": "o2", "rel": "part_of", "b": "o1"},
+    {"a": "o3", "rel": "part_of", "b": "o2"},
+    {"a": "o4", "rel": "part_of", "b": "o1"},
+    {"a": "o5", "rel": "part_of", "b": "o1"},
+    {"a": "o6", "rel": "part_of", "b": "o1"},
+    {"a": "o7", "rel": "part_of", "b": "o1"},
+    {"a": "o8", "rel": "part_of", "b": "o1"},
+    {"a": "o9", "rel": "part_of", "b": "o1"},
+    {"a": "o4", "rel": "attaches_to", "b": "o2"},
+    {"a": "o5", "rel": "attaches_to", "b": "o4"},
+    {"a": "o4", "rel": "continues_into", "b": "o6"},
+    {"a": "o8", "rel": "contacts", "b": "o9"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Turnip is read from shape and agrees with the preceding heading; a similar round root vegetable cannot be excluded from the drawing alone.",
+    "Which leaf each right-hand round lobe (o8, o9) belongs to is not drawn.",
+    "Ownership of the row 3 __ (cols 20-22) between the upper-right leaf and the inner lobe.",
+    "Whether ／⌒ヽ: in row 3 is a fold of the left leaf or a separate lobe.",
+    "What the row 5 double ticks stand for.",
+    "The join of the top and left leaves to the stalk bundle is implied by position; only the right diagonal is drawn continuing toward a leaf.",
+    "No process, photograph, motion, light, scale series or runtime result is established."
+  ],
+  "review": {
+    "status": "pending_independent_review"
+  }
+}

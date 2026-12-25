@@ -1,0 +1,315 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:42",
+  "aliases": [
+    "V #42",
+    "V annotation (['note'])",
+    "V#42",
+    "#42",
+    "af2d0567 #42",
+    "野菜・果物"
+  ],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "af2d0567b491b61bd90183e58b2bb1bf",
+    "index": 42,
+    "entry": "aa[42].value",
+    "page_url": "https://aahub.org/mlt/af2d0567b491b61bd90183e58b2bb1bf",
+    "page_name": "野菜・果物",
+    "page_path": "汎用AA/動植物/植物/野菜・果物",
+    "source_file": "collections/aahub-mlt/af/af2d0567b491b61bd90183e58b2bb1bf.json.gz",
+    "source_file_sha256": "b425e4c3c0c79489f241f6905cd0028468ed5fe36d0beb7b72d8624215842743"
+  },
+  "native": {
+    "text_sha256_of_value": "75fdddcb280f35c370d846e28134c354c43fa23ef63cf3495db609a9f1052769",
+    "rows": 5,
+    "codepoints": 44,
+    "native_text": "available",
+    "entities": {
+      "numeric_decoded": 0,
+      "named_or_malformed_literal": 0
+    },
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "75fdddcb280f35c370d846e28134c354c43fa23ef63cf3495db609a9f1052769",
+  "text_sha256": "27869f9686e9499dbcf88f05e762c7ac20d6fc62313377b2a79f0e3ded8ebd48",
+  "media": {
+    "png": "media/af2d0567/0042.png",
+    "png_sha256": "6c8b93508f857f312c17226a7bc1c0d84870c9d34005a11f64aa73f3f5ce9696",
+    "txt": "media/af2d0567/0042.txt",
+    "txt_sha256": "75fdddcb280f35c370d846e28134c354c43fa23ef63cf3495db609a9f1052769",
+    "rows_txt": "media/af2d0567/0042.rows.txt",
+    "rows_txt_sha256": "51b6290b02d40483130774f9fae665e6ba92ebc024563b78e752bf6b4829f4ee",
+    "glyphs": "media/af2d0567/0042.glyphs.json",
+    "glyphs_sha256": "c8ca44418f0b974f6f84336e8dc4f733540f82d09736f842278140ad4b651ddf",
+    "operator_overlay": "media/af2d0567/0042.operator-rects.png",
+    "operator_overlay_sha256": "cefe61df060ec6b4f06362f7a90f1dafc7d9481322be9a1cf36f3614a13ffcc2"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Claude claude-sonnet-5-6 (high effort), job haiku-02-next02, session b79af63b-5dfb-418d-8a71-4b2a9baecadb",
+    "batch": "sam31-20261216/batch03/queue-001",
+    "date": "2026-12-24",
+    "sources": [
+      "collections/aahub-analyses/corpus-labelling/media/af2d0567/0042.txt",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/haiku-02-next02/original-reconciliation.json",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/batch03/queue-001/source.json"
+    ],
+    "crops": "none made; the whole 87x106 native PNG was viewed",
+    "authority": "semantic readings are interpretations; operator decisions are quoted verbatim in operator_links and remain the only operator judgments"
+  },
+  "inspected": {
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "txt",
+      "rows_txt",
+      "glyph_geometry_readable_copy",
+      "sam_q03_overlay",
+      "sam_q12_overlay"
+    ],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 5,
+    "width_px": 87,
+    "height_px": 106,
+    "occupied_rows": [0, 4],
+    "ink_bbox_px": null
+  },
+  "whole_picture": {
+    "caption": "A small round root vegetable, read as a turnip: a short bundle of cut leaf stalks on top, a blank rounded body, and a thin tail trailing to the lower left. Two isolated periods stand at the left margin.",
+    "subjects": [
+      "small round root vegetable body, turnip-like reading",
+      "cut leaf-stalk tuft",
+      "thin trailing lower end read as the root tip"
+    ],
+    "subjects_canonical": [
+      "nature.vegetation.bulb",
+      "nature.vegetation.stem",
+      "nature.vegetation.root"
+    ],
+    "view": {
+      "projection": "uncertain",
+      "framing": "single small object on open paper, no ground or background",
+      "orientation": "upright with a lean: tuft, body and tail step leftward from top to bottom",
+      "setting": "source page 汎用AA/動植物/植物/野菜・果物; nothing in the drawing establishes a place",
+      "notes": "No camera, vanishing direction, light or physical scale is established by this still."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px / 18px rows / pad 8 review raster",
+    "composition": "Five rows. The stalk tuft (rows 0-1) sits a little right of the body's centre, the round (rows 2-3) carries the middle, and the narrower row 4 course is pushed lower left. That top-right to bottom-left stepping is the picture's gesture: the vegetable lies slightly tilted instead of standing as a symmetrical ball. The two margin periods sit far to the left of the drawing and join nothing.",
+    "tone": "No dot, colon or hatch field and no shading. The one dense mark is 非 in the tuft; its weight against the blank body separates the stalk mass from the vegetable skin. That is a weight contrast, not a bounded tone band.",
+    "negative_space": "The body holds no interior mark, so it reads as smooth pale skin inside the cap and return. The half space between the two underscore pairs continues down into the central slot of 非. One half-space cell in the body's base (row 3 col 5) is left open above the tail. Leading spaces are placement offsets and are not claimed as designed shapes.",
+    "lod": "The operator's note calls this entry an LOD example. This record holds one drawing: no other size of the same subject was inspected, so no tier correspondence, transition or retention order is established. As an annotator observation only, at five rows the read is carried by a cap, a return, one dense cluster and a short tail, without any tone field; it is not claimed to satisfy lod-and-scale.md's petit-AA rules (it keeps open gaps).",
+    "page_heading_or_caption_text": "カブ（蕪）",
+    "source_notes": "The entry contains no lettering caption. The heading above comes from source.json, which takes it from aa[39] (piece ...:39) on the same page, not from aa[42]; it is a clue that agrees with the shape, not an identification or approval. The single operator event (verdicts line 236, copied in original-reconciliation.json) is a whole-entry yes with note 'YES LOD EXMAPEL ' (trailing space) and no rectangles. Its callout field reads 'grass (稲穂 rice)'; that is metadata, and no grass or grain construction is visible here. ink_bbox_px was not measured. Hashes are copied from claim.json and original-reconciliation.json, not recomputed."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "round vegetable body (turnip-like)",
+      "canonical": "nature.vegetation.bulb",
+      "part_of": null,
+      "bbox_px": [35, 44, 79, 80],
+      "rows": [2, 3],
+      "size": {
+        "rows": 2,
+        "width_px": 44
+      },
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 3, "col1": 6, "text": "γ⌒ヽ"},
+        {"row": 3, "col0": 4, "col1": 9, "text": "ゝ _,ノ"}
+      ],
+      "description": "A compact round about two rows tall: γ⌒ヽ makes the upper half and ゝ _,ノ the lower half, with nothing drawn inside. The stalk tuft stands on its crown and the row 4 course leaves from under its base.",
+      "uncertain": true,
+      "alternatives": [
+        "turnip",
+        "round radish or beet",
+        "onion-like bulb"
+      ]
+    },
+    {
+      "oid": "o2",
+      "label": "cut leaf-stalk tuft",
+      "canonical": "nature.vegetation.stem",
+      "part_of": "o1",
+      "bbox_px": [49, 8, 74, 44],
+      "rows": [0, 1],
+      "size": {
+        "rows": 2,
+        "width_px": 25
+      },
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 5, "col1": 10, "text": "__ __"},
+        {"row": 1, "col0": 5, "col1": 8, "text": "}非{"}
+      ],
+      "description": "A short, blunt upright bundle over the crown: two flat top ends from the underscore pairs, uprights with side ticks from 非, and braces giving a pinched outer edge. Read as stalks trimmed short.",
+      "uncertain": true,
+      "alternatives": [
+        "short cluster of leaves (nature.vegetation.leaf)",
+        "uncut stalk bases"
+      ]
+    },
+    {
+      "oid": "o3",
+      "label": "thin trailing lower end (root-tip reading)",
+      "canonical": "nature.vegetation.root",
+      "part_of": "o1",
+      "bbox_px": [35, 80, 62, 98],
+      "rows": [4, 4],
+      "size": {
+        "rows": 1,
+        "width_px": 27
+      },
+      "view": "raw",
+      "spans": [
+        {"row": 4, "col0": 3, "col1": 7, "text": "､_}ノ"}
+      ],
+      "description": "A narrow one-row course below the round, displaced to the lower left: read as the thin root drawn out and curling from the bottom of the body.",
+      "uncertain": true,
+      "alternatives": [
+        "second lower base line of the body, with no separate root"
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o1"],
+      "roles": ["whole_circle", "rim_cap", "shoulder", "return_base", "opening_paper_gap"],
+      "plan_functions": [
+        "compact_round_from_cap_over_split_return",
+        "blank_body_interior_as_smooth_skin",
+        "one_open_base_cell_above_the_trailing_end"
+      ],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 3, "col1": 6, "text": "γ⌒ヽ"},
+        {"row": 3, "col0": 4, "col1": 9, "text": "ゝ _,ノ"}
+      ],
+      "bbox_px": [35, 44, 79, 80],
+      "size": {
+        "rows": 2,
+        "width_px": 44
+      },
+      "glyphs": "γ → ⌒ → ヽ (cap) / ゝ → open half space → _ → , → ノ (return)",
+      "description": "The two rows work as one round. On row 2, γ begins the upper-left turn, ⌒ carries the crown and ヽ turns the upper right side downward. Row 3 answers each end: ゝ sits under γ and turns the left side inward, while ノ sits under ヽ and runs back down toward the left, the comma and underscore continuing it along the bottom. ヽ over ノ therefore makes the bulging right side and γ over ゝ the left side; neither row reads as a circle alone. The base is split by the half space at row 3 col 5, so the outline is not a closed string, and the interior is left blank. rounded-constructions.md 'Compact round, with different returns' lists γ⌒ヽ over several returns that are not interchangeable spellings, among them ゝ._ ノ (Profile25); this occurrence spells its return ゝ _,ノ, a near spelling, and is not claimed to be that source. proportional-sjis.md §15.5 lists ゝ__ノ-type pairs as the base or turn of a lobe. The same section of rounded-constructions.md warns against using one sequence as a circle recognizer: the reading here also rests on the tuft above and the trailing end below. Links: https://aahub.org/mlt/af2d0567b491b61bd90183e58b2bb1bf (source page); original note L236 is whole-entry and names no glyph.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o2"],
+      "roles": ["side", "opening_paper_gap"],
+      "plan_functions": [
+        "two_flat_top_ends_over_upright_cluster",
+        "top_gap_continued_by_central_slot",
+        "inward_brace_cusps_pinch_the_bundle",
+        "dense_tuft_against_blank_body"
+      ],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 5, "col1": 10, "text": "__ __"},
+        {"row": 1, "col0": 5, "col1": 8, "text": "}非{"}
+      ],
+      "bbox_px": [49, 8, 74, 44],
+      "size": {
+        "rows": 2,
+        "width_px": 25
+      },
+      "glyphs": "__ · __ (row 0, top ends) / } 非 { (row 1, uprights with side ticks between inward cusps)",
+      "description": "The underscores lie at the bottom of row 0, just over row 1, so they cap the cluster below instead of floating as separate dashes. 非 supplies two uprights, each with three side ticks, and a narrow central slot; the half space between the two underscore pairs lies over that slot, so top edge and uprights divide into a matching left and right half. The middle cusp of } points right and that of { points left, both toward 非, pinching the outer outline at mid-height. The cluster stands over ⌒ and the start of ヽ on the next row, a little right of the cap's centre, with no joining stroke: it reads as growing from the crown, but the still does not prove a physical contact. 非 is used here for its strokes, not as a word (proportional-sjis.md §15.6: judge a glyph by how it reads in context; glyphs-materials-tone.md §4.4: compare the neighbouring rows, not the isolated glyph). Removing it was not tested.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o3"],
+      "roles": [],
+      "plan_functions": [
+        "narrow_course_displaced_down_left_of_the_round",
+        "brace_and_slash_pair_drawn_toward_low_left_end"
+      ],
+      "field_tone": [],
+      "spans": [
+        {"row": 4, "col0": 3, "col1": 7, "text": "､_}ノ"}
+      ],
+      "bbox_px": [35, 80, 62, 98],
+      "size": {
+        "rows": 1,
+        "width_px": 27
+      },
+      "glyphs": "ノ and } (two short falling edges) → _ → ､ (low leftward end)",
+      "description": "Read from the body downward, ノ falls from upper right to lower left beneath the _, end of the row 3 return, and } stands beside it below ゝ; _ and ､ carry the course further left along the bottom of the line box. The row is narrower than the round and offset to its lower left, which is how a root tip leaves a turnip and curls. The alternative, a second base line under the body, cannot be excluded from one still. No role in the pinned vocabulary names a tapering tip without also asserting a contact or a closing return, so roles is left empty. art-construction.md §2.1 (gesture; identity-bearing lines) is the reason to keep this row distinct: it is the mark that tips the round into a root vegetable rather than a plain ball, an interpretation that was not removal-tested.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p4",
+      "depicts": [],
+      "roles": [],
+      "plan_functions": [
+        "leading_margin_marks_not_joined_to_the_drawing"
+      ],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 0, "col1": 1, "text": "."},
+        {"row": 1, "col0": 0, "col1": 1, "text": "."}
+      ],
+      "bbox_px": [8, 8, 11, 44],
+      "size": {
+        "rows": 2,
+        "width_px": 3
+      },
+      "glyphs": ". / . (one period at the start of rows 0 and 1)",
+      "description": "Each period is followed by three ideographic spaces and one half space before the tuft begins at x49; rows 2-4 reach their positions with spaces alone. From the x8 origin, 41px cannot be made from 11px and 5px spaces without adjacent half spaces (proportional-sjis.md §15.4: reachable offsets are 11a+5b with b≤a+1), whereas 3 + 33 + 5 = 41. This is consistent with the periods serving as placement marks, an inference and not a statement of the artist's intent. They remain visible ink and depict no identified feature.",
+      "operator_rect": null,
+      "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L236:note",
+      "event_line": 236,
+      "verbatim": "YES LOD EXMAPEL ",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Original whole-entry yes with a written note and no rectangles. It applies to the whole entry and selects no object, passage or glyph. The callout grass (稲穂 rice) is event metadata, not a written rationale.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "The operator retained the entry and marked it as an LOD example (spelling preserved verbatim). annotation-transfer-index.md (Vegetables/rice, V #42 note: 'LOD exemplar.') and annotation-evidence.md ('Multi-scale depiction changes the vocabulary': notes are exemplars, not measured transition evidence) bound the transfer. No other size of this subject was inspected, and no construction rationale is supplied by the note."
+    }
+  ],
+  "relations": [
+    {"a": "o2", "rel": "part_of", "b": "o1"},
+    {"a": "o3", "rel": "part_of", "b": "o1"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Species is not settled by the drawing: turnip is the best reading and agrees with the aa[39] page heading; radish, beet or onion-like bulb are not excluded.",
+    "The tuft reads as cut stalks; a short leaf cluster is possible. 非 does not establish a plant identity.",
+    "Tuft-to-crown attachment is a reading of placement; no joining stroke exists.",
+    "Row 4 as a root tip versus a second base line of the body is not settled.",
+    "The function of the two margin periods as offset marks is an inference.",
+    "The note names an LOD example; no other size was inspected and no scale series is established.",
+    "ink_bbox_px is unmeasured; bbox_px values are unions of full glyph advances and 18px row bands, not ink extents.",
+    "No artist identity or process, motion, photograph source, light or physical scale is established."
+  ],
+  "review": {
+    "status": "pending_independent_review"
+  }
+}

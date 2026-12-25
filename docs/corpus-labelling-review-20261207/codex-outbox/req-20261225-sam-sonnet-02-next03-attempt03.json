@@ -1,0 +1,49 @@
+{
+  "request_id": "req-20261225-sam-sonnet-02-next03-attempt03",
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:121",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02-next03/annotation.json",
+  "annotation_sha256": "75e54c83d8ae28300416fcc71382f3f81fd6b5dad456e9a309c8085e98b97882",
+  "author": "Claude Sonnet manual author sonnet-02-next03",
+  "author_session_id": "96f441f6-1f78-48c7-a990-75eedf435d4c",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T04:57:10.824275+00:00",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next03-attempt03/independent-review.md",
+    "report_sha256": "c4f5310e72b7628a0a732e79b1cbf701125c5c364c25bf975e31f92738daa147",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next03-attempt03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next03-attempt03/boxed-view.html",
+    "boxed_view_sha256": "7d44ffac22da0d81e41c409c370d41c5f7cb80a342334dbddde1d885f4947e67",
+    "boxed_png_sha256": "d79e9b85f6b45fb3ca61afc0f0f06aede35b4a8536b0becd81123c45df6d87ff"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/2f0353dc/0121.png",
+    "native_image_sha256": "de44f9961d688810e33d7d410ec1176f4dc1f2e1a7e7f96b95105ea0f0bc76fc",
+    "full_native_and_operator_overlay_viewed_by": ["/root/review_sonnet_120_132", "Codex root"],
+    "complete_rows_reviewed": 26,
+    "objects_reviewed": 32,
+    "passages_reviewed": 22,
+    "relations_reviewed": 2,
+    "all_fields_spans_labels_relations_personally_reviewed_by": "/root/review_sonnet_120_132",
+    "root_review_scope": "Full native/overlay, original wordless crop03 and fresh boxed PNG personally viewed; full rejection/repair reports, exact role distinction and producing proof consumed. All-field and complete-row review attributed to independent reviewer.",
+    "browser_limit": "Fresh boxed PNG inspected; no live hover or phone claim."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "96f441f6-1f78-48c7-a990-75eedf435d4c",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next03-attempt03/production-replay.json",
+    "production_replay_sha256": "1e3506e80460ccb8544a45108b10b90204593c5826e9d1686b6d2c8a2df105f4",
+    "final_native_png_Read_call_result": [45, 60],
+    "final_annotation_Edit_call_result": [202, 210],
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false
+  },
+  "findings": "p13 now labels the actual stepped drawn courses as contour, without field-only texture-boundary or unsupported material-change claims; empty roles are valid. The earlier o32 exact substring repair remains. All364 spans, source links, role IDs and relations pass full fresh review. The unchanged p6 one-pixel advance margin contains its native selected ink and is disclosed, not called exact union equality; the new view uses actual cell geometry. Other physical identities/material readings remain qualified.",
+  "source_approval_boundary": "Original wordless crop03 selects only one-based lines2-3; it is not whole-dome approval. BINDING wording remains separately attributed, duplicate source-list records add no approval, and prior root-annotation exposure remains disclosed.",
+  "limits": "Static exact-byte interpretation only. No artist-process, physical material identity, measured camera/lighting, removal, scale-series, animation or runtime proof. Historical rejected versions and failed calls remain preserved."
+}

@@ -1,0 +1,51 @@
+{
+  "request_id": "req-20261225-sam-sonnet-02-next04-attempt02",
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:73",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02-next04/annotation.json",
+  "annotation_sha256": "663d3e8e9fde194ad474e6a05e8f9bba65f8997b4d5d2ce22041df0d5c3bde55",
+  "author": "Claude Sonnet manual author sonnet-02-next04",
+  "author_session_id": "8f939b92-0afc-4823-8902-1f0385064a04",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T04:57:10.809328+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next04-attempt02/independent-review.md",
+    "report_sha256": "e4e0fcabe3c1b1e320b219ddd0f82267720cc12544c401f5c8c8eb962df5af21",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next04-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next04-attempt02/boxed-view.html",
+    "boxed_view_sha256": "cb44af77cfb66294214db92c6ab7c4e13ad02c1a4bb0101194c54ac134c1b845"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/2f0353dc/0073.png",
+    "native_image_sha256": "619c44add0fd5ae7a01f1ad4b5db7f1d8fc780d656ab08f870298542c5d257f1",
+    "full_native_and_operator_overlay_viewed_by": ["/root/review_church73_new", "Codex root"],
+    "complete_rows_reviewed": 26,
+    "objects_reviewed": 15,
+    "passages_reviewed": 22,
+    "relations_reviewed": 14,
+    "all_fields_spans_labels_relations_personally_reviewed_by": "/root/review_church73_new",
+    "root_review_scope": "Full native/overlay, actual original crop06 and fresh selected-cell passage PNG personally viewed; full old/new independent reports and exact repaired p21 text consumed. Full all-field/row review attributed to independent reviewer.",
+    "browser_limit": "Fresh boxed PNGs inspected; no live hover or phone claim."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "8f939b92-0afc-4823-8902-1f0385064a04",
+    "production_audit": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next04-attempt02/production-audit.json",
+    "production_audit_sha256": "cb8185e32da5c571e5f9257a0b727cb339a95f4861abe702e4e24ed2bbc5f3f5",
+    "initial_annotation_Write_Edit_count": [1, 23],
+    "repair_annotation_Edit_count": 3,
+    "repair_original_crop_Read_call_result": [32, 48],
+    "repair_annotation_Edit_calls_results": [[288, 298], [314, 322], [355, 363]],
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "historical_limits": "Initial caption geometry Read preceded written INTERVALS; initial crop-not-checked fields remain historical, and repair HANDOFF records the genuine new crop Read. Neither history is erased."
+  },
+  "findings": "p21 now explicitly compares the observed two-pixel repeated-mark shift with applicable run/context guidance and the contrasting p3 run, without inventing owner, contact or closure. All317 spans, boxes, sizes and links pass. Full review supports qualified upright/arch/ledge/floor readings, bounded tone and paper relationships; uncertain physical identities remain qualified. All14 SAM results are empty, not architectural absence evidence.",
+  "source_approval_boundary": "Original crop06 is wordless and selects the inner turning band, not p21 or the whole image. Covered arrays remain empty, row context is not verified crop columns, and historical private-list evidence is not a new signed-in observation or whole-art approval.",
+  "limits": "Static exact-byte interpretation. No measured ink contact, physical material/light model, original-artist process, removal, LOD series, animation or runtime proof. Prior rejected bytes remain immutable."
+}

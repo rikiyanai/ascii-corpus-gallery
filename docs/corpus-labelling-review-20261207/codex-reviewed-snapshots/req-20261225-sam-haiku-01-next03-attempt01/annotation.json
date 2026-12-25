@@ -1,0 +1,496 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:48",
+  "aliases": ["V #48", "V annotation (['note'])", "V#48", "#48", "af2d0567 #48", "野菜・果物", ""],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "af2d0567b491b61bd90183e58b2bb1bf",
+    "index": 48,
+    "entry": "aa[48].value",
+    "page_url": "https://aahub.org/mlt/af2d0567b491b61bd90183e58b2bb1bf",
+    "page_name": "野菜・果物",
+    "page_path": "汎用AA/動植物/植物/野菜・果物",
+    "source_file": "collections/aahub-mlt/af/af2d0567b491b61bd90183e58b2bb1bf.json.gz",
+    "source_file_sha256": "b425e4c3c0c79489f241f6905cd0028468ed5fe36d0beb7b72d8624215842743"
+  },
+  "native": {
+    "text_sha256_of_value": "ce4f8813f8e02e15828b2c9f11d06c37241178c22ad3f12a91fddc50fff9088b",
+    "rows": 10,
+    "codepoints": 468,
+    "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "ce4f8813f8e02e15828b2c9f11d06c37241178c22ad3f12a91fddc50fff9088b",
+  "text_sha256": "63464128663414ffd8520ef98ba0fda266ab405c8226c517c7492eff292b2763",
+  "media": {
+    "png": "media/af2d0567/0048.png",
+    "png_sha256": "32529b6c2d26abf1b8ff448a024c82a9dc0f8bd212629bf94d3bd51933426129",
+    "txt": "media/af2d0567/0048.txt",
+    "txt_sha256": "ce4f8813f8e02e15828b2c9f11d06c37241178c22ad3f12a91fddc50fff9088b",
+    "rows_txt": "media/af2d0567/0048.rows.txt",
+    "rows_txt_sha256": "01e206f6613ba4a59bd51addbaca82269d0ef88a3d3fca88467b6100b781ebe1",
+    "glyphs": "media/af2d0567/0048.glyphs.json",
+    "glyphs_sha256": "e7b929f89ab8ef2f7c9589d3fcf33e33d989ff60d53068c55f595d6560338c2d",
+    "operator_overlay": "media/af2d0567/0048.operator-rects.png",
+    "operator_overlay_sha256": "31b98376e3bb347b1e6d9733a15197b8a355052570f0919ae04121e5c805be06"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Claude Sonnet 5.6 (claude-sonnet-5-6, effort high), job haiku-01-next03, session 0f7d9e78-ad13-49e6-9cba-1dc6d3057532",
+    "reviewer": null,
+    "batch": "haiku-01-next03",
+    "date": "2026-12-24",
+    "sources": [
+      "collections/aahub-mlt/af/af2d0567b491b61bd90183e58b2bb1bf.json.gz#aa[48].value (read through media/af2d0567/0048.txt)",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl (event line 242, read through original-reconciliation.json)",
+      "~/.agents/skills/ascii-art-authoring@296ef10e:references/aahub-reference-index.md#L227",
+      "~/asciicker-Y9-2@effe5e1f12:docs/agent/2026-10-01-true-ff-shallot-port/reference-art-and-vocabulary.md#L2055"
+    ],
+    "crops": "none made",
+    "authority": "semantic readings are interpretations; operator decisions are quoted verbatim in operator_links and remain the only operator judgments"
+  },
+  "inspected": {
+    "media_viewed": ["png", "operator_overlay", "rows_txt", "txt", "glyph_geometry_readable_copy", "original_reconciliation_record"],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 10,
+    "width_px": 279,
+    "height_px": 196,
+    "occupied_rows": [0, 9],
+    "ink_bbox_px": null
+  },
+  "whole_picture": {
+    "caption": "A squat ribbed fruit with a short capped stem, seen from the front: a pumpkin or squash-like body. Curved rib courses run from around the stem to the base and divide it into a broad centre lobe and two narrower lobes on each side. Colons fill the lobes beneath a mostly open crown.",
+    "subjects": [
+      "ribbed pumpkin or squash-like fruit",
+      "short capped stem",
+      "rib courses and five lobes",
+      "colon tone fill"
+    ],
+    "subjects_canonical": ["nature.vegetation.fruit", "nature.vegetation.stem"],
+    "view": {
+      "projection": "uncertain",
+      "framing": "single whole object, centred, filling the entry",
+      "orientation": "frontal",
+      "setting": "no drawn setting or ground",
+      "notes": "Upright, wider than tall, nearly left-right symmetrical. The stem cap and the crown rim behind it may suggest a slightly raised viewpoint; no camera or perspective system is established."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px / 18px rows / pad 8 review raster",
+    "composition": "One centred object. The widest point falls at rows 4-5 (x72-271); the crown and base draw in. The stem sits on the centre line above the broad centre lobe, and the four inner courses fan out from it toward the base.",
+    "tone": "Colons at a single pitch fill the lobes from row 2 to row 7. The top of the body is paper apart from a few colons beside the stem. Fill density does not step toward the silhouettes, so the round form is carried by the curved courses.",
+    "negative_space": "The open crown separates the stem from the body. Single paper cells beside several rib strokes leave narrow light slivers along them. On row 8 three ideographic spaces (x159-192) let the centre lobe run below the side floors. All surrounding paper is blank.",
+    "lod": "One still. No size variants, animation or removal comparison were inspected.",
+    "page_heading_or_caption_text": "カボチャ（南瓜）",
+    "source_notes": "The piece itself holds no lettering. The quoted text is the preceding entry aa[47] heading recorded in batch03 source.json, used as a clue only; the page category is 野菜・果物. The swipe event also carries a page callout 'grass (稲穂 rice)', which does not describe this drawing. Identity is read from the ribbed rounded form and stem."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "whole ribbed pumpkin or squash-like fruit, stem included",
+      "canonical": "nature.vegetation.fruit",
+      "part_of": null,
+      "bbox_px": [72, 8, 271, 188],
+      "rows": [0, 9],
+      "size": {"rows": 10, "width_px": 199},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 11, "col1": 22, "text": "_.．-‐==‐-　_"},
+        {"row": 1, "col0": 11, "col1": 34, "text": "_､‐''゛ ､:: , -- 、'´⌒' ､"},
+        {"row": 2, "col0": 9, "col1": 42, "text": "／::::::::: _: : l｀_ｰ_´l:: -- 、` ､"},
+        {"row": 3, "col0": 6, "col1": 56, "text": "/:::::::: : '´:::::::::'´: : `､::::::::::: ､:: ﾞ:,"},
+        {"row": 4, "col0": 8, "col1": 61, "text": "{::::::::: ′::: : ′:::::::::::ﾞ:,::::::::::: ﾞ:,:::ﾞ,"},
+        {"row": 5, "col0": 8, "col1": 71, "text": "{:::::::::{::::::::: {::::::::::::::::::::}::::::::::::: }::::}"},
+        {"row": 6, "col0": 7, "col1": 65, "text": "ﾞ:,: : ｛::::::::: {::::::::::::::::::::}::::::::::::: }::/"},
+        {"row": 7, "col0": 9, "col1": 57, "text": "＼::､::::::::::ﾞ,::::::::::::::: ,ﾞ:::::::::::::／"},
+        {"row": 8, "col0": 9, "col1": 30, "text": "ﾞ'　,_＿_ﾞ､　　　/___､‐''゛"},
+        {"row": 9, "col0": 13, "col1": 21, "text": "￣｀'ｰ‐'´￣"}
+      ],
+      "description": "A low, wide round: flattened crown, shoulders that widen to stacked braces and brace-like courses, and three lower returns, the middle one reaching furthest down. Four inner courses divide the surface into lobes and, with the stem on the centre line, carry the fruit reading.",
+      "uncertain": true,
+      "alternatives": ["another ribbed fruit, such as a melon or a ribbed tomato"]
+    },
+    {
+      "oid": "o2",
+      "label": "short capped stem",
+      "canonical": "nature.vegetation.stem",
+      "part_of": "o1",
+      "bbox_px": [152, 26, 196, 62],
+      "rows": [1, 2],
+      "size": {"rows": 2, "width_px": 44},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 22, "col1": 28, "text": ", -- 、"},
+        {"row": 2, "col0": 25, "col1": 32, "text": "l｀_ｰ_´l"}
+      ],
+      "description": "A shallow arc over two short uprights joined by a scalloped lower edge: a stubby stem standing at the top centre of the body.",
+      "uncertain": false
+    },
+    {
+      "oid": "o3",
+      "label": "broad centre lobe",
+      "canonical": null,
+      "part_of": "o1",
+      "bbox_px": [139, 62, 211, 188],
+      "rows": [3, 9],
+      "size": {"rows": 7, "width_px": 72},
+      "view": "raw",
+      "spans": [
+        {"row": 3, "col0": 29, "col1": 37, "text": "'´: : `､"},
+        {"row": 4, "col0": 26, "col1": 41, "text": "′:::::::::::ﾞ:,"},
+        {"row": 5, "col0": 29, "col1": 51, "text": "{::::::::::::::::::::}"},
+        {"row": 6, "col0": 25, "col1": 47, "text": "{::::::::::::::::::::}"},
+        {"row": 7, "col0": 23, "col1": 43, "text": "ﾞ,::::::::::::::: ,ﾞ"},
+        {"row": 8, "col0": 16, "col1": 22, "text": "ﾞ､　　　/"},
+        {"row": 9, "col0": 13, "col1": 21, "text": "￣｀'ｰ‐'´￣"}
+      ],
+      "description": "The widest segment, bounded by two facing courses that start under the stem, bulge to braces in rows 5-6 and close through a dipping floor on row 9. Its width and lower floor make it read as the lobe facing the viewer. The vocabulary has no lobe or segment id, so canonical is left null.",
+      "uncertain": false
+    },
+    {
+      "oid": "o4",
+      "label": "left pair of narrower lobes",
+      "canonical": null,
+      "part_of": "o1",
+      "bbox_px": [72, 26, 168, 170],
+      "rows": [1, 8],
+      "size": {"rows": 8, "width_px": 96},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 11, "col1": 21, "text": "_､‐''゛ ､::"},
+        {"row": 2, "col0": 9, "col1": 24, "text": "／::::::::: _: :"},
+        {"row": 3, "col0": 6, "col1": 31, "text": "/:::::::: : '´:::::::::'´"},
+        {"row": 4, "col0": 8, "col1": 27, "text": "{::::::::: ′::: : ′"},
+        {"row": 5, "col0": 8, "col1": 30, "text": "{:::::::::{::::::::: {"},
+        {"row": 6, "col0": 7, "col1": 26, "text": "ﾞ:,: : ｛::::::::: {"},
+        {"row": 7, "col0": 9, "col1": 25, "text": "＼::､::::::::::ﾞ,"},
+        {"row": 8, "col0": 9, "col1": 18, "text": "ﾞ'　,_＿_ﾞ､"}
+      ],
+      "description": "The outer and inner lobes left of the centre, from the left silhouette through the centre lobe's left course. Their narrower widths against the centre lobe give the turning surface of a round body.",
+      "uncertain": false
+    },
+    {
+      "oid": "o5",
+      "label": "right pair of narrower lobes",
+      "canonical": null,
+      "part_of": "o1",
+      "bbox_px": [184, 26, 271, 170],
+      "rows": [1, 8],
+      "size": {"rows": 8, "width_px": 87},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 28, "col1": 34, "text": "'´⌒' ､"},
+        {"row": 2, "col0": 32, "col1": 42, "text": ":: -- 、` ､"},
+        {"row": 3, "col0": 35, "col1": 56, "text": "`､::::::::::: ､:: ﾞ:,"},
+        {"row": 4, "col0": 38, "col1": 61, "text": "ﾞ:,::::::::::: ﾞ:,:::ﾞ,"},
+        {"row": 5, "col0": 50, "col1": 71, "text": "}::::::::::::: }::::}"},
+        {"row": 6, "col0": 46, "col1": 65, "text": "}::::::::::::: }::/"},
+        {"row": 7, "col0": 41, "col1": 57, "text": ",ﾞ:::::::::::::／"},
+        {"row": 8, "col0": 21, "col1": 30, "text": "/___､‐''゛"}
+      ],
+      "description": "The inner and outer lobes right of the centre, from the centre lobe's right course to the right silhouette. The far lobe narrows to a few colons between two courses that merge near row 7.",
+      "uncertain": false
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o1"],
+      "roles": ["rim_cap", "shoulder"],
+      "plan_functions": ["contour", "silhouette"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 11, "col1": 22, "text": "_.．-‐==‐-　_"},
+        {"row": 1, "col0": 11, "col1": 17, "text": "_､‐''゛"},
+        {"row": 1, "col0": 28, "col1": 34, "text": "'´⌒' ､"}
+      ],
+      "bbox_px": [99, 8, 238, 44],
+      "size": {"rows": 2, "width_px": 139},
+      "glyphs": "_､‐''゛ → _.． -‐ == ‐- → _ ; then '´⌒' ､",
+      "description": "Row 0 starts on the low marks _ . ．, moves to mid-height - ‐ = = ‐ - across the top, and after one paper cell drops to a low _ on the right: a flattened cap read from where ink sits in each cell. Row 1 on the left climbs inside one row from low _ and ､ through ‐ to high ' ' ゛ (x99-133), handing to row 0's low _ that starts at x129. On the right '´ rises into the ⌒ arc and ' ､ falls away into row 2. Compare glyphs-materials-tone.md §4.4 (shallow stair-step `_ . - ´`; compare candidates in place with adjacent rows) and art-construction.md §2.2 'Construct meetings and continuations jointly'. These comparisons are mine; the operator note does not mention the rim.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o1", "o4"],
+      "roles": ["shoulder", "flank", "return_base"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 11, "col1": 17, "text": "_､‐''゛"},
+        {"row": 2, "col0": 9, "col1": 10, "text": "／"},
+        {"row": 3, "col0": 6, "col1": 7, "text": "/"},
+        {"row": 4, "col0": 8, "col1": 9, "text": "{"},
+        {"row": 5, "col0": 8, "col1": 9, "text": "{"},
+        {"row": 6, "col0": 7, "col1": 10, "text": "ﾞ:,"},
+        {"row": 7, "col0": 9, "col1": 10, "text": "＼"},
+        {"row": 8, "col0": 9, "col1": 11, "text": "ﾞ'"}
+      ],
+      "bbox_px": [72, 26, 133, 170],
+      "size": {"rows": 8, "width_px": 61},
+      "glyphs": "_､‐''゛ → ／ → / → { → { → ﾞ:, → ＼ → ﾞ'",
+      "description": "The left silhouette continues from row to row by endpoint: ／ (x83-99) picks up where the row 1 stair starts (x99), / sits at x74-82, two stacked { (x72-76) make the widest point, ﾞ:, (x73-83) turns under, ＼ returns across x83-99 and ﾞ' (x101-108) finishes beside the floor. One convex outline is built from diagonals, braces and small kana strokes. Compare rounded-constructions.md 'Taller round and flattened neighbors' (braces as the flanks of a round) and its Transfer paragraph on cap, shoulder, flank and return marks without forcing closure.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o1", "o5"],
+      "roles": ["shoulder", "flank", "return_base"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 28, "col1": 34, "text": "'´⌒' ､"},
+        {"row": 2, "col0": 39, "col1": 42, "text": "` ､"},
+        {"row": 3, "col0": 53, "col1": 56, "text": "ﾞ:,"},
+        {"row": 4, "col0": 59, "col1": 61, "text": "ﾞ,"},
+        {"row": 5, "col0": 70, "col1": 71, "text": "}"},
+        {"row": 6, "col0": 64, "col1": 65, "text": "/"},
+        {"row": 7, "col0": 56, "col1": 57, "text": "／"},
+        {"row": 8, "col0": 25, "col1": 30, "text": "､‐''゛"}
+      ],
+      "bbox_px": [196, 26, 271, 170],
+      "size": {"rows": 8, "width_px": 75},
+      "glyphs": "'´⌒' ､ → ` ､ → ﾞ:, → ﾞ, → } → / → ／ → ､‐''゛",
+      "description": "Each row resumes within a few pixels of where the one above ended: x238 to 237, 256 to 254, 264 to 262, 269 to 267 at the single } that reaches x271, then back through / (x261-269), ／ (x245-261) and the climbing ､‐''゛ (x215-244). The spelling differs from the left side while the turn matches it, so the outline reads as one round. Compare glyphs-materials-tone.md §4.4 rules on endpoint continuation and in-box ink position, and rounded-constructions.md Transfer.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o4"],
+      "roles": ["flank", "fold_crease"],
+      "plan_functions": ["cross_contour", "crease_fold", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 18, "col1": 19, "text": "､"},
+        {"row": 2, "col0": 20, "col1": 21, "text": "_"},
+        {"row": 3, "col0": 18, "col1": 20, "text": "'´"},
+        {"row": 4, "col0": 19, "col1": 20, "text": "′"},
+        {"row": 5, "col0": 18, "col1": 19, "text": "{"},
+        {"row": 6, "col0": 14, "col1": 15, "text": "｛"},
+        {"row": 7, "col0": 12, "col1": 13, "text": "､"}
+      ],
+      "bbox_px": [99, 26, 145, 152],
+      "size": {"rows": 7, "width_px": 46},
+      "glyphs": "､ → _ → '´ → ′ → { → ｛ → ､",
+      "description": "The outer left rib: ､ (x138-145), then _ at the foot of row 2 (x131-136) against '´ at the head of row 3 (x119-130), ′ (x108-124), a halfwidth { (x103-107), a fullwidth ｛ (x99-107) and ､ turning back in (x105-112). The course bows outward almost in step with the silhouette and returns, like a meridian on a round body. Each piece is one short mark; the line exists only through the row-to-row sequence. Compare glyphs-materials-tone.md §4.4 and art-construction.md §2.2 on selected open-ended interior strokes.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o3", "o4"],
+      "roles": ["flank", "fold_crease", "return_base"],
+      "plan_functions": ["cross_contour", "crease_fold", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 3, "col0": 29, "col1": 31, "text": "'´"},
+        {"row": 4, "col0": 26, "col1": 27, "text": "′"},
+        {"row": 5, "col0": 29, "col1": 30, "text": "{"},
+        {"row": 6, "col0": 25, "col1": 26, "text": "{"},
+        {"row": 7, "col0": 23, "col1": 25, "text": "ﾞ,"},
+        {"row": 8, "col0": 16, "col1": 18, "text": "ﾞ､"},
+        {"row": 9, "col0": 13, "col1": 15, "text": "￣｀"}
+      ],
+      "bbox_px": [139, 62, 168, 188],
+      "size": {"rows": 7, "width_px": 29},
+      "glyphs": "'´ → ′ → { → { → ﾞ, → ﾞ､ → ￣｀",
+      "description": "The centre lobe's left edge: '´ (x157-168) begins below the stem, ′ (x146-162) and two braces (x139-143) bow it leftward, ﾞ, (x142-149) and ﾞ､ (x148-159) turn it inward, and row 9 ￣｀ (x139-163) carries it into the centre floor. The course separates two lobes while staying open between rows.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o3", "o5"],
+      "roles": ["flank", "fold_crease", "return_base"],
+      "plan_functions": ["cross_contour", "crease_fold", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 3, "col0": 35, "col1": 37, "text": "`､"},
+        {"row": 4, "col0": 38, "col1": 41, "text": "ﾞ:,"},
+        {"row": 5, "col0": 50, "col1": 51, "text": "}"},
+        {"row": 6, "col0": 46, "col1": 47, "text": "}"},
+        {"row": 7, "col0": 41, "col1": 43, "text": ",ﾞ"},
+        {"row": 8, "col0": 21, "col1": 22, "text": "/"},
+        {"row": 9, "col0": 19, "col1": 21, "text": "´￣"}
+      ],
+      "bbox_px": [184, 62, 211, 188],
+      "size": {"rows": 7, "width_px": 27},
+      "glyphs": "`､ → ﾞ:, → } → } → ,ﾞ → / → ´￣",
+      "description": "The mirror of p5 in shape, not codepoint for codepoint: `､ (x184-198) answers '´, ﾞ:, (x195-205) answers ′, two } (x203-207) answer {, ,ﾞ answers ﾞ, and / with ´￣ (x187-211) closes the centre floor from the right. glyphs-materials-tone.md §4.2 records ´ as the mirror of the backtick.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p7",
+      "depicts": ["o5"],
+      "roles": ["shoulder", "flank", "fold_crease"],
+      "plan_functions": ["cross_contour", "crease_fold", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 35, "col1": 39, "text": "-- 、"},
+        {"row": 3, "col0": 49, "col1": 50, "text": "､"},
+        {"row": 4, "col0": 53, "col1": 56, "text": "ﾞ:,"},
+        {"row": 5, "col0": 65, "col1": 66, "text": "}"},
+        {"row": 6, "col0": 61, "col1": 62, "text": "}"},
+        {"row": 7, "col0": 56, "col1": 57, "text": "／"}
+      ],
+      "bbox_px": [205, 44, 261, 152],
+      "size": {"rows": 6, "width_px": 56},
+      "glyphs": "-- 、 → ､ → ﾞ:, → } → } → ／",
+      "description": "The outer right rib leaves the stem side nearly level (-- 、, x205-237), dips through ､ (x236-243) and ﾞ:, (x243-253), runs as two } (x251-255) and ends in the row 7 ／ it shares with the right silhouette. The single shared glyph serves both courses as they meet. Compare art-construction.md §2 step 8 on split-stroke ownership: sharing an intact glyph does not by itself make a false seam.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p8",
+      "depicts": ["o3", "o4", "o5"],
+      "roles": ["return_base", "opening_paper_gap"],
+      "plan_functions": ["contour", "silhouette", "protected_negative_space"],
+      "field_tone": [],
+      "spans": [
+        {"row": 8, "col0": 12, "col1": 18, "text": ",_＿_ﾞ､"},
+        {"row": 8, "col0": 18, "col1": 21, "text": "　　　"},
+        {"row": 8, "col0": 21, "col1": 30, "text": "/___､‐''゛"},
+        {"row": 9, "col0": 13, "col1": 21, "text": "￣｀'ｰ‐'´￣"}
+      ],
+      "bbox_px": [119, 152, 244, 188],
+      "size": {"rows": 2, "width_px": 125},
+      "glyphs": ",_＿_ﾞ､ + paper + /___､‐''゛ over ￣｀'ｰ‐'´￣",
+      "description": "Two side floors lie low in row 8 and one centre floor sits a row further down. ,_＿_ﾞ､ is flat and turns down at its end; /___､‐''゛ rises from the centre, runs flat and climbs to the right silhouette. Three paper cells (x159-192) stay open between them, and row 9 uses high ￣, mid ｰ‐ and high '´ ￣ to draw a shallow dipping floor. The stagger gives the bottom its three-part scallop; reading the centre lobe as nearer is my inference. Compare glyphs-materials-tone.md §4.4 on in-box ink position and protected negative shape.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p9",
+      "depicts": ["o2"],
+      "roles": ["rim_cap", "side", "contact_junction"],
+      "plan_functions": ["contour", "junction"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 22, "col1": 28, "text": ", -- 、"},
+        {"row": 2, "col0": 25, "col1": 32, "text": "l｀_ｰ_´l"}
+      ],
+      "bbox_px": [152, 26, 196, 62],
+      "size": {"rows": 2, "width_px": 44},
+      "glyphs": ", -- 、 over l｀_ｰ_´l",
+      "description": ", -- 、 (x156-196) is a shallow cap. Below it two 3 px l strokes (x152-155, x191-194) give the stem sides, and ｀_ｰ_´ between them drops, lifts at ｰ and rises again as a scalloped base where the stem meets the body. The cap and the base are different constructions; the contact_junction role applies to the row 2 base only. The mostly blank crown around them keeps the small form legible. Compare rounded-constructions.md 'Domed cap versus complete circle'.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p10",
+      "depicts": ["o3", "o4", "o5"],
+      "roles": ["tone_mid", "opening_paper_gap"],
+      "plan_functions": ["bounded_tone", "texture", "protected_negative_space"],
+      "field_tone": ["stipple_dots", "bounded_tone"],
+      "spans": [
+        {"row": 2, "col0": 10, "col1": 19, "text": ":::::::::"},
+        {"row": 3, "col0": 7, "col1": 17, "text": ":::::::: :"},
+        {"row": 4, "col0": 9, "col1": 18, "text": ":::::::::"},
+        {"row": 5, "col0": 9, "col1": 18, "text": ":::::::::"},
+        {"row": 6, "col0": 10, "col1": 13, "text": ": :"},
+        {"row": 7, "col0": 10, "col1": 12, "text": "::"},
+        {"row": 1, "col0": 19, "col1": 21, "text": "::"},
+        {"row": 2, "col0": 21, "col1": 24, "text": ": :"},
+        {"row": 3, "col0": 20, "col1": 29, "text": ":::::::::"},
+        {"row": 4, "col0": 20, "col1": 25, "text": "::: :"},
+        {"row": 5, "col0": 19, "col1": 28, "text": ":::::::::"},
+        {"row": 6, "col0": 15, "col1": 24, "text": ":::::::::"},
+        {"row": 7, "col0": 13, "col1": 23, "text": "::::::::::"},
+        {"row": 3, "col0": 31, "col1": 34, "text": ": :"},
+        {"row": 4, "col0": 27, "col1": 38, "text": ":::::::::::"},
+        {"row": 5, "col0": 30, "col1": 50, "text": "::::::::::::::::::::"},
+        {"row": 6, "col0": 26, "col1": 46, "text": "::::::::::::::::::::"},
+        {"row": 7, "col0": 25, "col1": 40, "text": ":::::::::::::::"},
+        {"row": 2, "col0": 32, "col1": 34, "text": "::"},
+        {"row": 3, "col0": 37, "col1": 48, "text": ":::::::::::"},
+        {"row": 4, "col0": 41, "col1": 52, "text": ":::::::::::"},
+        {"row": 5, "col0": 51, "col1": 64, "text": ":::::::::::::"},
+        {"row": 6, "col0": 47, "col1": 60, "text": ":::::::::::::"},
+        {"row": 7, "col0": 43, "col1": 56, "text": ":::::::::::::"},
+        {"row": 3, "col0": 50, "col1": 52, "text": "::"},
+        {"row": 4, "col0": 56, "col1": 59, "text": ":::"},
+        {"row": 5, "col0": 66, "col1": 70, "text": "::::"},
+        {"row": 6, "col0": 62, "col1": 64, "text": "::"}
+      ],
+      "bbox_px": [76, 26, 267, 152],
+      "size": {"rows": 7, "width_px": 191},
+      "glyphs": "runs of : at 3 px pitch, broken by single spaces beside rib strokes",
+      "description": "Colon runs fill each lobe and stop at the rib strokes; single paper cells leave light slivers, for example left of the centre lobe's left brace (row 5 col 28, row 6 col 24) and of the outer right brace (row 5 col 64, row 6 col 60). By glyphs-materials-tone.md §8 'Mark-purpose test' (reading + organization + owner) they read as a darker lobe surface, organised as an even screen interrupted at ribs, owned by the lobes. The screen keeps one pitch in the centre and at the edges, so it does not itself turn the surface; §8 dithering item 3 (dots at a rim carry curvature) and art-construction.md §2.2 'Let purposeful dots carry form, not just darkness' describe a placement this fill does not show. These are my observations. The operator note BAD DOT USE may concern these marks, but it selects none, so this passage is neither rejected nor approved. annotation-evidence.md's table files the V #48 note under 'Structure can be excellent while its dots are wrong'; that is the skill's reading, not additional operator wording. No removal comparison was made.",
+      "operator_rect": null,
+      "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L242:note",
+      "event_line": 242,
+      "verbatim": "BAD DOT USE ",
+      "verdict": "yes",
+      "kind": "mixed",
+      "scope": "Whole entry. The event records verdict yes and this note together, with rects []. No row, glyph, object or passage is selected, so neither the yes nor the critique is assigned to a region.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "Both are kept as recorded: the entry was marked yes and its dot use was criticised. Which dot marks are meant is not stated."
+    },
+    {
+      "ref": "src:skill:aahub-reference-index.md:inv:af2d0567:48",
+      "kind": "source_record",
+      "scope": "Skill inventory context 'V annotation (['note'])' for the same entry; its decision field 'mixed' is derived by an agent from the event. annotation-transfer-index.md#L213 ('V #48 note') summarises it as dot use rejected despite the yes verdict. Context only, no added operator judgment.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "Confirms the piece binding and that the skill cites this note."
+    },
+    {
+      "ref": "src:y9-fl4918-reference-art:L2055:aahub-mlt:af2d0567:48",
+      "kind": "source_record",
+      "scope": "Agent-transcribed digest of the same swipe event; approval is limited to what the note says and a yes does not approve the whole piece.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "Second copy of the same note, not a second operator decision."
+    }
+  ],
+  "relations": [
+    {"a": "o2", "rel": "part_of", "b": "o1"},
+    {"a": "o3", "rel": "part_of", "b": "o1"},
+    {"a": "o4", "rel": "part_of", "b": "o1"},
+    {"a": "o5", "rel": "part_of", "b": "o1"},
+    {"a": "o2", "rel": "attaches_to", "b": "o1"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Pumpkin or squash is read from the ribbed form and stem; the species is not fixed by the drawing.",
+    "Row 1 ', -- 、' is read as the stem top; a far-side rib edge is a weaker alternative. The row 2 lower edge may be a flared base or a cut end.",
+    "Row 1 '､' as the start of the outer left rib and the lobe ownership of the row 1 '::' beside it are less secure than the rows below.",
+    "The note BAD DOT USE does not say which marks it means.",
+    "No ink bounding box, removal comparison, lighting model, artist process, size series or motion is established."
+  ],
+  "review": {
+    "parallel_hand": {
+      "date": "2026-12-24",
+      "worker": "Claude Sonnet 5.6, job haiku-01-next03, native Read/Write only",
+      "result": "New hand-written candidate awaiting a different independent exact-hash reviewer; no reviewer decision or receipt exists.",
+      "changes": [
+        "Replaces the earlier Haiku draft of this source; that draft and its producing log are preserved in model-upgrade-sonnet-01-pre-switch/.",
+        "Intervals were re-chosen from the native image and rows and written to INTERVALS.md before measuring. The session had already seen the glyph geometry in its earlier phase.",
+        "Boxes are line boxes of the chosen spans (x from glyph advances, y = 8 + 18*row); pixel values were spot-checked against the geometry, not recomputed by script."
+      ]
+    }
+  }
+}
