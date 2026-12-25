@@ -1,0 +1,54 @@
+{
+  "request_id": "req-20261225-sam-sonnet-haiku-01-next04-attempt02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:1",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-haiku-01-next04/annotation.json",
+  "annotation_sha256": "5300217d69f330f50c565cf248b72938339a5058e75f5bb50be842b8b0559d5c",
+  "author": "Claude Sonnet",
+  "author_session_id": "01592bc9-2cf8-4a68-9b31-1fc13d294678",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T05:49:22.609084+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next04-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "04e6526a70a061ffb6cfb831310d0106a588b594040ba985990a315b0375071d",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next04-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next04-attempt02/boxed-view.html",
+    "boxed_view_sha256": "d67613d0c700e4af31dbc22494a3ad1b46cfed97313187cbed396cb7eb265460",
+    "boxed_png_sha256": "1fb9c4a806e1d34b055b3af59aa3f11817543609ffe3dc7cda152eced8e35681"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0001.png",
+    "native_image_sha256": "a35e4a8d2772e45eba3b5af48489f721737903ca0d1f9bee580e910d21d673c9",
+    "full_native_and_operator_overlay_viewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "complete_rows_reviewed": 15,
+    "objects_reviewed": 7,
+    "passages_reviewed": 12,
+    "all_fields_spans_labels_relations_personally_reviewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "root_review_scope": "Full native/operator images, all15rows, entire current annotation including re-read of previously truncated p4/p5/p6, physical original event2947, actualSAMoverlay, fresh both boxed PNGs and full independent report personally inspected. Independent reviewer fully inspected applicable skills/actual producing calls/results/all14SAM metadata; no separate full root production-log or skill replay claimed.",
+    "browser_limit": "No live hover verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "01592bc9-2cf8-4a68-9b31-1fc13d294678",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next04-attempt02/production-replay.json",
+    "production_replay_sha256": "9ed3424b07818facaafefee37c7dee22a53fb4fada6be5118de7d616300fef62",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "Initial4Write4Edit plus original-session8successfulnative repairEdits replay all4files exactly. Geometry-before-INTERVALS and delayed rounded-reference firstread are honestly retained, not retroactive receipts."
+  },
+  "findings": "p3 now accurately distinguishes selected paper-inclusive advance union [19,8,165,116]/146 from nonspace union [24,8,162,116]/138 and original rectangle. p7/p9/p10 have relevant specific occurrence comparisons for cap/shoulder turns and both changing wrist edges. All98spans/all19object-passage bounds match. Native hand/qualified short digit, web return/paper wedge, bounded ticks, independent flash, streaks and lettering are supported; no unsupported contact or transplanted finger anatomy.",
+  "source_approval_boundary": "Originalevent2947 wholeyes hierarchy-good/example-partial with empty note. Unlabelled rectangle [21,13,138,91] and positive region tags apply to flash, not hand-specific approval. Original coveredtext is unchanged; no rationale invented. Legacy render caption is agent interpretation only.",
+  "limits": "Qualified thumb/bent-finger alternative, palm/back, handedness, count and tick-field owner remain uncertain. Static interpretation only; no artist process, photograph, performed removal/fill, animation, LOD or runtime proof. NPZ hashed, not decoded."
+}

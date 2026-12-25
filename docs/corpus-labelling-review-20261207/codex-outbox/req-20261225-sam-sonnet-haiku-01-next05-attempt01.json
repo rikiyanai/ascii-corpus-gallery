@@ -1,0 +1,54 @@
+{
+  "request_id": "req-20261225-sam-sonnet-haiku-01-next05-attempt01",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:12",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-haiku-01-next05/annotation.json",
+  "annotation_sha256": "e61ac49cd4126ba1dbf516e782af720d9abcbd1e5d1416d593cd4de10e144196",
+  "author": "Claude Sonnet",
+  "author_session_id": "2152ed3b-3963-4169-bde3-8d5d79d1a701",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T05:41:53.219850+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next05-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "a933dadbe597006b37ab04dc540aeb9f780f21005eb5334b6003b738ed52c3ae",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next05-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next05-attempt01/boxed-view.html",
+    "boxed_view_sha256": "7be32896f9b6277dd846f83d6acdc73e7a6ae7bc09f900fe2fb22f79d031b0db",
+    "boxed_png_sha256": "c76fafcf6847954bcac2c2f5b1c002b429509e8647abb0e7e5772bb0633d6b91"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0012.png",
+    "native_image_sha256": "fd3f0fafe89c1f0cee6cdd5fe938678794b1dbebd0b0cd7c00031383ac1c6142",
+    "full_native_and_operator_overlay_viewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "complete_rows_reviewed": 11,
+    "objects_reviewed": 12,
+    "passages_reviewed": 13,
+    "all_fields_spans_labels_relations_personally_reviewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "root_review_scope": "Full native/operator images, all11rows, entire exact annotation, actual original event2958, positive SAM overlay, both fresh object/passage boxed PNGs and full independent report personally inspected. Independent reviewer inspected full routed skills, original caption, all14SAM metadata and actual native producing calls/results; no separate full root production-log or full skill replay claimed.",
+    "browser_limit": "No live hover verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "2152ed3b-3963-4169-bde3-8d5d79d1a701",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next05-attempt01/production-replay.json",
+    "production_replay_sha256": "dbd647d3694adec33bc1d4c6a73f58f59db410a8643021b5ac468828b4fab305",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "Native4Writes+1successfulHANDOFFEdit replay all4files exactly. Geometry-before-INTERVALS ordering limitation is preserved, not recast as blind selection or fabricated hook receipt."
+  },
+  "findings": "Four rounded hand lobes, partial lower cue, shared intact lobe boundary, paper body, shallow ridge, two changing-angle courses and bounded/graded tone fields have exact neighboring-row explanations and applicable occurrence comparisons. All151spans and25object-passage bounds match. p8 is a full turned /-‐７ run before following slash rows descend left, not a uniform translation of its first slash. Both SAMface proposals cover parts of hand lobes, not faces. No named digit, palm/back, arm, strike, ground impact or material is forced.",
+  "source_approval_boundary": "Original event2958 wholeyes and unlabelled rectangle [17,3,308,202], exact saved text/principle ratings retained. Region partially covers o6/o9 rather than their whole boundaries. No written reason or glyph-specific endorsement invented; agent caption remains separate.",
+  "limits": "Static interpretation only. Digit identities/facing/action and line/tone owners uncertain. No artist process, photograph, performed removal/fill, animation, LOD or runtime proof. NPZ hashed, not decoded."
+}

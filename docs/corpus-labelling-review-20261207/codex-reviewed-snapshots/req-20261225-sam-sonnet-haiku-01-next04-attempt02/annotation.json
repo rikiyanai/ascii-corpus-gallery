@@ -1,0 +1,533 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:1",
+  "aliases": ["resK-01", "res1"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "index": 1,
+    "entry": "aa[1].value",
+    "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "page_name": "手・腕03（攻撃・技・負傷・特殊な手）",
+    "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+    "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+    "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+  },
+  "native": {
+    "text_sha256_of_value": "310dd6154717e50e9ccbbd0a69686af99dcbfc753005a67184b211c9f7c8552f",
+    "rows": 15,
+    "codepoints": 373,
+    "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "310dd6154717e50e9ccbbd0a69686af99dcbfc753005a67184b211c9f7c8552f",
+  "text_sha256": "ab1abba17fb02be0518cde5843711669fe121d0f12002a328f44f7276f411207",
+  "media": {
+    "png": "media/d0b4ab5a/0001.png",
+    "png_sha256": "a35e4a8d2772e45eba3b5af48489f721737903ca0d1f9bee580e910d21d673c9",
+    "txt": "media/d0b4ab5a/0001.txt",
+    "txt_sha256": "310dd6154717e50e9ccbbd0a69686af99dcbfc753005a67184b211c9f7c8552f",
+    "rows_txt": "media/d0b4ab5a/0001.rows.txt",
+    "rows_txt_sha256": "3ef6756ec251b477dd585df7309531e87b97c47291568e0788845b296ce4e6ae",
+    "glyphs": "media/d0b4ab5a/0001.glyphs.json",
+    "glyphs_sha256": "b25da94f2bd863d65ab6b8b13f3e79fcbd7adf1f7184e5070f41d68869ff7306",
+    "operator_overlay": "media/d0b4ab5a/0001.operator-rects.png",
+    "operator_overlay_sha256": "e428c4ff3fece9570c688f058cf44e10a894a9180d524b4af278b7ab5d185ac9"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Claude Sonnet (claude-sonnet-5-6) job sonnet-haiku-01-next04, session 01592bc9-2cf8-4a68-9b31-1fc13d294678",
+    "batch": "batch06/queue-170 manual correction of SAM proposals",
+    "date": "2026-12-24",
+    "sources": [
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl",
+      "collections/aahub/te-ude-03/resK-01.render.json#caption",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-170/source.json"
+    ],
+    "authority": "semantic readings are interpretations; operator decisions are quoted verbatim in operator_links and remain the only operator judgments; the render caption is an agent reading"
+  },
+  "inspected": {
+    "media_viewed": ["png", "operator_overlay", "rows_txt", "txt", "glyph_geometry_readable_copy", "sam_q03_mask_overlay", "reconciliation_record_with_operator_event_L2947"],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 15,
+    "width_px": 403,
+    "height_px": 286,
+    "occupied_rows": [0, 14],
+    "ink_bbox_px": [24, 8, 395, 278]
+  },
+  "whole_picture": {
+    "caption": "An open hand on a short wrist, fingers up and the short digit out to the left, set against a lobed impact flash at its upper left. Short 三 streaks trail along the right side, and the sound-effect lettering バシィ！！ stands apart at upper right. The picture reads as a slap or swung-hand strike.",
+    "subjects": [
+      "open hand with short left digit",
+      "wrist or forearm stub cut off at the last row",
+      "lobed impact flash",
+      "motion streaks",
+      "sound-effect lettering バシィ！！"
+    ],
+    "subjects_canonical": ["human.hand", "human.hand.finger", "human.arm", "effect.motion", "lettering.sfx"],
+    "view": {
+      "projection": "uncertain",
+      "framing": "close view of hand and wrist with the flash beside it; the wrist runs off the bottom row",
+      "orientation": "uncertain",
+      "setting": "none drawn",
+      "notes": "Whether the palm or the back of the hand faces the viewer, and which hand it is, cannot be read from this drawing. The struck target is not drawn."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px, 18px rows, pad 8",
+    "composition": "The flash occupies the upper left, above the short digit. The hand rises through the middle, its upper block right of the flash. The wrist narrows downward to the lower edge. Streaks sit outside the right contour from top to near bottom. The lettering is isolated at far upper right with wide paper between it and the hand.",
+    "tone": "The only tone is a diagonal field of repeated ', pairs inside the upper part of the hand, rows 2 to 6, stepping right as it descends. The flash, the short digit, the lower palm and the wrist are bare paper. No light direction is established.",
+    "negative_space": "The flash interior is open. A V-shaped wedge of paper between the short digit and the upper block separates the two. The wrist and lower palm are a broad unmarked channel between two thin edges. Paper also separates the streaks and the lettering from the hand.",
+    "lod": "One still at one size. No size series or animation is established.",
+    "page_heading_or_caption_text": "【格闘・破壊】",
+    "source_notes": "The section string 【格闘・破壊】 comes from the operator event's section field; the saved SAM source.json has source_heading null and the entry itself holds no heading text. Page name and callout hands (hand contours) are source context, not identity proof. Operator event L2947 records yes with an empty note and one unlabelled rectangle around the flash. An earlier agent render caption reads the ticks as speed smear and the flash as a separate layer; it is not operator authority."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "open hand held upright, short digit out to the left",
+      "canonical": "human.hand",
+      "part_of": null,
+      "bbox_px": [112, 44, 251, 188],
+      "rows": [2, 9],
+      "size": {"rows": 8, "width_px": 139},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 17, "col1": 22, "text": "r-〈｀,"},
+        {"row": 3, "col0": 16, "col1": 26, "text": "| 　', ',｀,"},
+        {"row": 4, "col0": 17, "col1": 28, "text": "!　 ', ', ',"},
+        {"row": 5, "col0": 17, "col1": 28, "text": "l 　', ', ',"},
+        {"row": 6, "col0": 10, "col1": 31, "text": "{｀ヽ 　 　 　 ｝　 ', ', ',"},
+        {"row": 7, "col0": 10, "col1": 27, "text": "',´ ヽ 　 　 / 　　　　｝"},
+        {"row": 8, "col0": 11, "col1": 25, "text": "',　　ヽ､_/　　　　　/"},
+        {"row": 9, "col0": 11, "col1": 12, "text": "ヽ"}
+      ],
+      "description": "A rounded short projection at the left and a taller block to its right are joined below by the ヽ､_/ turn and run down into the wrist. The reading rests on the whole arrangement across rows 2 to 9; no single glyph draws a finger. Finger separations inside the upper block are not drawn.",
+      "uncertain": false
+    },
+    {
+      "oid": "o2",
+      "label": "wrist or forearm stub, two open-ended edges",
+      "canonical": "human.arm",
+      "part_of": null,
+      "bbox_px": [129, 170, 237, 278],
+      "rows": [9, 14],
+      "size": {"rows": 6, "width_px": 108},
+      "view": "raw",
+      "spans": [
+        {"row": 9, "col0": 11, "col1": 21, "text": "ヽ　　　　　　　　/"},
+        {"row": 10, "col0": 12, "col1": 22, "text": "`,　　　 　　　〃"},
+        {"row": 11, "col0": 13, "col1": 23, "text": "ゝ 　　 　　 ,'"},
+        {"row": 12, "col0": 13, "col1": 21, "text": "ヽ　 　 　　!"},
+        {"row": 13, "col0": 14, "col1": 22, "text": "ｌ 　 　　　ｌ"},
+        {"row": 14, "col0": 14, "col1": 23, "text": "| 　　 　　 !"}
+      ],
+      "description": "The two sides converge from rows 9 to 12 and then run nearly upright to the last row, where the entry stops. No elbow, sleeve or body is drawn, and no sharp wrist boundary separates this from the hand.",
+      "uncertain": false
+    },
+    {
+      "oid": "o3",
+      "label": "short left digit, read as thumb",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [112, 116, 163, 170],
+      "rows": [6, 8],
+      "size": {"rows": 3, "width_px": 51},
+      "view": "raw",
+      "spans": [
+        {"row": 6, "col0": 10, "col1": 13, "text": "{｀ヽ"},
+        {"row": 7, "col0": 10, "col1": 15, "text": "',´ ヽ"},
+        {"row": 8, "col0": 11, "col1": 16, "text": "',　　ヽ"}
+      ],
+      "description": "A rounded tip {｀ヽ with a short outer edge and an inner ヽ edge. It reads as a thumb because it is short, set apart and leaves the block at a wide angle. Which hand and which face of the hand are unknown, so the anatomical name stays qualified. No anatomy was carried over from any other entry on this page.",
+      "uncertain": true,
+      "alternatives": ["a short bent finger"]
+    },
+    {
+      "oid": "o4",
+      "label": "upper hand block, fingers held together",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [175, 44, 241, 170],
+      "rows": [2, 8],
+      "size": {"rows": 7, "width_px": 66},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 17, "col1": 22, "text": "r-〈｀,"},
+        {"row": 3, "col0": 16, "col1": 26, "text": "| 　', ',｀,"},
+        {"row": 4, "col0": 17, "col1": 28, "text": "!　 ', ', ',"},
+        {"row": 5, "col0": 17, "col1": 28, "text": "l 　', ', ',"},
+        {"row": 6, "col0": 20, "col1": 31, "text": "｝　 ', ', ',"},
+        {"row": 7, "col0": 20, "col1": 21, "text": "/"},
+        {"row": 8, "col0": 18, "col1": 19, "text": "/"}
+      ],
+      "description": "A tall form with a capped top, a drawn left edge and a ticked right side. It reads as the joined fingers of a flat hand; how many fingers and where each ends are not drawn.",
+      "uncertain": true,
+      "alternatives": ["palm or side of the hand with fingers foreshortened or smeared by motion"]
+    },
+    {
+      "oid": "o5",
+      "label": "lobed impact flash with points",
+      "canonical": null,
+      "part_of": null,
+      "bbox_px": [24, 8, 162, 116],
+      "rows": [0, 5],
+      "size": {"rows": 6, "width_px": 138},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 2, "col1": 3, "text": "`"},
+        {"row": 1, "col0": 4, "col1": 13, "text": "＼ ,,_人､ノヽ"},
+        {"row": 2, "col0": 5, "col1": 12, "text": ")ヽ　　　　（"},
+        {"row": 3, "col0": 2, "col1": 14, "text": "-　＜　　　　　　 ＞─"},
+        {"row": 4, "col0": 5, "col1": 12, "text": ")　　　　　て"},
+        {"row": 5, "col0": 4, "col1": 12, "text": "／^⌒`Y´^＼"}
+      ],
+      "description": "An open-centred irregular ring with pointed corners and a few detached rays. It reads as a hit flash placed by the hand. Contact between hand and flash is not drawn. No registered subject id means impact; effect.sparkle (star burst effect) and effect.explosion were not forced onto it. Proposed vocabulary extension: effect.impact.",
+      "uncertain": false,
+      "alternatives": ["small burst or explosion"]
+    },
+    {
+      "oid": "o6",
+      "label": "三 motion streaks along the right side",
+      "canonical": "effect.motion",
+      "part_of": null,
+      "bbox_px": [221, 44, 269, 260],
+      "rows": [2, 13],
+      "size": {"rows": 12, "width_px": 48},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 24, "col1": 25, "text": "三"},
+        {"row": 3, "col0": 27, "col1": 28, "text": "三"},
+        {"row": 6, "col0": 32, "col1": 33, "text": "三"},
+        {"row": 9, "col0": 21, "col1": 23, "text": "三三"},
+        {"row": 11, "col0": 23, "col1": 24, "text": "三"},
+        {"row": 12, "col0": 21, "col1": 22, "text": "三"},
+        {"row": 13, "col0": 22, "col1": 23, "text": "三"}
+      ],
+      "description": "Separate short triple bars just outside the right contour, from the fingers to the wrist. They read as trailing motion, suggesting travel toward the flash side; the direction is an interpretation from one still.",
+      "uncertain": false
+    },
+    {
+      "oid": "o7",
+      "label": "sound-effect lettering バシィ！！",
+      "canonical": "lettering.sfx",
+      "part_of": null,
+      "bbox_px": [323, 44, 395, 62],
+      "rows": [2, 2],
+      "size": {"rows": 1, "width_px": 72},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 32, "col1": 37, "text": "バシィ！！"}
+      ],
+      "description": "Readable Japanese onomatopoeia for a sharp smack. It is lettering, not contour, and is separated from the drawing by wide paper.",
+      "uncertain": false
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o5"],
+      "roles": ["rim_cap", "flank", "return_base", "effect_line"],
+      "plan_functions": ["contour", "silhouette", "protected_negative_space", "continuation", "emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 4, "col1": 13, "text": "＼ ,,_人､ノヽ"},
+        {"row": 2, "col0": 5, "col1": 7, "text": ")ヽ"},
+        {"row": 2, "col0": 11, "col1": 12, "text": "（"},
+        {"row": 3, "col0": 4, "col1": 5, "text": "＜"},
+        {"row": 3, "col0": 12, "col1": 13, "text": "＞"},
+        {"row": 4, "col0": 5, "col1": 6, "text": ")"},
+        {"row": 4, "col0": 11, "col1": 12, "text": "て"},
+        {"row": 5, "col0": 4, "col1": 12, "text": "／^⌒`Y´^＼"}
+      ],
+      "bbox_px": [43, 26, 146, 116],
+      "size": {"rows": 5, "width_px": 103},
+      "glyphs": "Top ＼ ,,_人､ノヽ; sides )ヽ （ and ) て; points ＜ ＞; bottom ／^⌒`Y´^＼",
+      "description": "Top row runs ＼ point, ,,_ shallow step, 人 spike, ､ノヽ second spike and shoulder. Rows 2 and 4 carry only short inward-curving side arcs, and ＜ ＞ on row 3 push sharp points out between them, so the sides alternate bulge and point. ／ and ＼ close the lower corners, with ⌒, Y and ^ making small downward points. The ring is never continuous: the gaps between rows are bridged by the eye. The long blank interior is the flash. Skill: proportional-sjis.md §15.5 (stroke idioms combine across rows) and §15.6 (judge kana such as て and 人 by their shape in context); art-construction.md §2.1 (protected negative shape and the passages that carry identity).",
+      "operator_rect": null,
+      "operator_context_refs": ["L2947:r1"],
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o5"],
+      "roles": ["effect_line"],
+      "plan_functions": ["emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 2, "col1": 3, "text": "`"},
+        {"row": 3, "col0": 2, "col1": 3, "text": "-"},
+        {"row": 3, "col0": 13, "col1": 14, "text": "─"}
+      ],
+      "bbox_px": [24, 8, 162, 80],
+      "size": {"rows": 4, "width_px": 138},
+      "glyphs": "Detached ` above left, - at far left, ─ right of ＞",
+      "description": "The - and ─ extend the two side points into rays, separated from or just touching them. The single backtick above the upper-left corner reads as a flying accent. These marks widen the burst without closing it. Skill: glyphs-materials-tone.md §8 (each mark needs a reading, an organization and an owner).",
+      "operator_rect": null,
+      "operator_context_refs": ["L2947:r1"],
+      "uncertain": true
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o5"],
+      "roles": [],
+      "plan_functions": ["contour", "continuation", "emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 1, "col1": 3, "text": "　`"},
+        {"row": 1, "col0": 1, "col1": 13, "text": "　　 ＼ ,,_人､ノヽ"},
+        {"row": 2, "col0": 1, "col1": 15, "text": "　　　 )ヽ　　　　（　　　"},
+        {"row": 3, "col0": 1, "col1": 14, "text": " -　＜　　　　　　 ＞─"},
+        {"row": 4, "col0": 1, "col1": 15, "text": "　　　 )　　　　　て　　　"},
+        {"row": 5, "col0": 1, "col1": 15, "text": "　　 ／^⌒`Y´^＼　　　"}
+      ],
+      "bbox_px": [19, 8, 165, 116],
+      "size": {"rows": 6, "width_px": 146},
+      "glyphs": "Saved covered text of rectangle r1, rows 0 to 5, including paper",
+      "description": "Exact operator selection transcribed from the saved covered text of L2947:r1, paper cells included. bbox_px [19,8,165,116], width 146, is the paper-inclusive advance extent of these spans. Their non-space glyphs alone extend over [24,8,162,116], width 138. The operator's drawn rectangle is a third quantity, x21 y13 w138 h91, kept unchanged in the operator link. None of the three is a measured ink box. Plan functions follow the vocabulary map for the operator's contour, sequence and emphasis tags; material, economy and rhythm are kept as tags in the operator link. No role is inferred from the empty label.",
+      "operator_rect": "L2947:r1",
+      "uncertain": false
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o3", "o1"],
+      "roles": ["rim_cap", "flank"],
+      "plan_functions": ["contour", "silhouette", "continuation", "gesture"],
+      "field_tone": [],
+      "spans": [
+        {"row": 6, "col0": 10, "col1": 13, "text": "{｀ヽ"},
+        {"row": 7, "col0": 10, "col1": 13, "text": "',´"},
+        {"row": 7, "col0": 14, "col1": 15, "text": "ヽ"},
+        {"row": 8, "col0": 11, "col1": 13, "text": "',"}
+      ],
+      "bbox_px": [112, 116, 149, 170],
+      "size": {"rows": 3, "width_px": 37},
+      "glyphs": "{｀ヽ cap; ',´ and ', outer edge; ヽ inner edge",
+      "description": "{ makes the blunt left end of the tip and ｀ヽ turns it over and down to the right. Below, ',´ and ', step down the outer side while a separate ヽ starts the inner side, leaving paper between them for the digit's width. Skill: proportional-sjis.md §15.5 (｀ヽ as a shoulder entering from above).",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o1", "o3", "o4"],
+      "roles": ["return_base", "opening_paper_gap"],
+      "plan_functions": ["contour", "opening", "protected_negative_space", "junction", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 7, "col0": 14, "col1": 15, "text": "ヽ"},
+        {"row": 8, "col0": 15, "col1": 19, "text": "ヽ､_/"},
+        {"row": 7, "col0": 20, "col1": 21, "text": "/"}
+      ],
+      "bbox_px": [137, 134, 194, 170],
+      "size": {"rows": 2, "width_px": 57},
+      "glyphs": "ヽ then ヽ､_/ then /",
+      "description": "The digit's inner ヽ (row 7) continues into ヽ on row 8; ､_ flattens the bottom of the turn and / climbs out to meet the / above and the ｝ above that. The result is one web-like return across two rows with an open wedge of paper above it. That wedge is what keeps the short digit distinct, so it must stay unfilled. Skill: proportional-sjis.md §15.5 (､_ sub-cell step); construction-examples.md, hand web recess (protect the paper of a web; its anatomy names are not transferred here).",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o4"],
+      "roles": ["side"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 17, "col1": 20, "text": "r-〈"},
+        {"row": 3, "col0": 16, "col1": 17, "text": "|"},
+        {"row": 4, "col0": 17, "col1": 18, "text": "!"},
+        {"row": 5, "col0": 17, "col1": 18, "text": "l"},
+        {"row": 6, "col0": 20, "col1": 21, "text": "｝"},
+        {"row": 7, "col0": 20, "col1": 21, "text": "/"},
+        {"row": 8, "col0": 18, "col1": 19, "text": "/"}
+      ],
+      "bbox_px": [175, 44, 197, 170],
+      "size": {"rows": 7, "width_px": 22},
+      "glyphs": "r-〈, |, !, l, ｝, /, /",
+      "description": "After the r-〈 corner, |, ! and l give a near-upright run drifting right by a few pixels per row, ｝ bulges there, and two / bring the edge back left into the web return. The changes of glyph change the pixel position and the small gaps, giving one gently bowed edge instead of a ruled line. Skill: proportional-sjis.md §15.6 (l used as a stroke, not a letter) and §15.4 rule 4 (choose glyph and spacing together so rows meet).",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p7",
+      "depicts": ["o4"],
+      "roles": ["rim_cap", "shoulder"],
+      "plan_functions": ["contour", "silhouette"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 17, "col1": 22, "text": "r-〈｀,"},
+        {"row": 3, "col0": 24, "col1": 26, "text": "｀,"}
+      ],
+      "bbox_px": [175, 44, 226, 80],
+      "size": {"rows": 2, "width_px": 51},
+      "glyphs": "r-〈｀, then ｀,",
+      "description": "r- rounds the upper-left corner, 〈 notches it, and ｀, on rows 2 and 3 step down to the right to make the other shoulder. 〈 may mark a division between two fingertips; that is not certain. Skill: rounded-constructions.md, the transfer paragraph (choose cooperating marks for the particular cap and shoulder) and the long lost-and-found envelope entry (a smooth turn need not be one continuous string). Compared here: the edge steps from the row 2 ｀, down and right to the row 3 ｀, across a short advance gap, and no return closes it below. Both ｀, groups are shared with p8, where the same whole glyphs also start the tick field.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p8",
+      "depicts": ["o4"],
+      "roles": ["periodic_band", "texture_boundary"],
+      "plan_functions": ["bounded_tone", "texture", "gesture"],
+      "field_tone": ["bounded_tone", "hatching"],
+      "spans": [
+        {"row": 2, "col0": 20, "col1": 22, "text": "｀,"},
+        {"row": 3, "col0": 19, "col1": 26, "text": "', ',｀,"},
+        {"row": 4, "col0": 20, "col1": 28, "text": "', ', ',"},
+        {"row": 5, "col0": 20, "col1": 28, "text": "', ', ',"},
+        {"row": 6, "col0": 23, "col1": 31, "text": "', ', ',"}
+      ],
+      "bbox_px": [197, 44, 241, 134],
+      "size": {"rows": 5, "width_px": 44},
+      "glyphs": "Rows of ', pairs stepping right, with ｀, at the top",
+      "description": "Each ', pair puts a high tick beside a low one, so consecutive rows line up as parallel diagonal hatching. The field stays right of the drawn left edge, and its right ends are the only statement of the outer side from rows 3 to 6, continuing into ｝ and / on rows 7 and 8. It may mean shading on the hand, a smear from motion, or both. The agent render caption reads it as speed smear. Skill: proportional-sjis.md §15.7.2 and §15.7.3 (name the tone group's function and keep its boundary legible; no closed outline required); construction-examples.md texture-supported boundary.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p9",
+      "depicts": ["o1", "o2"],
+      "roles": ["flank", "side"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 7, "col0": 26, "col1": 27, "text": "｝"},
+        {"row": 8, "col0": 24, "col1": 25, "text": "/"},
+        {"row": 9, "col0": 20, "col1": 21, "text": "/"},
+        {"row": 10, "col0": 21, "col1": 22, "text": "〃"},
+        {"row": 11, "col0": 21, "col1": 23, "text": ",'"},
+        {"row": 12, "col0": 20, "col1": 21, "text": "!"},
+        {"row": 13, "col0": 21, "col1": 22, "text": "ｌ"},
+        {"row": 14, "col0": 22, "col1": 23, "text": "!"}
+      ],
+      "bbox_px": [216, 134, 251, 278],
+      "size": {"rows": 8, "width_px": 35},
+      "glyphs": "｝, /, /, 〃, ,', !, ｌ, !",
+      "description": "｝ finishes the bulge of the outer side, / / angle inward, then 〃 and ,' steepen and !, ｌ, ! stand nearly upright. The sequence turns the outer side of the hand into the narrow wrist by small changes of slope. The doubled 〃 reads as part of the same edge; a small extra crease there cannot be excluded. Skill: sparse-line-rules.md §2, the practitioner join in which ' bridges a vertical into a half slash, compared with ,' on row 11 between the slanted marks above and the uprights below; structural-line-selection.md, relationship map before glyphs (judge tangent and turn across adjacent rows, not one glyph at a time). Across rows the advance positions step left from row 7 to row 11 and ease back right on rows 12 to 14. This is a comparison, not evidence of the artist's method. p10 is the opposite edge.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p10",
+      "depicts": ["o1", "o2"],
+      "roles": ["flank", "side"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 9, "col0": 11, "col1": 12, "text": "ヽ"},
+        {"row": 10, "col0": 12, "col1": 14, "text": "`,"},
+        {"row": 11, "col0": 13, "col1": 14, "text": "ゝ"},
+        {"row": 12, "col0": 13, "col1": 14, "text": "ヽ"},
+        {"row": 13, "col0": 14, "col1": 15, "text": "ｌ"},
+        {"row": 14, "col0": 14, "col1": 15, "text": "|"}
+      ],
+      "bbox_px": [129, 170, 166, 278],
+      "size": {"rows": 6, "width_px": 37},
+      "glyphs": "ヽ, `,, ゝ, ヽ, ｌ, |",
+      "description": "Below the digit, ヽ, `, ゝ and ヽ descend to the right in short separate strokes, then ｌ and | turn upright. It mirrors the convergence of the right edge without copying it, leaving the wrist interior bare. Skill: structural-line-selection.md, vocabulary entries for Gestalt grouping and negative shape (separate strokes read as one edge where context supplies the join, and the empty channel is a designed shape); construction-examples.md, cooperating joins and caps, used only for its check to fit neighbouring rows and the void between forms. No anatomy or glyph from that entry's hand is transferred. Compare the opposite edge p9.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p11",
+      "depicts": ["o6"],
+      "roles": ["effect_line"],
+      "plan_functions": ["gesture"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 24, "col1": 25, "text": "三"},
+        {"row": 3, "col0": 27, "col1": 28, "text": "三"},
+        {"row": 6, "col0": 32, "col1": 33, "text": "三"},
+        {"row": 9, "col0": 21, "col1": 23, "text": "三三"},
+        {"row": 11, "col0": 23, "col1": 24, "text": "三"},
+        {"row": 12, "col0": 21, "col1": 22, "text": "三"},
+        {"row": 13, "col0": 22, "col1": 23, "text": "三"}
+      ],
+      "bbox_px": [221, 44, 269, 260],
+      "size": {"rows": 12, "width_px": 48},
+      "glyphs": "三 and 三三 beside the right edge",
+      "description": "The kanji 三 is used for three parallel horizontal strokes, not read as three. Irregular rows (2, 3, 6, 9, 11, 12, 13) and a doubled pair on row 9 keep them from reading as a second contour. Skill: glyphs-materials-tone.md §8 (reading, organization, owner).",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p12",
+      "depicts": ["o7"],
+      "roles": [],
+      "plan_functions": ["emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 2, "col0": 32, "col1": 37, "text": "バシィ！！"}
+      ],
+      "bbox_px": [323, 44, 395, 62],
+      "size": {"rows": 1, "width_px": 72},
+      "glyphs": "バシィ！！",
+      "description": "Katakana with full-width exclamation marks, read as words. It names the sound of the hit and takes no part in the drawn forms.",
+      "operator_rect": null,
+      "uncertain": false
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L2947:note",
+      "event_line": 2947,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Whole-entry yes with an empty note. Event-level tag hierarchy good, example partial, section 【格闘・破壊】, callout hands (hand contours). No written rationale.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "The entry was retained. The hand readings in this file are annotator interpretations and are not operator-approved."
+    },
+    {
+      "ref": "L2947:r1",
+      "event_line": 2947,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "unlabelled_region",
+      "rect_px": [21, 13, 138, 91],
+      "rect_rows": [0, 5],
+      "covered_text": "0: 　`\n1: 　　 ＼ ,,_人､ノヽ\n2: 　　　 )ヽ　　　　（　　　\n3:  -　＜　　　　　　 ＞─\n4: 　　　 )　　　　　て　　　\n5: 　　 ／^⌒`Y´^＼　　　",
+      "scope": "Unlabelled rectangle around the flash only. Its tags are sequence good, material good, economy good, emphasis good, contour good, rhythm good, with example good. They apply to this box and its covered text, not to the hand.",
+      "covered_objects": ["o5"],
+      "covered_passages": ["p3"],
+      "context_passages": ["p1", "p2"],
+      "interpretation": "The operator marked the flash as a good example on several principles. No wording says which glyph combination earned each tag."
+    },
+    {
+      "ref": "src:aahub-render-captions:te-ude-03/resK-01",
+      "kind": "agent_caption_reference",
+      "verbatim": "A moving hand is drawn as two converging forearm contours that meet a blunt palm edge, with the palm interior filled by repeated diagonal ', ', ', strokes that read as speed smear, not as fingers. The renderer should keep the forearm as a closed two-sided tube (left and right contour both present down to the wrist) even when the hand blurs; a hand in fast motion may swap its finger detail for a bounded diagonal smear inside the outline, never for loose fragments outside it. Impact is a separate burst layer with its own lobed contour and must not share glyphs with the hand.",
+      "scope": "Agent caption of the same text, source record only; not an operator decision and not a rule adopted by this annotation.",
+      "interpretation": "Agrees on a separate flash and converging lower edges. This annotation reads a distinct short digit and an upper finger block where the caption speaks of a blunt palm edge; it leaves the ticks' meaning open."
+    }
+  ],
+  "relations": [
+    {"a": "o3", "rel": "part_of", "b": "o1"},
+    {"a": "o4", "rel": "part_of", "b": "o1"},
+    {"a": "o1", "rel": "attaches_to", "b": "o2"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Short left digit read as thumb; a short bent finger is possible. Hand side (left or right) and facing (palm or back) are unknown.",
+    "Upper block read as joined fingers; finger count and separations are not drawn, and palm or foreshortened readings remain possible.",
+    "Diagonal tick field may be surface tone, motion smear, or both.",
+    "Contact between hand and flash, the struck target and the direction of travel are not drawn; the slap reading relies on the streaks, flash and lettering together.",
+    "No registered subject id for an impact flash; canonical left null with effect.impact proposed.",
+    "Each bbox_px is the union of the advance boxes of every codepoint in that record's stored spans, not measured raster ink. Only p3 stores spans with leading or trailing paper, so only its box differs from its non-space extent. native_size.ink_bbox_px is the non-space glyph advance extent."
+  ],
+  "review": {"status": "pending_independent_review"}
+}

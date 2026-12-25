@@ -1,0 +1,54 @@
+{
+  "request_id": "req-20261225-sam-sonnet-haiku-02-next04-attempt01",
+  "piece_id": "aahub-mlt:af2d0567b491b61bd90183e58b2bb1bf:97",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-haiku-02-next04/annotation.json",
+  "annotation_sha256": "da49a732040991754eed49eff3d1b512ed16f5c6395ccdb775195bfc99ef0509",
+  "author": "Claude Sonnet",
+  "author_session_id": "00034b89-2c71-434c-9069-6395f30b748a",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T05:37:48.123179+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-02-next04-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "a75dcf7b32460040bd54a6e8c97f0b1e606bc0e3bdd707ef6ac137f2330a9077",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-02-next04-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-02-next04-attempt01/boxed-view.html",
+    "boxed_view_sha256": "137c3855f5257d9e5b446ee7c7197c00d83636c88efb53cb38630a13dd53de6d",
+    "boxed_png_sha256": "c06a63163b34887cf5de730e6e91d4a69de2413a667ef523e8966f1ba4a2a7b1"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/af2d0567/0097.png",
+    "native_image_sha256": "4cbaa51d17dff22bfc7a21226af82b191e8a5e94bd4406c3189d72f5d163ae5e",
+    "full_native_and_operator_overlay_viewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "complete_rows_reviewed": 15,
+    "objects_reviewed": 5,
+    "passages_reviewed": 10,
+    "all_fields_spans_labels_relations_personally_reviewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "root_review_scope": "Full native/operator overlays, all15rows, complete exact annotation, original physical event291, both positive SAM overlays, fresh objects/passages boxed PNGs and full independent review read/viewed. Independent reviewer read full routed skills, all18query metadata, original history digest and actual producing calls/results; root does not claim a separate full production-log or full skill replay.",
+    "browser_limit": "No live hover verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "00034b89-2c71-434c-9069-6395f30b748a",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-02-next04-attempt01/production-replay.json",
+    "production_replay_sha256": "6feb3c10bb18d07d6927a407cebef4ffb25029b60c2ffe93056efff1622267b4",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "Native4Writes+3successfulEdits replay all4files exactly. Geometry was Read before INTERVALS; disclosed historical ordering limit retained, not retroactively excused or invented as blind selection."
+  },
+  "findings": "Mushroom identity follows native drawing and drawn caption, rather than vegetables category or stale rice callout. All50spans and15object/passage bounds match. Knob/cap/straight stem/base, protected paper, neighboring-row continuations and relevant occurrence comparisons are supported. SAMduplicate stem/sliver and uncertain top knob dispositions preserve proposal evidence. Qualified cap/stem junction is depiction rather than geometric contact proof.",
+  "source_approval_boundary": "ORIGINAL WHOLE-ENTRY VERDICT IS NO and remains rejected. Event291 has empty note and exact unlabelled negative-x rectangle [-169,211,381,7], selecting row11 stem walls/indentation only. The history digest transcribes the same event, not another vote. This annotation acceptance documents the rejected art; it does NOT endorse the artwork, selected region or any pattern transfer. No rejection rationale is invented.",
+  "limits": "Species rests on drawncaption only; knob/umbo and exact overlap remain qualified. Static interpretation only, no artist process, photograph, removal, animation, LOD or runtime proof; NPZ hashed, not decoded."
+}

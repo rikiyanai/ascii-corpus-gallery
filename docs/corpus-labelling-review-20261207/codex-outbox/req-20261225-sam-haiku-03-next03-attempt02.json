@@ -1,0 +1,54 @@
+{
+  "request_id": "req-20261225-sam-haiku-03-next03-attempt02",
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:161",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/haiku-03-next03/annotation.json",
+  "annotation_sha256": "736f6595e69ea29ddbcb1f90460273da77fb03e90e60dce1507a6283fef8cb76",
+  "author": "Claude Sonnet rewrite and correction in original Haiku session",
+  "author_session_id": "e1cfc0d1-3906-4861-8e7a-5420208e5a9d",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T05:46:23.853041+00:00",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-03-next03-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "9896a4ea651f386e39c1b6d085c912d3919d98313852bf88551452a60bf7ddec",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-03-next03-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-03-next03-attempt02/boxed-view.html",
+    "boxed_view_sha256": "b540c72114cc3611d7d7b8d55492cb929c504d4b4dbfb12dd5bc3e97dc0a6632",
+    "boxed_png_sha256": "d5f82bb7ffcef8eb2f45e2e557bdfdc0c554c06880b4a9c559fe40e64f87dd0d"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/2f0353dc/0161.png",
+    "native_image_sha256": "39e136560dbdf7ee6a93476bc4ab257104d3ec8f2b97e5e1fa89ffb77b639a31",
+    "full_native_and_operator_overlay_viewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "complete_rows_reviewed": 22,
+    "objects_reviewed": 15,
+    "passages_reviewed": 19,
+    "all_fields_spans_labels_relations_personally_reviewed_by": [
+      "/root/review_church73_new",
+      "Codex root"
+    ],
+    "root_review_scope": "Full native/operator image, actual original crop01, all22complete rows, entire current annotation, both fresh boxed PNGs and full independent report personally inspected. Original overlay is full580x412 with pixels identical to native, not a fabricated rectangle. Independent reviewer inspected all original evidence/full routed skills/all14negativeSAM metadata and actual producing calls/results. Root does not claim separate full log/skill replay.",
+    "browser_limit": "No live hover verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "e1cfc0d1-3906-4861-8e7a-5420208e5a9d",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-03-next03-attempt02/production-replay.json",
+    "production_replay_sha256": "039a987bc39cde6fa3299a6099a9c0fd07f077d9e6f46fc30449c788e9216ea7",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "Initial Haiku, Sonnet upgrade and13successfulliteral correctionEdits replay all4files exactly. Actual read-onlyGrep/Glob searches in original session are acknowledged; no Bash/script/delegation. Historical geometry-before-INTERVALS limit retained, not fabricated as corrected history."
+  },
+  "findings": "All305spans/all34object-passage boxes/size/link fields match. Current source resolves all3formalreturns: p19 fullwidth rows are context-only with null operator_rect; crop coverage applies only p10; src: IDs match originals; p16 compares actual horizontal weights/gaps to applicable practitioner-summary and adjacent step/floor rows. Nested tone-led bands, apex cap/return, pointed tracery, small selected ornament, doorway, separated paired ornaments, railing, steps and sparse floor are supported with qualified identities and applicable occurrence links.",
+  "source_approval_boundary": "No formal swipe verdict exists. Original130x72 wordless crop01 visually matches small ornament p10, not whole561pxrows. Registry and skill entries are the same crop, not independent votes; title/row-context text is registry evidence rather than an operator quote or blanket approval. No invented pixel rectangle, verdict or rationale.",
+  "limits": "Exact static interpretation only; facade/interior/altar and ornament/material identities remain uncertain. No photograph, artist process, tracing, physical contact order, animation, LOD or runtime proof. Historical rejected snapshots/decision remain immutable."
+}
