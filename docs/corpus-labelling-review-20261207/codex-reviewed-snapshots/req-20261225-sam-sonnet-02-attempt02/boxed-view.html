@@ -1,0 +1,706 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:1861b534e0b188d3bf67802d0f337a57:134</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A standing, full-length figure in a hooded cloak with hanging side panels, two legs and shoes below the hem. No face is drawn.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02/annotation.json · SHA256 c29b3c87662dc18440b74d4bba194920eb509777836357efe589322d9289c8ee · raw view · PNG 379×646</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:758px;max-width:100%" viewBox="0 0 379 646" xmlns="http://www.w3.org/2000/svg"><image width="379" height="646" href="data:image/png;base64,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"/><g class="object" data-id="o01" style="--color:#b21a1a"><rect class="bounds" x="94" y="8" width="277" height="630"/><text x="96" y="17">o01</text><g class="cells"></g></g><g class="object" data-id="o02" style="--color:#1a47b2"><rect class="bounds" x="173.0" y="8" width="109.0" height="144"/><text x="175.0" y="17">o02</text><g class="cells"><rect x="209.0" y="8" width="41.0" height="18"/><rect x="187.0" y="26" width="82.0" height="18"/><rect x="181.0" y="44" width="97.0" height="18"/><rect x="176.0" y="62" width="100.0" height="18"/><rect x="173.0" y="80" width="105.0" height="18"/><rect x="177.0" y="98" width="105.0" height="18"/><rect x="197.0" y="116" width="68.0" height="18"/><rect x="230.0" y="134" width="15.0" height="18"/></g></g><g class="object" data-id="o03" style="--color:#73b21a"><rect class="bounds" x="94.0" y="8" width="277.0" height="504"/><text x="96.0" y="17">o03</text><g class="cells"><rect x="209.0" y="8" width="41.0" height="18"/><rect x="187.0" y="26" width="82.0" height="18"/><rect x="181.0" y="44" width="97.0" height="18"/><rect x="176.0" y="62" width="100.0" height="18"/><rect x="173.0" y="80" width="105.0" height="18"/><rect x="177.0" y="98" width="105.0" height="18"/><rect x="173.0" y="116" width="128.0" height="18"/><rect x="155.0" y="134" width="150.0" height="18"/><rect x="151.0" y="152" width="157.0" height="18"/><rect x="151.0" y="170" width="162.0" height="18"/><rect x="148.0" y="188" width="169.0" height="18"/><rect x="145.0" y="206" width="174.0" height="18"/><rect x="143.0" y="224" width="180.0" height="18"/><rect x="140.0" y="242" width="187.0" height="18"/><rect x="137.0" y="260" width="193.0" height="18"/><rect x="134.0" y="278" width="199.0" height="18"/><rect x="129.0" y="296" width="208.0" height="18"/><rect x="126.0" y="314" width="214.0" height="18"/><rect x="121.0" y="332" width="222.0" height="18"/><rect x="112.0" y="350" width="232.0" height="18"/><rect x="95.0" y="368" width="271.0" height="18"/><rect x="96.0" y="386" width="275.0" height="18"/><rect x="94.0" y="404" width="269.0" height="18"/><rect x="110.0" y="422" width="236.0" height="18"/><rect x="116.0" y="440" width="202.0" height="18"/><rect x="137.0" y="458" width="181.0" height="18"/><rect x="137.0" y="476" width="180.0" height="18"/><rect x="131.0" y="494" width="157.0" height="18"/></g></g><g class="object" data-id="o04" style="--color:#b21a9f"><rect class="bounds" x="94.0" y="170" width="70.0" height="252"/><text x="96.0" y="179">o04</text><g class="cells"><rect x="151.0" y="170" width="12.0" height="18"/><rect x="148.0" y="188" width="8.0" height="18"/><rect x="145.0" y="206" width="8.0" height="18"/><rect x="143.0" y="224" width="8.0" height="18"/><rect x="140.0" y="242" width="8.0" height="18"/><rect x="137.0" y="260" width="16.0" height="18"/><rect x="134.0" y="278" width="20.0" height="18"/><rect x="129.0" y="296" width="21.0" height="18"/><rect x="126.0" y="314" width="36.0" height="18"/><rect x="121.0" y="332" width="42.0" height="18"/><rect x="112.0" y="350" width="52.0" height="18"/><rect x="95.0" y="368" width="68.0" height="18"/><rect x="96.0" y="386" width="67.0" height="18"/><rect x="94.0" y="404" width="70.0" height="18"/></g></g><g class="object" data-id="o05" style="--color:#1ab299"><rect class="bounds" x="278.0" y="152" width="93.0" height="270"/><text x="280.0" y="161">o05</text><g class="cells"><rect x="286.0" y="152" width="22.0" height="18"/><rect x="280.0" y="170" width="33.0" height="18"/><rect x="308.0" y="188" width="9.0" height="18"/><rect x="313.0" y="206" width="6.0" height="18"/><rect x="282.0" y="224" width="41.0" height="18"/><rect x="281.0" y="242" width="46.0" height="18"/><rect x="278.0" y="260" width="52.0" height="18"/><rect x="327.0" y="278" width="6.0" height="18"/><rect x="331.0" y="296" width="6.0" height="18"/><rect x="317.0" y="314" width="23.0" height="18"/><rect x="318.0" y="332" width="25.0" height="18"/><rect x="319.0" y="350" width="25.0" height="18"/><rect x="320.0" y="368" width="46.0" height="18"/><rect x="321.0" y="386" width="50.0" height="18"/><rect x="292.0" y="404" width="71.0" height="18"/></g></g><g class="object" data-id="o06" style="--color:#b26c1a"><rect class="bounds" x="166.0" y="512" width="44.0" height="90"/><text x="168.0" y="521">o06</text><g class="cells"><rect x="166.0" y="512" width="42.0" height="18"/><rect x="167.0" y="530" width="43.0" height="18"/><rect x="168.0" y="548" width="39.0" height="18"/><rect x="170.0" y="566" width="39.0" height="18"/><rect x="172.0" y="584" width="34.0" height="18"/></g></g><g class="object" data-id="o07" style="--color:#401ab2"><rect class="bounds" x="247.0" y="512" width="37.0" height="90"/><text x="249.0" y="521">o07</text><g class="cells"><rect x="250.0" y="512" width="33.0" height="18"/><rect x="247.0" y="530" width="36.0" height="18"/><rect x="251.0" y="548" width="33.0" height="18"/><rect x="252.0" y="566" width="29.0" height="18"/><rect x="250.0" y="584" width="31.0" height="18"/></g></g><g class="object" data-id="o08" style="--color:#21b21a"><rect class="bounds" x="152.0" y="602" width="57.0" height="36"/><text x="154.0" y="611">o08</text><g class="cells"><rect x="156.0" y="602" width="50.0" height="18"/><rect x="152.0" y="620" width="57.0" height="18"/></g></g><g class="object" data-id="o09" style="--color:#b21a4d"><rect class="bounds" x="255.0" y="602" width="28.0" height="36"/><text x="257.0" y="611">o09</text><g class="cells"><rect x="255.0" y="602" width="28.0" height="18"/><rect x="258.0" y="620" width="22.0" height="18"/></g></g></svg></div><aside><section><button data-select="o01" style="border-left:6px solid #b21a1a">o01 · hooded standing figure</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o01&quot;,
+  &quot;label&quot;: &quot;hooded standing figure&quot;,
+  &quot;canonical&quot;: &quot;human.figure&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    94,
+    8,
+    371,
+    638
+  ],
+  &quot;rows&quot;: [
+    0,
+    34
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 35,
+    &quot;width_px&quot;: 277
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [],
+  &quot;spans_from_parts&quot;: true,
+  &quot;description&quot;: &quot;The whole figure: cloak with hood (o03), legs (o06, o07) and shoes (o08, o09).&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o02" style="border-left:6px solid #1a47b2">o02 · hood</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o02&quot;,
+  &quot;label&quot;: &quot;hood&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o03&quot;,
+  &quot;bbox_px&quot;: [
+    173,
+    8,
+    282,
+    152
+  ],
+  &quot;rows&quot;: [
+    0,
+    7
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 8,
+    &quot;width_px&quot;: 109
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;,. -　、&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;,.イ: : : : : ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;,′: : : : : : : : &#x27;，&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;,′: : : : : : : : : :.,&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;{: : : : : : : : : : : ｲ}&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;｀`&#x27;，:.:.:.:.:.:.:.:.:.:.:/_&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;ヽ:.:.:._:.:_:.ィ.&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;｀~&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Raised hood: a rounded cap, sides that widen to row 4, a turn inward and outward on row 5, and a dipping lower rim on rows 6-7. It implies a head but draws no face.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o03" style="border-left:6px solid #73b21a">o03 · long hooded cloak</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o03&quot;,
+  &quot;label&quot;: &quot;long hooded cloak&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o01&quot;,
+  &quot;bbox_px&quot;: [
+    94,
+    8,
+    371,
+    512
+  ],
+  &quot;rows&quot;: [
+    0,
+    27
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 28,
+    &quot;width_px&quot;: 277
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 27,
+      &quot;text&quot;: &quot;,. -　、&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;,.イ: : : : : ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;,′: : : : : : : : &#x27;，&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;,′: : : : : : : : : :.,&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 40,
+      &quot;text&quot;: &quot;{: : : : : : : : : : : ｲ}&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;｀`&#x27;，:.:.:.:.:.:.:.:.:.:.:/_&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;／: ヽ:.:.:._:.:_:.ィ.: : : ヽ&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;／: : : : : : : :｀~: : : : : : ; }&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;{:. : : : : : : : : : : : : : : : /: :,&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;}/ : : : : : : : : : : : : : : ,′: :,&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;j}: : : : : : : : : : : : : : : : : : : :.,&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;j}: : : : : : : : : : : : : : : : : : : : :.&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;j}: : : : : : : : : : : : : : : : :i: : : : :,&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;j} : : : : : : : : : : : : : : : : l : : : : :,&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;j} i : : : : : : : : : : : : : : : i: : : : : :.,&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;j}: } : : : : : : : : : : : : : : : : : : : : : :.&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;j} / : : : : : : : : : : : : : : : : : : : : : : :,&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;j}/: : }: : : : : : : : : : : : : : : : : : : :! : :,&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;/&#x27;: : : :!: : : : : : : : : : : : : : : : : : : :i: : :,&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 68,
+      &quot;text&quot;: &quot;/ : : : : :!: : : : : : : : : : : : : : : : : : : :l: : :.&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;／: : : : : : | : : : : : : : : : : : : : : : : : : : }: : :ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 71,
+      &quot;text&quot;: &quot;）: : : : : : : i: : : : : : : : : : : ,′: : : : : : :}: : : :,′&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;{;ｒ 、: : _:,ィ} : : : : : : : : : : i: : : : : {ヽ: : : : : ,ゝ&quot;
+    },
+    {
+      &quot;row&quot;: 23,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;〈: :{ |　 }_: : : : : : : : : : :}: : : : : 〉ﾉイ´}ノ&quot;
+    },
+    {
+      &quot;row&quot;: 24,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;}/　!　　 ｀ヽr-}: : : : : :!ヽ: : : ;}　 {&quot;
+    },
+    {
+      &quot;row&quot;: 25,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 44,
+      &quot;text&quot;: &quot;{　 　 　 　 }: : :/}: :i }／´　　 }&quot;
+    },
+    {
+      &quot;row&quot;: 26,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;}　イiヽ 　　｀` 　ヽ&#x27;　 　 ｒー&#x27;´&quot;
+    },
+    {
+      &quot;row&quot;: 27,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;└ &#x27;　!〈　ｒー 、　ｆ´`丶、{&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;One continuous cloak from the hood to an uneven hem above the legs, widening to rows 20-22. Rows are taken at full ink extent, so any hand hidden in the row 23-27 clusters also falls inside these spans.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o04" style="border-left:6px solid #b21a9f">o04 · left hanging side panel (reads as a sleeve over an arm)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o04&quot;,
+  &quot;label&quot;: &quot;left hanging side panel (reads as a sleeve over an arm)&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o03&quot;,
+  &quot;bbox_px&quot;: [
+    94,
+    170,
+    164,
+    422
+  ],
+  &quot;rows&quot;: [
+    9,
+    22
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 14,
+    &quot;width_px&quot;: 70
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;}/&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;j}&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;j}&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;j}&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;j}&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;j} i&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;j}: }&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;j} /&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;j}/: : }&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;/&#x27;: : : :!&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;/ : : : : :!&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;／: : : : : : |&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;）: : : : : : : i&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;{;ｒ 、: : _:,ィ}&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Panel between the left outline and the long fold at x≈160, closed on row 22. Its lower end reads as a cuff.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;covered left arm (human.arm)&quot;,
+    &quot;plain cloak flank&quot;
+  ]
+}</pre></details></section><section><button data-select="o05" style="border-left:6px solid #1ab299">o05 · right hanging side panel (reads as a sleeve over an arm)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o05&quot;,
+  &quot;label&quot;: &quot;right hanging side panel (reads as a sleeve over an arm)&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o03&quot;,
+  &quot;bbox_px&quot;: [
+    278,
+    152,
+    371,
+    422
+  ],
+  &quot;rows&quot;: [
+    8,
+    22
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 15,
+    &quot;width_px&quot;: 93
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 52,
+      &quot;text&quot;: &quot;/: :,&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 44,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;,′: :,&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;:.,&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 55,
+      &quot;col1&quot;: 57,
+      &quot;text&quot;: &quot;:.&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 61,
+      &quot;text&quot;: &quot;i: : : : :,&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 47,
+      &quot;col1&quot;: 59,
+      &quot;text&quot;: &quot;l : : : : :,&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 64,
+      &quot;text&quot;: &quot;i: : : : : :.,&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;:.&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 60,
+      &quot;col1&quot;: 62,
+      &quot;text&quot;: &quot;:,&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 67,
+      &quot;text&quot;: &quot;! : :,&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 69,
+      &quot;text&quot;: &quot;i: : :,&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 68,
+      &quot;text&quot;: &quot;l: : :.&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;}: : :ヽ、&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 61,
+      &quot;col1&quot;: 71,
+      &quot;text&quot;: &quot;}: : : :,′&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 56,
+      &quot;col1&quot;: 70,
+      &quot;text&quot;: &quot;{ヽ: : : : : ,ゝ&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Panel between the shoulder crease and lower fold inside and the right outline outside, closed on row 22. Rows 10, 11, 15 and 16 have no drawn inner edge, so only the outline cells are taken there.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;covered right arm (human.arm)&quot;,
+    &quot;plain cloak flank&quot;
+  ]
+}</pre></details></section><section><button data-select="o06" style="border-left:6px solid #b26c1a">o06 · left leg</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o06&quot;,
+  &quot;label&quot;: &quot;left leg&quot;,
+  &quot;canonical&quot;: &quot;human.leg&quot;,
+  &quot;part_of&quot;: &quot;o01&quot;,
+  &quot;bbox_px&quot;: [
+    166,
+    512,
+    210,
+    602
+  ],
+  &quot;rows&quot;: [
+    28,
+    32
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 44
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;| `´i　|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;i 　 !　!&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;l 　 ｌ .i&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;i　 　 !&quot;
+    },
+    {
+      &quot;row&quot;: 32,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;}　　 l&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Two near-vertical edges with an inner seam line, running from the hem to the shoe.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o07" style="border-left:6px solid #401ab2">o07 · right leg</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o07&quot;,
+  &quot;label&quot;: &quot;right leg&quot;,
+  &quot;canonical&quot;: &quot;human.leg&quot;,
+  &quot;part_of&quot;: &quot;o01&quot;,
+  &quot;bbox_px&quot;: [
+    247,
+    512,
+    284,
+    602
+  ],
+  &quot;rows&quot;: [
+    28,
+    32
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 37
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 28,
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;|　i　|&quot;
+    },
+    {
+      &quot;row&quot;: 29,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;.|　l　|&quot;
+    },
+    {
+      &quot;row&quot;: 30,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;i　|　!&quot;
+    },
+    {
+      &quot;row&quot;: 31,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;} .i　l&quot;
+    },
+    {
+      &quot;row&quot;: 32,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 31,
+      &quot;text&quot;: &quot;.! {　{&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Two edges and a centre line, running from the hem to the shoe.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o08" style="border-left:6px solid #21b21a">o08 · left shoe or boot</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o08&quot;,
+  &quot;label&quot;: &quot;left shoe or boot&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o01&quot;,
+  &quot;bbox_px&quot;: [
+    152,
+    602,
+    209,
+    638
+  ],
+  &quot;rows&quot;: [
+    33,
+    34
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 57
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 33,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;_,.ﾉ、　 {&quot;
+    },
+    {
+      &quot;row&quot;: 34,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;`　、＿-}&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Heel turn and long sole flaring outward to the left.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o09" style="border-left:6px solid #b21a4d">o09 · right shoe or boot</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o09&quot;,
+  &quot;label&quot;: &quot;right shoe or boot&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o01&quot;,
+  &quot;bbox_px&quot;: [
+    255,
+    602,
+    283,
+    638
+  ],
+  &quot;rows&quot;: [
+    33,
+    34
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 28
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 33,
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;}_}ノ!&quot;
+    },
+    {
+      &quot;row&quot;: 34,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;{__ﾉ&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Compact upper and sole, narrower than the left one.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

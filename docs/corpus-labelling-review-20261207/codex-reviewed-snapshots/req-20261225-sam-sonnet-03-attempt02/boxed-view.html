@@ -1,0 +1,687 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:196</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A shark in profile facing right, with a dorsal fin on a long back line, a forked tail at the left, an eye and an open toothed mouth at the right, and dense colon tone for the body. Below it, repeated wavy streaks with flared right ends and a few loose rings read as the tornado carrying it. The top line is the caption サメ竜巻.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-03/annotation.json · SHA256 3eabfb55f58a7a6d9fa2f2c415fc42177e1cd7199d34c56520c5d965f8b6e2e9 · raw view · PNG 274×358</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:548px;max-width:100%" viewBox="0 0 274 358" xmlns="http://www.w3.org/2000/svg"><image width="274" height="358" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="8.0" y="8" width="60.0" height="18"/><text x="10.0" y="17">o1</text><g class="cells"><rect x="8.0" y="8" width="60.0" height="18"/></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="30" y="26" width="234" height="252"/><text x="32" y="35">o2</text><g class="cells"></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="132.0" y="26" width="40.0" height="54"/><text x="134.0" y="35">o3</text><g class="cells"><rect x="140.0" y="26" width="5.0" height="18"/><rect x="138.0" y="44" width="26.0" height="18"/><rect x="132.0" y="62" width="40.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="30.0" y="80" width="53.0" height="162"/><text x="32.0" y="89">o4</text><g class="cells"><rect x="30.0" y="80" width="23.0" height="18"/><rect x="30.0" y="98" width="32.0" height="18"/><rect x="35.0" y="116" width="35.0" height="18"/><rect x="46.0" y="134" width="37.0" height="18"/><rect x="52.0" y="152" width="4.0" height="18"/><rect x="46.0" y="170" width="30.0" height="18"/><rect x="35.0" y="188" width="26.0" height="18"/><rect x="30.0" y="206" width="33.0" height="18"/><rect x="30.0" y="224" width="16.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="52.0" y="62" width="208.0" height="72"/><text x="54.0" y="71">o5</text><g class="cells"><rect x="52.0" y="62" width="208.0" height="18"/><rect x="58.0" y="80" width="194.0" height="18"/><rect x="62.0" y="98" width="180.0" height="18"/><rect x="70.0" y="116" width="70.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="61.0" y="134" width="179.0" height="144"/><text x="63.0" y="143">o6</text><g class="cells"><rect x="83.0" y="134" width="141.0" height="18"/><rect x="61.0" y="152" width="101.0" height="18"/><rect x="194.0" y="152" width="46.0" height="18"/><rect x="76.0" y="170" width="81.0" height="18"/><rect x="61.0" y="188" width="88.0" height="18"/><rect x="63.0" y="206" width="91.0" height="18"/><rect x="73.0" y="224" width="83.0" height="18"/><rect x="68.0" y="242" width="113.0" height="18"/><rect x="68.0" y="260" width="43.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="167.0" y="116" width="93.0" height="90"/><text x="169.0" y="125">o7</text><g class="cells"><rect x="167.0" y="116" width="88.0" height="18"/><rect x="224.0" y="134" width="32.0" height="18"/><rect x="240.0" y="152" width="20.0" height="18"/><rect x="240.0" y="170" width="19.0" height="18"/><rect x="235.0" y="188" width="16.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#21b21a"><rect class="bounds" x="162.0" y="152" width="32.0" height="18"/><text x="164.0" y="161">o8</text><g class="cells"><rect x="162.0" y="152" width="32.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a4d"><rect class="bounds" x="154.0" y="170" width="99.0" height="72"/><text x="156.0" y="179">o9</text><g class="cells"><rect x="157.0" y="170" width="78.0" height="18"/><rect x="154.0" y="188" width="97.0" height="18"/><rect x="154.0" y="206" width="92.0" height="18"/><rect x="156.0" y="224" width="97.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1a79b2"><rect class="bounds" x="158.0" y="188" width="77.0" height="18"/><text x="160.0" y="197">o10</text><g class="cells"><rect x="158.0" y="188" width="77.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#a6b21a"><rect class="bounds" x="172.0" y="224" width="44.0" height="18"/><text x="174.0" y="233">o11</text><g class="cells"><rect x="172.0" y="224" width="44.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#921ab2"><rect class="bounds" x="111.0" y="224" width="153.0" height="54"/><text x="113.0" y="233">o12</text><g class="cells"><rect x="216.0" y="224" width="37.0" height="18"/><rect x="181.0" y="242" width="83.0" height="18"/><rect x="111.0" y="260" width="140.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#1ab266"><rect class="bounds" x="46.0" y="278" width="177.0" height="72"/><text x="48.0" y="287">o13</text><g class="cells"><rect x="70.0" y="278" width="137.0" height="18"/><rect x="46.0" y="296" width="174.0" height="18"/><rect x="63.0" y="314" width="160.0" height="18"/><rect x="90.0" y="332" width="95.0" height="18"/></g></g><g class="object" data-id="o14" style="--color:#b23a1a"><rect class="bounds" x="218.0" y="278" width="26.0" height="36"/><text x="220.0" y="287">o14</text><g class="cells"><rect x="218.0" y="278" width="26.0" height="18"/><rect x="220.0" y="296" width="19.0" height="18"/></g></g><g class="object" data-id="o15" style="--color:#1a27b2"><rect class="bounds" x="41.0" y="260" width="225.0" height="36"/><text x="43.0" y="269">o15</text><g class="cells"><rect x="41.0" y="260" width="11.0" height="18"/><rect x="262.0" y="260" width="4.0" height="18"/><rect x="51.0" y="278" width="8.0" height="18"/><rect x="249.0" y="278" width="11.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · title lettering サメ竜巻</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;title lettering サメ竜巻&quot;,
+  &quot;canonical&quot;: &quot;lettering.title&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    68,
+    26
+  ],
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 60
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;サメ竜巻&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Caption naming the subject as a shark tornado. It is lettering, not part of the drawing.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · whole shark, profile facing right</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;whole shark, profile facing right&quot;,
+  &quot;canonical&quot;: &quot;animal.fish&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    30,
+    26,
+    264,
+    278
+  ],
+  &quot;rows&quot;: [
+    1,
+    14
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 14,
+    &quot;width_px&quot;: 234
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [],
+  &quot;spans_from_parts&quot;: true,
+  &quot;description&quot;: &quot;Fin, tail, back band, flank, head, eye, mouth and underside together read as one shark. The caption agrees with the reading.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · dorsal fin</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;dorsal fin&quot;,
+  &quot;canonical&quot;: &quot;animal.fish.fin&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    132,
+    26,
+    172,
+    80
+  ],
+  &quot;rows&quot;: [
+    1,
+    3
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 40
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;_&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;|::＼&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;┴‐┴&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A short cap, an upright side, two colons of tone and a sloping side suggest a small raked triangle that reads as standing on the dashed back line. Small paper breaks separate the strokes; the shape is not a closed contour.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · forked tail fin</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;forked tail fin&quot;,
+  &quot;canonical&quot;: &quot;animal.fish.tail&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    30,
+    80,
+    83,
+    242
+  ],
+  &quot;rows&quot;: [
+    4,
+    12
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 9,
+    &quot;width_px&quot;: 53
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;{:＼&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;∨∧&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;.∨∧&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;∨f乂&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;}&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;/::乂&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;./:::::&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;/:::／&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;￣&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Two lobes with tips at the upper and lower left and a notch between them. The upper lobe has a jagged edge; the lower lobe has a clean diagonal edge.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · hatched upper-back band under the back line</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;hatched upper-back band under the back line&quot;,
+  &quot;canonical&quot;: &quot;animal.body&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    52,
+    62,
+    260,
+    134
+  ],
+  &quot;rows&quot;: [
+    3,
+    6
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 208
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;--------‐‐┴‐┴‐‐‐--------&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;---===============ﾆﾆﾆﾆﾆ&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 25,
+      &quot;text&quot;: &quot;---============ﾆﾆﾆﾆﾆﾆ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;--===ﾆﾆﾆ&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Read as the shark&#x27;s darker back: a long dashed top edge, on which the fin reads as standing, over hatching that thickens toward the head. The same rows could instead be wind or water bands passing behind the fin.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;wind or water streak bands around the shark&quot;
+  ]
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · toned flank and belly field with rear tone ramp</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;toned flank and belly field with rear tone ramp&quot;,
+  &quot;canonical&quot;: &quot;animal.body&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    61,
+    134,
+    240,
+    278
+  ],
+  &quot;rows&quot;: [
+    7,
+    14
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 8,
+    &quot;width_px&quot;: 179
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 50,
+      &quot;text&quot;: &quot;______:::::::::::::::::::::::::::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;--==ﾆﾆﾆ:::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 43,
+      &quot;text&quot;: &quot;:::::::､::::::&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;--==ﾆ:::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 28,
+      &quot;text&quot;: &quot;-===ﾆﾆ::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;-===ﾆﾆ:::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;〉:::::::::::::::::::::::::&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;.{_У:::::::::::::::::＞::::::&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;／:::::::::&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;The main body mass is fine colon tone. The short left corner .{_У on row 13 may be a small lower fin or only the body edge turning toward the tail.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · head profile and snout</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;head profile and snout&quot;,
+  &quot;canonical&quot;: &quot;animal.head&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    167,
+    116,
+    260,
+    206
+  ],
+  &quot;rows&quot;: [
+    6,
+    10
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 93
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;¨¨¨￣￣￣＼&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 56,
+      &quot;text&quot;: &quot;Υ::::|&quot;
+    },
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 47,
+      &quot;text&quot;: &quot;,::ﾑ&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 35,
+      &quot;text&quot;: &quot;７/&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;//&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A forehead edge under the back band turns down at the right and reads on, across paper breaks, into the snout above the upper lip. The small marks Υ and , near the end may be a nostril or surface accent.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #21b21a">o8 · eye</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;eye&quot;,
+  &quot;canonical&quot;: &quot;animal.eye&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    162,
+    152,
+    194,
+    170
+  ],
+  &quot;rows&quot;: [
+    8,
+    8
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 32
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 29,
+      &quot;text&quot;: &quot;〈圭〉&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A dense barred mark between two facing angle brackets that stay open above and below, set above the mouth inside the colon field.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;emblem or gill marking&quot;
+  ]
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a4d">o9 · open mouth with jaws</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;open mouth with jaws&quot;,
+  &quot;canonical&quot;: &quot;animal.fish.mouth&quot;,
+  &quot;part_of&quot;: &quot;o7&quot;,
+  &quot;bbox_px&quot;: [
+    154,
+    170,
+    253,
+    242
+  ],
+  &quot;rows&quot;: [
+    9,
+    12
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 99
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;ィ⌒ ー──&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 29,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;|ＶＶＶVｖVＷ//&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 39,
+      &quot;text&quot;: &quot;|　　 　 　 /V|:|&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 32,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;＼/∨VV__ノ人&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;An upper lip, a corner wall at the left, an open paper interior and a lower jaw line enclose two serrated tooth edges.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1a79b2">o10 · upper tooth row</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;upper tooth row&quot;,
+  &quot;canonical&quot;: null,
+  &quot;part_of&quot;: &quot;o9&quot;,
+  &quot;bbox_px&quot;: [
+    158,
+    188,
+    235,
+    206
+  ],
+  &quot;rows&quot;: [
+    10,
+    10
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 77
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 30,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;ＶＶＶVｖVＷ&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Downward points of mixed width. No tooth id exists in labels.v1.7; listed for extension.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #a6b21a">o11 · lower tooth row</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;lower tooth row&quot;,
+  &quot;canonical&quot;: null,
+  &quot;part_of&quot;: &quot;o9&quot;,
+  &quot;bbox_px&quot;: [
+    172,
+    224,
+    216,
+    242
+  ],
+  &quot;rows&quot;: [
+    12,
+    12
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 44
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 33,
+      &quot;col1&quot;: 37,
+      &quot;text&quot;: &quot;/∨VV&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A zigzag whose upper points read as lower teeth. The /V on row 11 near the front may be a further tooth of either jaw. No tooth id exists in labels.v1.7.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #921ab2">o12 · lower jaw tip and underside edge</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;lower jaw tip and underside edge&quot;,
+  &quot;canonical&quot;: &quot;animal.body&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    111,
+    224,
+    264,
+    278
+  ],
+  &quot;rows&quot;: [
+    12,
+    14
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 153
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 37,
+      &quot;col1&quot;: 41,
+      &quot;text&quot;: &quot;__ノ人&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 34,
+      &quot;col1&quot;: 48,
+      &quot;text&quot;: &quot;￣￣:::イ:::::::〉&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;-=ﾆ´ﾆﾆﾆﾆﾆﾆ¨　　￣&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A hatched belly edge runs forward into the lower jaw, with a pale gap ￣￣ under the teeth and a closing 〉 at the front. Where belly ends and jaw begins is not marked.&quot;,
+  &quot;uncertain&quot;: true
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #1ab266">o13 · tornado swirl below the shark</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;tornado swirl below the shark&quot;,
+  &quot;canonical&quot;: null,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    46,
+    278,
+    223,
+    350
+  ],
+  &quot;rows&quot;: [
+    15,
+    18
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 177
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;￣--～‐‐～…==彡ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;乂 ---～‐‐‐～……==彡ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;ヽ　--～‐‐～……==彡ｲ&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;ー…～～…一&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Three repeated wavy strokes with flared right ends and a shorter bottom wave read as the rotating column under the shark, supported by the caption. It could also read as churned water. No tornado id exists in labels.v1.7.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;churned water or splash under the shark&quot;
+  ]
+}</pre></details></section><section><button data-select="o14" style="border-left:6px solid #b23a1a">o14 · rotation accents beside the swirl&#x27;s right ends</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o14&quot;,
+  &quot;label&quot;: &quot;rotation accents beside the swirl&#x27;s right ends&quot;,
+  &quot;canonical&quot;: &quot;effect.motion&quot;,
+  &quot;part_of&quot;: &quot;o13&quot;,
+  &quot;bbox_px&quot;: [
+    218,
+    278,
+    244,
+    314
+  ],
+  &quot;rows&quot;: [
+    15,
+    16
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 26
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 24,
+      &quot;text&quot;: &quot;)　 )&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;.／&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Separated curved and slanted strokes continue the turning direction past the flared ends.&quot;,
+  &quot;uncertain&quot;: false
+}</pre></details></section><section><button data-select="o15" style="border-left:6px solid #1a27b2">o15 · loose droplets or debris</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o15&quot;,
+  &quot;label&quot;: &quot;loose droplets or debris&quot;,
+  &quot;canonical&quot;: &quot;effect.particle&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    41,
+    260,
+    266,
+    296
+  ],
+  &quot;rows&quot;: [
+    14,
+    15
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 225
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;。&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 31,
+      &quot;col1&quot;: 32,
+      &quot;text&quot;: &quot;ﾟ&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;o&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;。&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Four small rings alone in paper on both sides, between shark and swirl. Water drops and airborne debris are both possible.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;water droplets&quot;,
+    &quot;debris thrown by the wind&quot;
+  ]
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

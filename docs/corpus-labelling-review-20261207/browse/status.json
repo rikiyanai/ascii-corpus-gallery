@@ -485,5 +485,14 @@
     "Popularity remains page-level where only page views exist; no invented per-piece popularity.",
     "Unmapped reconciliation records remain listed separately; they are not silently discarded or counted as duplicate inventory works.",
     "This is a dated snapshot. Legacy queue/state/progress files retain their old order and counts."
-  ]
+  ],
+  "gallery": {
+    "source_checkpoint": "821311841afed4374b3a1c3de74c29ec036fd6f1",
+    "canonical_sha256": "4757995078c18b24de5a8d29c783a9f115e42fc03ddd4c8d1df3638fa7b11852",
+    "canonical_annotation_statuses": {
+      "visually_inspected_interpretation": 385,
+      "pending_reinspection": 22
+    },
+    "scope": "Only the exact allowlisted merged reviews refreshed; dated queue metadata retained."
+  }
 }

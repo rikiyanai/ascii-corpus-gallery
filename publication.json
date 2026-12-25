@@ -1,8 +1,8 @@
 {
-  "source_checkpoint": "66ce28e57be851573c6de290f0611b87385e02d5",
-  "canonical_sha256": "5cbc83b8e6e9da9fee00dd8856faec807ceefd96d89dae1e47fd4cb8ec98fe06",
-  "canonical_records": 403,
-  "accepted": 381,
+  "source_checkpoint": "821311841afed4374b3a1c3de74c29ec036fd6f1",
+  "canonical_sha256": "4757995078c18b24de5a8d29c783a9f115e42fc03ddd4c8d1df3638fa7b11852",
+  "canonical_records": 407,
+  "accepted": 385,
   "pending_reinspection": 22,
   "catalog_entries": 17978,
   "reference_priority_entries": 13650,
@@ -21,5 +21,17 @@
     "Source-recovery placeholders are explicit, not recovered illustrations.",
     "Static first-frame previews do not establish animation or runtime behavior.",
     "Raw agent-session logs and unfinished local drafts are not part of this public site."
-  ]
+  ],
+  "reviewed_label_delta": {
+    "requests": [
+      "req-20261225-sam-sonnet-02-attempt02",
+      "req-20261225-sam-sonnet-02-next01-attempt01",
+      "req-20261225-sam-sonnet-03-attempt02",
+      "req-20261225-sam-sonnet-03-next03-attempt01"
+    ],
+    "previous_source_checkpoint": "66ce28e57be851573c6de290f0611b87385e02d5",
+    "previous_public_checkpoint": "69fc6520115f3c6104dae9abfc5c49eb7abe1597",
+    "preserved_source_inventory": true,
+    "source_rebuild": false
+  }
 }

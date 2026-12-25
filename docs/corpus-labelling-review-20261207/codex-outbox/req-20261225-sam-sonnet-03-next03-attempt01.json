@@ -1,0 +1,73 @@
+{
+  "request_id": "req-20261225-sam-sonnet-03-next03-attempt01",
+  "piece_id": "aahub-mlt:39813187550a6a2c814e7b4caa7fb874:61",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-03-next03/annotation.json",
+  "annotation_sha256": "94f144221c57f4586270acf42e198e7869cca8922adb19836ecad7023f2f9acc",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T01:04:04.569276+00:00",
+  "author": "Claude sonnet manual author sonnet-03-next03",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next03-attempt01/independent-review.md",
+    "report_sha256": "dcb52c64f75aec02e3b436445e3d814c988544b00b9c68f0c4639c7f3c742a84",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next03-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next03-attempt01/boxed-view.html",
+    "boxed_view_sha256": "3308305c14b19798f61b1bd99884c4b8658c4b142d7eebe507dff338d0965f72",
+    "boxed_png_sha256": "472167b9cab5298a4a30de2853e09d4d1ebfb19307014e568ea08b1e13c7069a"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/39813187/0061.png",
+    "native_image_sha256": "c7d9b8f56c61f26998c0d2f861a2d3a764356621ec6db315c33f679f2f0d7a82",
+    "full_native_and_operator_overlay_viewed_by": [
+      "/root/review_sonnet_120_132",
+      "Codex root"
+    ],
+    "complete_rows_reviewed": 20,
+    "objects_reviewed": 15,
+    "passages_reviewed": 19,
+    "all_fields_spans_labels_relations_personally_reviewed_by": "/root/review_sonnet_120_132",
+    "root_review_scope": "Full native+overlay and fresh exact-hash boxed PNG personally viewed; full independent review and explicit original rejection findings consumed.",
+    "browser_limit": "Fresh boxed PNG was personally inspected; no unreturned browser/hover interaction is claimed."
+  },
+  "production_review": {
+    "actual_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "906da5c1-ca45-4b06-a32d-0e1662e7215d",
+    "native_image_read_before_writes": [
+      [
+        91,
+        94
+      ],
+      [
+        329,
+        334
+      ]
+    ],
+    "annotation_Write_call_result": [
+      657,
+      664
+    ],
+    "annotation_Edit_call_result": [
+      [
+        697,
+        704
+      ],
+      [
+        705,
+        712
+      ],
+      [
+        713,
+        720
+      ]
+    ],
+    "literal_successful_production_replay_matches_exact_bytes": true
+  },
+  "findings": "Hair envelope/locks, unequal eyes, nose, mouth, jaw/chin and neck/shoulder constructions with exact applicable skill comparisons are supported; uncertain ear/mouth/facing/clothing readings remain qualified. SAM punctuation fragments are not promoted to independent objects.",
+  "source_approval_boundary": "THE ORIGINAL ARTWORK REMAINS REJECTED AS AN APPROVED REFERENCE. Annotation acceptance validates its documented interpretation, including the negative source decision; it never reverses that decision. The original rejection attachment was independently opened and its hash verified eeba13c5662bed2088048780b450ca4609983ada9cc05c52a16617c2a1a141bf.",
+  "limits": "Static exact-byte interpretation only. No new artwork/style approval, artist identity, photographic likeness, process, removal, animation, LOD or runtime proof."
+}

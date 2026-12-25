@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261225-sam-sonnet-03-attempt02",
+  "piece_id": "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:196",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-03/annotation.json",
+  "annotation_sha256": "3eabfb55f58a7a6d9fa2f2c415fc42177e1cd7199d34c56520c5d965f8b6e2e9",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25T00:37:36.729875+00:00",
+  "author": "Claude sonnet manual author sonnet-03",
+  "reviewer": "Codex root with separate independent reviewer /root/review_sonnet_196_195",
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_196_195",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-attempt02/sonnet-03-review.md",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-attempt02/sonnet-03-production-replay.json"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-attempt02/boxed-view.html",
+    "boxed_view_sha256": "49f0b5fe71cb7035d0fb0da1ed44c89b815a5f2d7bdc5db97027ccfc0241d20a",
+    "review_report_sha256": "8b83a526196fc18aeb1ff4ea2207e6d344e28bdaf1c9160b1ac8477d89261fe0",
+    "production_report_sha256": "811945a185911fc43b53945678a04974d280fe22fd36c9ed2de78b00073c031a"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/5d531085/0196.png",
+    "native_image_sha256": "e6a94faecdc158867b7239b730ef14587032a9632aa582b9591567390e964ab6",
+    "full_native_and_operator_overlay_viewed": true,
+    "complete_rows_reviewed": 19,
+    "all_objects_passages_spans_labels_relations_reviewed": true,
+    "root_entire_annotation_and_native_rows_reread": true,
+    "fresh_hash_bound_boxed_view_inspected_by": "/root/review_sonnet_196_195",
+    "browser_evidence": "Independent reviewer successfully viewed the exact hash, all boxes and one selected object highlight. Later selections timed out; root browser connection also timed out. No all-region hover verification or motion/process proof is claimed."
+  },
+  "production_review": {
+    "actual_author_session_id": "abe3aa91-c461-485f-8201-1d941d88eb62",
+    "actual_model": "claude-sonnet-5-6",
+    "native_write_edit_replay_matches_reviewed_bytes": true,
+    "root_actual_annotation_repair_inputs_and_results_read": true,
+    "annotation_repair_edits": 15,
+    "failed_mutations_not_applied": true
+  },
+  "findings": "Aligned fin contact distinguished from paper breaks; open eye frame no longer called a closed ring; exact source IDs, candidate mapping and relayed authority retained. Tonal source remains placement evidence, not line-led style target.",
+  "limits": "Acceptance is for these exact manually authored static interpretation bytes. Original operator chat remains unavailable where declared; no new operator approval, process, animation, removal or training admission is inferred."
+}
