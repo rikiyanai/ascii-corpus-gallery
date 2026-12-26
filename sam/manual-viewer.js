@@ -27,7 +27,9 @@
       if (typeof value === 'string') {
         if (/skill|source|reference|citation/i.test(key) && value) found.push(value);
         if (key === 'description') {
-          for (const line of value.split('\n')) if (/references\/|skill:|ascii-art-authoring/i.test(line)) found.push(line);
+          for (const line of value.split('\n')) {
+            if (/references\/|skill:|ascii-art-authoring|§\s*\d|\b(?:rounded-constructions|art-construction|glyphs-materials-tone|proportional-sjis|sparse-line-rules|structural-line-selection|construction-examples)\b|\b(?:(?:material|proportional)\s*\d+(?:\.\d+)*|art\s*\d+(?:\.\d+)+)\b/i.test(line)) found.push(line);
+          }
           // A stored comparison may cite the reference by filename and anchor.
           // Display that literal citation too; do not invent or attach a source.
           for (const citation of value.match(/\b[a-z][a-z0-9-]*\.md(?:#[a-z0-9-]+)?/gi) || []) found.push(citation);
