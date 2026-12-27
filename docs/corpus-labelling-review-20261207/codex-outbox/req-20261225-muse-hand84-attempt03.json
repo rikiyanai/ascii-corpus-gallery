@@ -1,0 +1,44 @@
+{
+  "request_id": "req-20261225-muse-hand84-attempt03",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:84",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand84/annotation.json",
+  "annotation_sha256": "24b938653af677858222950fa2582676e65c1d969829de450324718bc98f120b",
+  "author": "Muse native HAND84 construction and bounded companion correction",
+  "author_session_id": "a830cf28-5d08-4aad-87a0-ea726c0087db",
+  "status": "codex_review_approved",
+  "decision": "accept",
+  "reviewer": "Independent Codex root completion, cumulative full D visual/source/production review",
+  "reviewed_at": "2026-12-25T21:03:03.189708+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.png",
+    "native_image_sha256": "aae2e30737fe01c2888e1f33a8c6d4d7e0f4d79fffa7cb3e0185e0a8a483336c",
+    "scope": "Full D prior exact annotation/source/rows/SAM/skills/production review; root independent current companion diff/new full native read equalities/actual four edits/three original digest matches/fresh exact-hash view. Scope precisely stated in current report."
+  },
+  "independent_review": {
+    "agent_id": "/root",
+    "thread_id": "01a23cac-ffdd-7851-bc1d-5fbd63924b81",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/independent-review/REVIEW.md",
+    "report_sha256": "f1b9df0e4f67f84e47db300b92a068cfe1f2a29dbefeb64dd1bcb10b9277afd2",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "f1b9df0e4f67f84e47db300b92a068cfe1f2a29dbefeb64dd1bcb10b9277afd2"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/boxed-view.html",
+    "boxed_view_sha256": "fb4b921680c6f5edae2dd7786ee34b624887cbfdaa0ba39b5f019ea17bb655d0"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/production-and-mechanics.json",
+    "production_replay_sha256": "c9b17b33b2a619f04fdbe72d56faeb5de6aba1d571269a26c392062f10b71438",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_provider": "Muse",
+    "actual_producing_session_id": "a830cf28-5d08-4aad-87a0-ea726c0087db",
+    "historical_author_sessions": [
+      "efb2b7b7-4d0f-4307-b531-ef77001aa058",
+      "b61c8359-861a-473e-82df-dc00fba53b43"
+    ]
+  },
+  "findings": "All three current SAM digest corrections exact; annotation/INTERVALS untouched, truthful actor/history appendix and actual native reads/edits verified. Full prior supported semantics preserved.",
+  "integration_limits": "Strict actual three-stage native producer verification and finite registration still required; no fake hooks/bypass. Changed companion bytes require fresh review. No import/browser/publication claim."
+}

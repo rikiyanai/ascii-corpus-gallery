@@ -1,0 +1,44 @@
+{
+  "request_id": "req-20261225-muse-hand17-attempt03",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:17",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand17/annotation.json",
+  "annotation_sha256": "6d0c8e7a85ff2ce70800ab8d9172db53c15c5a69f16a017fa4f1843802a4715d",
+  "author": "Muse native HAND17 semantic and bounded metadata repairs",
+  "author_session_id": "4eae9f4b-7c69-4c34-a30f-965d7f879ed4",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "reviewed_at": "2026-12-25T19:24:29.304935+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.png",
+    "native_image_sha256": "cb150a3273b4c86267c3cb795fc8f3597ca851ccad0212696fe1eb31af251c09",
+    "scope": "Full different-agent entire4files/all23rows/native/operator/originals/14SAM+twooverlays/JPEG/all6witnesspairs+154/fullskills/newboxes/actualallstageproduction; root fullreport/currentmetadata/freshnative+newbox and cumulative prior source inspection."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/independent-review/REVIEW.md",
+    "report_sha256": "23a64896a42221fee5294f92ccaa79eca18d2367dccd71ae3bbbc371b8eee8f5",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "f69d653561f13333f2b8cbc0d8f4fa16e7ccc35d2d97f1eebfdfa526a9ab61c6"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/boxed-view.html",
+    "boxed_view_sha256": "2ce7790e879eedb42d2252ca86280c5f8268b06cf64fdc79883eb14a1369f82e"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/production-and-mechanics.json",
+    "production_replay_sha256": "f1f1093febfb174e794db415e69a5f38334da8ab682c54ac460d292dd6acf90e",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_provider": "Muse",
+    "actual_producing_session_id": "4eae9f4b-7c69-4c34-a30f-965d7f879ed4",
+    "historical_author_sessions": [
+      "676526e4-8528-4fab-8004-b902cf4f058d",
+      "2eecc39b-ed8f-4e22-85d7-28f3376611a0"
+    ]
+  },
+  "findings": "Current identity/cumulativechronology corrected; supported hand/cuff/boss/field/paper constructions and exact scoped witnesses/SAM/operator evidence. Unsupportedp2/p4tone_mid andp13shoulder removed, narrowp11/p12thinning retained, originalfence restored.",
+  "integration_limits": "Strict observedread_skill/failednonmutationEdithistory support+finite registration still required; no bypass/fakeClaudehooks. Changed bytes require fresh full independent review. No currentcanonical/publication claim."
+}

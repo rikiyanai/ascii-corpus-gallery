@@ -1,0 +1,756 @@
+{
+ "schema": "aa.corpus_labelling.annotation.v1",
+ "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:17",
+ "aliases": [],
+ "locator": {
+  "collection": "aahub-mlt",
+  "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+  "index": 17,
+  "entry": "aa[17].value",
+  "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+  "page_name": "手・腕03（攻撃・技・負傷・特殊な手）",
+  "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+  "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+  "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+ },
+ "native": {
+  "text_sha256_of_value": "58fc2421ef1aa82a1fabaa5699c2de2f39120ee79bfe69e5290d8a399e363529",
+  "rows": 23,
+  "codepoints": 551,
+  "native_text": "available",
+  "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+  "decoded_view": "identical_to_raw"
+ },
+ "native_sha256": "58fc2421ef1aa82a1fabaa5699c2de2f39120ee79bfe69e5290d8a399e363529",
+ "text_sha256": "563c33ddc3b11c6bab3368ef3ea59aa6c1bfe1fcfa5dd1ea41a0e798ae05e2b7",
+ "media": {
+  "png": "media/d0b4ab5a/0017.png",
+  "png_sha256": "cb150a3273b4c86267c3cb795fc8f3597ca851ccad0212696fe1eb31af251c09",
+  "txt": "media/d0b4ab5a/0017.txt",
+  "txt_sha256": "58fc2421ef1aa82a1fabaa5699c2de2f39120ee79bfe69e5290d8a399e363529",
+  "rows_txt": "media/d0b4ab5a/0017.rows.txt",
+  "rows_txt_sha256": "8213038df569001c9ed0ead491e4ecea28899436ac8ca9936085f83f2fbe3ca5",
+  "glyphs": "media/d0b4ab5a/0017.glyphs.json",
+  "glyphs_sha256": "b4039472f981df22a0d0682bdda7ca740c4b7694c8c8c0f2d623eec14a743dd4",
+  "operator_overlay": "media/d0b4ab5a/0017.operator-rects.png",
+  "operator_overlay_sha256": "fdac4f2caa3c69b5a28b9a22e6fcc58dafb764082837e58d56cabd76ac330bc5"
+ },
+ "render_recipe": {
+  "font": "collections/aahub/Saitamaar.ttf",
+  "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+  "px": 16,
+  "line_px": 18,
+  "pad_px": 8,
+  "advances": "PIL ImageFont.getlength per codepoint, float pen",
+  "y": "PAD + row*LINE + 1, anchor la",
+  "ink": "#111 on white",
+  "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+ },
+ "provenance": {
+  "assertion_status": "visually_inspected_interpretation",
+  "annotator": "muse-spark-1.3 (Muse, bounded tone_mid correction, session 676526e4-8528-4fab-8004-b902cf4f058d; native Read/Write/Edit only)",
+  "previous_annotator": "sonnet-haiku-02-next06 (claude-sonnet-5-6, historical, session 85dd3d9a-df3e-43bd-bfba-b6def2e9e10e; stopped, not resumed)",
+  "reviewer": null,
+  "batch": "batch06",
+  "date": "2026-12-25",
+  "sources": [
+   "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz#aa[17] (identity recorded from reconciliation; the gzip was not opened by this worker)",
+   "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl#L2963 (read through original-reconciliation.json)"
+  ],
+  "crops": [],
+  "authority": "semantic readings are agent interpretations; operator decisions are quoted in operator_links and remain the only operator judgments; pending independent exact-hash review"
+ },
+ "inspected": {
+  "media_viewed": ["png", "operator_overlay", "rows_txt", "txt", "sam_q03_overlay", "sam_q12_overlay"],
+  "crops": [],
+  "native_text_checked": true,
+  "geometry": "sam31-20261216/manual-corrections-20261224/sonnet-haiku-02-next06/original-glyph-geometry-readable.json, opened after INTERVALS.md was written; media/d0b4ab5a/0017.glyphs.json was not opened",
+  "later_repair_inspection": {
+   "date": "2026-12-25",
+   "when": "After the independent REJECT of annotation sha256 8a7bbe58b820e35500f1e8cfecd754bca84e1ec19ff26aede35ba96f9cb7ff96. Not part of the initial pass, which opened only the resK-154 comparison pair.",
+   "piece_reread": ["png", "operator_overlay", "rows_txt", "txt", "original-reconciliation.json"],
+   "witnesses_viewed": [
+    "Profile08 (church aa[57]): profile-circle-20261026/entry-08.txt and entry-08.png (new comparison raster)",
+    "Profile33 (aa[315]): profile-circle-20261026/entry-33.txt and entry-33.png (new comparison raster)",
+    "Profile11 (church aa[73]): profile-circle-20261026/entry-11.txt and entry-11.png (new comparison raster)",
+    "fish43: cited-fish43-projection/aa43-original.txt, aa43-decoded.txt, aa43-comparison-16px-17row.png (new comparison raster) and source-projection-provenance.json",
+    "fish13: media/5d531085/0013.txt and 0013.png",
+    "Veil424: collections/aahub/shingu-butsugu-mingeihin-zou/res424.txt and media/61c3c2f5/0424.png"
+   ],
+   "registry_and_bindings": ["profile_circle_evidence.v1.json, lines 1-3157 in chunks", "cited-witness-bindings.json"],
+   "skill_references_read": ["rounded-constructions.md", "construction-examples.md", "glyphs-materials-tone.md", "proportional-sjis.md"],
+   "hashes": "none computed by this worker; source and owner hash bindings are those recorded in cited-witness-bindings.json"
+  }
+ },
+ "native_size": {
+  "rows": 23,
+  "width_px": 214,
+  "height_px": 430,
+  "occupied_rows": [0, 22],
+  "ink_bbox_px": null,
+  "ink_bbox_note": "not measured; native-only tools cannot measure ink. All bbox_px values in this record are selected-cell advance extents (x from glyph advances, y from 18 px rows), not ink boxes."
+ },
+ "whole_picture": {
+  "caption": "A raised, closed, gauntlet-like hand made of four upright segmented cells over two toned lobes, set on a banded cuff with two ringed marks; below it a long arm-like or armoured structure with a concentric round boss, a large dotted-tone field at right and layered toned strips at lower left. Agent reading; the hand and armour identity is moderately confident and the lower ownership is unresolved.",
+  "subjects": ["closed hand or armoured fist (agent reading)", "banded cuff with two ringed marks", "arm-like armoured structure below (uncertain)", "concentric round boss", "dotted and striped tone fields"],
+  "subjects_canonical": ["human.hand", "human.arm", "uncertain"],
+  "view": {
+   "projection": "uncertain",
+   "framing": "one tall figure filling the canvas; the raised mass at top, the lower structure running out of the bottom and right edges",
+   "orientation": "uncertain",
+   "setting": null,
+   "notes": "The page is 手・腕03（攻撃・技・負傷・特殊な手） and the operator event section is 【格闘・破壊】. These are source context, not proof of subject identity, an attack action or motion. Source heading is null."
+  },
+  "medium": "proportional Japanese AA, Saitamaar 16px, 18px rows, pad 8 review raster",
+  "composition": "The dense segmented mass sits high and slightly right of centre. The cuff narrows the figure at rows 8-11. A long outer contour drops down the left side from row 8 to row 16, while the round boss and the right tone field widen the figure from row 14. A paper wedge opens downward between the left strips and the right field.",
+  "tone": "Halfwidth ﾆ runs hatch the upper cells and lower lobes. Narrow :i: runs make a dense right-hand field bounded on its left by a diagonal of ＼ strokes, and short diagonal strips of the same glyphs, closed by commas, sit at lower left. Observed distributions only; no light direction or material is measured.",
+  "negative_space": "Paper inside the upright cells separates their crossbars. A wedge of paper divides the two lower lobes on row 6 (x99-131). The paper between the two rings (row 9, x87-114) keeps them as two marks. The large wedge on rows 17-20 (from x83-132 to x117-183) separates the lower-left strips from the right tone field and should not be filled.",
+  "lod": "One still only. No other size, frame or animation is established.",
+  "page_heading_or_caption_text": null,
+  "source_notes": "All 23 raw rows of aa[17].value were read in 0017.rows.txt and 0017.txt. Operator event L2963 is yes, empty note, one rect with empty label and empty example, rect tags emphasis/negshape/hierarchy good, entry tags all good, entry example good. No written rationale is inferred. Kanji, kana and Latin-like codepoints (辷 人 三 下 宀 圦 Ⅵ ｘ x 7 r) are read as drawing shapes; no caption or sound effect was found."
+ },
+ "objects": [
+  {
+   "oid": "o1",
+   "label": "whole raised-hand and arm-like armoured figure",
+   "canonical": "human.arm",
+   "part_of": null,
+   "bbox_px": [19, 8, 206, 422],
+   "rows": [0, 22],
+   "size": {"rows": 23, "width_px": 187},
+   "view": "raw",
+   "spans": [],
+   "spans_from_parts": true,
+   "description": "The complete construction formed by its parts. The leading period on row 17 is a spacing mark and is outside this box.",
+   "uncertain": true,
+   "alternatives": ["mechanical or armoured arm", "a robot-like figure's arm and shoulder", "unresolved composite"]
+  },
+  {
+   "oid": "o2",
+   "label": "raised closed hand, gauntlet-like (upper mass)",
+   "canonical": "human.hand",
+   "part_of": "o1",
+   "bbox_px": [41, 8, 203, 152],
+   "rows": [0, 7],
+   "size": {"rows": 8, "width_px": 162},
+   "view": "raw",
+   "spans": [
+    {"row": 0, "col0": 8, "col1": 17, "text": "x==ﾐ__x=ミ"},
+    {"row": 1, "col0": 6, "col1": 10, "text": "'⌒ ′"},
+    {"row": 1, "col0": 16, "col1": 20, "text": "ー- ､"},
+    {"row": 2, "col0": 5, "col1": 26, "text": "/{　　ｉ{ ＿ }{ ＿_ }{ ＿ {"},
+    {"row": 3, "col0": 4, "col1": 22, "text": ",-ﾊﾆニｰ=ﾆ}{ﾆﾆﾆ{ﾆﾆﾆ｝"},
+    {"row": 4, "col0": 3, "col1": 17, "text": "｛ﾆﾆ辷人三人 r=宀＜ 」"},
+    {"row": 5, "col0": 4, "col1": 12, "text": "}ﾆﾆ==ヽ⌒>"},
+    {"row": 5, "col0": 13, "col1": 21, "text": "´ >､ﾆニノヽ"},
+    {"row": 6, "col0": 3, "col1": 10, "text": "｛ﾆﾆﾆ==}"},
+    {"row": 6, "col0": 14, "col1": 21, "text": "/ﾆﾆ下〔　/"},
+    {"row": 7, "col0": 5, "col1": 12, "text": "ﾏﾆﾆﾆﾉ''"},
+    {"row": 7, "col0": 13, "col1": 22, "text": "ヽ{=ﾆﾆﾆノ /"}
+   ],
+   "description": "A compact block whose upper half is four side-by-side upright cells and whose lower half is two toned lobes. It reads as a fist seen with the folded segments facing the viewer. No digit, hand side or palm/back orientation is named.",
+   "uncertain": true,
+   "alternatives": ["armoured or mechanical fist", "segmented shoulder or head plate"]
+  },
+  {
+   "oid": "o3",
+   "label": "four upright crossbarred cells with their top caps",
+   "canonical": "uncertain",
+   "part_of": "o2",
+   "bbox_px": [41, 8, 200, 98],
+   "rows": [0, 4],
+   "size": {"rows": 5, "width_px": 159},
+   "view": "raw",
+   "spans": [
+    {"row": 0, "col0": 8, "col1": 17, "text": "x==ﾐ__x=ミ"},
+    {"row": 1, "col0": 6, "col1": 10, "text": "'⌒ ′"},
+    {"row": 1, "col0": 16, "col1": 20, "text": "ー- ､"},
+    {"row": 2, "col0": 5, "col1": 26, "text": "/{　　ｉ{ ＿ }{ ＿_ }{ ＿ {"},
+    {"row": 3, "col0": 4, "col1": 22, "text": ",-ﾊﾆニｰ=ﾆ}{ﾆﾆﾆ{ﾆﾆﾆ｝"},
+    {"row": 4, "col0": 3, "col1": 17, "text": "｛ﾆﾆ辷人三人 r=宀＜ 」"}
+   ],
+   "description": "Four repeated units divided by brace pairs. The count is of drawn cells, not of confirmed fingers.",
+   "uncertain": true,
+   "alternatives": ["four curled finger segments", "four knuckle guards", "four armour plates"]
+  },
+  {
+   "oid": "o4",
+   "label": "two toned lower lobes and their central turn",
+   "canonical": "uncertain",
+   "part_of": "o2",
+   "bbox_px": [41, 98, 203, 152],
+   "rows": [5, 7],
+   "size": {"rows": 3, "width_px": 162},
+   "view": "raw",
+   "spans": [
+    {"row": 5, "col0": 4, "col1": 12, "text": "}ﾆﾆ==ヽ⌒>"},
+    {"row": 5, "col0": 13, "col1": 21, "text": "´ >､ﾆニノヽ"},
+    {"row": 6, "col0": 3, "col1": 10, "text": "｛ﾆﾆﾆ==}"},
+    {"row": 6, "col0": 14, "col1": 21, "text": "/ﾆﾆ下〔　/"},
+    {"row": 7, "col0": 5, "col1": 12, "text": "ﾏﾆﾆﾆﾉ''"},
+    {"row": 7, "col0": 13, "col1": 22, "text": "ヽ{=ﾆﾆﾆノ /"}
+   ],
+   "description": "Two hatched rounded pads that meet high in the middle and part lower down.",
+   "uncertain": true,
+   "alternatives": ["thumb and heel of the hand", "palm pads", "armour plates"]
+  },
+  {
+   "oid": "o5",
+   "label": "banded cuff under the hand",
+   "canonical": "human.clothing",
+   "part_of": "o1",
+   "bbox_px": [30, 152, 181, 224],
+   "rows": [8, 11],
+   "size": {"rows": 4, "width_px": 151},
+   "view": "raw",
+   "spans": [
+    {"row": 8, "col0": 5, "col1": 17, "text": "|ﾆ厂￣￣ アニ-‐ ´"},
+    {"row": 9, "col0": 5, "col1": 10, "text": "|{０}）"},
+    {"row": 9, "col0": 13, "col1": 18, "text": "/（０/}"},
+    {"row": 10, "col0": 2, "col1": 5, "text": "|＼｜"},
+    {"row": 10, "col0": 8, "col1": 12, "text": "i　　ｉ"},
+    {"row": 10, "col0": 14, "col1": 16, "text": "／{"},
+    {"row": 11, "col0": 2, "col1": 3, "text": "|"},
+    {"row": 11, "col0": 5, "col1": 9, "text": "￣￣￣￣"}
+   ],
+   "description": "A shallow plate framed above and below by overline runs, carrying the two rings. Read as a wrist cuff or armour band.",
+   "uncertain": true,
+   "alternatives": ["armour wrist guard", "glove cuff", "a face-like plate if the rings are eyes"]
+  },
+  {
+   "oid": "o6",
+   "label": "pair of ringed ０ marks with small ticks below",
+   "canonical": "uncertain",
+   "part_of": "o5",
+   "bbox_px": [60, 170, 149, 206],
+   "rows": [9, 10],
+   "size": {"rows": 2, "width_px": 89},
+   "view": "raw",
+   "spans": [
+    {"row": 9, "col0": 6, "col1": 10, "text": "{０}）"},
+    {"row": 9, "col0": 13, "col1": 17, "text": "/（０/"},
+    {"row": 10, "col0": 8, "col1": 12, "text": "i　　ｉ"}
+   ],
+   "description": "Two matched round marks inside brace and parenthesis casings.",
+   "uncertain": true,
+   "alternatives": ["rivets or studs on the cuff", "a pair of eyes", "lenses or sockets"]
+  },
+  {
+   "oid": "o7",
+   "label": "long left outer contour of the lower structure",
+   "canonical": "human.arm",
+   "part_of": "o1",
+   "bbox_px": [19, 152, 61, 314],
+   "rows": [8, 16],
+   "size": {"rows": 9, "width_px": 42},
+   "view": "raw",
+   "spans": [
+    {"row": 8, "col0": 3, "col1": 4, "text": "／"},
+    {"row": 9, "col0": 2, "col1": 3, "text": "{"},
+    {"row": 10, "col0": 2, "col1": 4, "text": "|＼"},
+    {"row": 11, "col0": 2, "col1": 3, "text": "|"},
+    {"row": 12, "col0": 2, "col1": 4, "text": "|／"},
+    {"row": 13, "col0": 2, "col1": 5, "text": "〈 ／"},
+    {"row": 14, "col0": 1, "col1": 2, "text": "／"},
+    {"row": 15, "col0": 3, "col1": 5, "text": "／|"},
+    {"row": 16, "col0": 3, "col1": 5, "text": "⌒|"}
+   ],
+   "description": "The outer edge that carries the figure from the cuff down to the lower-left strips. Parts of rows 10 and 11 are shared with the cuff frame.",
+   "uncertain": true,
+   "alternatives": ["outer edge of a forearm", "edge of an armour plate"]
+  },
+  {
+   "oid": "o8",
+   "label": "concentric round boss",
+   "canonical": "uncertain",
+   "part_of": "o1",
+   "bbox_px": [92, 260, 160, 314],
+   "rows": [14, 16],
+   "size": {"rows": 3, "width_px": 68},
+   "view": "raw",
+   "spans": [
+    {"row": 14, "col0": 10, "col1": 16, "text": "‘，-‐=ミ"},
+    {"row": 15, "col0": 11, "col1": 19, "text": "/（(⌒)） ）"},
+    {"row": 16, "col0": 12, "col1": 17, "text": "丶 ｀ﾆ´"}
+   ],
+   "description": "A small round core inside one or two larger rims, with an upper arc and a lower return.",
+   "uncertain": true,
+   "alternatives": ["elbow or shoulder joint boss", "large stud", "lens or port"]
+  },
+  {
+   "oid": "o9",
+   "label": "dense dotted-tone field at right",
+   "canonical": "uncertain",
+   "part_of": "o1",
+   "bbox_px": [132, 260, 206, 386],
+   "rows": [14, 20],
+   "size": {"rows": 7, "width_px": 74},
+   "view": "raw",
+   "spans": [
+    {"row": 14, "col0": 16, "col1": 34, "text": ":ｉ:i:i:i:i:i:i:i:i"},
+    {"row": 15, "col0": 19, "col1": 34, "text": "ｉ:i:i:i:i:i:i:i"},
+    {"row": 16, "col0": 17, "col1": 36, "text": "イ:i:i:i:i:i:i:i:i:i"},
+    {"row": 17, "col0": 18, "col1": 38, "text": "＼ｉ:i:i:i:i:i:i:i:i:i"},
+    {"row": 18, "col0": 19, "col1": 33, "text": "＼ｉ:i:i:i:i:i:i"},
+    {"row": 19, "col0": 22, "col1": 30, "text": "＼ｉ:i:i:i"},
+    {"row": 20, "col0": 20, "col1": 21, "text": "｀"}
+   ],
+   "description": "A dark field that starts beside the boss, narrows toward the lower right and runs to the right edge of the rows.",
+   "uncertain": true,
+   "alternatives": ["dark sleeve or cape", "shaded side of the arm or a shoulder plate", "background shadow"]
+  },
+  {
+   "oid": "o10",
+   "label": "layered toned strips and bands at lower left",
+   "canonical": "uncertain",
+   "part_of": "o1",
+   "bbox_px": [19, 278, 152, 422],
+   "rows": [15, 22],
+   "size": {"rows": 8, "width_px": 133},
+   "view": "raw",
+   "spans": [
+    {"row": 15, "col0": 5, "col1": 8, "text": "i:,"},
+    {"row": 16, "col0": 5, "col1": 10, "text": "i:i:,"},
+    {"row": 17, "col0": 3, "col1": 13, "text": "/／ﾆi:i:ｉ:,"},
+    {"row": 18, "col0": 1, "col1": 13, "text": "///ﾆ∧i:i:i:,"},
+    {"row": 19, "col0": 1, "col1": 5, "text": "//ニ'"},
+    {"row": 19, "col0": 8, "col1": 15, "text": ":ｉ:ｉ:.,"},
+    {"row": 20, "col0": 1, "col1": 4, "text": "/ニ圦"},
+    {"row": 20, "col0": 5, "col1": 6, "text": "◎"},
+    {"row": 20, "col0": 6, "col1": 14, "text": "Ⅵ:i:ｉ:.,"},
+    {"row": 21, "col0": 1, "col1": 7, "text": "ﾆﾆx 7＼"},
+    {"row": 21, "col0": 8, "col1": 18, "text": "Ⅵ:i:ｉ:ｉ:.､"},
+    {"row": 22, "col0": 1, "col1": 9, "text": "／//ﾆニ`ｰ}"},
+    {"row": 22, "col0": 9, "col1": 23, "text": ":i:i:i:i:i:i:＼"}
+   ],
+   "description": "Diagonal and near-horizontal bands, outlined by slash runs and filled with narrow tone glyphs. They leave the canvas at the bottom.",
+   "uncertain": true,
+   "alternatives": ["overlapping armour lames of the upper arm", "banded sleeve", "shoulder structure"]
+  },
+  {
+   "oid": "o11",
+   "label": "single ◎ ring mark in the lower bands",
+   "canonical": "uncertain",
+   "part_of": "o10",
+   "bbox_px": [63, 368, 79, 386],
+   "rows": [20, 20],
+   "size": {"rows": 1, "width_px": 16},
+   "view": "raw",
+   "spans": [{"row": 20, "col0": 5, "col1": 6, "text": "◎"}],
+   "description": "One ring glyph set between the band outline and the tone run.",
+   "uncertain": true,
+   "alternatives": ["rivet", "stud"]
+  },
+  {
+   "oid": "o12",
+   "label": "interior strokes under the cuff",
+   "canonical": "uncertain",
+   "part_of": "o1",
+   "bbox_px": [62, 224, 127, 278],
+   "rows": [12, 14],
+   "size": {"rows": 3, "width_px": 65},
+   "view": "raw",
+   "spans": [
+    {"row": 12, "col0": 6, "col1": 12, "text": "ｘ=＾7､／"},
+    {"row": 13, "col0": 6, "col1": 7, "text": "/"},
+    {"row": 13, "col0": 10, "col1": 13, "text": "{ {"},
+    {"row": 14, "col0": 5, "col1": 6, "text": ";"}
+   ],
+   "description": "Short connected and broken strokes between the left contour and the boss.",
+   "uncertain": true,
+   "alternatives": ["strap or joint linkage", "cable or tube", "surface creases"]
+  },
+  {
+   "oid": "o13",
+   "label": "short rising course at right of the cuff",
+   "canonical": "uncertain",
+   "part_of": null,
+   "bbox_px": [131, 188, 206, 224],
+   "rows": [10, 11],
+   "size": {"rows": 2, "width_px": 75},
+   "view": "raw",
+   "spans": [
+    {"row": 10, "col0": 19, "col1": 21, "text": "_＿"},
+    {"row": 11, "col0": 10, "col1": 15, "text": ",.　　´"}
+   ],
+   "description": "A shallow broken slope leaving the cuff toward the upper right edge. It is left outside the figure hierarchy because its owner is not established.",
+   "uncertain": true,
+   "alternatives": ["edge of the arm behind the cuff", "separate background or motion cue"]
+  }
+ ],
+ "passages": [
+  {
+   "pid": "p1",
+   "depicts": ["o3", "o2"],
+   "roles": ["rim_cap", "shoulder"],
+   "plan_functions": ["contour", "silhouette", "protected_negative_space"],
+   "field_tone": [],
+   "spans": [
+    {"row": 0, "col0": 8, "col1": 17, "text": "x==ﾐ__x=ミ"},
+    {"row": 1, "col0": 6, "col1": 10, "text": "'⌒ ′"},
+    {"row": 1, "col0": 16, "col1": 20, "text": "ー- ､"}
+   ],
+   "bbox_px": [62, 8, 197, 44],
+   "size": {"rows": 2, "width_px": 135},
+   "glyphs": "paired x= … ﾐ/ミ caps, left ⌒ shoulder, right ー- ､ shoulder",
+   "description": "Two small flat caps (x==ﾐ and x=ミ, halfwidth x, linked by __) crest the mass, and the outline below them is drawn only at its two ends, with paper between x102 and x162. Against the two sources named in rounded-constructions.md: Profile08 (church aa[57]) has a fullwidth ｘ=ミ topping one small round whose sides /　　', and return λ＿,ﾉ follow on the next two rows inside colon tone. Only the =ミ cap spelling compares, because no such sides or return follow here; p2's cell dividers come instead. Profile33 (aa[315]) carries one large body through a two-piece crown, separate shoulder and flank marks and lower turns, with much paper between. That supports leaving this row-1 gap open, not reading a whole round envelope, since no lower turn is drawn here.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p2",
+   "depicts": ["o3", "o2"],
+   "roles": ["side", "fold_crease"],
+   "plan_functions": ["contour", "crease_fold", "bounded_tone", "protected_negative_space"],
+   "field_tone": ["hatching", "bounded_tone"],
+   "spans": [
+    {"row": 2, "col0": 5, "col1": 26, "text": "/{　　ｉ{ ＿ }{ ＿_ }{ ＿ {"},
+    {"row": 3, "col0": 4, "col1": 22, "text": ",-ﾊﾆニｰ=ﾆ}{ﾆﾆﾆ{ﾆﾆﾆ｝"}
+   ],
+   "bbox_px": [46, 44, 200, 80],
+   "size": {"rows": 2, "width_px": 154},
+   "glyphs": "brace dividers, one ＿ crossbar per cell, ﾆ fill on the row below",
+   "description": "Row 2 gives each upright unit a short crossbar in open paper; row 3 hatches the same units with ﾆ. Back-to-back }{ pairs make the seams. The crossbars work as short interior cues inside a form, comparable only in that role to construction-examples.md 'Sparse interior cues' (resK-154 rows 3/6/7); no anatomy is carried over. The ﾆ runs match the horizontal-hatching use in proportional-sjis.md §15.6.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p3",
+   "depicts": ["o3", "o2"],
+   "roles": ["contact_junction", "return_base"],
+   "plan_functions": ["junction", "contour"],
+   "field_tone": [],
+   "spans": [{"row": 4, "col0": 3, "col1": 17, "text": "｛ﾆﾆ辷人三人 r=宀＜ 」"}],
+   "bbox_px": [41, 80, 197, 98],
+   "size": {"rows": 1, "width_px": 156},
+   "glyphs": "辷 人 三 人 r= 宀 ＜ 」 used as shapes at the cell bases",
+   "description": "One row closes the lower ends of the four units and hands them to the lobes: 人 forms splay where neighbouring units meet, and 宀＜ turns the right end. rounded-constructions.md, fish-page note, records 人 used only at meetings; this row is comparable for that join role. Under proportional-sjis.md §15.1.3 the kanji are drawing shapes here, since no readable word is formed.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p4",
+   "depicts": ["o4", "o2"],
+   "roles": ["flank", "return_base", "opening_paper_gap"],
+   "plan_functions": ["contour", "bounded_tone", "protected_negative_space", "occlusion"],
+   "field_tone": ["hatching", "bounded_tone"],
+   "spans": [
+    {"row": 5, "col0": 4, "col1": 12, "text": "}ﾆﾆ==ヽ⌒>"},
+    {"row": 5, "col0": 13, "col1": 21, "text": "´ >､ﾆニノヽ"},
+    {"row": 6, "col0": 3, "col1": 10, "text": "｛ﾆﾆﾆ==}"},
+    {"row": 6, "col0": 14, "col1": 21, "text": "/ﾆﾆ下〔　/"},
+    {"row": 7, "col0": 5, "col1": 12, "text": "ﾏﾆﾆﾆﾉ''"},
+    {"row": 7, "col0": 13, "col1": 22, "text": "ヽ{=ﾆﾆﾆノ /"}
+   ],
+   "bbox_px": [41, 98, 203, 152],
+   "size": {"rows": 3, "width_px": 162},
+   "glyphs": "two ﾆ-hatched lobes, ヽ⌒> ´ > central turn, paper wedge",
+   "description": "The hatched rows belong to two separate pads with a paper wedge between them (row 6, x99-131), and the ヽ⌒> and >､ turns above read as one pad lapping the other. Mark-purpose reading in the sense of glyphs-materials-tone.md §8: shaded surface, organised as stepped horizontal runs, owned by the two lobes. The wedge is structural; filling it would merge them (not tested).",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p5",
+   "depicts": ["o5"],
+   "roles": ["side", "return_base"],
+   "plan_functions": ["contour"],
+   "field_tone": [],
+   "spans": [
+    {"row": 8, "col0": 5, "col1": 17, "text": "|ﾆ厂￣￣ アニ-‐ ´"},
+    {"row": 9, "col0": 5, "col1": 6, "text": "|"},
+    {"row": 9, "col0": 16, "col1": 18, "text": "/}"},
+    {"row": 10, "col0": 2, "col1": 5, "text": "|＼｜"},
+    {"row": 10, "col0": 14, "col1": 16, "text": "／{"},
+    {"row": 11, "col0": 2, "col1": 3, "text": "|"},
+    {"row": 11, "col0": 5, "col1": 9, "text": "￣￣￣￣"}
+   ],
+   "bbox_px": [30, 152, 181, 224],
+   "size": {"rows": 4, "width_px": 151},
+   "glyphs": "￣ upper and lower edges, | sides, corner turns",
+   "description": "Overline runs set the plate's upper and lower edges. proportional-sjis.md §15.2 gives the full-width ＿/￣ pair the occlusion-complement job; here ￣ sits high in its row, so the lower run on row 11 hugs the underside of the ringed rows. The frame encloses the marks of p6.",
+   "operator_rect": null,
+   "operator_context_refs": ["L2963:r1"],
+   "uncertain": true
+  },
+  {
+   "pid": "p6",
+   "depicts": ["o6", "o5"],
+   "roles": ["closed_ring", "paired_aperture"],
+   "plan_functions": ["emphasis", "contour"],
+   "field_tone": [],
+   "spans": [
+    {"row": 9, "col0": 6, "col1": 10, "text": "{０}）"},
+    {"row": 9, "col0": 13, "col1": 17, "text": "/（０/"},
+    {"row": 10, "col0": 8, "col1": 12, "text": "i　　ｉ"}
+   ],
+   "bbox_px": [60, 170, 149, 206],
+   "size": {"rows": 2, "width_px": 89},
+   "glyphs": "fullwidth ０ in brace/parenthesis casing, twice, with i ｉ ticks",
+   "description": "Each ０ sits inside its own brace or parenthesis rim ({０}） at left, （０/} at right), so each reads as a small built ring rather than a lone symbol. In fish43 (fish page aa[43], rounded-constructions.md 'Nested eye rounds') the eyes （ﾟ0)） and （(Oﾟo)） put a round with a ﾟ mark inside parenthesis rims, under a cap stroke on the row above and among colon tone. Only the round-inside-a-rim build compares: these two have a single ０, no highlight mark and no cap of their own (the run above is the cuff edge of p5). Whether they are studs or eyes stays open. The paper between them (x87-114) keeps the two apart.",
+   "operator_rect": null,
+   "operator_context_refs": ["L2963:r1"],
+   "uncertain": true
+  },
+  {
+   "pid": "p7",
+   "depicts": ["o7"],
+   "roles": ["side", "flank"],
+   "plan_functions": ["silhouette", "contour", "continuation"],
+   "field_tone": [],
+   "spans": [
+    {"row": 8, "col0": 3, "col1": 4, "text": "／"},
+    {"row": 9, "col0": 2, "col1": 3, "text": "{"},
+    {"row": 10, "col0": 2, "col1": 4, "text": "|＼"},
+    {"row": 11, "col0": 2, "col1": 3, "text": "|"},
+    {"row": 12, "col0": 2, "col1": 4, "text": "|／"},
+    {"row": 13, "col0": 2, "col1": 5, "text": "〈 ／"},
+    {"row": 14, "col0": 1, "col1": 2, "text": "／"},
+    {"row": 15, "col0": 3, "col1": 5, "text": "／|"},
+    {"row": 16, "col0": 3, "col1": 5, "text": "⌒|"}
+   ],
+   "bbox_px": [19, 152, 61, 314],
+   "size": {"rows": 9, "width_px": 42},
+   "glyphs": "／ { | 〈 ／ ⌒ run down the left",
+   "description": "A | at x30 repeats on rows 10-12, then 〈 and ／ carry the edge outward and down. sparse-line-rules.md §2 describes a straight part as one repeated unit and §3 allows an upright where the feature is straight and vertical; rows 10-12 are that case, and the bends around them use other glyphs.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p8",
+   "depicts": ["o12"],
+   "roles": ["fold_crease"],
+   "plan_functions": ["continuation"],
+   "field_tone": [],
+   "spans": [
+    {"row": 12, "col0": 6, "col1": 12, "text": "ｘ=＾7､／"},
+    {"row": 13, "col0": 6, "col1": 7, "text": "/"},
+    {"row": 13, "col0": 10, "col1": 13, "text": "{ {"},
+    {"row": 14, "col0": 5, "col1": 6, "text": ";"}
+   ],
+   "bbox_px": [62, 224, 127, 278],
+   "size": {"rows": 3, "width_px": 65},
+   "glyphs": "ｘ=＾7､／ linkage with / and { { descending",
+   "description": "These marks lie in open paper between the cuff and the boss of p9. The row-12 run changes direction as it goes (ｘ= level, ＾ a small peak, 7 falling, ､／ a low mark and then a rise). On row 13 a lone / sits under its left end and the { { pair under its right part, descending toward p9's upper arc on row 14, while ; sits a row lower to the left. construction-examples.md 'Cooperating joins and caps' applies as a check: read the whole local relation, with neighbouring rows and the void between forms, and do not take a nearby cap or branch-like glyph as a contact junction. The gaps therefore stay open and the course toward p9 is visual only; no joint mechanism or owner is established. Its 'Sparse interior cues' row likewise allows the short ; and / to be turn cues without naming them as parts. ｘ and 7 are read as stroke shapes.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p9",
+   "depicts": ["o8"],
+   "roles": ["rim_cap", "return_base"],
+   "plan_functions": ["contour", "emphasis"],
+   "field_tone": [],
+   "spans": [
+    {"row": 14, "col0": 10, "col1": 16, "text": "‘，-‐=ミ"},
+    {"row": 15, "col0": 11, "col1": 19, "text": "/（(⌒)） ）"},
+    {"row": 16, "col0": 12, "col1": 17, "text": "丶 ｀ﾆ´"}
+   ],
+   "bbox_px": [92, 260, 160, 314],
+   "size": {"rows": 3, "width_px": 68},
+   "glyphs": "upper arc, （(⌒)） ） core and rims, 丶｀ﾆ´ return",
+   "description": "A one-row (⌒) core sits inside a fullwidth （ ） rim, with the ‘，-‐=ミ arc above and the 丶 ｀ﾆ´ return below on neighbouring rows. rounded-constructions.md 'Eye round inside a head cap, closed by a join' points to fish13 (fish page aa[13]), where the same (⌒) spelling sits between / and } inside a gill cover, with ===ミ、 above and ｀¨\"ノ below in a return that closes at the jaw with 乂. The nested one-row core with a cap above and a return below compares. Here there is no 乂 closure, head or mouth, so it is read as a boss rather than an eye. The last ） stands apart by a half space as a further rim.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p10",
+   "depicts": ["o9"],
+   "roles": ["tone_core"],
+   "plan_functions": ["bounded_tone", "shade"],
+   "field_tone": ["stipple_dots", "bounded_tone"],
+   "spans": [
+    {"row": 14, "col0": 16, "col1": 34, "text": ":ｉ:i:i:i:i:i:i:i:i"},
+    {"row": 15, "col0": 19, "col1": 34, "text": "ｉ:i:i:i:i:i:i:i"},
+    {"row": 16, "col0": 17, "col1": 36, "text": "イ:i:i:i:i:i:i:i:i:i"},
+    {"row": 17, "col0": 18, "col1": 38, "text": "＼ｉ:i:i:i:i:i:i:i:i:i"},
+    {"row": 18, "col0": 19, "col1": 33, "text": "＼ｉ:i:i:i:i:i:i"},
+    {"row": 19, "col0": 22, "col1": 30, "text": "＼ｉ:i:i:i"},
+    {"row": 20, "col0": 20, "col1": 21, "text": "｀"}
+   ],
+   "bbox_px": [132, 260, 206, 386],
+   "size": {"rows": 7, "width_px": 74},
+   "glyphs": ":i: fill behind a descending ＼ edge",
+   "description": "The field's left edge is drawn by ＼ strokes that step right (x132, 150, 168 on rows 17-19) and end at the ｀ on row 20, while the right side simply stops at the row ends. This is a bounded field with one drawn edge and one open edge, the kind of boundary proportional-sjis.md §15.7.3 allows: a contour or texture edge, without a closed outline.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p11",
+   "depicts": ["o10"],
+   "roles": ["tone_mid", "periodic_band"],
+   "plan_functions": ["bounded_tone", "continuation", "protected_negative_space"],
+   "field_tone": ["bounded_tone", "hatching"],
+   "spans": [
+    {"row": 15, "col0": 5, "col1": 8, "text": "i:,"},
+    {"row": 16, "col0": 5, "col1": 10, "text": "i:i:,"},
+    {"row": 17, "col0": 3, "col1": 13, "text": "/／ﾆi:i:ｉ:,"},
+    {"row": 18, "col0": 1, "col1": 13, "text": "///ﾆ∧i:i:i:,"},
+    {"row": 19, "col0": 1, "col1": 5, "text": "//ニ'"},
+    {"row": 19, "col0": 8, "col1": 15, "text": ":ｉ:ｉ:.,"}
+   ],
+   "bbox_px": [19, 278, 103, 368],
+   "size": {"rows": 5, "width_px": 84},
+   "glyphs": "comma-ended :i: strips with /// ﾆ ∧ outer edge",
+   "description": "Each row adds a short tone run that ends in a comma, and the ends step right (x70, 76, 83, 90, 103), so the runs form one slanting strip edge against the paper wedge. In Veil424 (construction-examples.md 'Veil: strokes, dot strips and open paper', whole res424 figure) several colon and dot bands run alongside long fold strokes, with light intervals kept between them. That supports keeping the paper beside this strip clear. It does not supply the comma-stepped edge or the :i: spelling, and this strip is not shown to follow a drawn fold. p12 continues the same spelling lower down.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p12",
+   "depicts": ["o10", "o11"],
+   "roles": ["tone_mid", "periodic_band", "closed_ring"],
+   "plan_functions": ["bounded_tone", "continuation", "contour"],
+   "field_tone": ["bounded_tone"],
+   "spans": [
+    {"row": 20, "col0": 1, "col1": 4, "text": "/ニ圦"},
+    {"row": 20, "col0": 5, "col1": 6, "text": "◎"},
+    {"row": 20, "col0": 6, "col1": 14, "text": "Ⅵ:i:ｉ:.,"},
+    {"row": 21, "col0": 1, "col1": 7, "text": "ﾆﾆx 7＼"},
+    {"row": 21, "col0": 8, "col1": 18, "text": "Ⅵ:i:ｉ:ｉ:.､"},
+    {"row": 22, "col0": 1, "col1": 9, "text": "／//ﾆニ`ｰ}"},
+    {"row": 22, "col0": 9, "col1": 23, "text": ":i:i:i:i:i:i:＼"}
+   ],
+   "bbox_px": [19, 368, 152, 422],
+   "size": {"rows": 3, "width_px": 133},
+   "glyphs": "band outlines, ◎, Ⅵ-headed tone runs, final ＼",
+   "description": "Ⅵ heads the tone runs on rows 20 and 21 and gives their left end a heavier edge; the row-22 run has no Ⅵ and ends in ＼, continuing the strips of p11 to the bottom edge. In Profile11 (church aa[73], rounded-constructions.md 'Thick turning arch band') Ⅵｉ is one row of the arch's steepening right flank, following 寸ム, 寸ﾊ and ∨i, on the rows above, with open paper beside it. That supports Ⅵ as a steep, weighted edge segment; it does not make this lower strip a thick arch or architecture. The ◎ is a single ring symbol, which the same file distinguishes from a built round.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p13",
+   "depicts": ["o13"],
+   "roles": [],
+   "plan_functions": ["contour", "continuation"],
+   "field_tone": [],
+   "spans": [
+    {"row": 10, "col0": 19, "col1": 21, "text": "_＿"},
+    {"row": 11, "col0": 10, "col1": 15, "text": ",.　　´"}
+   ],
+   "bbox_px": [131, 188, 206, 224],
+   "size": {"rows": 2, "width_px": 75},
+   "glyphs": ",. ´ _＿ shallow stair",
+   "description": "Low, middle and high marks make a very shallow rising line. glyphs-materials-tone.md §4.4 lists , and . runs as the shallowest gradient and _ . - ´ as the shallow stair; this passage uses that idiom with wide gaps.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  },
+  {
+   "pid": "p14",
+   "depicts": ["o5", "o6"],
+   "roles": [],
+   "plan_functions": [],
+   "field_tone": [],
+   "spans": [
+    {"row": 8, "col0": 5, "col1": 13, "text": "|ﾆ厂￣￣ アニ"},
+    {"row": 9, "col0": 5, "col1": 18, "text": "|{０}）　　 /（０/}"},
+    {"row": 10, "col0": 4, "col1": 16, "text": "｜ 　 i　　ｉ　 ／{"}
+   ],
+   "bbox_px": [50, 152, 153, 206],
+   "size": {"rows": 3, "width_px": 103},
+   "glyphs": "literal saved selection of operator rect r1",
+   "description": "Exactly the glyphs saved for L2963:r1, including edge-crossing cells and paper. The rect itself is x58-150, y165-205; this box is the advance extent of the selected cells and is larger. It takes in the rings and part of the cuff frame, not the whole cuff; construction readings are in p5 and p6.",
+   "operator_rect": "L2963:r1",
+   "operator_context_refs": [],
+   "uncertain": false
+  },
+  {
+   "pid": "p15",
+   "depicts": [],
+   "roles": [],
+   "plan_functions": [],
+   "field_tone": [],
+   "spans": [{"row": 17, "col0": 0, "col1": 1, "text": "."}],
+   "bbox_px": [8, 314, 11, 332],
+   "size": {"rows": 1, "width_px": 3},
+   "glyphs": "leading period",
+   "description": "Spacing use, not a drawn feature. The period (3 px), a full space and a half space give a 19 px offset that spaces alone do not reach (proportional-sjis.md §15.4), which puts the row-17 / at x27, 8 px right of the row-18 / at x19. The intent is inferred from the metrics.",
+   "operator_rect": null,
+   "operator_context_refs": [],
+   "uncertain": true
+  }
+ ],
+ "operator_links": [
+  {
+   "ref": "L2963:note",
+   "event_line": 2963,
+   "verbatim": "",
+   "verdict": "yes",
+   "kind": "retained",
+   "principles": {"hierarchy": "good", "rhythm": "good", "sequence": "good", "emphasis": "good", "negshape": "good", "contour": "good", "junction": "good", "economy": "good"},
+   "example": "good",
+   "callout": "hands (hand contours)",
+   "section": "【格闘・破壊】",
+   "at": "2026-10-13T07:20:36.535Z",
+   "scope": "Whole entry. Empty note. The callout is audit metadata, not written rationale.",
+   "covered_objects": [],
+   "covered_passages": [],
+   "context_passages": [],
+   "interpretation": "The entry was retained with every entry principle tagged good. No specific passage or reason is supplied."
+  },
+  {
+   "ref": "L2963:r1",
+   "event_line": 2963,
+   "verbatim": "",
+   "verdict": "yes",
+   "kind": "unlabelled_region",
+   "rect_px": [58, 165, 92, 40],
+   "rect_rows": [8, 10],
+   "covered_text": "8: |ﾆ厂￣￣ アニ\n9: |{０}）　　 /（０/}\n10: ｜ 　 i　　ｉ　 ／{",
+   "rect_principles": {"emphasis": "good", "negshape": "good", "hierarchy": "good"},
+   "example": "",
+   "scope": "This rect and its covered text only. Label and example are empty; the three tags are the operator's, without text.",
+   "covered_objects": ["o5", "o6"],
+   "covered_passages": ["p14"],
+   "context_passages": ["p5", "p6"],
+   "interpretation": "The selection centres on the two ringed marks and the paper around them. Linking its emphasis, negshape and hierarchy tags to those features is an agent inference."
+  }
+ ],
+ "relations": [
+  {"a": "o2", "rel": "part_of", "b": "o1"},
+  {"a": "o3", "rel": "part_of", "b": "o2"},
+  {"a": "o4", "rel": "part_of", "b": "o2"},
+  {"a": "o5", "rel": "part_of", "b": "o1"},
+  {"a": "o6", "rel": "part_of", "b": "o5"},
+  {"a": "o11", "rel": "part_of", "b": "o10"},
+  {"a": "o2", "rel": "attaches_to", "b": "o5"},
+  {"a": "o5", "rel": "attaches_to", "b": "o7"},
+  {"a": "p7", "rel": "continues_into", "b": "p11"},
+  {"a": "p11", "rel": "continues_into", "b": "p12"},
+  {"a": "p8", "rel": "continues_into", "b": "p9"}
+ ],
+ "temporal_candidates": [],
+ "uncertain": [
+  "Hand and armour identity is an agent reading; digit identity, hand side and palm/back orientation are not established.",
+  "The two ringed marks may be studs or eyes; a face-like alternative for the cuff is not excluded.",
+  "Ownership of the interior strokes (o12), the right rising course (o13), the right tone field (o9) and the lower bands (o10) is unresolved.",
+  "Part, attachment and continuation relations are visual readings, not physical or original-artist claims.",
+  "No motion, attack action, LOD series, material, light direction, renderer or training result is established.",
+  "bbox_px values are advance-cell extents; measured ink was not computed."
+ ],
+ "review": {
+  "parallel_hand": {
+   "date": "2026-12-25",
+   "worker": "sonnet-haiku-02-next06, claude-sonnet-5-6, native Read/Write/Edit",
+   "result": "Hand-written candidate, pending independent exact-hash review. Not self-approved.",
+   "changes": [
+    "Intervals hand-chosen in INTERVALS.md before geometry; one late hand amendment (row 9 p6 starts at col 13 instead of 14) is recorded there.",
+    "No script, validator or merge was run.",
+    "One repair pass after the independent REJECT of annotation 8a7bbe58…, using Read and Edit only: p1, p6, p9, p11 and p12 comparisons rewritten against the six opened source pairs; p8 given a local occurrence comparison; material_boundary removed from p5; later inspection recorded in inspected.later_repair_inspection. No glyph, span, box, object, passage membership or operator field was changed. Pending fresh independent exact-hash review.",
+    "Muse bounded correction (session 676526e4-8528-4fab-8004-b902cf4f058d, muse-spark-1.3): removed unsupported tone_mid from p2 roles and p4 roles only, per req-20261225-sam-sonnet-haiku-02-next06-attempt02 and reviewer-D role challenge (labels.v1.json: tone_mid is a thinning band of a tone field; p2 open crossbars plus dense r3 hatch and p4 dense lobe pads show no same-field thinning band). All spans, boxes, descriptions, field_tone, plan_functions, p11/p12 tone_mid, objects, operator links, relations and uncertainties unchanged.",
+    "Muse bounded repair01 (2026-12-25, see /Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/muse-takeover-20261225/hand17-author/claim-repair01.json): removed unsupported shoulder from p13 roles only, per req-20261225-muse-hand17-attempt01 ROOT-REVIEW/REVIEW (labels.v1.json line 1843: shoulder is transition from a cap/crest into a steep flank; p13 r10 _＿ and r11 ,.　　´ show a shallow interrupted rising course with unresolved owner, glyphs-materials-tone.md §4.4 shallow stair, not the required transition). Spans, boxes, description, plan_functions contour/continuation, p11/p12 tone_mid, all other roles/fields/operator/SAM bindings and historical Claude attribution unchanged (repair01).",
+    "Muse native metadata-only repair02 (see /Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/muse-takeover-20261225/hand17-author/claim-repair02.json): corrected review.parallel_hand.changes p13 attribution and HANDOFF chronology only; no semantic field/label/span/box/role/relation/SAM/source binding changed; p13 role removal, p12 fence and p2/p4 tone fixes preserved; pending different independent full exact-hash review."
+   ]
+  }
+ }
+}

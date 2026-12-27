@@ -1,5 +1,5 @@
 {
-  "source_checkpoint": "3e3bb8aefac1707103148a68f3e7eef82f80143f",
+  "source_checkpoint": "17dab2213ec772462c4119d483f35f842739782f",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -10,12 +10,12 @@
       "bytes": 659
     },
     "approved-annotations.json": {
-      "sha256": "96065bce1e83a500cb28b0ac004ea5beffd7bfade27444e782a940c868c35ffb",
-      "bytes": 265612
+      "sha256": "8a9261418806c66ae39842680c2774c19e4fd1af64ce971dc923f83eeb80773b",
+      "bytes": 276301
     },
     "collections/aahub-analyses/corpus-labelling/annotations.jsonl": {
-      "sha256": "61b663bbff739986e8d512ef579c51b62b2222f09cf97ff3da4c6ea0ca7b62f5",
-      "bytes": 13990275
+      "sha256": "0db8b92d03126226bc9c18be584bf6480edd2524139a113c64c8cd55b20c94ab",
+      "bytes": 14426070
     },
     "collections/aahub-analyses/corpus-labelling/media/0194787a/0185.glyphs.json": {
       "sha256": "2a51b669d961705aa1be7f86430f69445e540a0b9c00bed33aeae61521da2988",
@@ -2589,6 +2589,66 @@
       "sha256": "616ecb2b6da23b2a1712494368ec9c5b3874990bb238f7492b3d4b48678f023a",
       "bytes": 551
     },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0575.glyphs.json": {
+      "sha256": "b0c82b53671a1c16943e5b47bf954077de616326e216915a61cab66d671e6904",
+      "bytes": 30824
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0575.operator-rects.png": {
+      "sha256": "bb6cf613be6cf33187583eb0004e4e7182c6d042272949bbe8767517acd5db33",
+      "bytes": 3158
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0575.png": {
+      "sha256": "1f0a64941a6c33edc64f0f4b68705531f4f219be85b56470bcdbfd739972c238",
+      "bytes": 2332
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0575.rows.txt": {
+      "sha256": "1f8934e59edf75f8d5c725db1d4c877f465612229102b1ca75d3fc427a969c9a",
+      "bytes": 1070
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0575.txt": {
+      "sha256": "891b42cf5f2b301e2841b58887e0f9e119b2d525f8b720f94527528c70c78566",
+      "bytes": 1018
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0578.glyphs.json": {
+      "sha256": "83303485d29c3537814b0559588d4fd4949298b9db53698b5afdd0ba0714afc1",
+      "bytes": 65417
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0578.operator-rects.png": {
+      "sha256": "cd76c23b3a0a3952ebe584f52065f4f645ef7921ef2ce0bc5426d4870dd4e635",
+      "bytes": 3533
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0578.png": {
+      "sha256": "6c8d4c805af8f320ed4d6b2a54eaea3aa4d21796bf97e5ee425405e2b43bbde3",
+      "bytes": 2286
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0578.rows.txt": {
+      "sha256": "ae4fb00d5187d55cd91f95eea6da6ffaed5d845fa6089710bdebbe3ac78b976d",
+      "bytes": 1812
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0578.txt": {
+      "sha256": "47e918672438e05817c8eaf791875d9effea10d4b04714d7765f9f518509cf24",
+      "bytes": 1736
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0579.glyphs.json": {
+      "sha256": "5634e30f4e2f4922feed5e033c5bb0a9b2a58f823cd2505ff48932819d01ce72",
+      "bytes": 54512
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0579.operator-rects.png": {
+      "sha256": "200f52ef4acf49298742c37c087f786e3a77be6456ae4afb965c7ae69bbf2fc9",
+      "bytes": 3796
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0579.png": {
+      "sha256": "0452ab5271c9006eb26b2c3b01c246636ac4fd3a1c5c1d1f0a5b0dc3ad1e6d6e",
+      "bytes": 2699
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0579.rows.txt": {
+      "sha256": "6e0fec5b68c6595801d2648c73ac4db7ba29fc456d3f54fb417884f39e2b06ba",
+      "bytes": 2071
+    },
+    "collections/aahub-analyses/corpus-labelling/media/60af74ff/0579.txt": {
+      "sha256": "09249e4f2695f520134c1d9e6c2617071adea025633495ab2191dc3de77cd229",
+      "bytes": 1999
+    },
     "collections/aahub-analyses/corpus-labelling/media/60af74ff/0606.glyphs.json": {
       "sha256": "c914d423037d13e3a383b37c719adc6a8358003c0df32aae4bb360bc26e8cdf7",
       "bytes": 41491
@@ -2664,6 +2724,26 @@
     "collections/aahub-analyses/corpus-labelling/media/6775d242/0450.txt": {
       "sha256": "90568e64dd94f1f8ee293f46da5545fe368d4b901c41e04030b2e349ce9285b8",
       "bytes": 732
+    },
+    "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.glyphs.json": {
+      "sha256": "f498eb193d77ddda6f9761e4c78244fc9a9683bd254a8efdf84fe3a6d34efe89",
+      "bytes": 24996
+    },
+    "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.operator-rects.png": {
+      "sha256": "c95431e35c0be745785b3f323ceb2734febc134ae5c5949f18447e6a38105a86",
+      "bytes": 2523
+    },
+    "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.png": {
+      "sha256": "78e70431cc0f6eafa8f56292f513db9697ef77866047d4927375b075a1f7372a",
+      "bytes": 1898
+    },
+    "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.rows.txt": {
+      "sha256": "b9b7d0616f1f420ad6aecd7fcc94bf1b9e4675859a929ac709023b9eabefc838",
+      "bytes": 935
+    },
+    "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.txt": {
+      "sha256": "8d11e96633780970c20d9b815b1196d382b5e76ddbff55ceb9ae811c55950494",
+      "bytes": 899
     },
     "collections/aahub-analyses/corpus-labelling/media/6d913673/0005.glyphs.json": {
       "sha256": "2ab8a0fdc6135c6894a5a575f7565e052cce5805b12bfa3b52d2da39795ad877",
@@ -5981,6 +6061,86 @@
       "sha256": "dbc456e5a2996160d1bceeb559af600bb84301936ed4ec703f80a32cdd0b32b1",
       "bytes": 4993
     },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.glyphs.json": {
+      "sha256": "5bd909fcfab3809fc6f9e72848a41565a906daeee670d85d63899a41bc4c0aca",
+      "bytes": 2160
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.operator-rects.png": {
+      "sha256": "7b55b313996866d78aec1e415b7fcaae35cf346002d38835cb61f74fe4f086a9",
+      "bytes": 507
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.png": {
+      "sha256": "c5b4cb3165d90da5b9502e7f09c800677f6ff85ebcb3fbc9de83af1c86be478d",
+      "bytes": 384
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.rows.txt": {
+      "sha256": "70eb581f922bd6c61e9d1e42b104095e04f45ec5dcfea94b7ff0078150ac203d",
+      "bytes": 93
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.txt": {
+      "sha256": "2872274cb14ed74e7a687d508c1fc16fabf8ec39be9244c1e2c837c784d14cb7",
+      "bytes": 73
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.glyphs.json": {
+      "sha256": "64f6d7d4745f21e7c4bde1290619884f246e342048c25ccfed58c855491065ab",
+      "bytes": 2034
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.operator-rects.png": {
+      "sha256": "c8bd35f4cfc8fce70069577159a6f7a1b1c6d3ace029d9f690e233867821884b",
+      "bytes": 445
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.png": {
+      "sha256": "a515af698301d59be64ea0eea1e957e2568a3aba160fb32a4fdf402ae7e6911c",
+      "bytes": 311
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.rows.txt": {
+      "sha256": "0ca3c07bd4f66eccf08b51cf04f735445cad0072f81604badb4599edee43b5dd",
+      "bytes": 74
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.txt": {
+      "sha256": "4b6657a2e334d1e71fde5e6ed21edf4c0072830d9e7e68b36346e8983b1197b8",
+      "bytes": 58
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0130.glyphs.json": {
+      "sha256": "604519c5e56b267aa58a8eb5dfb5208280fd23350994acbb87ff8d91f939ca65",
+      "bytes": 5722
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0130.operator-rects.png": {
+      "sha256": "a68831f114e596c48093c891d64b1e5c256ae61a86b10e40dac0ce7114e82fda",
+      "bytes": 689
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0130.png": {
+      "sha256": "e182dfb338897e2d7d837b03aba8ce7001ee59c5909e1362aff1b115e9976e9a",
+      "bytes": 520
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0130.rows.txt": {
+      "sha256": "7de3f4bf352fceed1af8d1ba99a5c803b2c36767d408772f1ebe190d6c3db376",
+      "bytes": 228
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0130.txt": {
+      "sha256": "19fc5ec3afe072fbcb39d4a93d442c5cd5409e040a852c129cced3c7b9a50c71",
+      "bytes": 208
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0131.glyphs.json": {
+      "sha256": "50c54688e44bea48d8f13e77dc9d4c4cb86b06a45a6ce4ac0757a9ebdce96135",
+      "bytes": 3920
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0131.operator-rects.png": {
+      "sha256": "71e03dc87ebbb90bc5d097c801638e9886e8b9cc1e5094c93769715a1493cc9a",
+      "bytes": 882
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0131.png": {
+      "sha256": "e3dcf463290bb21e9dfd378f0620401a7e350f72ce54e595dfd40cdd761022c2",
+      "bytes": 576
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0131.rows.txt": {
+      "sha256": "d81928a51fd0d1f3b7d7211b4bb3f1e4af6bc94d8710cff8f1096020444bc36d",
+      "bytes": 188
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0131.txt": {
+      "sha256": "f040831edcca7f466f835d047a2663fd02444cb319cfb4d61083dcbfe2f30fea",
+      "bytes": 156
+    },
     "collections/aahub-analyses/corpus-labelling/media/a6039257/0132.glyphs.json": {
       "sha256": "7dfd330ac68514d7a9bb155596ac1edae74ce9619b8251dae8518b2f7c120101",
       "bytes": 7450
@@ -5996,6 +6156,86 @@
     "collections/aahub-analyses/corpus-labelling/media/a6039257/0132.txt": {
       "sha256": "dcf7942f8dc6a535e7e5866b4645bbcfdee657dc3bb0a998cb7fa8efd412584d",
       "bytes": 314
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.glyphs.json": {
+      "sha256": "5db82bb0ac9dce84f36043af634e60f2e592e4e23997248d4b0a8502fdc8a44f",
+      "bytes": 12965
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.operator-rects.png": {
+      "sha256": "dfad29e367b1a13318fe3d7bb59e8e8438b1a16b60833322bb9acd856400b64a",
+      "bytes": 2457
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.png": {
+      "sha256": "3795fbd1a3012febf3240f556e8a38579287968427716c0cbc468c0f9ad11e03",
+      "bytes": 1808
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.rows.txt": {
+      "sha256": "76ec3ec41fcfac2f73515d4a9f293cf0bacd3cdb5c3d959f1114017d8fcfb090",
+      "bytes": 589
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.txt": {
+      "sha256": "c7911842c70a663091b50991be33b0c7a31c79b2c6cf7124ed7d62a0a3323a26",
+      "bytes": 521
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0134.glyphs.json": {
+      "sha256": "09150507381e04ea2d4c270862c0454f77d058b491e8df6bcc9418e71ff1b0a9",
+      "bytes": 12410
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0134.operator-rects.png": {
+      "sha256": "fbb3df7f0d2346cd074118997508c21a7356bbd01572adad2a353e1ccf89a2df",
+      "bytes": 1818
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0134.png": {
+      "sha256": "86e1f237f134811830a08f694cbb5d57f4c50501a718021ca587ddb8c257ee38",
+      "bytes": 1365
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0134.rows.txt": {
+      "sha256": "92608bc3d404c9b547dbdc3c20c4db1f072cb712805b837fd12aa09e30423127",
+      "bytes": 435
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0134.txt": {
+      "sha256": "71bf3276029b23916e0503f3aa80ccd65f531da5929d0a18a253e7ca1ac55007",
+      "bytes": 395
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0135.glyphs.json": {
+      "sha256": "0f63370bf871e4f9aca3286d060f2411303c74cebea8f5483612c3fe8748e818",
+      "bytes": 14824
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0135.operator-rects.png": {
+      "sha256": "afbddfcabda2af55855bbc3d8810d71057d4d7d23d3a70f61eb35e5ec8330b3f",
+      "bytes": 1795
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0135.png": {
+      "sha256": "01e055d5ab61f55811e34d8096f49324c7fad5d5a0f779179c549e1251e6d099",
+      "bytes": 1315
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0135.rows.txt": {
+      "sha256": "bbdc8f12b3cbcc39402b45a98667f21c77d07846268aee6567c4c37f643825f3",
+      "bytes": 494
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0135.txt": {
+      "sha256": "9aa70bad5226fbfb3ade40eaa9b8eff9169957272fef74f71e3ed267084e9e64",
+      "bytes": 454
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0136.glyphs.json": {
+      "sha256": "a972657af94a46599bb21c502062191a013ee9569ab5119794e926fb7ac4cc93",
+      "bytes": 33388
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0136.operator-rects.png": {
+      "sha256": "f14f6953f155ab716919afcb89a0157016bd23f8cbee8484a0758a8de5ac5d9e",
+      "bytes": 2394
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0136.png": {
+      "sha256": "a2e4d6482e5f14f9eb5c2ed33c475464e038cb0e2dbe5179d77ed746cdd07a86",
+      "bytes": 1756
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0136.rows.txt": {
+      "sha256": "4a3f2b152f2609de12ed4a2c7f9fc8d638585e43770d7f92daa6a1e8eb3b017b",
+      "bytes": 1352
+    },
+    "collections/aahub-analyses/corpus-labelling/media/a6039257/0136.txt": {
+      "sha256": "94be15c81110d72c39334c6080aba36a4d08e2f071a1756e5a51033704d6005d",
+      "bytes": 1300
     },
     "collections/aahub-analyses/corpus-labelling/media/a6039257/0137.glyphs.json": {
       "sha256": "83ce5c7730b060e409c61e87b5dafa15805bf8ebad5d0a77945156fabad5cd1b",
@@ -6693,6 +6933,26 @@
       "sha256": "6d0865711fddee562b92a693cbf3eff827b52667c2cbf4108a079d0b66bf26f4",
       "bytes": 3953
     },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.glyphs.json": {
+      "sha256": "6e43147e9cc693f60f2a2ab35c08a70b6fdcb60a992ca79fb50e34eabc3bd77f",
+      "bytes": 96527
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.operator-rects.png": {
+      "sha256": "c416d205059bf2b070bba99266b29f2d07f39154fc5b96d46996dcaf45fd02f7",
+      "bytes": 9064
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.png": {
+      "sha256": "c93be13db19a0b2cb1d764b193f9197b7d7ad33b5f94f412d5a19f4c7d4c8503",
+      "bytes": 6536
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.rows.txt": {
+      "sha256": "1c97dba85e198e2106cbb3f7505406f164ebf61a97ff525561750dcff7865a34",
+      "bytes": 4165
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.txt": {
+      "sha256": "54f02f34850d23d513ec5907aa11fe1c4092df9e30f3abef48a607fa6dbfb9be",
+      "bytes": 4061
+    },
     "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0015.glyphs.json": {
       "sha256": "ffc212740ce974a8c2640f9d609a0a20609f7112f5d4117f2aa93328dee2163f",
       "bytes": 47847
@@ -6712,6 +6972,26 @@
     "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0015.txt": {
       "sha256": "7e5eafbe3a29e0794ed640aa86260ee6b4eda3d5b4eca7c565ff4a46436a1b3a",
       "bytes": 1817
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.glyphs.json": {
+      "sha256": "b4039472f981df22a0d0682bdda7ca740c4b7694c8c8c0f2d623eec14a743dd4",
+      "bytes": 32260
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.operator-rects.png": {
+      "sha256": "fdac4f2caa3c69b5a28b9a22e6fcc58dafb764082837e58d56cabd76ac330bc5",
+      "bytes": 5478
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.png": {
+      "sha256": "cb150a3273b4c86267c3cb795fc8f3597ca851ccad0212696fe1eb31af251c09",
+      "bytes": 4084
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.rows.txt": {
+      "sha256": "8213038df569001c9ed0ead491e4ecea28899436ac8ca9936085f83f2fbe3ca5",
+      "bytes": 1150
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0017.txt": {
+      "sha256": "58fc2421ef1aa82a1fabaa5699c2de2f39120ee79bfe69e5290d8a399e363529",
+      "bytes": 1058
     },
     "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0018.glyphs.json": {
       "sha256": "1f8280de9077ff10595471fd05e5831950164789d0bb3a5fcc0074f2e9e8a0ce",
@@ -7657,6 +7937,46 @@
       "sha256": "0710a69f2975c8e861831b3bb8eb2d50567832efd3c58ec759e6f872aef453f9",
       "bytes": 681
     },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0082.glyphs.json": {
+      "sha256": "4eed16ba18780b86d367906352692a676c41593819c72fba9495198d8059fe8c",
+      "bytes": 21507
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0082.operator-rects.png": {
+      "sha256": "74092a9ae08d10003b0855c285e8fd691b8b1b663042d7cad4afa1c7beea3553",
+      "bytes": 2428
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0082.png": {
+      "sha256": "444224137800458729231d1dd1c169be877fbbfed803a0ca6735f325f32b3ca5",
+      "bytes": 1868
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0082.rows.txt": {
+      "sha256": "c4845fde24e11dba7039e0566bffece42bb27843bd9b84a1dd9045bcb898bc64",
+      "bytes": 880
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0082.txt": {
+      "sha256": "21cc7ff3a50bc030f3c667085bac6fffb4a2f4498915a51f4525355d63de859d",
+      "bytes": 832
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.glyphs.json": {
+      "sha256": "168d66401e4115fb6f15c64e225886486618edb1472ce46cf9a5333bdfc3515c",
+      "bytes": 20664
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.operator-rects.png": {
+      "sha256": "50ff29039c8b4d4678025ac14d3b992e61a75da7d3194762e111f0e911b89e87",
+      "bytes": 2190
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.png": {
+      "sha256": "aae2e30737fe01c2888e1f33a8c6d4d7e0f4d79fffa7cb3e0185e0a8a483336c",
+      "bytes": 1641
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.rows.txt": {
+      "sha256": "4412d76833f4899d68aad2e990b63a026521eef0f4d5ad81f13067a1fafd61c5",
+      "bytes": 847
+    },
+    "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0084.txt": {
+      "sha256": "d3e528afb41b676efbd749109555e89a26cf85695f47aa9bf64dbc43f6737adf",
+      "bytes": 803
+    },
     "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0159.glyphs.json": {
       "sha256": "4b7b080e47f36ab87ab1984ebc4a6834e76f7052df863d9cf3fd65540a3cd444",
       "bytes": 49450
@@ -8178,8 +8498,8 @@
       "bytes": 47998
     },
     "docs/corpus-labelling-review-20261207/browse/index.html": {
-      "sha256": "647cb314bebf85045eaa425f5c9d0ca70aefd526c12b912df84f5e61ce30e720",
-      "bytes": 12256077
+      "sha256": "2fde8f4f7b5af79ba763cdb8c7b5b5c0af8939bc708f3267270718854cf5ff97",
+      "bytes": 12758284
     },
     "docs/corpus-labelling-review-20261207/browse/previews/0004dd1a1ecaeb27d6a0b23b63755d6e.png": {
       "sha256": "d0bee3d3652cb1b382a777bb2b1e457d7e3daec1f8025f6be6917b75a5179d1a",
@@ -80094,8 +80414,8 @@
       "bytes": 4642
     },
     "docs/corpus-labelling-review-20261207/browse/priority-gallery.json": {
-      "sha256": "862850adae33370ac1a4cfcb3b9b80749468fe3ccf20b75f90b59a80c38c4775",
-      "bytes": 14475391
+      "sha256": "bad8e4b36a1e356e4f3f6ae4f8615fb87c54c5de51fe2d0cb66a1b49724ac2a3",
+      "bytes": 14475327
     },
     "docs/corpus-labelling-review-20261207/browse/priority-order.jsonl.gz": {
       "sha256": "e25b3865d07d80cd1369bc5319bb8d69facfe442ada38a3624ad8c9df784d78d",
@@ -80661,6 +80981,18 @@
       "sha256": "2758a45bba1baf595bb99e8b7610e43f44f6becdd177d4aee4e7950a6095b7c2",
       "bytes": 20928
     },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-575.json": {
+      "sha256": "04c87fde8b43ee140cb00e07318de76bdec688d7804bd393c4017b1c74961e19",
+      "bytes": 33433
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-578.json": {
+      "sha256": "069d49d8f56df1377794900360698cc06895a41fcd3f21246285884f62efab0f",
+      "bytes": 36826
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-579.json": {
+      "sha256": "423b97a5b10547ea389a338456610b0901d912be17f9ee2f9ac3fd5fcee79395",
+      "bytes": 41594
+    },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-606.json": {
       "sha256": "d0f70c3673beb126895d64ed416b19af371d2a368c1e729811e12186c3f7f685",
       "bytes": 36213
@@ -80676,6 +81008,10 @@
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-6775d242ca60cb329a702637f378461c-450.json": {
       "sha256": "a175179d4c80937c1c713e758b60d08ed24996d33777ff3b1a963f1434cab336",
       "bytes": 23331
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-6775d242ca60cb329a702637f378461c-464.json": {
+      "sha256": "89eadcbfd7d29c7953c07a3d286043a33c2efe4a2dd5758aeb346fe4f4c704fa",
+      "bytes": 23396
     },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-6d913673944b1c3b0a109e87d24c69bb-102.json": {
       "sha256": "187b807359f1815c69558871421226dafb5286c631ef34e84d8643d505424e66",
@@ -81213,13 +81549,45 @@
       "sha256": "a509fec663791107971f3f626c6266376dac8aec8eb3f20044d3204940cef3c1",
       "bytes": 20707
     },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-128.json": {
+      "sha256": "2ad364a0ef40d932ef6feab9019f1a5f59959f1422f8c176017ef5e6c462cac8",
+      "bytes": 12427
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-129.json": {
+      "sha256": "a89b131995c5accef56b4187dfd1e1a7b86069930e5c857656cd227c5ce8cd33",
+      "bytes": 13173
+    },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-13.json": {
       "sha256": "6b9fc72dea1a7c7f66397821570699f913deef75b5492d2efe5e905ce0682a6e",
       "bytes": 36064
     },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-130.json": {
+      "sha256": "91a482bb255808b60936c35bf74168ee64af39c34d04ea4b2d45e232bdc12ef5",
+      "bytes": 16793
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-131.json": {
+      "sha256": "aba0679b41eb5951f7bfba423e046125cd594140552369b1a6903f11c467e8c9",
+      "bytes": 17670
+    },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-132.json": {
       "sha256": "94ccabf9a8eabd7730276e7035b1ad66acb23e65b68384a8274348e1ebb76c7c",
       "bytes": 20972
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-133.json": {
+      "sha256": "71d40ece5a5c7e2b0b17d617ce7590fba8689ff683fd779ba301fb2697109eef",
+      "bytes": 22634
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-134.json": {
+      "sha256": "bf6aac21dd3fd456e29828a39197d1bf9b1391d57d9613fd02f97cbb1e9309ca",
+      "bytes": 26847
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-135.json": {
+      "sha256": "03bf82b84268d42264de3ee0886b0fdf3984faad54ce824e630e861867275afc",
+      "bytes": 26436
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-136.json": {
+      "sha256": "75ecaf4bb3da61be10f684e46091520bf2a56338eda240378a8ad51eb6a336a9",
+      "bytes": 30950
     },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-137.json": {
       "sha256": "d1c223bdc4f46c82e44d658b00eba692b16c5d6ccba6a2e7a08aa699bec3067f",
@@ -81541,6 +81909,10 @@
       "sha256": "c1f1dca14cb024be2f19def6d1e134909f2cbd915026573b1f1b480043d5ad1a",
       "bytes": 41221
     },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-14.json": {
+      "sha256": "062bdeab01614993ef5052536e7d9e89493cfeb56033e2b1993904733fbdd795",
+      "bytes": 29534
+    },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-15.json": {
       "sha256": "55a7cc3bdc09363d9f6728ab636fd7d43f12e450f32fb5b2cfc55eeece1f3f35",
       "bytes": 33199
@@ -81548,6 +81920,10 @@
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-159.json": {
       "sha256": "e997fa18c6e2908842df299c56c4227ba61ede93bd53a4b674f2c296dd8351fa",
       "bytes": 56617
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-17.json": {
+      "sha256": "eb0b701b70573b4e2dd8789bf6899ad1a8ede344bcf68e726139d92639758eca",
+      "bytes": 34976
     },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-18.json": {
       "sha256": "a52053be7e31bae14c27d9d6ea359c04f49a7d11506230159c3464aed9e54cf7",
@@ -81833,6 +82209,14 @@
       "sha256": "07b954231a09f4f5177e90acdc847cfd7a4cee7aa586b98c9e4fc8fd5a4b8879",
       "bytes": 19509
     },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-82.json": {
+      "sha256": "6edd0f885eb43681b522e71a2fc789d982752ce3fcec453d6b7c67db4f30241d",
+      "bytes": 19512
+    },
+    "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-84.json": {
+      "sha256": "88d501b25d65933ba0182a7ff777582c462fd2050037c0b880f78941b308d84c",
+      "bytes": 19315
+    },
     "docs/corpus-labelling-review-20261207/browse/regions/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-9.json": {
       "sha256": "fc63738ba4bffc05c1ecad9ca555b79fbc952f916a4adce169eb1debb03a059b",
       "bytes": 26728
@@ -81854,7 +82238,7 @@
       "bytes": 179603
     },
     "docs/corpus-labelling-review-20261207/browse/status.json": {
-      "sha256": "994073bd3aae1dee7c021c2076a817e5945199a36f0a4d213df3fcb4e3a320c0",
+      "sha256": "489375374e2fc05dec8c3c787c218e89f31829379ac9a7ca86d5ba9c81770a2a",
       "bytes": 23717
     },
     "docs/corpus-labelling-review-20261207/browse/thumbnail-recovery.json": {
@@ -82409,6 +82793,18 @@
       "sha256": "f2c4976fe78b0b874cc5ad6b41e59cabf2e4f1790cc69b9196ede26228ba3fcc",
       "bytes": 28650
     },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-575.html": {
+      "sha256": "ae4335eabc41e307f1598819cb3d86db4787cb7efaed9b208f9537795ddd9a25",
+      "bytes": 28792
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-578.html": {
+      "sha256": "ca058f7098e1f2da7f3cc5f7bd463e0abfcff92b6c0869558e0167b2372fe1b4",
+      "bytes": 28747
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-579.html": {
+      "sha256": "a9c0789b592bc2b6ce83c74f1f18282d6b63a8614ade0093cef79e71d07071ba",
+      "bytes": 28526
+    },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-60af74ffb7be07a763f2fd5a1602b6e5-606.html": {
       "sha256": "81541501ea10ffbc922592d12fa7fa1325ddf11f0c2a6222749660ffd5afedb8",
       "bytes": 28788
@@ -82424,6 +82820,10 @@
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-6775d242ca60cb329a702637f378461c-450.html": {
       "sha256": "c615df085dd4685f15b232f918c36c6caf828c2ce48ea0af40afba1b04065061",
       "bytes": 28734
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-6775d242ca60cb329a702637f378461c-464.html": {
+      "sha256": "2f03dba38cba3765d35c684eb6334252921690cda8d00a5a3756c9d402e09b32",
+      "bytes": 28780
     },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-6d913673944b1c3b0a109e87d24c69bb-102.html": {
       "sha256": "351484f42e6f2b726ef33d01c660578210c191d6838bc700492503c65868704b",
@@ -82961,13 +83361,45 @@
       "sha256": "5037c6bb641dd314462ac4582b84e635c06b3799ba0166541193ab7f3b0ace30",
       "bytes": 28516
     },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-128.html": {
+      "sha256": "cc46a62ae2cdeca06114c9a68c56440a808b354a749fda9e70eab7ead1a6e283",
+      "bytes": 28527
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-129.html": {
+      "sha256": "8f5daecaa39757f5c2bd35a7114994c2e8e33cc8b28f7bf311879bfc2d3bfe64",
+      "bytes": 28493
+    },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-13.html": {
       "sha256": "a48a6cca932addf0485da89fd8b93e42e315099aac24f1f5b04d9c2974c97fda",
       "bytes": 28720
     },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-130.html": {
+      "sha256": "c8c411d73e2009ee8dfd88fa2947cda6e8dabdab47f73c62df8b26d5064cb086",
+      "bytes": 28536
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-131.html": {
+      "sha256": "a98423a79812bb874663c3a527dba7d9c2c34883eb83813d19a3e56d17767da1",
+      "bytes": 28581
+    },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-132.html": {
       "sha256": "9d031748ae0e564d90e9a50190f541a4ee8165973edb844ef7cf519744aeadc2",
       "bytes": 28616
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-133.html": {
+      "sha256": "b62358384ca630ad2f61a6ed2bc43a44981f559ef3c1169b7631018469793f09",
+      "bytes": 28548
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-134.html": {
+      "sha256": "093df2c2438f1d37e4d15c0cc98e05b2d6d6a5f8d5f16cbb1542e2e8bcfb81ae",
+      "bytes": 28573
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-135.html": {
+      "sha256": "65bf2d1664c74ddc572aa27306550e592d4fc49304cb8af9600627e3f4f2a1f2",
+      "bytes": 28564
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-136.html": {
+      "sha256": "a2b31b6be618d49ec1469f3853039898e9f698be57d062b6827074c019e1c9fe",
+      "bytes": 28577
     },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-a60392576bd5eefca3ed22d55606b85f-137.html": {
       "sha256": "aa8d801e29ed06e5e759c6bd852d4338e650af7d15e382a72eb7ab0844c40ecd",
@@ -83289,6 +83721,10 @@
       "sha256": "85db46cd82d95a65fd666586732aaa62854148911602df10ee3dd04e9f901ffe",
       "bytes": 28723
     },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-14.html": {
+      "sha256": "debdc1d14c0c3ef8980cbbea780d952f92dc434ce627e7bcdeb93e1ef7e97554",
+      "bytes": 28718
+    },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-15.html": {
       "sha256": "949686cd3d7ca6d18224d861c1cce608fe1affa1336a409ab0700f2de38adf4d",
       "bytes": 28810
@@ -83296,6 +83732,10 @@
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-159.html": {
       "sha256": "cf669cc1a2e5ad7471155db64102d12f7404742b0296c3954bcdf13de2b0a376",
       "bytes": 28880
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-17.html": {
+      "sha256": "7e72e54186da032d67f2ca0fd87b8b1bf83a894991063a68fc8f15fb76b11e61",
+      "bytes": 28913
     },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-18.html": {
       "sha256": "73ad0589e96544b56521173b7907e6c6da5a4e92784e9537041aa40939a249ee",
@@ -83580,6 +84020,14 @@
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-8.html": {
       "sha256": "0f63fcec10ca7bafc45ebe9f07baf5b52a657a3fadda3e2dff1a4304088f58d7",
       "bytes": 28642
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-82.html": {
+      "sha256": "3651d4ec0686123199605eb98a4a87862f9e91fe9dd913eedf8e712657abbb69",
+      "bytes": 28542
+    },
+    "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-84.html": {
+      "sha256": "2deb1efa2a3fa1eee3665ec8f4b62892614d144f81760eb45e29309a9c41acca",
+      "bytes": 28695
     },
     "docs/corpus-labelling-review-20261207/browse/views/aahub-mlt-d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1-9.html": {
       "sha256": "7fc7126b044ea9e2645a49b3136353a546baf07db0c16152afa67b75d3c54c28",
@@ -85117,13 +85565,77 @@
       "sha256": "fb70f9266e723644581e59a4c0793be4478e4917d2715bbb7c491e9e1063327f",
       "bytes": 7459
     },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect128-attempt01.json": {
+      "sha256": "c88f645fa86bc6719ba894c943f3f597a7dcfb7fa6b53cad58acc5f714a7fc76",
+      "bytes": 3446
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect129-attempt01.json": {
+      "sha256": "8521a64b54458c440587ed1f93a31386b1e27db42d11fe33855cf4d31157f0b9",
+      "bytes": 3366
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect130-attempt01.json": {
+      "sha256": "82ffd358159667a0d9419b9d71e02e6083b58265d6b7520459c4267668703be1",
+      "bytes": 3427
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect131-attempt01.json": {
+      "sha256": "d7625ef037a468d7ce5082186aa3b393677f79e472a26fc4f748c1ae099533c7",
+      "bytes": 3290
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect133-attempt02.json": {
+      "sha256": "8ea8b70856db9ab8c5b3678b80d5b5a650985c746e37440bcda0e6a5a046eb67",
+      "bytes": 3418
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect134-attempt01.json": {
+      "sha256": "8ae5e724ce5028f07e1e464d41f01876a30e1b0f5f7af85ca099119359163911",
+      "bytes": 3352
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect135-attempt01.json": {
+      "sha256": "20175a2e696ce831302475ca2d4f643e012eb13048d77eae5a499af466256b74",
+      "bytes": 3335
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-effect136-attempt01.json": {
+      "sha256": "02ab845a4c1380ea87f3633177cd61b87829cd300c7e3e91acc35a06de7e34a8",
+      "bytes": 3385
+    },
     "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-hand10-attempt01.json": {
       "sha256": "7dd6ea8893fe3a3c6dcd23fdc79a2f2efc4b42d21bfab3176a3ed395c68d760c",
       "bytes": 3712
     },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-hand82-attempt01.json": {
+      "sha256": "7bca0afbafb645be3e782a2c03c98cebdc242030c9319f035881d8a8a4780406",
+      "bytes": 3268
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-train575-attempt03.json": {
+      "sha256": "aec2d538edda87b05b7e1c063ee16b8fe4191d89eb725ed3f73b32a3509333ee",
+      "bytes": 3333
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-train578-attempt01.json": {
+      "sha256": "f110009c1c9aac3e9bcdd70f5710824334100a64b9a61887f8b1a18126500634",
+      "bytes": 3334
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-train579-attempt01.json": {
+      "sha256": "f71d038958a12c36e123694d647229457e0004e0d61d98db89b9819d549a0d57",
+      "bytes": 3388
+    },
     "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-codex-takeover-train606-attempt01.json": {
       "sha256": "3db161fc47b636c050bee4100f80d1822676750f749d5924a1eec7201f533f60",
       "bytes": 3727
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-muse-hand14-attempt05.json": {
+      "sha256": "0a0671f2b20da5a2eb0081f7dc64e9e3675a81d0da4493044e729059afb0f47f",
+      "bytes": 3826
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-muse-hand17-attempt03.json": {
+      "sha256": "8f1e346d53d63a09d72f933f653466425c1cd32e2f83dd59fff4ffbe611b0af9",
+      "bytes": 3382
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-muse-hand84-attempt03.json": {
+      "sha256": "76c41d2f9d528ba62bf2e4b60d1cf81f6c3e126cfdfedf99775e5c1b352d1f8b",
+      "bytes": 3319
+    },
+    "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-muse-prop464-attempt02.json": {
+      "sha256": "4247e4da20de00ef10906f447ea0ee95216790c8e50c1e3624b2a4f91ab31215",
+      "bytes": 3495
     },
     "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-sam-haiku-01-next03-attempt01.json": {
       "sha256": "91715078ddab172886bd6d8a9987252302b2e768cb9d0d3325f93f4607b48253",
@@ -92965,6 +93477,102 @@
       "sha256": "74b66fea0d97f784d12f2972e1662bb8f9bdca0747a2cdd70fcba5bab2a4ef67",
       "bytes": 16103
     },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/annotation.json": {
+      "sha256": "1e958d625720a8aef257284982b3d83278f2eb7417a4a396d56f91355eea60bd",
+      "bytes": 14728
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/boxed-view.html": {
+      "sha256": "255027bfaf0eaa9538906d56240462ce0d7d816d185f0c50e9fad7e055ee8d6b",
+      "bytes": 8513
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/boxed-view.web.html": {
+      "sha256": "8e361cfc3013fb124f9354c7c214dbb37ad3f259f1511bc0a15a8f5533f61027",
+      "bytes": 28726
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/annotation.json": {
+      "sha256": "295dc0a0032609172e1310437496968a5af71738f2d2ae7e09a61ba56f3d1827",
+      "bytes": 15483
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/boxed-view.html": {
+      "sha256": "430789f566c05e3bbe4a9009b8cc86436eb072192f3fd6c7381f554b62de1acb",
+      "bytes": 8436
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/boxed-view.web.html": {
+      "sha256": "a26016855df0e92fad619b26135f1695431fdb8e96f8b5d325b7963d6b3d6c1b",
+      "bytes": 28692
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect130-attempt01/annotation.json": {
+      "sha256": "f26fc3209b1d82e1f0c7deca89e89d7667cf2b1c3b244c22cccf7f4f3ddfdde3",
+      "bytes": 18832
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect130-attempt01/boxed-view.html": {
+      "sha256": "ddc3ce49842c025a9257045280e9884342af7a6ac4239c79665514c66fbd7b91",
+      "bytes": 11006
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect130-attempt01/boxed-view.web.html": {
+      "sha256": "10e9751956b41078033929e143bf567b5adaa5a98ba6f0543951f7a250382265",
+      "bytes": 28735
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect131-attempt01/annotation.json": {
+      "sha256": "f084c4ff925b12f7578ff32f66c6bd86d2f6c2a20485de95de5a05847ffc6355",
+      "bytes": 20284
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect131-attempt01/boxed-view.html": {
+      "sha256": "50dd0aa84221e1db4c98f754befcb4464ad1c6ac48e86e529e4ce855052419ab",
+      "bytes": 13764
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect131-attempt01/boxed-view.web.html": {
+      "sha256": "11c21a23f0a36f0f8635b4262ff15eafeaaf4fd11624afce62c4248d2c7475ca",
+      "bytes": 28780
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/annotation.json": {
+      "sha256": "fbe89ce4e85cb1df9aa61b5e671d1f7e46bf78557864219499aa3ce32e7425a6",
+      "bytes": 24048
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/boxed-view.html": {
+      "sha256": "0079d6dd431bad0fa94a797f919569c56acd6351fab463b492ba5eb13e94ce3a",
+      "bytes": 19819
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/boxed-view.web.html": {
+      "sha256": "de5755bbe42ff0861ff7f487f4e94aee86479025cf384b23aaabe6433bf6f226",
+      "bytes": 28747
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect134-attempt01/annotation.json": {
+      "sha256": "b7b618daf95910fb7312e7a9f9bcbf911628ce189760f7ede9bf08554813ed04",
+      "bytes": 27589
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect134-attempt01/boxed-view.html": {
+      "sha256": "2dcd03644078027cf50c608ad6777e227048e37d1987b66b30514c628b8de914",
+      "bytes": 23170
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect134-attempt01/boxed-view.web.html": {
+      "sha256": "3478e4cfbe7c3e47a02e425aa2b7796bc3c42deaf66643db83f2bd4ddba053bb",
+      "bytes": 28772
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect135-attempt01/annotation.json": {
+      "sha256": "a7c7dd1a789ed64ca92c2040e6979841339d7f2d985f05c162fac4c26d4260ec",
+      "bytes": 27186
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect135-attempt01/boxed-view.html": {
+      "sha256": "09a0f0f56fbb9d94974502daa232310544a2d6c236db2efee182e45e734a02a0",
+      "bytes": 23087
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect135-attempt01/boxed-view.web.html": {
+      "sha256": "3ca9c30ca8725502ca3938be7b47157d988cd617c439797feab8d9e1cc511223",
+      "bytes": 28763
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect136-attempt01/annotation.json": {
+      "sha256": "aa91e6e023174a94792c38e31c6914108e31c5fc03d7801eeb8a5045de249781",
+      "bytes": 30991
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect136-attempt01/boxed-view.html": {
+      "sha256": "fd6c27168f4b5af61ae842dda1f44ed31ad1519812928e808cfe43a8202119b9",
+      "bytes": 30171
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect136-attempt01/boxed-view.web.html": {
+      "sha256": "ec1550da642db0c60fc29d21d0a4bc2b79fa2e3573c243b1a7fc364736a1a0f6",
+      "bytes": 28776
+    },
     "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-hand10-attempt01/annotation.json": {
       "sha256": "edc9637b1b8b1774e311b690cecfeae5d957bf8660bf78bb76cf6ad89680052d",
       "bytes": 33115
@@ -92977,6 +93585,54 @@
       "sha256": "bd1749a88b11ec1aac601445ee1197eb5601f0bdb955b30389b13c404a335be7",
       "bytes": 29002
     },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-hand82-attempt01/annotation.json": {
+      "sha256": "dea321d6e21e09d101ac8e635ebe7bc67b0a4558a533dadcad0988521c4c47f5",
+      "bytes": 21711
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-hand82-attempt01/boxed-view.html": {
+      "sha256": "39efdcac35eb0faac13c5cc357a05326f4a8a6bec0c6fe6e2748180ef3cd5c4f",
+      "bytes": 13106
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-hand82-attempt01/boxed-view.web.html": {
+      "sha256": "589173fdc9b83b389a72a0a2714cb53c707f5f635c389942bf1e4db5c754d2bf",
+      "bytes": 28741
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train575-attempt03/annotation.json": {
+      "sha256": "5ffdcd5ddc4de8dca5bcb253eb7967f7bd146231f2d8adcd89acbe5501eb4cde",
+      "bytes": 30878
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train575-attempt03/boxed-view.html": {
+      "sha256": "75805ebcd2f7018dd0afa856a21eee2eca2c5f2a35d7a0412102752af67b1502",
+      "bytes": 17766
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train575-attempt03/boxed-view.web.html": {
+      "sha256": "cf89a30f877ba1474949c678c74f1ecaeb67b7d173695008d7f4466481084526",
+      "bytes": 28991
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train578-attempt01/annotation.json": {
+      "sha256": "214672a6346d1e5e619cf3ccd917215488842a19979c14acb936cd9a0cb91295",
+      "bytes": 33512
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train578-attempt01/boxed-view.html": {
+      "sha256": "757fb073fefc00c5560e0026727be0a5a35286c9594c366a847edcc665453719",
+      "bytes": 19529
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train578-attempt01/boxed-view.web.html": {
+      "sha256": "580816d15439e11c556f3bf9c4ff85ce4fc3ee0bd0405eaf383ff329b991244b",
+      "bytes": 28946
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train579-attempt01/annotation.json": {
+      "sha256": "fb5681c96f92021cdd955cbd00db3a77961bb14b5013feb1d4048fb70c93d672",
+      "bytes": 38325
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train579-attempt01/boxed-view.html": {
+      "sha256": "917c9e04c362c22f9632ec6482d238194e14d5a47b65a85a8aa2d93d72d11d76",
+      "bytes": 25051
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train579-attempt01/boxed-view.web.html": {
+      "sha256": "3a1845e6e0ec446ab6fa56bce8104e9e65b19319a7f23dab193b3a9dac3d1a14",
+      "bytes": 28725
+    },
     "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/annotation.json": {
       "sha256": "fd4c9596b41b2fee72d19523b7ea29b102c73afa1286778d9d60bca1c6460cc5",
       "bytes": 30125
@@ -92988,6 +93644,54 @@
     "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/boxed-view.web.html": {
       "sha256": "ce6ae3e7dac74071aa191792bea145a214c5aab44d69c2c79d4e777f32dc5262",
       "bytes": 28987
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/annotation.json": {
+      "sha256": "90f74f174d566e5cb42196738c68b67af466dc4d65e57ba8d0b6875442acfd4e",
+      "bytes": 29090
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/boxed-view.html": {
+      "sha256": "d6b5f430d823619258a4e809b535df5a6d3274f0214c901a3abdc2cc1cd3ecb3",
+      "bytes": 40542
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/boxed-view.web.html": {
+      "sha256": "5d74d1a6dfe8d4c67014077f1ed4e41793ad4ade7610088b37f293e5745f8843",
+      "bytes": 28917
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/annotation.json": {
+      "sha256": "6d0c8e7a85ff2ce70800ab8d9172db53c15c5a69f16a017fa4f1843802a4715d",
+      "bytes": 42629
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/boxed-view.html": {
+      "sha256": "2ce7790e879eedb42d2252ca86280c5f8268b06cf64fdc79883eb14a1369f82e",
+      "bytes": 38043
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/boxed-view.web.html": {
+      "sha256": "f9c1ed610eac75e4887f702c823508aefd6af6968ac348946374ee260e130ec0",
+      "bytes": 29112
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/annotation.json": {
+      "sha256": "24b938653af677858222950fa2582676e65c1d969829de450324718bc98f120b",
+      "bytes": 24517
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/boxed-view.html": {
+      "sha256": "fb4b921680c6f5edae2dd7786ee34b624887cbfdaa0ba39b5f019ea17bb655d0",
+      "bytes": 13122
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand84-attempt03/boxed-view.web.html": {
+      "sha256": "333eb7d872aceb27655a117a79cf07ce1861940b909fbe41175eaa4ed530e547",
+      "bytes": 28894
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/annotation.json": {
+      "sha256": "9d6c55fdb2892f720714bf263cdedd34a7032026b02afc12abc6c62eb89752bd",
+      "bytes": 22118
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/boxed-view.html": {
+      "sha256": "7fd2ab0fb3e708e34d62ed84772abeeb4781a81f3138d58c1c268255ca2b84d6",
+      "bytes": 17606
+    },
+    "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/boxed-view.web.html": {
+      "sha256": "b024fb0dffd2dad2fa39ec18fc322843139e449788bd59ea21f62c29bac108c8",
+      "bytes": 28979
     },
     "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-haiku-01-next03-attempt01/annotation.json": {
       "sha256": "1a34a7a7967b295877938151c72ded3aa6fade9be41332a400fafbd4aef6f4eb",
@@ -93334,8 +94038,8 @@
       "bytes": 284
     },
     "publication.json": {
-      "sha256": "bfc4a3ad6c1ea05ba5ce1b35d51f693b2a162b2ca345e758f471f88772b2aa89",
-      "bytes": 1925
+      "sha256": "2a3d2a434917110bd4d20e0ffb77fa7adba1e2d7ced4ee85248cbd49f0afb7b8",
+      "bytes": 2261
     },
     "sam-inputs/continuous-0001.json.gz": {
       "sha256": "53400f418578838c91274be050ea3b4eba4c65162c9b173ae73360d0736b3101",

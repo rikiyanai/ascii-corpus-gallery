@@ -1,0 +1,50 @@
+{
+  "request_id": "req-20261225-muse-hand14-attempt05",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:14",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand14/annotation.json",
+  "annotation_sha256": "90f74f174d566e5cb42196738c68b67af466dc4d65e57ba8d0b6875442acfd4e",
+  "annotation_bytes": 29090,
+  "author": "Muse native hand14 current correction",
+  "author_session_id": "0e7698f3-6048-4247-b929-9efa1c26758c",
+  "status": "codex_review_approved",
+  "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.png",
+  "native_image_sha256": "c93be13db19a0b2cb1d764b193f9197b7d7ad33b5f94f412d5a19f4c7d4c8503",
+  "decision": "accept",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "reviewed_at": "2026-12-25T19:23:08.069083+00:00",
+  "findings": "All full independent current visual/row/skill/SAM/production checks pass; current scope and read chronology corrected. Native Muse verifier support remains separately required.",
+  "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/independent-review/ROOT-METADATA-RESUBMISSION.md",
+  "report_sha256": "727746c78452b3dd5de9889a33873692dc09c0b2f696086d46c12da4ad526660",
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt04/independent-review/HAND14-REPAIR03-REVIEW.md",
+    "report_sha256": "5b67258165348535cc8f3395bc052652bef89b96431ed4bd9c574fdb91d96f6e"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0014.png",
+    "native_image_sha256": "c93be13db19a0b2cb1d764b193f9197b7d7ad33b5f94f412d5a19f4c7d4c8503",
+    "scope": "Full different-agent exact current files, full native/source/rows/original evidence/skills/fresh boxes/actual producing calls; bounded root adjudication scope recorded accurately in root report."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/boxed-view.html",
+    "boxed_view_sha256": "d6b5f430d823619258a4e809b535df5a6d3274f0214c901a3abdc2cc1cd3ecb3"
+  },
+  "integration_limits": "No unsupported producer bypass, invented Claude hook, canonical or publication claim. Changed bytes require fresh full independent review.",
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt04/independent-review/independent-native-production-audit.json",
+    "production_replay_sha256": "c428bdff0b6317141085a4bfbd365d698af614830ac6e7bd2dfccb3ef90464a2",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_provider": "Muse",
+    "actual_producing_session_id": "0e7698f3-6048-4247-b929-9efa1c26758c",
+    "historical_author_sessions": [
+      "76cd543b-fb0e-43c2-966a-619461084f19",
+      "6dd601ba-960a-4f8f-8b8b-b52cc1e4272c",
+      "e7ad56fb-4721-4b3c-bca0-07a2adbbe75c"
+    ]
+  },
+  "metadata_resubmission_of": "req-20261225-muse-hand14-attempt04",
+  "metadata_limits": "Allfourfiles unchanged from acceptedattempt04; samefullindependentreview/proof retained at immutable original paths/hashes. No new semantic review/Read/production claim. Request alone supplies missingactualproductionlog/history metadata. Separate strict code review/finite registration still mandatory."
+}

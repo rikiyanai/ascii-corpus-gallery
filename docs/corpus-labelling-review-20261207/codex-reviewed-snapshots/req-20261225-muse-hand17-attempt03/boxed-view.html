@@ -1,0 +1,825 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:17</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>A raised, closed, gauntlet-like hand made of four upright segmented cells over two toned lobes, set on a banded cuff with two ringed marks; below it a long arm-like or armoured structure with a concentric round boss, a large dotted-tone field at right and layered toned strips at lower left. Agent reading; the hand and armour identity is moderately confident and the lower ownership is unresolved.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand17-attempt03/annotation.json · SHA256 6d0c8e7a85ff2ce70800ab8d9172db53c15c5a69f16a017fa4f1843802a4715d · raw view · PNG 214×430</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:428px;max-width:100%" viewBox="0 0 214 430" xmlns="http://www.w3.org/2000/svg"><image width="214" height="430" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="19" y="8" width="187" height="414"/><text x="21" y="17">o1</text><g class="cells"></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="41.0" y="8" width="162.0" height="144"/><text x="43.0" y="17">o2</text><g class="cells"><rect x="90.0" y="8" width="66.0" height="18"/><rect x="62.0" y="26" width="40.0" height="18"/><rect x="162.0" y="26" width="35.0" height="18"/><rect x="51.0" y="44" width="145.0" height="18"/><rect x="46.0" y="62" width="154.0" height="18"/><rect x="41.0" y="80" width="156.0" height="18"/><rect x="46.0" y="98" width="76.0" height="18"/><rect x="127.0" y="98" width="76.0" height="18"/><rect x="41.0" y="116" width="58.0" height="18"/><rect x="131.0" y="116" width="71.0" height="18"/><rect x="51.0" y="134" width="54.0" height="18"/><rect x="116.0" y="134" width="78.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="41.0" y="8" width="159.0" height="90"/><text x="43.0" y="17">o3</text><g class="cells"><rect x="90.0" y="8" width="66.0" height="18"/><rect x="62.0" y="26" width="40.0" height="18"/><rect x="162.0" y="26" width="35.0" height="18"/><rect x="51.0" y="44" width="145.0" height="18"/><rect x="46.0" y="62" width="154.0" height="18"/><rect x="41.0" y="80" width="156.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="41.0" y="98" width="162.0" height="54"/><text x="43.0" y="107">o4</text><g class="cells"><rect x="46.0" y="98" width="76.0" height="18"/><rect x="127.0" y="98" width="76.0" height="18"/><rect x="41.0" y="116" width="58.0" height="18"/><rect x="131.0" y="116" width="71.0" height="18"/><rect x="51.0" y="134" width="54.0" height="18"/><rect x="116.0" y="134" width="78.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="30.0" y="152" width="151.0" height="72"/><text x="32.0" y="161">o5</text><g class="cells"><rect x="56.0" y="152" width="125.0" height="18"/><rect x="56.0" y="170" width="31.0" height="18"/><rect x="114.0" y="170" width="39.0" height="18"/><rect x="30.0" y="188" width="36.0" height="18"/><rect x="87.0" y="188" width="29.0" height="18"/><rect x="132.0" y="188" width="20.0" height="18"/><rect x="30.0" y="206" width="4.0" height="18"/><rect x="56.0" y="206" width="64.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="60.0" y="170" width="89.0" height="36"/><text x="62.0" y="179">o6</text><g class="cells"><rect x="60.0" y="170" width="27.0" height="18"/><rect x="114.0" y="170" width="35.0" height="18"/><rect x="87.0" y="188" width="29.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="19.0" y="152" width="42.0" height="162"/><text x="21.0" y="161">o7</text><g class="cells"><rect x="35.0" y="152" width="16.0" height="18"/><rect x="30.0" y="170" width="4.0" height="18"/><rect x="30.0" y="188" width="20.0" height="18"/><rect x="30.0" y="206" width="4.0" height="18"/><rect x="30.0" y="224" width="20.0" height="18"/><rect x="24.0" y="242" width="29.0" height="18"/><rect x="19.0" y="260" width="16.0" height="18"/><rect x="41.0" y="278" width="20.0" height="18"/><rect x="41.0" y="296" width="20.0" height="18"/></g></g><g class="object" data-id="o8" style="--color:#21b21a"><rect class="bounds" x="92.0" y="260" width="68.0" height="54"/><text x="94.0" y="269">o8</text><g class="cells"><rect x="97.0" y="260" width="54.0" height="18"/><rect x="97.0" y="278" width="63.0" height="18"/><rect x="92.0" y="296" width="47.0" height="18"/></g></g><g class="object" data-id="o9" style="--color:#b21a4d"><rect class="bounds" x="132.0" y="260" width="74.0" height="126"/><text x="134.0" y="269">o9</text><g class="cells"><rect x="151.0" y="260" width="55.0" height="18"/><rect x="160.0" y="278" width="46.0" height="18"/><rect x="139.0" y="296" width="67.0" height="18"/><rect x="132.0" y="314" width="74.0" height="18"/><rect x="150.0" y="332" width="56.0" height="18"/><rect x="168.0" y="350" width="38.0" height="18"/><rect x="183.0" y="368" width="8.0" height="18"/></g></g><g class="object" data-id="o10" style="--color:#1a79b2"><rect class="bounds" x="19.0" y="278" width="133.0" height="144"/><text x="21.0" y="287">o10</text><g class="cells"><rect x="61.0" y="278" width="9.0" height="18"/><rect x="61.0" y="296" width="15.0" height="18"/><rect x="27.0" y="314" width="56.0" height="18"/><rect x="19.0" y="332" width="71.0" height="18"/><rect x="19.0" y="350" width="34.0" height="18"/><rect x="80.0" y="350" width="23.0" height="18"/><rect x="19.0" y="368" width="39.0" height="18"/><rect x="63.0" y="368" width="16.0" height="18"/><rect x="79.0" y="368" width="38.0" height="18"/><rect x="19.0" y="386" width="56.0" height="18"/><rect x="86.0" y="386" width="49.0" height="18"/><rect x="19.0" y="404" width="78.0" height="18"/><rect x="97.0" y="404" width="55.0" height="18"/></g></g><g class="object" data-id="o11" style="--color:#a6b21a"><rect class="bounds" x="63.0" y="368" width="16.0" height="18"/><text x="65.0" y="377">o11</text><g class="cells"><rect x="63.0" y="368" width="16.0" height="18"/></g></g><g class="object" data-id="o12" style="--color:#921ab2"><rect class="bounds" x="62.0" y="224" width="65.0" height="54"/><text x="64.0" y="233">o12</text><g class="cells"><rect x="72.0" y="224" width="55.0" height="18"/><rect x="64.0" y="242" width="8.0" height="18"/><rect x="99.0" y="242" width="13.0" height="18"/><rect x="62.0" y="260" width="3.0" height="18"/></g></g><g class="object" data-id="o13" style="--color:#1ab266"><rect class="bounds" x="131.0" y="188" width="75.0" height="36"/><text x="133.0" y="197">o13</text><g class="cells"><rect x="185.0" y="188" width="21.0" height="18"/><rect x="131.0" y="206" width="36.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · whole raised-hand and arm-like armoured figure</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;label&quot;: &quot;whole raised-hand and arm-like armoured figure&quot;,
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    19,
+    8,
+    206,
+    422
+  ],
+  &quot;rows&quot;: [
+    0,
+    22
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 23,
+    &quot;width_px&quot;: 187
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [],
+  &quot;spans_from_parts&quot;: true,
+  &quot;description&quot;: &quot;The complete construction formed by its parts. The leading period on row 17 is a spacing mark and is outside this box.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;mechanical or armoured arm&quot;,
+    &quot;a robot-like figure&#x27;s arm and shoulder&quot;,
+    &quot;unresolved composite&quot;
+  ]
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · raised closed hand, gauntlet-like (upper mass)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;label&quot;: &quot;raised closed hand, gauntlet-like (upper mass)&quot;,
+  &quot;canonical&quot;: &quot;human.hand&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    41,
+    8,
+    203,
+    152
+  ],
+  &quot;rows&quot;: [
+    0,
+    7
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 8,
+    &quot;width_px&quot;: 162
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;x==ﾐ__x=ミ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;&#x27;⌒ ′&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;ー- ､&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;/{　　ｉ{ ＿ }{ ＿_ }{ ＿ {&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;,-ﾊﾆニｰ=ﾆ}{ﾆﾆﾆ{ﾆﾆﾆ｝&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;｛ﾆﾆ辷人三人 r=宀＜ 」&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;}ﾆﾆ==ヽ⌒&gt;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;´ &gt;､ﾆニノヽ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;｛ﾆﾆﾆ==}&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;/ﾆﾆ下〔　/&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;ﾏﾆﾆﾆﾉ&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;ヽ{=ﾆﾆﾆノ /&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A compact block whose upper half is four side-by-side upright cells and whose lower half is two toned lobes. It reads as a fist seen with the folded segments facing the viewer. No digit, hand side or palm/back orientation is named.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;armoured or mechanical fist&quot;,
+    &quot;segmented shoulder or head plate&quot;
+  ]
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · four upright crossbarred cells with their top caps</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;label&quot;: &quot;four upright crossbarred cells with their top caps&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    41,
+    8,
+    200,
+    98
+  ],
+  &quot;rows&quot;: [
+    0,
+    4
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 159
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 0,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;x==ﾐ__x=ミ&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;&#x27;⌒ ′&quot;
+    },
+    {
+      &quot;row&quot;: 1,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 20,
+      &quot;text&quot;: &quot;ー- ､&quot;
+    },
+    {
+      &quot;row&quot;: 2,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 26,
+      &quot;text&quot;: &quot;/{　　ｉ{ ＿ }{ ＿_ }{ ＿ {&quot;
+    },
+    {
+      &quot;row&quot;: 3,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;,-ﾊﾆニｰ=ﾆ}{ﾆﾆﾆ{ﾆﾆﾆ｝&quot;
+    },
+    {
+      &quot;row&quot;: 4,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;｛ﾆﾆ辷人三人 r=宀＜ 」&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Four repeated units divided by brace pairs. The count is of drawn cells, not of confirmed fingers.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;four curled finger segments&quot;,
+    &quot;four knuckle guards&quot;,
+    &quot;four armour plates&quot;
+  ]
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · two toned lower lobes and their central turn</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;label&quot;: &quot;two toned lower lobes and their central turn&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o2&quot;,
+  &quot;bbox_px&quot;: [
+    41,
+    98,
+    203,
+    152
+  ],
+  &quot;rows&quot;: [
+    5,
+    7
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 162
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 4,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;}ﾆﾆ==ヽ⌒&gt;&quot;
+    },
+    {
+      &quot;row&quot;: 5,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;´ &gt;､ﾆニノヽ&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;｛ﾆﾆﾆ==}&quot;
+    },
+    {
+      &quot;row&quot;: 6,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;/ﾆﾆ下〔　/&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;ﾏﾆﾆﾆﾉ&#x27;&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 7,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 22,
+      &quot;text&quot;: &quot;ヽ{=ﾆﾆﾆノ /&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Two hatched rounded pads that meet high in the middle and part lower down.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;thumb and heel of the hand&quot;,
+    &quot;palm pads&quot;,
+    &quot;armour plates&quot;
+  ]
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · banded cuff under the hand</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;label&quot;: &quot;banded cuff under the hand&quot;,
+  &quot;canonical&quot;: &quot;human.clothing&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    30,
+    152,
+    181,
+    224
+  ],
+  &quot;rows&quot;: [
+    8,
+    11
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 4,
+    &quot;width_px&quot;: 151
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;|ﾆ厂￣￣ アニ-‐ ´&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;|{０}）&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;/（０/}&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;|＼｜&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;i　　ｉ&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;／{&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;￣￣￣￣&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A shallow plate framed above and below by overline runs, carrying the two rings. Read as a wrist cuff or armour band.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;armour wrist guard&quot;,
+    &quot;glove cuff&quot;,
+    &quot;a face-like plate if the rings are eyes&quot;
+  ]
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · pair of ringed ０ marks with small ticks below</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;label&quot;: &quot;pair of ringed ０ marks with small ticks below&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o5&quot;,
+  &quot;bbox_px&quot;: [
+    60,
+    170,
+    149,
+    206
+  ],
+  &quot;rows&quot;: [
+    9,
+    10
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 89
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;{０}）&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;/（０/&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;i　　ｉ&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Two matched round marks inside brace and parenthesis casings.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;rivets or studs on the cuff&quot;,
+    &quot;a pair of eyes&quot;,
+    &quot;lenses or sockets&quot;
+  ]
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · long left outer contour of the lower structure</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;label&quot;: &quot;long left outer contour of the lower structure&quot;,
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    19,
+    152,
+    61,
+    314
+  ],
+  &quot;rows&quot;: [
+    8,
+    16
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 9,
+    &quot;width_px&quot;: 42
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 8,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 9,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;{&quot;
+    },
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;|＼&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 3,
+      &quot;text&quot;: &quot;|&quot;
+    },
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;|／&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 2,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;〈 ／&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 2,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;／|&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;⌒|&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;The outer edge that carries the figure from the cuff down to the lower-left strips. Parts of rows 10 and 11 are shared with the cuff frame.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;outer edge of a forearm&quot;,
+    &quot;edge of an armour plate&quot;
+  ]
+}</pre></details></section><section><button data-select="o8" style="border-left:6px solid #21b21a">o8 · concentric round boss</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o8&quot;,
+  &quot;label&quot;: &quot;concentric round boss&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    92,
+    260,
+    160,
+    314
+  ],
+  &quot;rows&quot;: [
+    14,
+    16
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 68
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 16,
+      &quot;text&quot;: &quot;‘，-‐=ミ&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 19,
+      &quot;text&quot;: &quot;/（(⌒)） ）&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 17,
+      &quot;text&quot;: &quot;丶 ｀ﾆ´&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A small round core inside one or two larger rims, with an upper arc and a lower return.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;elbow or shoulder joint boss&quot;,
+    &quot;large stud&quot;,
+    &quot;lens or port&quot;
+  ]
+}</pre></details></section><section><button data-select="o9" style="border-left:6px solid #b21a4d">o9 · dense dotted-tone field at right</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o9&quot;,
+  &quot;label&quot;: &quot;dense dotted-tone field at right&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    132,
+    260,
+    206,
+    386
+  ],
+  &quot;rows&quot;: [
+    14,
+    20
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 74
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;:ｉ:i:i:i:i:i:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 34,
+      &quot;text&quot;: &quot;ｉ:i:i:i:i:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 36,
+      &quot;text&quot;: &quot;イ:i:i:i:i:i:i:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 38,
+      &quot;text&quot;: &quot;＼ｉ:i:i:i:i:i:i:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 33,
+      &quot;text&quot;: &quot;＼ｉ:i:i:i:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 30,
+      &quot;text&quot;: &quot;＼ｉ:i:i:i&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;｀&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A dark field that starts beside the boss, narrows toward the lower right and runs to the right edge of the rows.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;dark sleeve or cape&quot;,
+    &quot;shaded side of the arm or a shoulder plate&quot;,
+    &quot;background shadow&quot;
+  ]
+}</pre></details></section><section><button data-select="o10" style="border-left:6px solid #1a79b2">o10 · layered toned strips and bands at lower left</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o10&quot;,
+  &quot;label&quot;: &quot;layered toned strips and bands at lower left&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    19,
+    278,
+    152,
+    422
+  ],
+  &quot;rows&quot;: [
+    15,
+    22
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 8,
+    &quot;width_px&quot;: 133
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 15,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 8,
+      &quot;text&quot;: &quot;i:,&quot;
+    },
+    {
+      &quot;row&quot;: 16,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 10,
+      &quot;text&quot;: &quot;i:i:,&quot;
+    },
+    {
+      &quot;row&quot;: 17,
+      &quot;col0&quot;: 3,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;/／ﾆi:i:ｉ:,&quot;
+    },
+    {
+      &quot;row&quot;: 18,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;///ﾆ∧i:i:i:,&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 5,
+      &quot;text&quot;: &quot;//ニ&#x27;&quot;
+    },
+    {
+      &quot;row&quot;: 19,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;:ｉ:ｉ:.,&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 4,
+      &quot;text&quot;: &quot;/ニ圦&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;◎&quot;
+    },
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 14,
+      &quot;text&quot;: &quot;Ⅵ:i:ｉ:.,&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;ﾆﾆx 7＼&quot;
+    },
+    {
+      &quot;row&quot;: 21,
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 18,
+      &quot;text&quot;: &quot;Ⅵ:i:ｉ:ｉ:.､&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 1,
+      &quot;col1&quot;: 9,
+      &quot;text&quot;: &quot;／//ﾆニ`ｰ}&quot;
+    },
+    {
+      &quot;row&quot;: 22,
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 23,
+      &quot;text&quot;: &quot;:i:i:i:i:i:i:＼&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Diagonal and near-horizontal bands, outlined by slash runs and filled with narrow tone glyphs. They leave the canvas at the bottom.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;overlapping armour lames of the upper arm&quot;,
+    &quot;banded sleeve&quot;,
+    &quot;shoulder structure&quot;
+  ]
+}</pre></details></section><section><button data-select="o11" style="border-left:6px solid #a6b21a">o11 · single ◎ ring mark in the lower bands</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o11&quot;,
+  &quot;label&quot;: &quot;single ◎ ring mark in the lower bands&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o10&quot;,
+  &quot;bbox_px&quot;: [
+    63,
+    368,
+    79,
+    386
+  ],
+  &quot;rows&quot;: [
+    20,
+    20
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 16
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 20,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;◎&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;One ring glyph set between the band outline and the tone run.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;rivet&quot;,
+    &quot;stud&quot;
+  ]
+}</pre></details></section><section><button data-select="o12" style="border-left:6px solid #921ab2">o12 · interior strokes under the cuff</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o12&quot;,
+  &quot;label&quot;: &quot;interior strokes under the cuff&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: &quot;o1&quot;,
+  &quot;bbox_px&quot;: [
+    62,
+    224,
+    127,
+    278
+  ],
+  &quot;rows&quot;: [
+    12,
+    14
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 65
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 12,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 12,
+      &quot;text&quot;: &quot;ｘ=＾7､／&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 6,
+      &quot;col1&quot;: 7,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;row&quot;: 13,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 13,
+      &quot;text&quot;: &quot;{ {&quot;
+    },
+    {
+      &quot;row&quot;: 14,
+      &quot;col0&quot;: 5,
+      &quot;col1&quot;: 6,
+      &quot;text&quot;: &quot;;&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;Short connected and broken strokes between the left contour and the boss.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;strap or joint linkage&quot;,
+    &quot;cable or tube&quot;,
+    &quot;surface creases&quot;
+  ]
+}</pre></details></section><section><button data-select="o13" style="border-left:6px solid #1ab266">o13 · short rising course at right of the cuff</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;oid&quot;: &quot;o13&quot;,
+  &quot;label&quot;: &quot;short rising course at right of the cuff&quot;,
+  &quot;canonical&quot;: &quot;uncertain&quot;,
+  &quot;part_of&quot;: null,
+  &quot;bbox_px&quot;: [
+    131,
+    188,
+    206,
+    224
+  ],
+  &quot;rows&quot;: [
+    10,
+    11
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 2,
+    &quot;width_px&quot;: 75
+  },
+  &quot;view&quot;: &quot;raw&quot;,
+  &quot;spans&quot;: [
+    {
+      &quot;row&quot;: 10,
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 21,
+      &quot;text&quot;: &quot;_＿&quot;
+    },
+    {
+      &quot;row&quot;: 11,
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 15,
+      &quot;text&quot;: &quot;,.　　´&quot;
+    }
+  ],
+  &quot;description&quot;: &quot;A shallow broken slope leaving the cuff toward the upper right edge. It is left outside the figure hierarchy because its owner is not established.&quot;,
+  &quot;uncertain&quot;: true,
+  &quot;alternatives&quot;: [
+    &quot;edge of the arm behind the cuff&quot;,
+    &quot;separate background or motion cue&quot;
+  ]
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

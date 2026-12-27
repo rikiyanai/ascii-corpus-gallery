@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261225-codex-takeover-effect129-attempt01",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:129",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/effect129/annotation.json",
+  "annotation_sha256": "295dc0a0032609172e1310437496968a5af71738f2d2ae7e09a61ba56f3d1827",
+  "author": "Codex /root/review_sonnet_120_132",
+  "author_session_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "reviewed_at": "2026-12-25T19:13:23.652153+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0129.png",
+    "native_image_sha256": "a515af698301d59be64ea0eea1e957e2568a3aba160fb32a4fdf402ae7e6911c",
+    "scope": "Full different-agent whole4files/all4rows/native/operator/legacy/JPEG/all68SAM+3overlays+originals/fullskills/newboxes/actual6nativechanges; root entirecurrent+ancillaries/all4rows/native/operator/newbox/original1748/caption/fullDreport, limits in root adjudication."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "b6e557a717514e56bb110ed83e5cf444e58d6f98788b3bb0b16bf865acbb3b8b",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "bdd321e204ac872460e44aec3181cf1bfb70cd18ce1f5c214bd5fa78de8c04fa"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/boxed-view.html",
+    "boxed_view_sha256": "430789f566c05e3bbe4a9009b8cc86436eb072192f3fd6c7381f554b62de1acb"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect129-attempt01/production-and-mechanics.json",
+    "production_replay_sha256": "3bb2dfeddc9fd28173b25accd4a4e49d76c25006192da43a2324b6228547ce48",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_agent_id": "/root/review_sonnet_120_132",
+    "actual_author_thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "actual_author_turn_id": "01a2ae87-a7c1-79b3-a02e-b1538108054c"
+  },
+  "findings": "Supported compact paired smoke-like courses, bounded qualitative punctuation tone, exact protected spacing and unresolved lower two-glyph context; actual source/operator/SAM limits and native handwriting verified independently.",
+  "integration_limits": "Only existing finite one-piece actual Codex transport; preserve prior raw canonical records. Changed bytes require fresh full independent review. No canonical/publication claim until actual success."
+}

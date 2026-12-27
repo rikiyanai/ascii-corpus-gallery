@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261225-codex-takeover-effect128-attempt01",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:128",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/effect128/annotation.json",
+  "annotation_sha256": "1e958d625720a8aef257284982b3d83278f2eb7417a4a396d56f91355eea60bd",
+  "author": "Codex parallel /root/review_sonnet_120_132",
+  "author_session_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "reviewed_at": "2026-12-25T17:50:03.552129+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0128.png",
+    "native_image_sha256": "c5b4cb3165d90da5b9502e7f09c800677f6ff85ebcb3fbc9de83af1c86be478d",
+    "scope": "Complete different-agent full exact-hash review plus root full candidate/all rows/ancillaries/native/operator/legacy/SAM/fresh boxes/original evidence and actual producing calls/results. Root adjudication records exact scope and limits."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "19048fbc2e31944b1950b21e7fed01e0af444ee232eb7fffad24246a0e277d05",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "bb217a095ecc23c4c7d148008a1b6112bb7956135043964df7f73cd492af49f4"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/boxed-view.html",
+    "boxed_view_sha256": "255027bfaf0eaa9538906d56240462ce0d7d816d185f0c50e9fad7e055ee8d6b"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect128-attempt01/production-and-mechanics.json",
+    "production_replay_sha256": "e9dfe9687714c4eb80b7c6dab5cc5822fd3384e0bc66e43c13027046fa674b7b",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_agent_id": "/root/review_sonnet_120_132",
+    "actual_author_thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "actual_author_turn_id": "01a2ae39-30ed-77d1-b1ae-00b99397947f"
+  },
+  "findings": "Supported paired unequal smoke strands, local paired-colon density and unresolved lower diagonal context; original operator yes and historical agent emitter/motion claims remain separate. All groups, exact spans, relations and skill comparisons supported under the frozen independent report and root adjudication.",
+  "integration_limits": "Only unchanged one-piece current Codex transport under separately registered exact author source; no Claude restart or impersonation. Changed bytes require fresh independent review. No canonical/publication claim."
+}

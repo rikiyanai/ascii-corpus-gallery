@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261225-muse-prop464-attempt02",
+  "piece_id": "aahub-mlt:6775d242ca60cb329a702637f378461c:464",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/prop464/annotation.json",
+  "annotation_sha256": "9d6c55fdb2892f720714bf263cdedd34a7032026b02afc12abc6c62eb89752bd",
+  "author": "Muse native PROP464 initial authorship and bounded repair",
+  "author_session_id": "d4b44cef-fc08-4188-8530-368fe1c0861a",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/publish_reviewed_delta; root adjudication",
+  "reviewed_at": "2026-12-25T18:50:54.312199+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6775d242/0464.png",
+    "native_image_sha256": "78e70431cc0f6eafa8f56292f513db9697ef77866047d4927375b075a1f7372a",
+    "scope": "Full independent current/fourfiles/native/operator/legacy/JPEG/all9rows/4witnesspairs/SAM/originaloperator/fullskills/newboxes/actualtwo-stage native replay; root entirecurrent/report/native/operator/newboxes/row+relationship check/currentnativeedits with unchanged original/ancillary readings cumulative, exact limits in root report."
+  },
+  "independent_review": {
+    "agent_id": "/root/publish_reviewed_delta",
+    "thread_id": "01a2aaae-e77a-7190-9ea7-e41968b5f5f1",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "6cea13f7b54cc0438f0202ef75a68057b8525c0d41bcd19b368a35e286a8319c",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "557419d6b27d044a30fd02780f8344990d3ed0f5dacaa0ad933dd706d6b7e125"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/boxed-view.html",
+    "boxed_view_sha256": "7fd2ab0fb3e708e34d62ed84772abeeb4781a81f3138d58c1c268255ca2b84d6"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-prop464-attempt02/production-and-mechanics.json",
+    "production_replay_sha256": "b581818f378a84cd186f4b4f4c5b1b728a8367107361397ae8a01c67f1a87f59",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_provider": "Muse",
+    "actual_producing_session_id": "d4b44cef-fc08-4188-8530-368fe1c0861a",
+    "historical_author_sessions": [
+      "ab5a8adc-c3a0-474b-b16e-dff18d751d50"
+    ]
+  },
+  "findings": "Supported qualified gripping construction, unresolved item/right form, narrow bounded tone with exact applicable p6 material guidance, original selection scope and actual native authorship. Font/context/provenance defects resolved; one harmless original terminal period omission explicitly disclosed.",
+  "integration_limits": "Semantic approval only. Separate native Muse verifier code review and finite session/source registration remain mandatory; no guard waiver, Claude hook or canonical/publication claim. Changed bytes require fresh independent review."
+}

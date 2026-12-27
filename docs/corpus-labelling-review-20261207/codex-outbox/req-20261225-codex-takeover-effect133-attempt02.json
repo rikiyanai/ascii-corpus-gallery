@@ -1,0 +1,43 @@
+{
+  "request_id": "req-20261225-codex-takeover-effect133-attempt02",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:133",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/effect133/annotation.json",
+  "annotation_sha256": "fbe89ce4e85cb1df9aa61b5e671d1f7e46bf78557864219499aa3ce32e7425a6",
+  "author": "Codex /root/review_church73_new",
+  "author_session_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "reviewed_at": "2026-12-25T20:27:48.964978+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0133.png",
+    "native_image_sha256": "3795fbd1a3012febf3240f556e8a38579287968427716c0cbc468c0f9ad11e03",
+    "scope": "Full earlier A/root original scope plus independently reviewed exact four-function correction, current full report/HANDOFF appendix/new exact-hash boxes/actual native repair and full cumulative production replay; precise cumulative limits in reports."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "1213376874358e6b550f2f90d6e4fbb1deedc2ca099cf7c6a46131a082b4a3a5",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "ba26669356c14584c6d06c1379c0b974bfe9582fe64455074157ebdf61226455"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/boxed-view.html",
+    "boxed_view_sha256": "0079d6dd431bad0fa94a797f919569c56acd6351fab463b492ba5eb13e94ce3a"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect133-attempt02/production-and-mechanics.json",
+    "production_replay_sha256": "804436a917814c7b04ec110706bcc7250e3ebd6d048be568f21eae9ba881d996",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_agent_id": "/root/review_church73_new",
+    "actual_author_thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "actual_author_turn_id": "01a2aebe-5922-7032-96f1-29ffd2ad5139",
+    "actual_repair_turn_id": "01a2aed8-1f47-7c51-a1d1-f53406400d62"
+  },
+  "findings": "Source-specific cooperating glyphs, turns, joins, exact paper and bounded claims supported by full independent visual/source/production review; details in exact reports.",
+  "integration_limits": "Only existing finite one-piece actual Codex transport, preserve prior raw canonical records; changed bytes require fresh review. No canonical/browser/publication claim until actual success.",
+  "repair_of": "req-20261225-codex-takeover-effect133-attempt01"
+}

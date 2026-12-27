@@ -1,0 +1,824 @@
+<!doctype html><meta charset="utf-8"><title>Boxed annotation review</title>
+<style>body{font:15px system-ui;margin:0;background:#eee;color:#111}header{padding:14px 20px;background:#fff;border-bottom:1px solid #bbb}h1{font-size:20px;margin:0 0 7px}p{margin:5px 0}code{font-size:12px;overflow-wrap:anywhere}.status{font-weight:700;color:#9b3413}.layout{display:grid;grid-template-columns:minmax(600px,1fr) 360px;gap:16px;padding:16px}.picture{background:white;align-self:start;position:sticky;top:12px}svg{width:100%;height:auto;display:block}.bounds{fill:none;stroke:var(--color);stroke-width:2}.object text{fill:var(--color);font:bold 8px system-ui;paint-order:stroke;stroke:white;stroke-width:3px}.cells{display:none;fill:var(--color);fill-opacity:.23;stroke:var(--color);stroke-width:.5}.selected .cells{display:block}.selected .bounds{stroke-width:4}.muted{opacity:.12}aside{background:#fff;padding:10px}button{display:block;text-align:left;background:#fff;border:1px solid #ccc;padding:8px;width:100%;cursor:pointer;font:inherit}section{margin-bottom:8px}summary{font-size:12px;padding:6px;cursor:pointer}pre{white-space:pre-wrap;font-size:11px;max-height:400px;overflow:auto}nav{display:flex;gap:8px;padding:8px;background:white}nav button{width:auto}</style>
+<header><h1>aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:14</h1><p class="status">Existing annotation · provisional · not a claim of acceptance</p><p>Punch-motion still, no tone: top heading row, clenched-fist mass left, forearm/wrist stem entering from above, one long ∧,&#x27;∨ smear edge stepping down-left bounding empty paper, lower diagonal arm-context band, right-side speed/effect line groups with bottom-right diagonal tick, small unidentified top-right fragments. Static implied motion only.</p><p>Boxes enclose the stored object spans in the actual glyph geometry. Select an object to highlight its exact stored cells. No labels were inferred by this display.</p><code>docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand14-attempt05/annotation.json · SHA256 90f74f174d566e5cb42196738c68b67af466dc4d65e57ba8d0b6875442acfd4e · raw view · PNG 817×484</code></header><nav><button id="all">Show all boxes</button><button id="source">Source only</button></nav><main class="layout"><div class="picture"><svg style="width:1000px;max-width:100%" viewBox="0 0 817 484" xmlns="http://www.w3.org/2000/svg"><image width="817" height="484" href="data:image/png;base64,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"/><g class="object" data-id="o1" style="--color:#b21a1a"><rect class="bounds" x="8.0" y="8" width="177.0" height="18"/><text x="10.0" y="17">o1</text><g class="cells"><rect x="8.0" y="8" width="177.0" height="18"/></g></g><g class="object" data-id="o2" style="--color:#1a47b2"><rect class="bounds" x="85.0" y="188" width="217.0" height="216"/><text x="87.0" y="197">o2</text><g class="cells"><rect x="184.0" y="188" width="65.0" height="18"/><rect x="260.0" y="188" width="16.0" height="18"/><rect x="162.0" y="206" width="16.0" height="18"/><rect x="216.0" y="206" width="19.0" height="18"/><rect x="246.0" y="206" width="24.0" height="18"/><rect x="107.0" y="224" width="55.0" height="18"/><rect x="167.0" y="224" width="39.0" height="18"/><rect x="211.0" y="224" width="20.0" height="18"/><rect x="236.0" y="224" width="11.0" height="18"/><rect x="258.0" y="224" width="6.0" height="18"/><rect x="90.0" y="242" width="16.0" height="18"/><rect x="199.0" y="242" width="35.0" height="18"/><rect x="245.0" y="242" width="18.0" height="18"/><rect x="85.0" y="260" width="16.0" height="18"/><rect x="145.0" y="260" width="26.0" height="18"/><rect x="176.0" y="260" width="42.0" height="18"/><rect x="223.0" y="260" width="16.0" height="18"/><rect x="255.0" y="260" width="6.0" height="18"/><rect x="90.0" y="278" width="10.0" height="18"/><rect x="215.0" y="278" width="16.0" height="18"/><rect x="242.0" y="278" width="3.0" height="18"/><rect x="261.0" y="278" width="3.0" height="18"/><rect x="90.0" y="296" width="9.0" height="18"/><rect x="176.0" y="296" width="24.0" height="18"/><rect x="200.0" y="296" width="8.0" height="18"/><rect x="208.0" y="296" width="12.0" height="18"/><rect x="225.0" y="296" width="10.0" height="18"/><rect x="240.0" y="296" width="3.0" height="18"/><rect x="254.0" y="296" width="19.0" height="18"/><rect x="90.0" y="314" width="16.0" height="18"/><rect x="150.0" y="314" width="16.0" height="18"/><rect x="226.0" y="314" width="17.0" height="18"/><rect x="259.0" y="314" width="16.0" height="18"/><rect x="107.0" y="332" width="10.0" height="18"/><rect x="194.0" y="332" width="16.0" height="18"/><rect x="210.0" y="332" width="8.0" height="18"/><rect x="234.0" y="332" width="8.0" height="18"/><rect x="247.0" y="332" width="16.0" height="18"/><rect x="268.0" y="332" width="10.0" height="18"/><rect x="118.0" y="350" width="16.0" height="18"/><rect x="145.0" y="350" width="8.0" height="18"/><rect x="169.0" y="350" width="24.0" height="18"/><rect x="220.0" y="350" width="28.0" height="18"/><rect x="270.0" y="350" width="13.0" height="18"/><rect x="129.0" y="368" width="16.0" height="18"/><rect x="200.0" y="368" width="63.0" height="18"/><rect x="279.0" y="368" width="16.0" height="18"/><rect x="151.0" y="386" width="8.0" height="18"/><rect x="164.0" y="386" width="16.0" height="18"/><rect x="191.0" y="386" width="24.0" height="18"/><rect x="286.0" y="386" width="16.0" height="18"/></g></g><g class="object" data-id="o3" style="--color:#73b21a"><rect class="bounds" x="239.0" y="26" width="59.0" height="162"/><text x="241.0" y="35">o3</text><g class="cells"><rect x="250.0" y="26" width="11.0" height="18"/><rect x="244.0" y="44" width="8.0" height="18"/><rect x="274.0" y="44" width="8.0" height="18"/><rect x="239.0" y="62" width="6.0" height="18"/><rect x="267.0" y="62" width="8.0" height="18"/><rect x="239.0" y="80" width="10.0" height="18"/><rect x="239.0" y="98" width="3.0" height="18"/><rect x="239.0" y="116" width="3.0" height="18"/><rect x="239.0" y="134" width="18.0" height="18"/><rect x="244.0" y="152" width="16.0" height="18"/><rect x="282.0" y="152" width="16.0" height="18"/><rect x="250.0" y="170" width="7.0" height="18"/><rect x="268.0" y="170" width="13.0" height="18"/></g></g><g class="object" data-id="o4" style="--color:#b21a9f"><rect class="bounds" x="452.0" y="26" width="147.0" height="396"/><text x="454.0" y="35">o4</text><g class="cells"><rect x="580.0" y="26" width="19.0" height="18"/><rect x="573.0" y="44" width="17.0" height="18"/><rect x="548.0" y="80" width="33.0" height="18"/><rect x="542.0" y="98" width="40.0" height="18"/><rect x="537.0" y="116" width="38.0" height="18"/><rect x="531.0" y="134" width="38.0" height="18"/><rect x="526.0" y="152" width="38.0" height="18"/><rect x="520.0" y="170" width="38.0" height="18"/><rect x="515.0" y="188" width="38.0" height="18"/><rect x="509.0" y="206" width="38.0" height="18"/><rect x="504.0" y="224" width="38.0" height="18"/><rect x="498.0" y="242" width="38.0" height="18"/><rect x="493.0" y="260" width="38.0" height="18"/><rect x="487.0" y="278" width="38.0" height="18"/><rect x="482.0" y="296" width="38.0" height="18"/><rect x="476.0" y="314" width="38.0" height="18"/><rect x="471.0" y="332" width="38.0" height="18"/><rect x="465.0" y="350" width="38.0" height="18"/><rect x="460.0" y="368" width="38.0" height="18"/><rect x="457.0" y="386" width="38.0" height="18"/><rect x="452.0" y="404" width="38.0" height="18"/></g></g><g class="object" data-id="o5" style="--color:#1ab299"><rect class="bounds" x="286.0" y="386" width="284.0" height="90"/><text x="288.0" y="395">o5</text><g class="cells"><rect x="286.0" y="386" width="16.0" height="18"/><rect x="294.0" y="404" width="16.0" height="18"/><rect x="294.0" y="422" width="32.0" height="18"/><rect x="449.0" y="422" width="35.0" height="18"/><rect x="294.0" y="440" width="3.0" height="18"/><rect x="308.0" y="440" width="39.0" height="18"/><rect x="444.0" y="440" width="126.0" height="18"/><rect x="294.0" y="458" width="146.0" height="18"/><rect x="445.0" y="458" width="38.0" height="18"/></g></g><g class="object" data-id="o6" style="--color:#b26c1a"><rect class="bounds" x="582.0" y="80" width="227.0" height="396"/><text x="584.0" y="89">o6</text><g class="cells"><rect x="691.0" y="80" width="118.0" height="18"/><rect x="734.0" y="260" width="72.0" height="18"/><rect x="726.0" y="386" width="82.0" height="18"/><rect x="699.0" y="404" width="74.0" height="18"/><rect x="789.0" y="404" width="19.0" height="18"/><rect x="660.0" y="422" width="67.0" height="18"/><rect x="775.0" y="422" width="16.0" height="18"/><rect x="757.0" y="440" width="16.0" height="18"/><rect x="582.0" y="458" width="84.0" height="18"/><rect x="688.0" y="458" width="71.0" height="18"/></g></g><g class="object" data-id="o7" style="--color:#401ab2"><rect class="bounds" x="676.0" y="26" width="40.0" height="54"/><text x="678.0" y="35">o7</text><g class="cells"><rect x="681.0" y="26" width="35.0" height="18"/><rect x="678.0" y="44" width="9.0" height="18"/><rect x="676.0" y="62" width="16.0" height="18"/></g></g></svg></div><aside><section><button data-select="o1" style="border-left:6px solid #b21a1a">o1 · top heading: punch-motion without tone</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    8,
+    8,
+    185,
+    26
+  ],
+  &quot;canonical&quot;: &quot;lettering.caption&quot;,
+  &quot;description&quot;: &quot;Top in-piece heading row, linguistic caption stating punch-motion without tone. Not a depicted object; evidence of the source&#x27;s own motion/no-tone framing, not operator approval.&quot;,
+  &quot;label&quot;: &quot;top heading: punch-motion without tone&quot;,
+  &quot;oid&quot;: &quot;o1&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    0,
+    0
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 1,
+    &quot;width_px&quot;: 177
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 0,
+      &quot;col1&quot;: 13,
+      &quot;row&quot;: 0,
+      &quot;text&quot;: &quot;拳撃モーション　トーン無し&quot;
+    }
+  ],
+  &quot;uncertain&quot;: false,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o2" style="border-left:6px solid #1a47b2">o2 · clenched fist mass (punch)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    85,
+    188,
+    302,
+    404
+  ],
+  &quot;canonical&quot;: &quot;human.hand&quot;,
+  &quot;description&quot;: &quot;Left rounded mass with cooperating caps, returns, finger ticks (人/ﾊ/从/乂) and protected paper between marks; reads as a clenched fist (punch). Individual digit identities unresolved; no thumb/index/pinky naming. The aa159 pinky correction belongs to a different source and is not transferred.&quot;,
+  &quot;label&quot;: &quot;clenched fist mass (punch)&quot;,
+  &quot;oid&quot;: &quot;o2&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    10,
+    21
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 12,
+    &quot;width_px&quot;: 217
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 25,
+      &quot;row&quot;: 10,
+      &quot;text&quot;: &quot;,,.斗、＿__i&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 10,
+      &quot;text&quot;: &quot;≦&quot;
+    },
+    {
+      &quot;col0&quot;: 14,
+      &quot;col1&quot;: 15,
+      &quot;row&quot;: 11,
+      &quot;text&quot;: &quot;∠&quot;
+    },
+    {
+      &quot;col0&quot;: 19,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 11,
+      &quot;text&quot;: &quot;&gt;、&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 24,
+      &quot;row&quot;: 11,
+      &quot;text&quot;: &quot;乂/&quot;
+    },
+    {
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 17,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;,,.斗＜&#x27;&#x27;´&quot;
+    },
+    {
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;￣≧､&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 24,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;´ヾ&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;、&quot;
+    },
+    {
+      &quot;col0&quot;: 27,
+      &quot;col1&quot;: 29,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;,&#x27;&quot;
+    },
+    {
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;row&quot;: 13,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 13,
+      &quot;text&quot;: &quot;ﾊ=シi&quot;
+    },
+    {
+      &quot;col0&quot;: 23,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 13,
+      &quot;text&quot;: &quot;`.ｖ&quot;
+    },
+    {
+      &quot;col0&quot;: 7,
+      &quot;col1&quot;: 8,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;刈&quot;
+    },
+    {
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 17,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;_.,､-&quot;
+    },
+    {
+      &quot;col0&quot;: 18,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;＜￣ﾊ&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;人&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;.i&quot;
+    },
+    {
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;row&quot;: 15,
+      &quot;text&quot;: &quot;ﾏ&quot;
+    },
+    {
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 15,
+      &quot;text&quot;: &quot;从&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 15,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 15,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;ｲ&quot;
+    },
+    {
+      &quot;col0&quot;: 16,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;_., -&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;ヾ&quot;
+    },
+    {
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;ﾊ&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 30,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;.从&quot;
+    },
+    {
+      &quot;col0&quot;: 8,
+      &quot;col1&quot;: 9,
+      &quot;row&quot;: 17,
+      &quot;text&quot;: &quot;弋&quot;
+    },
+    {
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 14,
+      &quot;row&quot;: 17,
+      &quot;text&quot;: &quot;＜&quot;
+    },
+    {
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 17,
+      &quot;text&quot;: &quot;〉ﾚ&quot;
+    },
+    {
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;row&quot;: 17,
+      &quot;text&quot;: &quot;乂&quot;
+    },
+    {
+      &quot;col0&quot;: 9,
+      &quot;col1&quot;: 10,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;ﾊ&quot;
+    },
+    {
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 21,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;_., &quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;\&quot;&quot;
+    },
+    {
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;）&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 29,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;ﾏ&quot;
+    },
+    {
+      &quot;col0&quot;: 10,
+      &quot;col1&quot;: 11,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;入&quot;
+    },
+    {
+      &quot;col0&quot;: 12,
+      &quot;col1&quot;: 13,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;´&quot;
+    },
+    {
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 17,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;≦´&quot;
+    },
+    {
+      &quot;col0&quot;: 20,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;／,ｲ&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;,ﾊ&quot;
+    },
+    {
+      &quot;col0&quot;: 11,
+      &quot;col1&quot;: 12,
+      &quot;row&quot;: 20,
+      &quot;text&quot;: &quot;人&quot;
+    },
+    {
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 24,
+      &quot;row&quot;: 20,
+      &quot;text&quot;: &quot;／／,..ｒ＜&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 20,
+      &quot;text&quot;: &quot;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 13,
+      &quot;col1&quot;: 14,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;´&quot;
+    },
+    {
+      &quot;col0&quot;: 15,
+      &quot;col1&quot;: 16,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;￣&quot;
+    },
+    {
+      &quot;col0&quot;: 17,
+      &quot;col1&quot;: 19,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;´￣&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;∨&quot;
+    }
+  ],
+  &quot;uncertain&quot;: true,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o3" style="border-left:6px solid #73b21a">o3 · forearm/wrist stem entering fist</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    239,
+    26,
+    298,
+    188
+  ],
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;description&quot;: &quot;Vertical centre course rows 1-9; reads as wrist/forearm stem entering toward the fist. Sleeve vs bare arm unresolved; recorded as arm-context, uncertain.&quot;,
+  &quot;label&quot;: &quot;forearm/wrist stem entering fist&quot;,
+  &quot;oid&quot;: &quot;o3&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    1,
+    9
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 9,
+    &quot;width_px&quot;: 59
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 24,
+      &quot;row&quot;: 1,
+      &quot;text&quot;: &quot;./&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 2,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 2,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 3,
+      &quot;text&quot;: &quot;.i&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 3,
+      &quot;text&quot;: &quot;/&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 4,
+      &quot;text&quot;: &quot;ﾊ&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 5,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 22,
+      &quot;row&quot;: 6,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 21,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 7,
+      &quot;text&quot;: &quot;ﾏ/&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 8,
+      &quot;text&quot;: &quot;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 25,
+      &quot;col1&quot;: 26,
+      &quot;row&quot;: 8,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;col0&quot;: 22,
+      &quot;col1&quot;: 23,
+      &quot;row&quot;: 9,
+      &quot;text&quot;: &quot;ﾄ&quot;
+    },
+    {
+      &quot;col0&quot;: 24,
+      &quot;col1&quot;: 25,
+      &quot;row&quot;: 9,
+      &quot;text&quot;: &quot;イ&quot;
+    }
+  ],
+  &quot;uncertain&quot;: true,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o4" style="border-left:6px solid #b21a9f">o4 · motion-smear zigzag edge, down-left</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    452,
+    26,
+    599,
+    422
+  ],
+  &quot;canonical&quot;: &quot;effect.motion&quot;,
+  &quot;description&quot;: &quot;One zigzag boundary with interrupted top r1-r2 plus continuous course r4-r22 (envelope rows 1-22 = 22 bands, 21 occupied rows with row3 gap), stepping down-LEFT (first continuous-course selected x0 548 row4 ノ x1 581 to final x0 452 row22 ∧; 582 is the earlier r4-r22 subset&#x27;s rounded right bound, not the current full-group bound; current full group including restored r1/r2 reaches 599 with r1 580→599 and r2 573→590). It bounds the empty punch-smear region on one side; the other side is the fist/arm plus open paper. Static implied-motion boundary only; no animation/runtime claim.&quot;,
+  &quot;label&quot;: &quot;motion-smear zigzag edge, down-left&quot;,
+  &quot;oid&quot;: &quot;o4&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    1,
+    22
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 21,
+    &quot;width_px&quot;: 147
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 57,
+      &quot;row&quot;: 1,
+      &quot;text&quot;: &quot;,&#x27; /&quot;
+    },
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 57,
+      &quot;row&quot;: 2,
+      &quot;text&quot;: &quot;.,&#x27;/&quot;
+    },
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 56,
+      &quot;row&quot;: 4,
+      &quot;text&quot;: &quot;ノ＞ｒ&quot;
+    },
+    {
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 55,
+      &quot;row&quot;: 5,
+      &quot;text&quot;: &quot;∧/∨&quot;
+    },
+    {
+      &quot;col0&quot;: 51,
+      &quot;col1&quot;: 55,
+      &quot;row&quot;: 6,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 7,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 54,
+      &quot;row&quot;: 8,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 50,
+      &quot;col1&quot;: 54,
+      &quot;row&quot;: 9,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 56,
+      &quot;row&quot;: 10,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 11,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 57,
+      &quot;row&quot;: 12,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 13,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 57,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 15,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 16,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 50,
+      &quot;row&quot;: 17,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 52,
+      &quot;col1&quot;: 56,
+      &quot;row&quot;: 18,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 49,
+      &quot;col1&quot;: 53,
+      &quot;row&quot;: 19,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 46,
+      &quot;row&quot;: 20,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 46,
+      &quot;col1&quot;: 50,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 41,
+      &quot;col1&quot;: 45,
+      &quot;row&quot;: 22,
+      &quot;text&quot;: &quot;∧,&#x27;∨&quot;
+    }
+  ],
+  &quot;uncertain&quot;: false,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o5" style="border-left:6px solid #1ab299">o5 · lower diagonal band, arm-context uncertain</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    286,
+    386,
+    570,
+    476
+  ],
+  &quot;canonical&quot;: &quot;human.arm&quot;,
+  &quot;description&quot;: &quot;Lower triple-stroke diagonal band (∧三 / 三ﾐ / 三三) continuing from the fist toward bottom-centre, with attached ⅳiⅵ marks. Arm-context (sleeve/cuff or trailing edge) is uncertain; alternatives include motion-band read. No cuff, contact, or material claim.&quot;,
+  &quot;label&quot;: &quot;lower diagonal band, arm-context uncertain&quot;,
+  &quot;oid&quot;: &quot;o5&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    21,
+    25
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 5,
+    &quot;width_px&quot;: 284
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 22,
+      &quot;text&quot;: &quot;∨&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 28,
+      &quot;row&quot;: 23,
+      &quot;text&quot;: &quot;∧三&quot;
+    },
+    {
+      &quot;col0&quot;: 43,
+      &quot;col1&quot;: 46,
+      &quot;row&quot;: 23,
+      &quot;text&quot;: &quot;ⅳiⅵ&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 27,
+      &quot;row&quot;: 24,
+      &quot;text&quot;: &quot;i&quot;
+    },
+    {
+      &quot;col0&quot;: 28,
+      &quot;col1&quot;: 31,
+      &quot;row&quot;: 24,
+      &quot;text&quot;: &quot;＼三ﾐ&quot;
+    },
+    {
+      &quot;col0&quot;: 42,
+      &quot;col1&quot;: 55,
+      &quot;row&quot;: 24,
+      &quot;text&quot;: &quot;.ⅳiⅵ三≧=====--&quot;
+    },
+    {
+      &quot;col0&quot;: 26,
+      &quot;col1&quot;: 39,
+      &quot;row&quot;: 25,
+      &quot;text&quot;: &quot;ヽミ、＼三三≧=====-&quot;
+    },
+    {
+      &quot;col0&quot;: 40,
+      &quot;col1&quot;: 44,
+      &quot;row&quot;: 25,
+      &quot;text&quot;: &quot;.ⅳiⅵ&quot;
+    }
+  ],
+  &quot;uncertain&quot;: true,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o6" style="border-left:6px solid #b26c1a">o6 · right-side speed/effect line groups (conceptual parent)</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    582,
+    80,
+    809,
+    476
+  ],
+  &quot;canonical&quot;: &quot;effect.motion&quot;,
+  &quot;description&quot;: &quot;Conceptual parent: far-right short horizontal/angled effect-line groups plus the long bottom-right diagonal tick (7 occupied rows 4,14,21,22,23,24,25; envelope rows 4-25 = 22 bands). Each occupied row holds one bounded effect-line group; spatially separate from fist/smear rows. Depicted as motion lines, not objects. Explicit per-row parts listed in spans.&quot;,
+  &quot;label&quot;: &quot;right-side speed/effect line groups (conceptual parent)&quot;,
+  &quot;oid&quot;: &quot;o6&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    4,
+    25
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 7,
+    &quot;width_px&quot;: 227
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 66,
+      &quot;col1&quot;: 82,
+      &quot;row&quot;: 4,
+      &quot;text&quot;: &quot;辷=====--ｭ､..,,＿.&quot;
+    },
+    {
+      &quot;col0&quot;: 76,
+      &quot;col1&quot;: 84,
+      &quot;row&quot;: 14,
+      &quot;text&quot;: &quot;--=====彡&quot;
+    },
+    {
+      &quot;col0&quot;: 71,
+      &quot;col1&quot;: 78,
+      &quot;row&quot;: 21,
+      &quot;text&quot;: &quot;.x=三三三≦&quot;
+    },
+    {
+      &quot;col0&quot;: 64,
+      &quot;col1&quot;: 72,
+      &quot;row&quot;: 22,
+      &quot;text&quot;: &quot;.x===≦≦´&quot;
+    },
+    {
+      &quot;col0&quot;: 74,
+      &quot;col1&quot;: 76,
+      &quot;row&quot;: 22,
+      &quot;text&quot;: &quot;.／&quot;
+    },
+    {
+      &quot;col0&quot;: 62,
+      &quot;col1&quot;: 70,
+      &quot;row&quot;: 23,
+      &quot;text&quot;: &quot;,. --=三彡&quot;
+    },
+    {
+      &quot;col0&quot;: 76,
+      &quot;col1&quot;: 77,
+      &quot;row&quot;: 23,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;col0&quot;: 72,
+      &quot;col1&quot;: 73,
+      &quot;row&quot;: 24,
+      &quot;text&quot;: &quot;／&quot;
+    },
+    {
+      &quot;col0&quot;: 53,
+      &quot;col1&quot;: 65,
+      &quot;row&quot;: 25,
+      &quot;text&quot;: &quot;.x_.,､===≦=-&quot;
+    },
+    {
+      &quot;col0&quot;: 67,
+      &quot;col1&quot;: 74,
+      &quot;row&quot;: 25,
+      &quot;text&quot;: &quot;,x 三三≦ﾉ&quot;
+    }
+  ],
+  &quot;uncertain&quot;: false,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section><section><button data-select="o7" style="border-left:6px solid #401ab2">o7 · top-right small fragments, unidentified</button><details><summary>Exact stored fields and spans</summary><pre>{
+  &quot;bbox_px&quot;: [
+    676,
+    26,
+    716,
+    80
+  ],
+  &quot;canonical&quot;: null,
+  &quot;description&quot;: &quot;Small isolated cap/edge fragments above the effect field; too small to identify as an object. Left unresolved with alternatives rather than forced into a second hand or object.&quot;,
+  &quot;label&quot;: &quot;top-right small fragments, unidentified&quot;,
+  &quot;oid&quot;: &quot;o7&quot;,
+  &quot;part_of&quot;: null,
+  &quot;rows&quot;: [
+    1,
+    3
+  ],
+  &quot;size&quot;: {
+    &quot;rows&quot;: 3,
+    &quot;width_px&quot;: 40
+  },
+  &quot;spans&quot;: [
+    {
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 68,
+      &quot;row&quot;: 1,
+      &quot;text&quot;: &quot;/≧、&quot;
+    },
+    {
+      &quot;col0&quot;: 65,
+      &quot;col1&quot;: 66,
+      &quot;row&quot;: 2,
+      &quot;text&quot;: &quot;L&quot;
+    },
+    {
+      &quot;col0&quot;: 63,
+      &quot;col1&quot;: 64,
+      &quot;row&quot;: 3,
+      &quot;text&quot;: &quot;∧&quot;
+    }
+  ],
+  &quot;uncertain&quot;: true,
+  &quot;view&quot;: &quot;raw&quot;
+}</pre></details></section></aside></main><script>
+const groups=[...document.querySelectorAll('.object')];
+document.querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>groups.forEach(g=>{g.classList.toggle('selected',g.dataset.id===b.dataset.select);g.classList.toggle('muted',g.dataset.id!==b.dataset.select);g.style.display=''}));
+document.querySelector('#all').onclick=()=>groups.forEach(g=>{g.classList.remove('selected','muted');g.style.display=''});
+document.querySelector('#source').onclick=()=>groups.forEach(g=>g.style.display='none');
+</script>

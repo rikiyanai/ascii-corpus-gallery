@@ -1,0 +1,189 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:131",
+  "aliases": ["E #131", "resK-131", "res131"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "a60392576bd5eefca3ed22d55606b85f",
+    "index": 131,
+    "entry": "aa[131].value",
+    "page_url": "https://aahub.org/mlt/a60392576bd5eefca3ed22d55606b85f",
+    "page_name": "爆発・煙",
+    "page_path": "汎用AA/エフェクト/爆発・煙",
+    "source_file": "collections/aahub-mlt/a6/a60392576bd5eefca3ed22d55606b85f.json.gz",
+    "source_file_sha256": "0c012d511cb0ebd2239907e855159b4b7a4ad45d664d8966be3852c3ce96d60a"
+  },
+  "native": {
+    "text_sha256_of_value": "f040831edcca7f466f835d047a2663fd02444cb319cfb4d61083dcbfe2f30fea",
+    "rows": 8,
+    "codepoints": 67,
+    "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw",
+    "codepoint_count_note": "Historical native count excludes the terminal newline: 60 row codepoints plus seven separators. Exact raw value retains its terminal newline."
+  },
+  "native_sha256": "f040831edcca7f466f835d047a2663fd02444cb319cfb4d61083dcbfe2f30fea",
+  "text_sha256": "8ff71a824ff27be18b2e233db8cd2b7018aff388e08849d685f69fe565df96de",
+  "media": {
+    "png": "media/a6039257/0131.png",
+    "png_sha256": "e3dcf463290bb21e9dfd378f0620401a7e350f72ce54e595dfd40cdd761022c2",
+    "txt": "media/a6039257/0131.txt",
+    "txt_sha256": "f040831edcca7f466f835d047a2663fd02444cb319cfb4d61083dcbfe2f30fea",
+    "rows_txt": "media/a6039257/0131.rows.txt",
+    "rows_txt_sha256": "d81928a51fd0d1f3b7d7211b4bb3f1e4af6bc94d8710cff8f1096020444bc36d",
+    "glyphs": "media/a6039257/0131.glyphs.json",
+    "glyphs_sha256": "50c54688e44bea48d8f13e77dc9d4c4cb86b06a45a6ce4ac0757a9ebdce96135",
+    "operator_overlay": "media/a6039257/0131.operator-rects.png",
+    "operator_overlay_sha256": "71e03dc87ebbb90bc5d097c801638e9886e8b9cc1e5094c93769715a1493cc9a"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "native_size": {
+    "rows": 8,
+    "width_px": 106,
+    "height_px": 160,
+    "occupied_rows": [0,7],
+    "ink_bbox_px": null,
+    "ink_bbox_note": "Not measured. Object/passage bbox_px are selected advance-cell extents with 18px rows, not ink bounds or exclusive masks."
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Codex /root/review_church73_new, thread01a2ab71-caf4-7731-bc25-085dc5b8be3c; native apply_patch handwriting after native image inspection",
+    "reviewer": null,
+    "date": "2026-12-25",
+    "batch": "batch423/queue-37257",
+    "sources": [
+      "collections/aahub-mlt/a6/a60392576bd5eefca3ed22d55606b85f.json.gz#aa[131].value",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl#L1750",
+      "collections/aahub/bakuhatsu-kemuri/resK-131.render.json#caption",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/batch423/queue-37257"
+    ],
+    "crops": [],
+    "authority": "Current semantic readings are agent interpretations. Whole-entry bare yes is quoted separately; the original caption is agent evidence, not an operator instruction or proof of motion. Pending different-agent exact-hash review."
+  },
+  "inspected": {
+    "media_viewed": ["png", "operator_overlay", "legacy_png", "all_three_positive_SAM_overlays", "model_input_JPEG"],
+    "native_text_checked": true,
+    "complete_rows_checked": [0,7],
+    "geometry": "Opened only after native-handwritten INTERVALS.md; measured exactly those existing intervals. No source group/span was chosen by a script.",
+    "SAM": "All68 original metadata and all actual add_prompt records read; q00/q02/q14 overlays viewed. NPZ hashed but not decoded; no mask area, IoU or coverage measurement.",
+    "source_recovery": "Existing unmodified corpus_labelling.py render consumer, n1/start1615/subrank1c_operator_bare_verdict, after asserting exact selected identity. Recovered native PNG equals original SAM source PNG bytes.",
+    "skills": "Full applicable ASCII references read in this continuous lane; local comparisons below cite actual construction, material4.4/8, proportional15.3/15.4/15.7 and generic rounded Transfer guidance. No unviewed named foreign witness is claimed."
+  },
+  "whole_picture": {
+    "caption": "An eight-row narrow smoke-like construction, with two separated upper curved courses, a wider open turn in the middle, a lower pair of curves/slants approaching the bottom, and a tiny comma/semicolon patch at upper right.",
+    "subjects": ["twisting smoke or vapor-like motif (agent reading)"],
+    "subjects_canonical": ["effect.smoke"],
+    "view": {
+      "projection": "uncertain",
+      "framing": "Complete small standalone motif, tall and narrow, with surrounding paper and no depicted emitter or ground.",
+      "orientation": "upright in the source image; no measured flow direction",
+      "setting": null,
+      "notes": "Subpage 爆発・煙 and source section 【煙】 support the smoke context; neither supplies a calibrated view, physical simulation, original author workflow or proof of a particular vapor."
+    },
+    "medium": "Proportional Japanese AA, Saitamaar16px/18px rows/pad8.",
+    "composition": "The upper left alternates curved marks and doubles one turn. Upper right has two short slants, a right curve beside the punctuation, then another slant. A broad middle row separates a left curve/low underscore from a right ⌒) turn. Below, two courses narrow toward neighboring final cells without a demonstrated physical join.",
+    "tone": "Only r2 carries the compact ,,,; patch, three low commas followed by a taller semicolon near the upper right curve. Other interior paper is largely clear. This is qualitative local smoke-density/turn articulation, not measured concentration, a material seam or established illumination.",
+    "negative_space": "The upper courses remain separated by broad paper. A full space separates the middle underscore from the right cap. Half/full spaces also keep the lower courses apart before their adjacent final advance cells; p7 samples those exact intervals rather than treating all background as a physical hole.",
+    "lod": "One still at one source size; no LOD sequence or animation observed.",
+    "page_heading_or_caption_text": null,
+    "source_notes": "Operator L1750: yes, empty note, no rectangles. Historical agent caption describes a knot/fork and recommends moving tips; preserve that as attributed historical interpretation, not a demonstrated sequence or new operator rationale."
+  },
+  "objects": [
+    {"oid":"o1","label":"whole twisting smoke-like motif","canonical":"effect.smoke","part_of":null,"bbox_px":[24,8,98,152],"rows":[0,7],"size":{"rows":8,"width_px":74},"view":"raw","spans":[],"spans_from_parts":true,"description":"Pictorial grouping of the six visible constructions below; not six separately established physical smoke objects. Smoke versus another vapor remains a qualified reading.","uncertain":true},
+    {"oid":"o2","label":"upper left alternating curved course","canonical":null,"part_of":"o1","bbox_px":[24,8,49,80],"rows":[0,3],"size":{"rows":4,"width_px":25},"view":"raw","spans":[{"row":0,"col0":2,"col1":3,"text":"（"},{"row":1,"col0":3,"col1":4,"text":"）"},{"row":2,"col0":2,"col1":4,"text":"（（"},{"row":3,"col0":3,"col1":4,"text":"）"}],"description":"Four rows alternate bowed marks, with a doubled outward turn on r2. A visual curved course, not a proven tube or separately moving strand.","uncertain":true},
+    {"oid":"o3","label":"upper right slants and curved end","canonical":null,"part_of":"o1","bbox_px":[65,26,98,80],"rows":[1,3],"size":{"rows":3,"width_px":33},"view":"raw","spans":[{"row":1,"col0":7,"col1":9,"text":"ﾉﾉ"},{"row":2,"col0":11,"col1":12,"text":"）"},{"row":3,"col0":6,"col1":7,"text":"ﾉ"}],"description":"Two short slants over a right bowed end, followed by a lower slant. The intervening paper and neighboring punctuation are retained.","uncertain":true},
+    {"oid":"o4","label":"wider middle open turn","canonical":null,"part_of":"o1","bbox_px":[30,80,80,98],"rows":[4,4],"size":{"rows":1,"width_px":50},"view":"raw","spans":[{"row":4,"col0":2,"col1":5,"text":"（ _"},{"row":4,"col0":6,"col1":8,"text":"⌒)"}],"description":"A left curved mark and separate low underscore oppose a right convex turn. The full space between the underscore and cap prevents a claim of one continuous solid knot.","uncertain":true},
+    {"oid":"o5","label":"lower left curved course","canonical":null,"part_of":"o1","bbox_px":[40,98,57,152],"rows":[5,7],"size":{"rows":3,"width_px":17},"view":"raw","spans":[{"row":5,"col0":4,"col1":5,"text":"（"},{"row":6,"col0":4,"col1":5,"text":")"},{"row":7,"col0":4,"col1":5,"text":")"}],"description":"A fullwidth curve above two halfwidth right curves. Codepoint columns agree but their pen positions and ink shapes differ.","uncertain":true},
+    {"oid":"o6","label":"lower right inward curve and slants","canonical":null,"part_of":"o1","bbox_px":[57,98,76,152],"rows":[5,7],"size":{"rows":3,"width_px":19},"view":"raw","spans":[{"row":5,"col0":7,"col1":8,"text":"("},{"row":6,"col0":6,"col1":7,"text":"ﾉ"},{"row":7,"col0":5,"col1":6,"text":"ﾉ"}],"description":"An inward curve and two slants approach the lower left course near the last row. Pictorial approach does not prove contact, attachment or an actual narrowing event.","uncertain":true},
+    {"oid":"o7","label":"compact upper right punctuation patch","canonical":null,"part_of":"o1","bbox_px":[67,44,79,62],"rows":[2,2],"size":{"rows":1,"width_px":12},"view":"raw","spans":[{"row":2,"col0":7,"col1":11,"text":",,,;"}],"description":"Three low commas and a taller semicolon placed directly before the right curved end. Local tone/turn accent in this motif, not anatomy or separate debris objects.","uncertain":true}
+  ],
+  "passages": [
+    {
+      "pid":"p1","depicts":["o2"],"roles":[],"plan_functions":["contour","continuation"],"field_tone":[],
+      "spans":[{"row":0,"col0":2,"col1":3,"text":"（"},{"row":1,"col0":3,"col1":4,"text":"）"},{"row":2,"col0":2,"col1":4,"text":"（（"},{"row":3,"col0":3,"col1":4,"text":"）"}],
+      "bbox_px":[24,8,49,80],"size":{"rows":4,"width_px":25},"glyphs":"fullwidth （ and ） in changing row positions; doubled （（ on r2",
+      "description":"The first mark starts at30px; the next right curve at41px, doubled left curves at24/32px, then another right curve at41px. This makes an alternating bowed course rather than a straight side. glyphs-materials-tone.md §4.4 requires judging rendered endpoints, turns, gaps and neighboring rows, while proportional-sjis.md §15.3–15.4 keeps each actual advance/space mixture. rounded-constructions.md Transfer applies only as a contextual curved-feature check: no closed circle or generic sphere flank is forced onto this open smoke course. The doubled row remains a visible second curved mark, without proving two distinct physical strands.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p2","depicts":["o3"],"roles":[],"plan_functions":["contour","continuation"],"field_tone":[],
+      "spans":[{"row":1,"col0":7,"col1":9,"text":"ﾉﾉ"},{"row":2,"col0":11,"col1":12,"text":"）"},{"row":3,"col0":6,"col1":7,"text":"ﾉ"}],
+      "bbox_px":[65,26,98,80],"size":{"rows":3,"width_px":33},"glyphs":"ﾉﾉ above ） beside ,,,; and a lower ﾉ",
+      "description":"The two upper slants start82/90px, the right bowed end79px on the next row, then the lower slant65px. They organize an upper right curved course across interruptions, with p6 tone tucked before the bowed end. Explicitly shares p1's §4.4/proportional §15.3–15.4 whole-course ink/spacing comparison; proximity is not certified ink contact. The still supplies different glyphs on neighboring rows, not a tested tip-swap animation, airflow direction or a literal fork joint.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p3","depicts":["o4"],"roles":[],"plan_functions":["contour"],"field_tone":[],
+      "spans":[{"row":4,"col0":2,"col1":5,"text":"（ _"},{"row":4,"col0":6,"col1":8,"text":"⌒)"}],
+      "bbox_px":[30,80,80,98],"size":{"rows":1,"width_px":50},"glyphs":"（, separated low _, full-space interruption, high ⌒ and )",
+      "description":"The left curved mark starts30px, underscore43px, cap59px and halfwidth )75px. Their vertical ink positions make a wider middle turn: a low bar and high convex cap are not interchangeable flat strokes. glyphs-materials-tone.md §4.4's in-box position and required connection/separation checks, together with proportional §15.4, support retaining the full-space interruption48–59px. The old caption's knot is an interpretation; no closed solid junction, rim/shoulder role or physical branching mechanism is established here.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p4","depicts":["o5"],"roles":[],"plan_functions":["contour","continuation"],"field_tone":[],
+      "spans":[{"row":5,"col0":4,"col1":5,"text":"（"},{"row":6,"col0":4,"col1":5,"text":")"},{"row":7,"col0":4,"col1":5,"text":")"}],
+      "bbox_px":[40,98,57,152],"size":{"rows":3,"width_px":17},"glyphs":"fullwidth （ followed by halfwidth ) on two rows",
+      "description":"Although these have the same codepoint column, the fullwidth curve begins40px and the two later halfwidth curves52px. Their different orientation and proportional offsets articulate the lower left waviness. Explicitly shares p1's material §4.4/proportional §15.3–15.4 local-fit comparison. The doubled halfwidth curves are actual curved marks, not generic upright strokes or proof of a round solid's reusable flank recipe. The lower right passage p5 and selected paper p7 supply their context.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p5","depicts":["o6"],"roles":[],"plan_functions":["contour","continuation"],"field_tone":[],
+      "spans":[{"row":5,"col0":7,"col1":8,"text":"("},{"row":6,"col0":6,"col1":7,"text":"ﾉ"},{"row":7,"col0":5,"col1":6,"text":"ﾉ"}],
+      "bbox_px":[57,98,76,152],"size":{"rows":3,"width_px":19},"glyphs":"( then ﾉ and a left-shifted ﾉ",
+      "description":"The inward curve starts64px, the next slant68px, then the final slant57px. Only the two slants step left; the complete three-row course is not a uniform shift. Alongside p4 this brings the final two advance cells together at57px, after larger paper intervals above. glyphs-materials-tone.md §4.4 checks endpoint direction and separation in place, and proportional §15.3–15.4 requires these unequal offsets rather than a monospaced column rule. Adjacent cells alone do not establish actual ink contact or a physical join. No pinching animation or source emitter is observed.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p6","depicts":["o7","o1"],"roles":[],"plan_functions":["bounded_tone"],"field_tone":["bounded_tone","stipple_dots"],
+      "spans":[{"row":2,"col0":7,"col1":11,"text":",,,;"}],
+      "bbox_px":[67,44,79,62],"size":{"rows":1,"width_px":12},"glyphs":"three low commas followed by a taller semicolon, immediately before ）",
+      "description":"A compact low-mark run ends against p2's bowed right end while broad paper separates it from p1. Under glyphs-materials-tone.md §8's reading/organization/owner test: a local smoke-density or turn accent, organized as one four-glyph patch, owned by this smoke-like motif. proportional-sjis.md §15.7.2–15.7.3 allows such a contextual open-ended tone treatment without demanding a closed outline. The taller semicolon adds a high mark as well as a low one; the commas remain low. No measured concentration, light direction, tone_mid/fringe, material boundary or mark-removal result is inferred.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    },
+    {
+      "pid":"p7","depicts":["o1"],"roles":["opening_paper_gap"],"plan_functions":["protected_negative_space"],"field_tone":[],
+      "spans":[{"row":2,"col0":4,"col1":7,"text":"　　 "},{"row":4,"col0":5,"col1":6,"text":"　"},{"row":5,"col0":5,"col1":7,"text":" 　"},{"row":6,"col0":5,"col1":6,"text":"　"}],
+      "bbox_px":[40,44,68,134],"size":{"rows":5,"width_px":28},"glyphs":"selected fullwidth/halfwidth paper intervals between curves, underscore, cap and lower sides",
+      "description":"Samples retain the upper-course separation40–67px on r2, middle low-bar/cap separation48–59px on r4, then lower spaces48–64px on r5 and57–68px on r6. Art-construction.md §2.1 selects positive marks and protected negative shapes together; glyphs-materials-tone.md §4.4 and proportional-sjis.md §15.4 require preserving exact neighboring ink/spacing. These spaces separate the particular curved constructions; they are not exhaustive background coverage, unused packing area or demonstrated holes in solid material. No filling/removal experiment was run.",
+      "operator_rect":null,"operator_context_refs":[],"uncertain":true
+    }
+  ],
+  "operator_links": [
+    {"ref":"L1750:note","event_line":1750,"verbatim":"","verdict":"yes","kind":"retained","rects":[],"callout":"bakuhatsu explosion","section":"【煙】","at":"2026-10-09T15:30:33.302Z","scope":"Whole entry only. Empty note, no rectangles or passage-specific rationale.","covered_objects":[],"covered_passages":[],"context_passages":[],"interpretation":"Bare retention does not supply an unrecorded glyph recipe, a branching animation or operator-authored reason for this tone patch."}
+  ],
+  "original_agent_evidence": {
+    "record_id": "aahub-render-captions:bakuhatsu-kemuri/resK-131",
+    "locator": "collections/aahub/bakuhatsu-kemuri/resK-131.render.json#caption",
+    "source_sha256": "f0bd0670259490259e10f86efa5f9716789563958c2a3b1d9224e09bb7af9d62",
+    "authority": "agent_caption",
+    "verbatim": "The plume starts as a single twisted column of paired brackets, gathers into a small knot ('_ ⌒') at mid-height, then forks into two strands that drift apart, the left one wavy and plain, the right one curling ('ﾉﾉ') with a little ',,,;' density. That fork is what makes it read as natural smoke rather than a ribbon. For True FF, tall thin smoke columns should fork into two strands of different character after a knot about half-way up.",
+    "current_comparison": "The still supports different upper courses, a wider middle turn, a narrow lower pair and localized punctuation. No time sequence, actual drift, fork mechanism, emitter or tested glyph swap is established. Its pipeline_changes motion recommendations remain attributed historical advice."
+  },
+  "relations": [
+    {"a":"o2","rel":"part_of","b":"o1"},
+    {"a":"o3","rel":"part_of","b":"o1"},
+    {"a":"o4","rel":"part_of","b":"o1"},
+    {"a":"o5","rel":"part_of","b":"o1"},
+    {"a":"o6","rel":"part_of","b":"o1"},
+    {"a":"o7","rel":"part_of","b":"o1"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Smoke versus another vapor, physical emitter and exact flow direction.",
+    "Pictorial curved courses do not establish separate physical strands or a literal solid knot/fork.",
+    "Adjacent final advance cells do not certify ink contact or physical attachment.",
+    "Punctuation reading is qualitative local density/turn articulation, not measured concentration, material or illumination.",
+    "No artist process, LOD series, motion, removal/substitution test or renderer acceptance follows from this still."
+  ],
+  "review": {"status":"pending_independent_review","reviewer":null,"note":"Different reviewer must inspect full exact candidate, all original evidence/SAM/rows/skills and fresh hash-bound boxes. No self-approval or canonical integration."}
+}
