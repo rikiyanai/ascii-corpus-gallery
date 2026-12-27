@@ -1,0 +1,30 @@
+{
+  "request_id": "req-20261225-sam-sonnet-01-next06-attempt02-binding01",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:3",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-01-next06/annotation.json",
+  "annotation_sha256": "c22d0b17a92e5992d8c7d9c782e98f64cb27f7ca952765810466644896af3d21",
+  "author": "Claude Sonnet",
+  "author_session_id": "1ca09b52-8fd1-4313-ab7f-663f364bdedb",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex root adjudication; original independent report retained",
+  "reviewed_at": "2026-12-25",
+  "supersedes_request_id": "req-20261225-sam-sonnet-01-next06-attempt02",
+  "original_review": {
+    "decision_path": "docs/corpus-labelling-review-20261207/codex-outbox/req-20261225-sam-sonnet-01-next06-attempt02.json",
+    "decision_sha256": "f73763f74ec509bf3571f49b91ac3e9478aa694ca52683d587b2ea6264039c95",
+    "scope": "The original full-field independent review, root personal visual review, actual production findings, source boundaries and limits remain authoritative. This new packet only supplies omitted native-image binding fields for exactly identical annotation, image and boxed HTML bytes."
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0003.png",
+    "native_image_sha256": "f63f2e5fa09689017bf22f6d2ff5b56e92e47ab9b0e1c14bfe8af13207e77967",
+    "scope": "Full native image personally opened in the original exact-hash review. Current primary annotation/native hashes reverified. This packet does not claim a new second full image/log/skill review or any author integration ACK."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next06-attempt02-binding01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next06-attempt02-binding01/boxed-view.html",
+    "boxed_view_sha256": "da5114833114fb5f0d9b594ccd1ed0f8165aa3331b88d654df0a48a6e7ad4d4c"
+  },
+  "metadata_correction": "Historical packets remain immutable. New snapshot must hardlink frozen original packet files and verify all hashes before integration. No semantic label, span or image changed; all original review evidence is retained by its exact decision SHA.",
+  "limits": "All original limitations and historical rejections remain binding. Original-session new decision Read and genuine unchanged guarded one-piece integration are required. No guard receipt or merge is invented. Changed annotation/image bytes require fresh review."
+}

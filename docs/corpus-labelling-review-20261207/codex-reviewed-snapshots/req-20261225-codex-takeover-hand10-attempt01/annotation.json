@@ -1,0 +1,311 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:10",
+  "aliases": ["resK-10", "res10"],
+  "locator": {
+    "collection": "aahub-mlt", "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1", "index": 10,
+    "entry": "aa[10].value", "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "page_name": "手・腕03（攻撃・技・負傷・特殊な手）", "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+    "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+    "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+  },
+  "native": {
+    "text_sha256_of_value": "cec8714ce3e507bb88d85251f049cffcdc6475c4cff6b7c951f5db1e69d13b09",
+    "rows": 15, "codepoints": 443, "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0}, "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "cec8714ce3e507bb88d85251f049cffcdc6475c4cff6b7c951f5db1e69d13b09",
+  "text_sha256": "540352c60413f4262a68bf98bbfb6b65d74550daf795508291dafd4a831493d3",
+  "text_sha256_note": "The raw value and terminal-newline-stripped audit text have distinct recorded hashes; 443 is the corpus codepoint count without the final newline.",
+  "media": {
+    "png": "media/d0b4ab5a/0010.png", "png_sha256": "f3073f0346042a58302371952a8209e24d6d40d82749e6ca8446d8b3eca11dec",
+    "txt": "media/d0b4ab5a/0010.txt", "txt_sha256": "cec8714ce3e507bb88d85251f049cffcdc6475c4cff6b7c951f5db1e69d13b09",
+    "rows_txt": "media/d0b4ab5a/0010.rows.txt", "rows_txt_sha256": "983071f9b1d2030637c3e316b9bf63c7b4252c63f0daf51516f14fbf1930fafe",
+    "glyphs": "media/d0b4ab5a/0010.glyphs.json", "glyphs_sha256": "505cf571c21325b9e12b6141dd35dcbef226b3e2e4b716a74a7697e892a107d7",
+    "operator_overlay": "media/d0b4ab5a/0010.operator-rects.png", "operator_overlay_sha256": "c8fdd40122b7498b28f1431730897f38d2e260c133dcb436bc24d8f0584b42c5"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf", "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16, "line_px": 18, "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen", "y": "PAD + row*LINE + 1, anchor la", "ink": "#111 on white"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation", "annotator": "Codex agent /root/review_sonnet_120_132", "date": "2026-12-25",
+    "codex_thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/24/rollout-2026-12-24T19-28-59-01a2aa99-da01-7fe0-b390-f72123408781.jsonl",
+    "batch": "Codex takeover of batch450/queue-37914, new hand10 folder",
+    "reviewer": null,
+    "sources": [
+      "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0010.png",
+      "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0010.txt",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl#L2956",
+      "src:aahub-render-captions:te-ude-03/resK-10",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/sonnet-haiku-02-next10/original-reconciliation.json"
+    ],
+    "prior_author": {
+      "model": "claude-sonnet-5-6", "session_id": "302bff75-a559-42e1-bd50-2bee51f1bf70", "job": "sonnet-haiku-02-next10",
+      "status": "Interrupted by operator stop; no annotation.json, sam-corrections.json or HANDOFF.md had been produced.",
+      "retained_input": "Its manually written INTERVALS.md, SHA edda95dc092297f1d62ec99f63f7c48760ad5af50a2170995cef96d8acc6bfda, supplied the interval leads and inherited endpoint table. Codex personally read and retained these existing choices after full native/raw inspection; they are not claimed as originally Codex-selected before geometry.",
+      "preserved_log_sha256": "a04c6c512cb28ee8bba1151cd40df08577b02176339b4c605e3123f8ad100b72"
+    },
+    "authority": "Current object and passage meanings are Codex interpretations. L2956 supplies whole-entry yes and good tags but no note or rectangle explanation. The resK-10 caption is separately attributed agent evidence, not operator anatomy or an artist-process record."
+  },
+  "inspected": {
+    "media_viewed": ["full_native_png", "operator_overlay", "all_raw_rows", "full_txt", "legacy_resK10_png_and_txt", "original_reconciliation", "physical_operator_L2956", "original_agent_caption", "SAM_q01_metadata_and_overlay", "all66_query_metadata", "prior_partial_INTERVALS_including_endpoint_table", "existing_glyph_geometry_for_adopted_intervals"],
+    "native_text_checked": true, "crops": [],
+    "limits": "No edited art variant, mask decoding, removal experiment or animation was performed. Native glyphs and source text are unchanged."
+  },
+  "native_size": {
+    "rows": 15, "width_px": 326, "height_px": 286, "occupied_rows": [0,14],
+    "ink_bbox_px": null, "ink_bbox_note": "Raster ink extent is unmeasured.",
+    "nonspace_advance_bbox_px": [8,8,318,278],
+    "nonspace_advance_bbox_note": "Union of nonspace glyph advance cells in 18px row bands; not a measured ink box. All object and passage bbox_px values below have this cell-extent meaning; the paper-only p16 uses its selected space cells."
+  },
+  "whole_picture": {
+    "caption": "A foreshortened clenched hand with an attached arm-like continuation, surrounded by radiating action strokes. Small curved and box-like finger-end courses sit inside the upper outline; a separate curl crosses the lower front. A narrow punctuation band follows an inner return, and a second dotted strip lies among the lower flaring strokes. Much of the hand stays open paper. Small periods at the left margin have no settled depictive role.",
+    "subjects": ["clenched hand seen end-on", "curled finger-end courses and front thumb-like curl", "attached arm/wrist-like continuations", "radiating action strokes", "narrow punctuation tone and isolated margin marks"],
+    "subjects_canonical": ["human.hand", "human.arm", "effect.motion"],
+    "view": {
+      "projection": "foreshortened front of a fist, with an arm receding toward the lower/right frame (interpretation)",
+      "framing": "One large hand/arm construction, cropped at the bottom, with peripheral strokes reaching the image margins.",
+      "orientation": "The finger-end surfaces face the viewer. Individual digit identities and handedness are not established.",
+      "setting": "Open paper background; no target, second person, ground or lettering is drawn. The recorded section is 【格闘・破壊】. The SAM source heading is null.",
+      "notes": "The action read is static. It does not establish a movement trajectory, actual impact or camera motion."
+    },
+    "medium": "Proportional Japanese AA, Saitamaar16px. Review raster uses18px rows; legacy original uses17px rows, so its vertical bounds are not transferred.",
+    "composition": "A rounded central mass is articulated by outer courses, inner curled ends and the crossing front curl, rather than outline alone. Lower down-right strokes extend the gesture; the exact wrist limit and the division between trailing arm strokes and effects are uncertain. Peripheral slash and shallow punctuation courses radiate around the central mass.",
+    "tone": "The alternating : and . marks are concentrated beside inner return strokes and in the lower flaring strip, while broad neighbouring paper stays empty. They are read as local shade/turn cues; no material or light direction is measured.",
+    "negative_space": "Paper inside the curved ends, around the front curl and across the broad right face keeps the constructions apart. P16 samples two of those paper bands; it is neither a through-hole nor exhaustive blank-space coverage.",
+    "lod": "One still only; no scale or motion series.",
+    "page_heading_or_caption_text": null,
+    "source_notes": "The whole-entry yes has empty note and no rectangles. All eight exported principle tags and example are good, without a glyph-specific rationale. The agent caption's finger counts and engine prescriptions remain historical interpretation, not operator labels or demonstrated artist method."
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "foreshortened fist with attached lower arm-like courses", "canonical": "human.hand", "part_of": null,
+      "bbox_px": [19,26,225,278], "rows": [1,14], "size": {"rows":14,"width_px":206}, "view":"raw",
+      "spans": [
+        {"row":1,"col0":9,"col1":10,"text":"＿"},
+        {"row":2,"col0":6,"col1":15,"text":"／― ､`ア~￣＼"},
+        {"row":3,"col0":5,"col1":6,"text":"/"},
+        {"row":3,"col0":20,"col1":23,"text":"`ｰ､"},
+        {"row":3,"col0":10,"col1":13,"text":"ﾍ|."},
+        {"row":3,"col0":14,"col1":19,"text":"___　,"},
+        {"row":4,"col0":6,"col1":10,"text":"／⌒ヽ|"},
+        {"row":4,"col0":11,"col1":18,"text":"{＿_} }ノ"},
+        {"row":5,"col0":7,"col1":8,"text":"＿"},
+        {"row":5,"col0":9,"col1":13,"text":"ゝ―彳."},
+        {"row":4,"col0":4,"col1":5,"text":"∥"},
+        {"row":5,"col0":3,"col1":5,"text":"／／"},
+        {"row":6,"col0":2,"col1":3,"text":"/"},
+        {"row":7,"col0":2,"col1":3,"text":"{"},
+        {"row":8,"col0":2,"col1":3,"text":"{"},
+        {"row":9,"col0":1,"col1":2,"text":"∧"},
+        {"row":10,"col0":3,"col1":5,"text":"∧."},
+        {"row":11,"col0":5,"col1":8,"text":"` ､"},
+        {"row":4,"col0":20,"col1":21,"text":"∨"},
+        {"row":5,"col0":17,"col1":18,"text":"∨"},
+        {"row":6,"col0":28,"col1":30,"text":"'/"},
+        {"row":7,"col0":24,"col1":26,"text":"}!"},
+        {"row":8,"col0":23,"col1":25,"text":"}l"},
+        {"row":9,"col0":25,"col1":26,"text":"∥"},
+        {"row":10,"col0":20,"col1":21,"text":"八"},
+        {"row":6,"col0":4,"col1":9,"text":"′‐''~"},
+        {"row":7,"col0":10,"col1":12,"text":"}!"},
+        {"row":8,"col0":6,"col1":11,"text":"こ＞<⌒´"},
+        {"row":9,"col0":9,"col1":11,"text":"厂~"},
+        {"row":10,"col0":8,"col1":9,"text":"／"},
+        {"row":6,"col0":12,"col1":22,"text":"ヾ:.:.:.}:."},
+        {"row":7,"col0":15,"col1":18,"text":"∨:."},
+        {"row":8,"col0":12,"col1":16,"text":"ノ:､."},
+        {"row":9,"col0":11,"col1":14,"text":"}:."},
+        {"row":10,"col0":11,"col1":13,"text":"/:"},
+        {"row":9,"col0":16,"col1":22,"text":"~ ‐ _."},
+        {"row":11,"col0":20,"col1":25,"text":"／:.　＼"},
+        {"row":12,"col0":14,"col1":29,"text":",, イ:.:.:.:.:.＼"},
+        {"row":12,"col0":5,"col1":6,"text":"＼"},
+        {"row":13,"col0":8,"col1":10,"text":".＼"},
+        {"row":14,"col0":13,"col1":14,"text":"＼"},
+        {"row":13,"col0":15,"col1":16,"text":"､"},
+        {"row":14,"col0":18,"col1":19,"text":"＼"}
+      ],
+      "description":"The central hand construction and the courses continuing below it. No exact wrist cut is invented; trailing arm/effect ownership remains qualified in p8/p9.", "uncertain":true
+    },
+    {
+      "oid":"o2", "label":"upper curled finger-end courses, specific digits unassigned", "canonical":"human.hand.finger", "part_of":"o1",
+      "bbox_px":[67,62,169,116], "rows":[3,5], "size":{"rows":3,"width_px":102}, "view":"raw",
+      "spans":[
+        {"row":3,"col0":10,"col1":13,"text":"ﾍ|."}, {"row":3,"col0":14,"col1":19,"text":"___　,"},
+        {"row":4,"col0":6,"col1":10,"text":"／⌒ヽ|"}, {"row":4,"col0":11,"col1":18,"text":"{＿_} }ノ"},
+        {"row":5,"col0":7,"col1":8,"text":"＿"}, {"row":5,"col0":9,"col1":13,"text":"ゝ―彳."}
+      ],
+      "description":"Adjacent curved, braced and flat-return shapes inside the fist. They support curled finger-end faces; this does not locate every finger, identify a nail, or establish the historical caption's exact digit count.", "uncertain":true
+    },
+    {
+      "oid":"o3", "label":"crossing front curl, thumb-like reading", "canonical":"human.hand.finger", "part_of":"o1",
+      "bbox_px":[43,116,117,206], "rows":[6,10], "size":{"rows":5,"width_px":74}, "view":"raw",
+      "spans":[
+        {"row":6,"col0":4,"col1":9,"text":"′‐''~"}, {"row":7,"col0":10,"col1":12,"text":"}!"},
+        {"row":8,"col0":6,"col1":11,"text":"こ＞<⌒´"}, {"row":9,"col0":9,"col1":11,"text":"厂~"},
+        {"row":10,"col0":8,"col1":9,"text":"／"}
+      ],
+      "description":"A curl crosses the lower front beneath the upper finger-end courses. Thumb is a plausible reading supported by the whole fist context and separately suggested by the agent caption; the selected strokes do not independently establish digit anatomy. This is not a nose.", "uncertain":true
+    },
+    {
+      "oid":"o4", "label":"peripheral radiating action strokes", "canonical":"effect.motion", "part_of":null,
+      "bbox_px":[8,8,318,278], "rows":[0,14], "size":{"rows":15,"width_px":310}, "view":"raw",
+      "spans":[
+        {"row":0,"col0":19,"col1":21,"text":"//"}, {"row":0,"col0":26,"col1":28,"text":"／／"},
+        {"row":1,"col0":18,"col1":19,"text":"/"}, {"row":1,"col0":22,"col1":24,"text":"／／"},
+        {"row":2,"col0":19,"col1":20,"text":"／"},
+        {"row":1,"col0":1,"col1":3,"text":"＼."}, {"row":2,"col0":1,"col1":2,"text":"＼"}, {"row":3,"col0":1,"col1":2,"text":","},
+        {"row":3,"col0":33,"col1":38,"text":"_ - ~"}, {"row":4,"col0":26,"col1":31,"text":"_ - ~"},
+        {"row":5,"col0":21,"col1":22,"text":"’"}, {"row":6,"col0":32,"col1":33,"text":"′"},
+        {"row":7,"col0":32,"col1":35,"text":"‐――"}, {"row":8,"col0":36,"col1":37,"text":"￣"},
+        {"row":9,"col0":28,"col1":29,"text":"´"},
+        {"row":12,"col0":30,"col1":34,"text":"｀''＜"}, {"row":13,"col0":28,"col1":33,"text":"｀`～､、"},
+        {"row":12,"col0":0,"col1":1,"text":"／"}, {"row":13,"col0":2,"col1":6,"text":"′ 　/"},
+        {"row":14,"col0":4,"col1":6,"text":"//"}
+      ],
+      "description":"Separated slant and shallow punctuation courses around the fist imply action. The wide bbox encloses the hand as well as the selected peripheral marks; it is a union extent, not a filled effect region. No actual speed or motion series is supplied.", "uncertain":false
+    },
+    {
+      "oid":"o5", "label":"left-margin period marks, purpose unresolved", "canonical":null, "part_of":null,
+      "bbox_px":[8,26,11,278], "rows":[1,14], "size":{"rows":14,"width_px":3}, "view":"raw",
+      "spans":[
+        {"row":1,"col0":0,"col1":1,"text":"."}, {"row":2,"col0":0,"col1":1,"text":"."},
+        {"row":5,"col0":0,"col1":1,"text":"."}, {"row":10,"col0":0,"col1":1,"text":"."},
+        {"row":11,"col0":0,"col1":1,"text":"."}, {"row":13,"col0":0,"col1":1,"text":"."}, {"row":14,"col0":0,"col1":1,"text":"."}
+      ],
+      "description":"The periods are present in the actual source and raster. A positioning/conventional margin function is possible, but neither that purpose nor a depicted particle/tone function is established. They are retained rather than silently discarded.", "uncertain":true
+    }
+  ],
+  "passages":[
+    {
+      "pid":"p1", "depicts":["o1"], "roles":["rim_cap","shoulder"], "plan_functions":["contour","silhouette"], "field_tone":[],
+      "spans":[{"row":1,"col0":9,"col1":10,"text":"＿"},{"row":2,"col0":6,"col1":15,"text":"／― ､`ア~￣＼"},{"row":3,"col0":5,"col1":6,"text":"/"},{"row":3,"col0":20,"col1":23,"text":"`ｰ､"}],
+      "bbox_px":[49,26,187,80], "size":{"rows":3,"width_px":138}, "glyphs":"＿ / ／― ､`ア~￣＼ / / and `ｰ､",
+      "description":"The high isolated ＿ and the longer mixed cap below give the upper hand an uneven rounded crest; ／ and / take its left shoulder down, while ＼ and `ｰ､ turn the right. The cap includes a notch between its two upper courses, not one smooth semicircle. Compare glyphs-materials-tone.md §4.4 endpoint/turn checks across adjacent rows, and proportional-sjis.md §15.5 shoulders: the actual short horizontals, partial marks and slants cooperate rather than substituting one arch stamp.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p2", "depicts":["o2","o1"], "roles":["rim_cap","return_base"], "plan_functions":["contour","crease_fold","protected_negative_space"], "field_tone":[],
+      "spans":[{"row":3,"col0":10,"col1":13,"text":"ﾍ|."},{"row":3,"col0":14,"col1":19,"text":"___　,"},{"row":4,"col0":6,"col1":10,"text":"／⌒ヽ|"},{"row":4,"col0":11,"col1":18,"text":"{＿_} }ノ"},{"row":5,"col0":7,"col1":8,"text":"＿"},{"row":5,"col0":9,"col1":13,"text":"ゝ―彳."}],
+      "bbox_px":[67,62,169,116], "size":{"rows":3,"width_px":102}, "glyphs":"ﾍ|. ___ , / ／⌒ヽ| {＿_} }ノ / ＿ ゝ―彳.",
+      "description":"／⌒ヽ supplies a rounded cap at the left of the inner group; ___ above {＿_} gives a small flat-ended enclosed face beside it, and }ノ plus ゝ―彳 turn back under the group. Paper remains inside and between these small end-face readings. Compare structural-line-selection.md's Gestalt grouping and glyphs-materials-tone.md §4.4: closure is supplied by these local cap/side/return relationships, not by a bbox. Which fingers and whether an individual cue is nail or crease remain open.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p3", "depicts":["o1"], "roles":["flank"], "plan_functions":["contour","silhouette","continuation"], "field_tone":[],
+      "spans":[{"row":4,"col0":4,"col1":5,"text":"∥"},{"row":5,"col0":3,"col1":5,"text":"／／"},{"row":6,"col0":2,"col1":3,"text":"/"},{"row":7,"col0":2,"col1":3,"text":"{"},{"row":8,"col0":2,"col1":3,"text":"{"},{"row":9,"col0":1,"col1":2,"text":"∧"},{"row":10,"col0":3,"col1":5,"text":"∧."},{"row":11,"col0":5,"col1":8,"text":"` ､"}],
+      "bbox_px":[19,80,65,224], "size":{"rows":8,"width_px":46}, "glyphs":"∥ ／／ / { { ∧ ∧. ` ､",
+      "description":"The left edge changes from the paired bar to diagonal strokes, two braced middle rows and then angular lower turns. The doubled ／ on row5 strengthens that short shoulder; it is not a row-by-row vertical fill around a circle. The lower ` ､ leads toward p9. Compare glyphs-materials-tone.md §4.4 for the whole changing flank and its neighbouring turns; the glyph class alone does not describe its contour contribution.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p4", "depicts":["o1"], "roles":["flank","shoulder"], "plan_functions":["contour","silhouette","continuation"], "field_tone":[],
+      "spans":[{"row":4,"col0":20,"col1":21,"text":"∨"},{"row":5,"col0":17,"col1":18,"text":"∨"},{"row":6,"col0":28,"col1":30,"text":"'/"},{"row":7,"col0":24,"col1":26,"text":"}!"},{"row":8,"col0":23,"col1":25,"text":"}l"},{"row":9,"col0":25,"col1":26,"text":"∥"},{"row":10,"col0":20,"col1":21,"text":"八"}],
+      "bbox_px":[185,80,213,206], "size":{"rows":7,"width_px":28}, "glyphs":"∨ ∨ '/ }! }l ∥ 八",
+      "description":"Two v-shaped corners step outward, then partial near-vertical spellings }!, }l and ∥ keep a narrow outside course before 八 opens at the lower end. The source uses the narrow Latin l as a stroke, not lettering. Compare glyphs-materials-tone.md §4.6 near-vertical partial ink and proportional-sjis.md §15.6 letters as shapes. The lower 八 is shared context with p8; that alone supplies no split-ink or physical-junction claim.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p5", "depicts":["o3","o1"], "roles":["fold_crease","return_base"], "plan_functions":["contour","crease_fold","protected_negative_space"], "field_tone":[],
+      "spans":[{"row":6,"col0":4,"col1":9,"text":"′‐''~"},{"row":7,"col0":10,"col1":12,"text":"}!"},{"row":8,"col0":6,"col1":11,"text":"こ＞<⌒´"},{"row":9,"col0":9,"col1":11,"text":"厂~"},{"row":10,"col0":8,"col1":9,"text":"／"}],
+      "bbox_px":[43,116,117,206], "size":{"rows":5,"width_px":74}, "glyphs":"′‐''~ }! こ＞<⌒´ 厂~ ／",
+      "description":"The wide crossing curl こ＞<⌒´ and the angular 厂~ below provide a folded front lobe, while the shorter marks above leave open face paper instead of boxing every crease. Thumb-like is an interpretation, not a transferred digit identity. Compare art-construction.md §2.2 selected interior strokes and §2.1 protected negative shapes: the long curl and its surrounding open area work together. SAM's nose box covers only part of this course.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p6", "depicts":["o1"], "roles":["tone_core","tone_fringe","fold_crease"], "plan_functions":["bounded_tone","shade","crease_fold"], "field_tone":["bounded_tone"],
+      "spans":[{"row":6,"col0":12,"col1":22,"text":"ヾ:.:.:.}:."},{"row":7,"col0":15,"col1":18,"text":"∨:."},{"row":8,"col0":12,"col1":16,"text":"ノ:､."},{"row":9,"col0":11,"col1":14,"text":"}:."},{"row":10,"col0":11,"col1":13,"text":"/:"}],
+      "bbox_px":[107,116,147,206], "size":{"rows":5,"width_px":40}, "glyphs":"ヾ : . } ∨ ノ ､ /",
+      "description":"Reading: a narrow shade/turn band beside the folded front forms. Organization: alternating : and . on row6, then shorter punctuation tails beside ∨, ノ, } and / down the next four rows; broad paper stays on either side. Owner: o1. Compare glyphs-materials-tone.md §8 reading/organization/owner and proportional-sjis.md §15.7.3 bounded transitions. This is local tone attached to returns, not a material seam, measured lighting or a performed removal test.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p7", "depicts":["o1"], "roles":["fold_crease"], "plan_functions":["crease_fold","continuation"], "field_tone":[],
+      "spans":[{"row":9,"col0":16,"col1":22,"text":"~ ‐ _."}],
+      "bbox_px":[143,170,176,188], "size":{"rows":1,"width_px":33}, "glyphs":"~ ‐ _ .",
+      "description":"The high ~, middle ‐ and low _. make a shallow descending broken course on the open right face. It supplies a lower edge or crease cue without enclosing that whole face. Compare the changing in-cell altitudes of shallow steps in glyphs-materials-tone.md §4.4; this is a different spelling, not the literal plated _.-´ sequence. The physical feature remains uncertain.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p8", "depicts":["o1"], "roles":["flank"], "plan_functions":["contour","continuation","bounded_tone","gesture"], "field_tone":["bounded_tone"],
+      "spans":[{"row":10,"col0":20,"col1":21,"text":"八"},{"row":11,"col0":20,"col1":25,"text":"／:.　＼"},{"row":12,"col0":14,"col1":29,"text":",, イ:.:.:.:.:.＼"}],
+      "bbox_px":[148,188,225,242], "size":{"rows":3,"width_px":77}, "glyphs":"八 / ／:. ＼ / ,, イ:.:.:.:.:.＼",
+      "description":"The lower 八 spreads into slants and a dotted strip on the following rows, carrying the gesture toward the arm/wrist area. Reading: a shaded turning strip; organization: alternating :./small tails between longer boundary cues and neighbouring paper; owner: o1. Compare glyphs-materials-tone.md §8 and §4.4 adjacent-row construction. A cuff, sleeve material, muscle or physical intersection is not established by these marks.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p9", "depicts":["o1"], "roles":["flank"], "plan_functions":["contour","continuation","gesture"], "field_tone":[],
+      "spans":[{"row":11,"col0":5,"col1":8,"text":"` ､"},{"row":12,"col0":5,"col1":6,"text":"＼"},{"row":13,"col0":8,"col1":10,"text":".＼"},{"row":14,"col0":13,"col1":14,"text":"＼"},{"row":13,"col0":15,"col1":16,"text":"､"},{"row":14,"col0":18,"col1":19,"text":"＼"}],
+      "bbox_px":[43,206,177,278], "size":{"rows":4,"width_px":134}, "glyphs":"` ､ ＼ .＼ ＼ / ､ ＼",
+      "description":"The first down-right chain continues the lower turn of p3: ＼ starts at x62,81,101 on rows12–14. The second comma/slash cue is separate. Compare sparse-line-rules.md §2's repeated slash plus per-row shift with the first chain's roughly19–20px starts on18px rows; this is an observed approximate continuation, not a claim of an exact straight joined stroke or the artist's method. Arm continuation versus trailing action stroke is not fully settled, and no wrist cut is imposed.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p10", "depicts":["o4"], "roles":["effect_line"], "plan_functions":["gesture","continuation"], "field_tone":[],
+      "spans":[{"row":0,"col0":19,"col1":21,"text":"//"},{"row":0,"col0":26,"col1":28,"text":"／／"},{"row":1,"col0":18,"col1":19,"text":"/"},{"row":1,"col0":22,"col1":24,"text":"／／"},{"row":2,"col0":19,"col1":20,"text":"／"}],
+      "bbox_px":[181,8,266,62], "size":{"rows":3,"width_px":85}, "glyphs":"// ／／ / ／／ ／",
+      "description":"Separate full/half slash courses lean toward the central action. The outer fullwidth starts234→217→201px over three rows, a roughly16–17px left step; the extra slash beside it and the halfwidth course remain separate marks. Compare sparse-line-rules.md §2 repeated-unit shifts and art-construction.md §2.1 scene-scale gesture. This is static action notation, not observed motion.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p11", "depicts":["o4"], "roles":["effect_line"], "plan_functions":["gesture"], "field_tone":[],
+      "spans":[{"row":1,"col0":1,"col1":3,"text":"＼."},{"row":2,"col0":1,"col1":2,"text":"＼"},{"row":3,"col0":1,"col1":2,"text":","}],
+      "bbox_px":[11,26,30,80], "size":{"rows":3,"width_px":19}, "glyphs":"＼. ＼ ,",
+      "description":"Two peripheral diagonal marks and a small low comma balance the upper-left side of the radial composition. They are spaced accents, not one continuous edge of the hand. Compare art-construction.md §2.1 gesture/accent hierarchy and glyphs-materials-tone.md §8: isolated organization, peripheral action reading, owner o4. No single dot is promoted to a separate physical object.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p12", "depicts":["o4"], "roles":["effect_line"], "plan_functions":["gesture","continuation"], "field_tone":[],
+      "spans":[{"row":3,"col0":33,"col1":38,"text":"_ - ~"},{"row":4,"col0":26,"col1":31,"text":"_ - ~"},{"row":5,"col0":21,"col1":22,"text":"’"},{"row":6,"col0":32,"col1":33,"text":"′"},{"row":7,"col0":32,"col1":35,"text":"‐――"},{"row":8,"col0":36,"col1":37,"text":"￣"},{"row":9,"col0":28,"col1":29,"text":"´"}],
+      "bbox_px":[234,62,318,188], "size":{"rows":7,"width_px":84}, "glyphs":"_ - ~ / _ - ~ / ’ ′ ‐―― ￣ ´",
+      "description":"The two _ - ~ courses climb shallowly across their own rows; the row4 interval ends at286px and row3 begins at285px, so they read as a rising broken course. Other short high/mid marks are separate radial accents. Compare glyphs-materials-tone.md §4.4 shallow slopes through changing in-cell altitude; this is not a single inferred physical ray or a runtime path.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p13", "depicts":["o4"], "roles":["effect_line"], "plan_functions":["gesture","continuation"], "field_tone":[],
+      "spans":[{"row":12,"col0":30,"col1":34,"text":"｀''＜"},{"row":13,"col0":28,"col1":33,"text":"｀`～､、"}],
+      "bbox_px":[229,224,310,260], "size":{"rows":2,"width_px":81}, "glyphs":"｀''＜ / ｀`～､、",
+      "description":"The first row's high ticks turn through ＜; the next begins near the previous advance end and trails through ～､、, making a shallow down-right broken course. Compare glyphs-materials-tone.md §4.4 endpoint/turn relationships with the related rising course p12: here the direction falls instead of rises. It remains distinct from the central p8 strip and supplies no physical contact.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p14", "depicts":["o4"], "roles":["effect_line"], "plan_functions":["gesture"], "field_tone":[],
+      "spans":[{"row":12,"col0":0,"col1":1,"text":"／"},{"row":13,"col0":2,"col1":6,"text":"′ 　/"},{"row":14,"col0":4,"col1":6,"text":"//"}],
+      "bbox_px":[8,224,56,278], "size":{"rows":3,"width_px":48}, "glyphs":"／ / ′ / / //",
+      "description":"The lower-left full slash, separate high prime/half slash and final paired half slashes echo the upper-right p10 action courses while leaving a broad gap to the central mass. The explicit comparison is to p10's full/half unit distinction, not a claim that these three rows form one joined line or mirror it exactly.", "operator_rect":null, "uncertain":false
+    },
+    {
+      "pid":"p15", "depicts":["o5"], "roles":[], "plan_functions":[], "field_tone":[],
+      "spans":[{"row":1,"col0":0,"col1":1,"text":"."},{"row":2,"col0":0,"col1":1,"text":"."},{"row":5,"col0":0,"col1":1,"text":"."},{"row":10,"col0":0,"col1":1,"text":"."},{"row":11,"col0":0,"col1":1,"text":"."},{"row":13,"col0":0,"col1":1,"text":"."},{"row":14,"col0":0,"col1":1,"text":"."}],
+      "bbox_px":[8,26,11,278], "size":{"rows":14,"width_px":3}, "glyphs":"seven left-margin periods",
+      "description":"Exact preserved margin occurrences. Their aligned position differs from the radiating courses of p10–p14. Purpose is unresolved, so no tone, material or motion function is assigned merely from punctuation class. This is source preservation, not an invented mark-purpose test result.", "operator_rect":null, "uncertain":true
+    },
+    {
+      "pid":"p16", "depicts":["o1"], "roles":["opening_paper_gap"], "plan_functions":["protected_negative_space"], "field_tone":[],
+      "spans":[{"row":7,"col0":18,"col1":24,"text":" 　　　　　"},{"row":8,"col0":16,"col1":23,"text":"　　 　 　 "}],
+      "bbox_px":[144,134,204,170], "size":{"rows":2,"width_px":60}, "glyphs":"two sampled width-bearing paper bands",
+      "description":"Paper between p6's inner return/tone and p4's outer course keeps the broad right face open. Compare art-construction.md §2.1 selecting negative shapes together with positive marks. These are two samples inside the form, not a through-opening or exhaustive paper selection; other gaps are described at whole-picture level.", "operator_rect":null, "uncertain":false
+    }
+  ],
+  "operator_links":[
+    {
+      "ref":"L2956:note", "event_line":2956, "verbatim":"", "verdict":"yes", "kind":"retained",
+      "scope":"Whole-entry yes, empty note, no rectangles. The exported principle tags and example are good; no glyph-specific or anatomical rationale is supplied.",
+      "covered_objects":[], "covered_passages":[],
+      "interpretation":"The complete source entry was retained; the present object, digit, tone and action interpretations remain agent readings."
+    }
+  ],
+  "original_evidence": {
+    "operator_event_line":2956, "section":"【格闘・破壊】", "note":"", "rects":[],
+    "principles":{"hierarchy":"good","rhythm":"good","sequence":"good","emphasis":"good","negshape":"good","contour":"good","junction":"good","economy":"good"}, "example":"good",
+    "agent_caption": {
+      "record_id":"aahub-render-captions:te-ude-03/resK-10", "src_ref":"src:aahub-render-captions:te-ude-03/resK-10",
+      "path":"collections/aahub/te-ude-03/resK-10.render.json#caption", "source_sha256":"4b7b53cb87da19672b36bd97c653f58e7555749739329729fedaa31a854a147a",
+      "authority":"agent_caption", "author":"not stated in file (agent caption; schema aahub.render_caption.v1)", "decision":"referenced",
+      "verbatim":"Foreshortened fist: the knuckle face is a ring of contour (／― ､`ア~￣＼ top, ∥ and { sides) holding small closed finger-end shapes inside ({＿_} }ノ, ﾍ|), and the thumb is a separate curl こ＞<⌒´ across the lower front. The forearm behind is two diverging contours (∨ ∨ on the right, ／／ on the left) that open toward the frame edge. A True FF statue hand facing the camera should keep an outer silhouette ring plus 2-3 small closed finger-end contours inside, never an interior of disconnected marks; :. dots mark the shaded side of the fingers.",
+      "scope":"Description and renderer prescriptions by an earlier agent, not operator anatomy, artist workflow or runtime acceptance."
+    }
+  },
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "temporal_candidates":[],
+  "uncertain":[
+    "Specific digit identities, handedness and nail-versus-crease assignments are not established.",
+    "The crossing curl is thumb-like, but exact thumb anatomy is not supplied by the bare operator verdict.",
+    "The wrist boundary and whether every lower continuation belongs to the arm rather than action notation remain open.",
+    "No cuff/sleeve material or calibrated light direction is identified from the dot strips.",
+    "Left-margin periods are preserved with unresolved purpose.",
+    "No physical contact/impact, split-stroke ownership, original artist process, removal test, measured motion, LOD series or runtime result is claimed."
+  ],
+  "review":{"status":"pending_independent_exact_hash_review","reviewer":null,"note":"Codex-authored takeover candidate; independent reviewer D/root adjudication required. No self-approval or canonical change."}
+}

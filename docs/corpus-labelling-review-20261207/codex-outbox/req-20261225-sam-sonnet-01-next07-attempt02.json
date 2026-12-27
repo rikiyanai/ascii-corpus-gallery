@@ -1,0 +1,40 @@
+{
+  "request_id": "req-20261225-sam-sonnet-01-next07-attempt02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:13",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-01-next07/annotation.json",
+  "annotation_sha256": "483efcdde77ed0c932e4ba078928f225d30670239e94f22519c7b38fba71deae",
+  "author": "Claude Sonnet",
+  "author_session_id": "b47bf167-e390-4606-b059-f41db3d33485",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex root",
+  "reviewed_at": "2026-12-25",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0013.png",
+    "native_image_sha256": "430db5e1687c8102c33c271881c8b91de30cbdcae08e0dd383ae92403b664a41",
+    "scope": "Root cumulative full-field personal review of entire annotation/all26rows/native/operator/physical2959/reconciliation/complete ancillary/direct full hand154 and Madonna424 sources/actual producing calls; exact final one-word annotation diff, full HANDOFF addition, both fresh new-hash boxed PNGs and all66event repair call inputs/results. No second initial whole-stream or full skill-bundle replay is invented."
+  },
+  "independent_review": {
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next07-attempt02/independent-review/ROOT-REVIEW.md",
+    "report_sha256": "f1b7cf4fefeff4e697792b9e534614a384360b6f8f5f5a549e22ebf885e350e6",
+    "preceding_full_review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next07-attempt01/independent-review/ROOT-REVIEW.md",
+    "preceding_full_review_sha256": "db7b44799c2ea5086f5eb3851ae94f47b279f0d6724b175c0f5ca30770bb58b2"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next07-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next07-attempt02/boxed-view.html",
+    "boxed_view_sha256": "70ff9da38c87eaac753548221db99e147acf18e274bb4bd59d8570c6e50c5aa5"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next07-attempt02/production-audit.json",
+    "production_replay_sha256": "de1ba24f6a05462b4c81fc93dd907a42a7810890a5bdd24b7287f19a68e19bbd",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_session_id": "b47bf167-e390-4606-b059-f41db3d33485",
+    "actual_producing_model": "claude-sonnet-5-6"
+  },
+  "findings": "Only o3.description six→five changed in annotation; its actual tone samples are rows1,3,5,12,20. All7objects18passages5relations211spans and their construction/source boundaries remain supported. Whole conceptual field extent legitimately includes explicit o4-o6 parts, rather than just sampled direct spans. No uncovered structural glyph was found; untargeted colons/periods are explicitly sampled tone.",
+  "source_boundary": "Original2959 whole-entry no with empty reason, all-good principle tags/example-good and unlabelled region example-bad/four-good tags remain exact and separate. Annotation acceptance is not whole-art approval or authorization to use the rejected whole as a target. Operator selection includes paper and a blank row, not an object silhouette. Arm identity/digits/handedness remain uncertain.",
+  "chronology_and_integration": "Actual decision7/23, primary11/31 and other native Reads precede literal annotation Edit42/52 and HANDOFF Edit46/59. Both success results and original SID verified. Final integration must use a genuine original-session Read/guard call; none is invented here.",
+  "limits": "Historical29f6 rejection unchanged. Ink unmeasured; no physical attachment, NPZ decode, artist-process, removal, motion sequence/LOD/runtime or new browser-hover proof. Changed bytes require fresh review."
+}

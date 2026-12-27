@@ -1,8 +1,8 @@
 {
-  "source_checkpoint": "57f172e74b44065edd3700a0bb1754798458fe54",
-  "canonical_sha256": "56ae6d6f8e1d79f6aff23053100d7f0944d9218adca37b297ca8cd54982cf5d9",
-  "canonical_records": 424,
-  "accepted": 402,
+  "source_checkpoint": "3e3bb8aefac1707103148a68f3e7eef82f80143f",
+  "canonical_sha256": "61b663bbff739986e8d512ef579c51b62b2222f09cf97ff3da4c6ea0ca7b62f5",
+  "canonical_records": 433,
+  "accepted": 411,
   "pending_reinspection": 22,
   "catalog_entries": 17978,
   "reference_priority_entries": 13650,
@@ -24,16 +24,18 @@
   ],
   "reviewed_label_delta": {
     "requests": [
-      "req-20261225-sam-sonnet-03-next06-attempt03-binding01",
-      "req-20261225-sam-sonnet-02-next05-attempt02",
-      "req-20261225-sam-sonnet-02-next06-attempt03",
-      "req-20261225-sam-sonnet-01-next04-attempt03",
-      "req-20261225-sam-sonnet-01-next05-attempt03-binding01",
-      "req-20261225-sam-sonnet-haiku-01-next06-attempt03-binding01",
-      "req-20261225-sam-sonnet-haiku-02-next05-attempt01-binding01"
+      "req-20261225-codex-takeover-train606-attempt01",
+      "req-20261225-sam-sonnet-03-next11-attempt01",
+      "req-20261225-sam-sonnet-03-next05-attempt03",
+      "req-20261225-codex-takeover-hand10-attempt01",
+      "req-20261225-sam-sonnet-01-next07-attempt02",
+      "req-20261225-sam-sonnet-haiku-01-next07-attempt02",
+      "req-20261225-sam-sonnet-haiku-01-next08-attempt02",
+      "req-20261225-sam-sonnet-01-next06-attempt02-binding01",
+      "req-20261225-sam-sonnet-haiku-03-next05-attempt03-binding01"
     ],
-    "previous_source_checkpoint": "b2f43fa283403bf0a09750f829c96ee63aeb05ff",
-    "previous_public_checkpoint": "3220cbe820a89fe964f888420660610ef8d2e708",
+    "previous_source_checkpoint": "57f172e74b44065edd3700a0bb1754798458fe54",
+    "previous_public_checkpoint": "846f93e2eaeb49d6989043212dae16148365c60c",
     "preserved_source_inventory": true,
     "source_rebuild": false
   }

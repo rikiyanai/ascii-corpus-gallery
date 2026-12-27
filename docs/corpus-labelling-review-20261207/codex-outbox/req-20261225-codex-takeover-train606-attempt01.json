@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261225-codex-takeover-train606-attempt01",
+  "piece_id": "aahub-mlt:60af74ffb7be07a763f2fd5a1602b6e5:606",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/train606/annotation.json",
+  "annotation_sha256": "fd4c9596b41b2fee72d19523b7ea29b102c73afa1286778d9d60bca1c6460cc5",
+  "author": "Codex parallel /root/review_church73_new",
+  "author_session_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_sonnet_120_132; root adjudication",
+  "reviewed_at": "2026-12-25T17:29:28.570737+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/60af74ff/0606.png",
+    "native_image_sha256": "a08e2958705b7bff3ade31d2294d37613b09a46583d7cc466b2979e06f546c3b",
+    "scope": "Different reviewer personally entire current annotation/allrows/allancillaries/originalnative+overlay+legacy/evidence/SAM/fullskills/freshhashboxes/actualproducing calls. Root full candidates/allrows/all4files/fullindependent reports/native+overlay+legacy+freshboxes/originalscope/SAMvisual and actual successful native replay independently adjudicated; complete root report records limits."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "73ac71c3b51d94531539f758caa65735c841fd4a06bdc98e307349ba0e9ceb4d",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "42809acb29c8448094497b128c9969c21c41dc1521b3e4e5d78911a2cbfb4db3"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/boxed-view.html",
+    "boxed_view_sha256": "8ea60cefe76643f894a4eddddd89127732c6050ea4e4ea9b24395bf071bfeb36"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-train606-attempt01/production-and-mechanics.json",
+    "production_replay_sha256": "9ae8a5df11b5298c8c943ea4afea9daa2fafd239d0d534c1472ad55937b31077",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_agent_id": "/root/review_church73_new",
+    "actual_author_thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "actual_author_turn_id": "01a2abcf-b1ff-7003-9f10-054eff9e09ff"
+  },
+  "findings": "All constructions, literal sources and qualified interpretations supported; current exact independent full report and root adjudication record occurrence-level findings. Inherited handwritten intervals remain credited to interrupted source; new semantic patches belong to actual Codex author. No self approval or invented old receipt.",
+  "integration_limits": "Only independently reviewed unchanged one-piece route permitted. TRAIN606 genuine leading inline-p image-loop parser compatibility must pass separately reviewed verification; never substitute later read or forge receipt. No Claude resumption, browser/publication or canonical merge claimed. Changed bytes require fresh review."
+}

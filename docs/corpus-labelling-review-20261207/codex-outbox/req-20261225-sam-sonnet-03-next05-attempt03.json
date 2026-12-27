@@ -1,0 +1,39 @@
+{
+  "request_id": "req-20261225-sam-sonnet-03-next05-attempt03",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:50",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-03-next05/annotation.json",
+  "annotation_sha256": "153057d5d89cbe27958479ef0f6604d3d516aa29218e2ca167ac34c2f7888e9c",
+  "author": "Claude Sonnet",
+  "author_session_id": "d13ff4ae-f98a-47a1-b1b2-00f770a2182f",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex reviewer A, root adjudication",
+  "reviewed_at": "2026-12-25",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0050.png",
+    "native_image_sha256": "221de2a07cdfc0f0ad383a2b0106dd76d2569df907aff7a1fea849e93f2f75c8",
+    "scope": "Reviewer A freshly personally read entire current1367line annotation/all28rows/all26objects31passages14relations/original1669/native/operator/q12/full applicable skill comparisons/new hash-bound boxes and all three actual producing streams. Root previously personally read full unchanged semantic body/all28rows/native/operator/original/SAM and now read the exact new metadata diff, full p24/HANDOFF, complete fish327 TXT/new comparison PNG/provenance, actual190event witness-return inputs/results, complete final A report and fresh current boxed PNG. No new second full initial-log or skill-bundle read is claimed."
+  },
+  "independent_review": {
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next05-attempt03/independent-review/REVIEW.md",
+    "report_sha256": "38eef99d9e291e558c02aaddeffa14a644d311d0939c85c4e283f366bf950355"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next05-attempt03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next05-attempt03/boxed-view.html",
+    "boxed_view_sha256": "cd1afab0b8e41eb3649ec0b90c71d3c7420618761f7be395cfdb61b1f73983f1",
+    "boxed_png_sha256": "270851eeeca33fd709239a4dfcb2c6523e82be93ab0d04cccfc02ebd76ce6aa6"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next05-attempt03/production-and-mechanics.json",
+    "production_replay_sha256": "93459cf23fa007e3d26bddd7e3acc24c173f24da03b9b00f6a6e0d0b83936e20",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_session_id": "d13ff4ae-f98a-47a1-b1b2-00f770a2182f",
+    "actual_producing_model": "claude-sonnet-5-6"
+  },
+  "findings": "New annotation changes only inspected.subsequent_observations; actual author opened the withdrawal and full fish327 TXT/new image/provenance before two native edits. Comparison admits the earlier unread gap and distinguishes E50's one-row(:#∵) from uneven multirow fish spots with separate local returns, different weight and neighboring strokes. No fish anatomy, closure, style or row pitch is transferred. All unchanged constructions, spans, roles, relations, paper and operator selections remain supported. P6's branched ┤/├ endpoint arm-versus-wall comparison is narrow; intervening plain vertical common boundaries do not independently establish split ink.",
+  "source_boundary": "Original1669 yes/empty note/unlabelled paper-inclusive rectangle preserves its exact scope and supplies no reason or whole-object boundary. Legacy runtime prescriptions remain agent evidence. Nine q12 proposals distinguish five useful ring accents from four glyph-part false positives; all other negatives do not negate visible forms. Ink extents remain explicitly qualified as advance cells rather than measured pixels.",
+  "chronology_and_integration": "Historical0076 acceptance remains withdrawn and never integrates. New actual withdrawal Read15/result18 and fish TXT83/90, new PNG85/93, provenance87/96 precede annotation Edit166/176 and HANDOFF Edit171/185. Final original-session guarded integration must Read this new acceptance and the withdrawal; no earlier compliance or integration ACK is invented.",
+  "limits": "Initial geometry-before-INTERVALS deviation remains disclosed. All333 spans/57 extents and44 successful mutations replayed by A support but do not establish visual correctness alone. No NPZ pixel decode, physical collision, artist process, removal experiment, animation/LOD/runtime or new browser-hover proof. Historical decisions remain immutable; changed bytes require fresh review."
+}

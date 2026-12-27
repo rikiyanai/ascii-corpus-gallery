@@ -1,0 +1,40 @@
+{
+  "request_id": "req-20261225-sam-sonnet-03-next11-attempt01",
+  "piece_id": "aahub-mlt:6775d242ca60cb329a702637f378461c:450",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-03-next11/annotation.json",
+  "annotation_sha256": "00844608ace375aa97544f1c7a9aad8eaa6f99b7a53f1ff28157907aab3feba6",
+  "author": "Claude Sonnet",
+  "author_session_id": "8f9d2146-2edf-41b0-a095-800e5f5a8651",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex root; separate Muse advisory review",
+  "reviewed_at": "2026-12-25T17:24:43.333595+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/6775d242/0450.png",
+    "native_image_sha256": "e20409922c2ad97b6f57e44146ae03143070f7a232050ee66e65a9d8b7d2676d",
+    "scope": "Root full current annotation/all14rows/ancillaries/native/operator/fresh object+passage boxes/full original comparison pairs/original note scope and actual producing mutations/replay. All6objects9passages1relation inspected."
+  },
+  "independent_review": {
+    "agent_id": "/root",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next11-attempt01/independent-review/ROOT-REVIEW.md",
+    "report_sha256": "387d5cae762ae18c1cd3b2012e186f22cc83f741af774bd2c765604c93e7bddd",
+    "additional_advisory_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next11-attempt01/independent-review/MUSE-ADVISORY.md",
+    "additional_advisory_report_sha256": "1a6897699c4a5f9e1a5fdf096e85d44c4b31e1448c2830f7248d09d3fff72f32",
+    "advisory_session_id": "b4d29f73-f4fd-440b-b6ca-dee3178bd9e4"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next11-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next11-attempt01/boxed-view.html",
+    "boxed_view_sha256": "e5b4599b0438d8c4badf2dd93cc02efffded7b16b803124514e71c9411fc99a3"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-03-next11-attempt01/production-audit.json",
+    "production_replay_sha256": "341e85029af34afde4bc6d3bf1788382181615e7249b969d4f838f98806be19e",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_producing_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "8f9d2146-2edf-41b0-a095-800e5f5a8651"
+  },
+  "findings": "Supported lower hand/arm and cross-row glyph constructions; upper rounded stack/upright/field owner remain qualified unknowns. Narrow occurrence-to-skill/witness links and historical hand-style-only selection preserved. No material, digit, physical-grip or process claim forced. All exact spans/advance extents supported; raster ink unmeasured. SAM68 negatives preserved, not absence.",
+  "limits": "Muse advisory gaps documented and supplemented by root; no author ACK/resumption, integration or browser/publication claim. Changed bytes require fresh review."
+}

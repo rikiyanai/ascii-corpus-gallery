@@ -1,0 +1,857 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:3",
+  "aliases": [
+    "resK-03",
+    "res3"
+  ],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "index": 3,
+    "entry": "aa[3].value",
+    "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "page_name": "手・腕03（攻撃・技・負傷・特殊な手）",
+    "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+    "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+    "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+  },
+  "native": {
+    "text_sha256_of_value": "d8a91ba1f40d813154db772f1b5748076952426a4224bac2dd0544368c97a9e0",
+    "rows": 8,
+    "codepoints": 108,
+    "native_text": "available",
+    "entities": {
+      "numeric_decoded": 0,
+      "named_or_malformed_literal": 0
+    },
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "d8a91ba1f40d813154db772f1b5748076952426a4224bac2dd0544368c97a9e0",
+  "text_sha256": "c0560117143c39de58f2e18743aefa698ea33ab9bbd8d2f3ab36fca01c949bd0",
+  "media": {
+    "png": "media/d0b4ab5a/0003.png",
+    "png_sha256": "f63f2e5fa09689017bf22f6d2ff5b56e92e47ab9b0e1c14bfe8af13207e77967",
+    "txt": "media/d0b4ab5a/0003.txt",
+    "txt_sha256": "d8a91ba1f40d813154db772f1b5748076952426a4224bac2dd0544368c97a9e0",
+    "rows_txt": "media/d0b4ab5a/0003.rows.txt",
+    "rows_txt_sha256": "20548ac993bb134a4762b5d13dc0ae96feef49a6f0c9ac831e2f565148dacc9c",
+    "glyphs": "media/d0b4ab5a/0003.glyphs.json",
+    "glyphs_sha256": "67571e0ae5e7a7c710c3624b74b1cbf59a2b711b5dec10ac195adadac93d68a6",
+    "operator_overlay": "media/d0b4ab5a/0003.operator-rects.png",
+    "operator_overlay_sha256": "fe9c8f9568cbb51a35059dbf0593f71f5a0201a212620e6b02f9e118d32110c4"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Claude agent, job sonnet-01-next06 (claude-sonnet-5-6), native Read/Write/Edit only",
+    "batch": "sonnet-01-next06",
+    "date": "2026-12-25",
+    "sources": [
+      "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz#aa[3] (locator from the original reconciliation; the compressed file itself was not opened)",
+      "collections/aahub/te-ude-03/resK-03.render.json#caption (verbatim as carried in the original reconciliation)",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl (event L2949 as carried in the original reconciliation)"
+    ],
+    "crops": "none made",
+    "authority": "semantic readings are interpretations; the operator event is quoted in operator_links and is the only operator judgment; the render caption is an agent caption"
+  },
+  "inspected": {
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "rows_txt",
+      "txt",
+      "glyph_geometry_readable_copy",
+      "original_reconciliation_including_event_L2949",
+      "sam_queries_json",
+      "positive_query_inputs_json",
+      "sam_metadata_q00_to_q13"
+    ],
+    "crops": [],
+    "native_text_checked": true,
+    "subsequent_inspections": [
+      {
+        "date": "2026-12-25",
+        "occasion": "Original-author repair after the reject decision req-20261225-sam-sonnet-01-next06-attempt01 on annotation 601473ff. These reads were not part of the initial pass, which cited aa[291] and aa[327] in p7 and p5 from their descriptions in rounded-constructions.md without opening either original text or any render of it.",
+        "folder": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-01-next06-attempt01/independent-review/cited-fish-projections/",
+        "read": [
+          "source-projection-provenance.json",
+          "aa291-original.txt",
+          "aa291-comparison-16px-17row.png",
+          "aa327-original.txt",
+          "aa327-comparison-16px-17row.png"
+        ],
+        "witnesses": [
+          {
+            "piece_id": "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:291",
+            "compared_with": "p7",
+            "seen": "A whole tang-like fish titled ナンヨウハギ: long cap, black ● eye, dot and colon tone across the upper body, an inner stripe oval, a finned tail at left and a long bottom return that turns up at both ends. Its head side (one-based rows4-9: ヾヽ, ＼, ＼, i!, ｦ, ／) is separate short pieces with paper between them; the lower body is broad plain paper.",
+            "supports": "Sides left open can still belong to one form that is read from the turns of the strokes around the paper.",
+            "does_not_support": "The fish has a bottom return, a face, a tail and interior tone. HAND3 has none of these, so no closure, inside or lower edge follows for HAND3."
+          },
+          {
+            "piece_id": "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:327",
+            "compared_with": "p5",
+            "seen": "A whole spotted puffer titled ミドリフグ. Its long back descends to the right with one short piece per row (one-based rows5-13: mostly ヽ、 or ヽ, row10 '、), separated by paper, then flattens into `ー-_､.,_ toward a toned tail. The body between back and belly is paper carrying eye, mouth and many small two-row spots with : ; tone.",
+            "supports": "A long descending side can be carried by one short separated piece per row, with paper inside.",
+            "does_not_support": "Its pieces are mostly one- or two-glyph ヽ forms, not p5's high-middle-low tread (｀, then ﾒ or ‐-, then . or ､). Its paper is spotted while HAND3's is blank. It supplies no evidence for p5's glyph choice, the ﾒ marks, a fish reading, anatomy or closure."
+          }
+        ],
+        "limits": [
+          "The two PNGs are new projections of source text (Saitamaar 16px, 17px rows) per the provenance file, not recovered historical renders or operator screenshots.",
+          "HAND3 uses 18px rows; no pitch, shift or pixel figure is carried across.",
+          "The hashes in the provenance file were not computed or checked here, and the copies read were not compared byte for byte with the paths it lists."
+        ],
+        "outcome": "No concrete conflict with p5 or p7 as worded; both stay narrow construction comparisons. p5's 'paper inside' is to be taken with the spots recorded above. Labels, spans, boxes, relations and operator links are unchanged."
+      }
+    ]
+  },
+  "native_size": {
+    "rows": 8,
+    "width_px": 232,
+    "height_px": 160,
+    "occupied_rows": [
+      0,
+      7
+    ],
+    "ink_bbox_px": null,
+    "ink_bbox_note": "Raster ink extent was not measured by the author: no pixel scan was run in this job, and the independent reviewer's measurement is not copied here.",
+    "nonspace_advance_bbox_px": [
+      8,
+      8,
+      224,
+      152
+    ],
+    "nonspace_advance_bbox_basis": "Cell extent, not raster ink: [x0,y0,x1,y1] over the advances of non-space glyphs and their 18px row bands (y0=8+18*row, y1=8+18*(row+1))."
+  },
+  "whole_picture": {
+    "caption": "A caption reading 腕の部分だけ切り抜いたもの (only the arm part, cut out) with a straight diagonal pointer running down from it to one open, broken contour. The contour climbs steeply from the lower left to a low rounded crest and descends gently to the right, marked by three ﾒ-shaped crosses. There is no lower contour, hand or body.",
+    "subjects": [
+      "source caption",
+      "straight pointer line from the caption to the contour",
+      "extracted arm contour (identified by the caption)",
+      "cross-shaped marks on the contour, function unresolved"
+    ],
+    "subjects_canonical": [
+      "lettering.caption",
+      "human.arm"
+    ],
+    "view": {
+      "projection": "uncertain",
+      "framing": "annotated excerpt: caption at top left, one contour in the lower two thirds",
+      "orientation": "uncertain",
+      "setting": "uncertain",
+      "notes": "Source page 手・腕03（攻撃・技・負傷・特殊な手）. The contour alone fixes no viewing angle, joint, direction of the limb or which side of the line is inside it."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px / 18px rows / 8px pad review raster",
+    "composition": "The caption occupies row0. A straight ＼ diagonal (rows1-3) leads from below its left end to the left end of the crest. The contour then spans rows3-7: a short crest, a narrow steep side down to the lower left and a long shallow side out to the lower right, about three times as wide as the left. Broad paper under the arc widens downward and stays open at the bottom.",
+    "tone": "No tone field. The contour is made of separated punctuation and small marks, so it reads lighter and broken compared with the solid pointer and caption. No shading, density ramp or material is drawn.",
+    "negative_space": "The paper between the two sides is the largest shape under the contour: no lower edge, interior crease or fill. It widens from about 38px on row4 to 176px on row7 (measured space advances).",
+    "lod": "One still. No size variant, frame series or scale comparison is established.",
+    "page_heading_or_caption_text": "腕の部分だけ切り抜いたもの",
+    "source_notes": "All 8 rows (108 codepoints) are accounted for. The original operator event L2949 records yes with an empty note, piece tag hierarchy good, example partial, and one unlabelled rectangle tagged sequence good, emphasis good, example nuance. The words partial and nuance are recorded verbatim; no definition of them was found in the material read, so none is applied. An agent render caption reads the arc as a strike / motion overlay; that reading is not adopted because neither this entry's caption nor the picture establishes motion. All 14 saved SAM queries are no_detection; that is not evidence that nothing is depicted."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "caption 腕の部分だけ切り抜いたもの",
+      "canonical": "lettering.caption",
+      "part_of": null,
+      "bbox_px": [
+        8,
+        8,
+        205,
+        26
+      ],
+      "rows": [
+        0,
+        0
+      ],
+      "size": {
+        "rows": 1,
+        "width_px": 197
+      },
+      "view": "raw",
+      "spans": [
+        {
+          "row": 0,
+          "col0": 0,
+          "col1": 13,
+          "text": "腕の部分だけ切り抜いたもの"
+        }
+      ],
+      "description": "Readable Japanese sentence saying that only the arm part has been cut out. It is lettering and context for the drawing, not drawing itself.",
+      "uncertain": false
+    },
+    {
+      "oid": "o2",
+      "label": "straight pointer line from the caption to the contour",
+      "canonical": null,
+      "part_of": null,
+      "bbox_px": [
+        8,
+        26,
+        57,
+        80
+      ],
+      "rows": [
+        1,
+        3
+      ],
+      "size": {
+        "rows": 3,
+        "width_px": 49
+      },
+      "view": "raw",
+      "spans": [
+        {
+          "row": 1,
+          "col0": 0,
+          "col1": 1,
+          "text": "＼"
+        },
+        {
+          "row": 2,
+          "col0": 2,
+          "col1": 3,
+          "text": "＼"
+        },
+        {
+          "row": 3,
+          "col0": 3,
+          "col1": 4,
+          "text": "＼"
+        }
+      ],
+      "description": "Three ＼, one per row, forming one straight diagonal from under the caption to the left end of the crest. Read as an annotation pointer rather than part of the limb; no vocabulary id for a pointer or leader line was found, so canonical is null.",
+      "uncertain": true,
+      "alternatives": [
+        "an annotation pointer (preferred: straight, solid, starts at the caption)",
+        "a drawn line belonging to the depicted picture, not excluded by the glyphs alone"
+      ]
+    },
+    {
+      "oid": "o3",
+      "label": "open arm contour excerpt",
+      "canonical": "human.arm",
+      "part_of": null,
+      "bbox_px": [
+        8,
+        62,
+        224,
+        152
+      ],
+      "rows": [
+        3,
+        7
+      ],
+      "size": {
+        "rows": 5,
+        "width_px": 216
+      },
+      "view": "raw",
+      "spans": [
+        {
+          "row": 3,
+          "col0": 4,
+          "col1": 9,
+          "text": ",.．-､"
+        },
+        {
+          "row": 4,
+          "col0": 3,
+          "col1": 7,
+          "text": ", '´"
+        },
+        {
+          "row": 4,
+          "col0": 11,
+          "col1": 14,
+          "text": "｀ﾒ."
+        },
+        {
+          "row": 5,
+          "col0": 2,
+          "col1": 5,
+          "text": ",.'"
+        },
+        {
+          "row": 5,
+          "col0": 13,
+          "col1": 19,
+          "text": "｀ ‐- ､"
+        },
+        {
+          "row": 6,
+          "col0": 1,
+          "col1": 3,
+          "text": ",'"
+        },
+        {
+          "row": 6,
+          "col0": 16,
+          "col1": 20,
+          "text": "｀ﾒ ､"
+        },
+        {
+          "row": 7,
+          "col0": 0,
+          "col1": 2,
+          "text": "ﾒ,"
+        },
+        {
+          "row": 7,
+          "col0": 18,
+          "col1": 22,
+          "text": "｀ ‐-"
+        }
+      ],
+      "description": "One open convex arc with a crest near the left, a steep left side and a long shallow right side, broken into separate fragments. The caption identifies it as the arm part cut out; the arc by itself would not establish an arm. No hand, finger or digit is visible. Which point is shoulder, elbow or wrist, and which side of the line is limb, is not established.",
+      "uncertain": true,
+      "alternatives": [
+        "upper or outer contour of an arm (source caption)",
+        "an arm of a stock AA character or other non-human figure; humanness rests only on the page's body category"
+      ]
+    },
+    {
+      "oid": "o4",
+      "label": "three ﾒ cross marks on the contour",
+      "canonical": null,
+      "part_of": "o3",
+      "bbox_px": [
+        8,
+        80,
+        178,
+        152
+      ],
+      "rows": [
+        4,
+        7
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 170
+      },
+      "view": "raw",
+      "spans": [
+        {
+          "row": 4,
+          "col0": 12,
+          "col1": 13,
+          "text": "ﾒ"
+        },
+        {
+          "row": 6,
+          "col0": 17,
+          "col1": 18,
+          "text": "ﾒ"
+        },
+        {
+          "row": 7,
+          "col0": 0,
+          "col1": 1,
+          "text": "ﾒ"
+        }
+      ],
+      "description": "Halfwidth ﾒ used as small crosses sitting on the contour, two on the right side and one at the lower left end. They carry the line's position and also cross it. Scratches, stitches, impact ticks or leftover crossings are all unproven.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": [
+        "o1"
+      ],
+      "roles": [],
+      "plan_functions": [],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 0,
+          "col0": 0,
+          "col1": 13,
+          "text": "腕の部分だけ切り抜いたもの"
+        }
+      ],
+      "bbox_px": [
+        8,
+        8,
+        205,
+        26
+      ],
+      "size": {
+        "rows": 1,
+        "width_px": 197
+      },
+      "glyphs": "腕の部分だけ切り抜いたもの",
+      "description": "Caption text, classed as lettering by its readable sentence and not by script range: proportional-sjis.md §15.1.3 (lettering needs a readable linguistic context). It supplies the arm identification used for o3.",
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": [
+        "o2"
+      ],
+      "roles": [],
+      "plan_functions": [
+        "continuation"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 1,
+          "col0": 0,
+          "col1": 1,
+          "text": "＼"
+        },
+        {
+          "row": 2,
+          "col0": 2,
+          "col1": 3,
+          "text": "＼"
+        },
+        {
+          "row": 3,
+          "col0": 3,
+          "col1": 4,
+          "text": "＼"
+        }
+      ],
+      "bbox_px": [
+        8,
+        26,
+        57,
+        80
+      ],
+      "size": {
+        "rows": 3,
+        "width_px": 49
+      },
+      "glyphs": "＼ / ＼ / ＼",
+      "description": "The same 16px ＼ starts at x8, x24 and x41, a shift of 16 then 17px per 18px row, so the strokes follow one another as one straight diagonal (0px and 1px horizontal gap). Compare sparse-line-rules.md §2: a straight part is one repeated unit plus a per-row shift, ／＼ 16-18 (the constants there are stated for 18px rows, which this raster uses). The last ＼ ends at x57, where p3's first comma begins.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p3",
+      "depicts": [
+        "o3"
+      ],
+      "roles": [
+        "rim_cap"
+      ],
+      "plan_functions": [
+        "contour",
+        "continuation"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 3,
+          "col0": 4,
+          "col1": 9,
+          "text": ",.．-､"
+        }
+      ],
+      "bbox_px": [
+        57,
+        62,
+        89,
+        80
+      ],
+      "size": {
+        "rows": 1,
+        "width_px": 32
+      },
+      "glyphs": ",.．-､",
+      "description": "Within one row the ink starts low (, . ．), lifts to mid height at - and drops again at ､, giving a small rounded top from in-box height alone, spread over x57-89. It bridges the gap between the two r4 fragments of p4 and p5 (its right end x89, p5 starts x92). Compare aa-shokunin-tutorials.md, Lines, shifts, gaps and tone (01): gentle hills from accents, underscores, leaders and middle dots; and glyphs-materials-tone.md §4.4 (, and . runs as the shallowest gradient). The role names the turn of the contour, not an anatomical part.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": false
+    },
+    {
+      "pid": "p4",
+      "depicts": [
+        "o3"
+      ],
+      "roles": [
+        "shoulder",
+        "flank"
+      ],
+      "plan_functions": [
+        "contour",
+        "continuation",
+        "gesture"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 4,
+          "col0": 3,
+          "col1": 7,
+          "text": ", '´"
+        },
+        {
+          "row": 5,
+          "col0": 2,
+          "col1": 5,
+          "text": ",.'"
+        },
+        {
+          "row": 6,
+          "col0": 1,
+          "col1": 3,
+          "text": ",'"
+        },
+        {
+          "row": 7,
+          "col0": 0,
+          "col1": 2,
+          "text": "ﾒ,"
+        }
+      ],
+      "bbox_px": [
+        8,
+        80,
+        54,
+        152
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 46
+      },
+      "glyphs": ", '´ / ,.' / ,' / ﾒ,",
+      "description": "Each of rows4-6 runs from a low comma to a high apostrophe or acute, and the next row up restarts low beside that end. Measured extents are x8-19 (row7), 19-25 (row6), 24-33 (row5), 35-54 (row4), then p3 from x57: successive fragments meet within 3px horizontally, so four short pieces read as one steep side. Row4's '´ is the flattening turn into the crest; compare glyphs-materials-tone.md §4.4 (' plus ´ as a very slight inclination) and proportional-sjis.md §15.5 ('´ as a sub-cell step). p5 is the longer mirrored side. 'Shoulder' and 'flank' are contour roles, not a claim about the body's shoulder.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": false
+    },
+    {
+      "pid": "p5",
+      "depicts": [
+        "o3"
+      ],
+      "roles": [],
+      "plan_functions": [
+        "contour",
+        "continuation",
+        "gesture"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 4,
+          "col0": 11,
+          "col1": 14,
+          "text": "｀ﾒ."
+        },
+        {
+          "row": 5,
+          "col0": 13,
+          "col1": 19,
+          "text": "｀ ‐- ､"
+        },
+        {
+          "row": 6,
+          "col0": 16,
+          "col1": 20,
+          "text": "｀ﾒ ､"
+        },
+        {
+          "row": 7,
+          "col0": 18,
+          "col1": 22,
+          "text": "｀ ‐-"
+        }
+      ],
+      "bbox_px": [
+        92,
+        80,
+        224,
+        152
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 132
+      },
+      "glyphs": "｀ﾒ. / ｀ ‐- ､ / ｀ﾒ ､ / ｀ ‐-",
+      "description": "Each row opens high at ｀, passes through a middle mark (ﾒ or ‐-) and, on rows4-6, ends low (. or ､); the next row restarts high further right. The four treads run x92-224 over the same rows that p4 covers in x8-54. Horizontal gaps between treads are 10px, 0px and 5px, so this side is visibly broken; the 3px joining check (sparse-line-rules.md §4, citing proportional-sjis.md §15.8) applies to strokes meant to be continuous and is not used here to call these gaps errors. Compare rounded-constructions.md, fish aa[327] (a long right side carried by one short descending fragment per row with paper inside), and the ｀↔´ mirror pair in proportional-sjis.md §15.5 against p4.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": [
+        "o4",
+        "o3"
+      ],
+      "roles": [],
+      "plan_functions": [
+        "continuation"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 4,
+          "col0": 12,
+          "col1": 13,
+          "text": "ﾒ"
+        },
+        {
+          "row": 6,
+          "col0": 17,
+          "col1": 18,
+          "text": "ﾒ"
+        },
+        {
+          "row": 7,
+          "col0": 0,
+          "col1": 1,
+          "text": "ﾒ"
+        }
+      ],
+      "bbox_px": [
+        8,
+        80,
+        178,
+        152
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 170
+      },
+      "glyphs": "ﾒ / ﾒ / ﾒ",
+      "description": "On the right, ﾒ takes the middle step that rows5 and 7 spell ‐- (see p5), so it keeps the line going while adding a crossing stroke; at the lower left it ends p4's run. The original agent caption for resK-03 calls these cross ticks spaced along the arc; that is a description by an agent, not an operator decision, and its strike reading is not adopted. sparse-line-rules.md §1 allows one glyph to serve two forms, but no second form is identified here.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p7",
+      "depicts": [
+        "o3"
+      ],
+      "roles": [
+        "opening_paper_gap"
+      ],
+      "plan_functions": [
+        "protected_negative_space"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 4,
+          "col0": 7,
+          "col1": 11,
+          "text": "　　　 "
+        },
+        {
+          "row": 5,
+          "col0": 5,
+          "col1": 13,
+          "text": "　　　　　　　　"
+        },
+        {
+          "row": 6,
+          "col0": 3,
+          "col1": 16,
+          "text": "　　　　　　　　　　　　 "
+        },
+        {
+          "row": 7,
+          "col0": 2,
+          "col1": 18,
+          "text": "　　　　　　　　　　　　　　　　"
+        }
+      ],
+      "bbox_px": [
+        19,
+        80,
+        195,
+        152
+      ],
+      "size": {
+        "rows": 4,
+        "width_px": 176
+      },
+      "glyphs": "paper: x54-92 / x33-121 / x25-162 / x19-195",
+      "description": "The paper between the left side (p4) and right side (p5) widens downward and is left completely open. It is bound to this contour by the two sides around it, following proportional-sjis.md §15.1.3 (spacing is not automatically a protected opening without the surrounding form). Compare rounded-constructions.md, fish aa[291] (open flanks, the form read from its turns) and art-construction.md §2.1 on protected negative shapes. No lower contour, thickness or inside of the limb is inferred from it.",
+      "operator_rect": null,
+      "operator_context_refs": [
+        "L2949:r1"
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p8",
+      "depicts": [
+        "o2",
+        "o3",
+        "o4"
+      ],
+      "roles": [],
+      "plan_functions": [
+        "continuation",
+        "emphasis"
+      ],
+      "field_tone": [],
+      "spans": [
+        {
+          "row": 2,
+          "col0": 0,
+          "col1": 3,
+          "text": "　 ＼"
+        },
+        {
+          "row": 3,
+          "col0": 0,
+          "col1": 9,
+          "text": "　　　＼,.．-､"
+        },
+        {
+          "row": 4,
+          "col0": 0,
+          "col1": 14,
+          "text": "　　 , '´　　　 ｀ﾒ."
+        },
+        {
+          "row": 5,
+          "col0": 0,
+          "col1": 19,
+          "text": "　 ,.'　　　　　　　　｀ ‐- ､"
+        },
+        {
+          "row": 6,
+          "col0": 0,
+          "col1": 20,
+          "text": "　,'　　　　　　　　　　　　 ｀ﾒ ､"
+        },
+        {
+          "row": 7,
+          "col0": 0,
+          "col1": 22,
+          "text": "ﾒ,　　　　　　　　　　　　　　　　｀ ‐-"
+        }
+      ],
+      "bbox_px": [
+        8,
+        44,
+        224,
+        152
+      ],
+      "size": {
+        "rows": 6,
+        "width_px": 216
+      },
+      "glyphs": "Exact saved covered text of L2949:r1, rows2-7",
+      "description": "The operator's unlabelled rectangle as saved, not an object boundary: it takes rows2-7 and leaves out the caption and the row1 ＼. plan_functions come only from the rectangle's tags sequence and emphasis through the vocabulary's swipe_principles map; they are not an annotator finding and not a written reason. Construction comparisons for the covered glyphs are carried by p2, p3, p4, p5, p6 and p7.",
+      "operator_rect": "L2949:r1",
+      "operator_context_refs": [
+        "L2949:note"
+      ],
+      "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L2949:note",
+      "event_line": 2949,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "retained",
+      "scope": "Whole-entry yes with an empty note. Piece tag hierarchy good and example partial, both verbatim. hierarchy has no one-to-one plan function and stays under its original key. The callout hands (hand contours) is audit metadata, not a written judgment, and does not show that a hand is drawn.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "The entry was retained; no reason was written."
+    },
+    {
+      "ref": "L2949:r1",
+      "event_line": 2949,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "unlabelled_region",
+      "rect_px": [
+        8,
+        53,
+        263,
+        111
+      ],
+      "rect_rows": [
+        2,
+        7
+      ],
+      "covered_text": "2: 　 ＼\n3: 　　　＼,.．-､\n4: 　　 , '´　　　 ｀ﾒ.\n5: 　 ,.'　　　　　　　　｀ ‐- ､\n6: 　,'　　　　　　　　　　　　 ｀ﾒ ､\n7: ﾒ,　　　　　　　　　　　　　　　　｀ ‐-",
+      "scope": "Exact unlabelled selection x8 y53 w263 h111 (extends past the 232x160 image), rows2-7 with row2 partly overlapped. Region tags sequence good, emphasis good, example nuance, verbatim. Applies only to this box.",
+      "covered_objects": [
+        "o2",
+        "o3",
+        "o4"
+      ],
+      "covered_passages": [
+        "p8"
+      ],
+      "context_passages": [
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "interpretation": "The box takes the contour and most of the pointer but not the caption. No label says which of them the tags refer to."
+    },
+    {
+      "ref": "src:aahub-render-captions:te-ude-03/resK-03",
+      "kind": "source_record",
+      "authority": "agent_caption",
+      "verbatim": "An arm overlay can be one continuous dotted contour arc (, ' ´ ‐- ､) with ﾒ cross ticks spaced along it, laid over a figure to imply a strike. The renderer should treat this as a motion-arc layer: one smooth convex contour built from the shallow stair idioms, with no interior and no closing lower contour. It shows that a sweeping limb can be represented by its leading edge only, which is valid only as a motion overlay, not as a static hand.",
+      "scope": "Descriptive agent caption of one rendered piece; not an operator decision.",
+      "interpretation": "Its description of a single dotted arc with cross ticks and no lower contour agrees with what is visible. The strike, motion-overlay and validity statements are not supported by the picture or the source caption and are not carried into objects or passages."
+    }
+  ],
+  "relations": [
+    {
+      "a": "o4",
+      "rel": "part_of",
+      "b": "o3"
+    }
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "The arm identification comes from the source caption; the arc alone is ambiguous, and human versus other figure is not shown.",
+    "Which side of the line is inside the limb, and whether the crest is shoulder, elbow or another point, is unresolved.",
+    "Function of the three ﾒ marks is unresolved.",
+    "The source picture the arm was cut from is not identified. Entry index 2 of the same page was viewed read-only and no matching row sequence was noticed by eye; this is not an exhaustive search.",
+    "Vocabulary gaps (canonical null): a pointer/leader line for o2, a cross tick mark for o4. No relation in the vocabulary expresses that o2 points from o1 to o3, so none is recorded.",
+    "No motion, strike, process, LOD, artist or temporal claim is established."
+  ],
+  "review": {
+    "state": "pending_independent_review",
+    "author_job": "sonnet-01-next06"
+  }
+}

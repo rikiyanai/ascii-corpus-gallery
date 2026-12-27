@@ -1,0 +1,445 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:6775d242ca60cb329a702637f378461c:450",
+  "aliases": [
+    "resK-448",
+    "te-komono-02/resK-448",
+    "H-items"
+  ],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "6775d242ca60cb329a702637f378461c",
+    "index": 450,
+    "entry": "aa[450].value",
+    "page_url": "https://aahub.org/mlt/6775d242ca60cb329a702637f378461c",
+    "page_name": "手＋小道具02（布・衣食・喫煙）",
+    "page_path": "汎用AA/体/手・腕/手＋小道具02（布・衣食・喫煙）",
+    "source_file": "collections/aahub-mlt/67/6775d242ca60cb329a702637f378461c.json.gz",
+    "source_file_sha256": "fcd6b3315c79d62b8ee3e33747895cda808624d317c9d3a21b545ae870f520b6"
+  },
+  "native": {
+    "text_sha256_of_value": "90568e64dd94f1f8ee293f46da5545fe368d4b901c41e04030b2e349ce9285b8",
+    "rows": 14,
+    "codepoints": 413,
+    "native_text": "available",
+    "entities": {
+      "numeric_decoded": 0,
+      "named_or_malformed_literal": 0
+    },
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "90568e64dd94f1f8ee293f46da5545fe368d4b901c41e04030b2e349ce9285b8",
+  "text_sha256": null,
+  "text_sha256_note": "Not computed: the producing session had no hashing tool and the schema example does not define this digest.",
+  "media": {
+    "png": "media/6775d242/0450.png",
+    "png_sha256": "e20409922c2ad97b6f57e44146ae03143070f7a232050ee66e65a9d8b7d2676d",
+    "txt": "media/6775d242/0450.txt",
+    "txt_sha256": "90568e64dd94f1f8ee293f46da5545fe368d4b901c41e04030b2e349ce9285b8",
+    "rows_txt": "media/6775d242/0450.rows.txt",
+    "rows_txt_sha256": "d9f801a5287e17a4ea5bbf7c6271b3c8b357b9031699d5cf42d506ff2a894d0c",
+    "glyphs": "media/6775d242/0450.glyphs.json",
+    "glyphs_sha256": "60a12773d84bd215acc4a627cfe67f72e0e5249e447ca710eb6d0807a133101f",
+    "operator_overlay": "media/6775d242/0450.operator-rects.png",
+    "operator_overlay_sha256": "9aa9097c964448ee71f2852ab716e366ea991b4b1c6902d37fae21423033f522",
+    "hash_note": "Digests copied from claim.json; not recomputed."
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "claude-sonnet-5-6, job sonnet-03-next11, lane sonnet-03, session 8f9d2146-2edf-41b0-a095-800e5f5a8651 (Sonnet/high requested)",
+    "reviewer": null,
+    "review_status": "pending_independent_review",
+    "batch": "batch875 queue-48111",
+    "date": "2026-12-25",
+    "sources": [
+      "src:y9-fl4918-reference-art:L2223:hand-te-komono-02-resK-448",
+      "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/sonnet-03-next11/original-reconciliation.json"
+    ],
+    "authority": "Object readings and construction accounts are agent interpretations. The only operator judgment is the source-record selection quoted in operator_links, known here through an agent-written transcript."
+  },
+  "inspected": {
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "rows_txt",
+      "txt"
+    ],
+    "geometry_read_after_interval_choice": "original-glyph-geometry-readable.json",
+    "witnesses_png_and_txt": [
+      "collections/aahub/te-komono-02/resK-448",
+      "collections/aahub/te-komono-02/resK-449",
+      "collections/aahub/te-komono-02/resK-432",
+      "collections/aahub/te-ude-03/resK-154"
+    ],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 14,
+    "width_px": 237,
+    "height_px": 268,
+    "occupied_rows": [0, 13],
+    "ink_bbox_px": null,
+    "ink_bbox_note": "Unmeasured: no raster ink measurement was made.",
+    "nonspace_advance_bbox_px": [8, 8, 229, 260],
+    "nonspace_advance_bbox_note": "Union of non-space glyph advance cells from the readable geometry, y as line boxes. The left edge 8 comes from one isolated period on row 9; without it the left edge is 88."
+  },
+  "bbox_convention": "Every bbox_px below is [x0,y0,x1,y1] of the selected glyphs' advance cells and 18 px line boxes. It is not measured ink and not an object mask; size.width_px is the same advance extent.",
+  "whole_picture": {
+    "caption": "A hand with the end of a wrist or arm rises from lower left and ends in a stack of curled, right-facing turns. A small upright mark group sits just above it. Higher up at the right is a second compact stack of rounded glyph ends, with a field of periods and colons spread to its left. What the upper stack, the small upright group and the field depict is unresolved.",
+    "subjects": [
+      "hand with wrist or arm entry",
+      "small upright element above the hand, unidentified",
+      "compact stack of rounded ends at upper right, unidentified",
+      "period-and-colon tonal field, function unresolved",
+      "single far-left period"
+    ],
+    "subjects_canonical": [
+      "human.hand",
+      "human.arm",
+      "uncertain"
+    ],
+    "view": {
+      "projection": "uncertain",
+      "framing": "close study of a hand and what is around it; no whole figure",
+      "orientation": "uncertain",
+      "setting": "No ground line, room or horizon is drawn.",
+      "notes": "Page name 手＋小道具02（布・衣食・喫煙） (hands with small objects: cloth, clothing and food, smoking) is source context. It does not identify the object in this entry."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px, 18px rows, pad 8",
+    "composition": "The drawing occupies the right two thirds. The hand climbs a diagonal from row 13 to row 8 on a broken left flank, then turns right into short ends. The upper stack (rows 1-5) is set further right, overlapping the hand's right half in x. The small group on rows 6-7 lies vertically between them. The field (rows 0-6) spreads left of the upper stack.",
+    "tone": "One organized period-and-colon field, with colons gathered toward its right side and periods toward the left; a three-colon cluster inside the hand on row 11 and two single colons in the lower end on row 13.",
+    "negative_space": "Broad paper at the whole lower left and between the far-left period and the hand keeps the hand's diagonal silhouette separate. Paper inside the hand's turns separates one curled end from the next. No claim is made that any particular paper area was protected on purpose beyond what these forms need to stay separate.",
+    "lod": "One still. No scale series, motion or animation evidence.",
+    "page_heading_or_caption_text": null,
+    "source_notes": "Original aa[450].value, 14 rows. The reconciliation records it as byte-equal (trailing newlines stripped) to archive te-komono-02/resK-448, which the operator named among eight hand examples. human_decisions is null and the operator overlay shows no rectangle. The source record's render recipe says 17px rows; the corpus media read here uses 18px rows."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "lower hand with stacked curled ends",
+      "canonical": "human.hand",
+      "part_of": null,
+      "bbox_px": [132, 152, 213, 224],
+      "rows": [8, 11],
+      "size": {"rows": 4, "width_px": 81},
+      "view": "raw",
+      "spans": [
+        {"row": 8, "col0": 16, "col1": 20, "text": "／,ｨつ"},
+        {"row": 9, "col0": 16, "col1": 23, "text": ",∠∠Z'_つ"},
+        {"row": 10, "col0": 14, "col1": 23, "text": "/ .r─-'-っ"},
+        {"row": 11, "col0": 14, "col1": 24, "text": "/　 ）:::厂 ´"}
+      ],
+      "description": "Three turns ending in つ, つ and っ stack at the right, above and beside a lower turn opened by ） and closed by ´; a diagonal flank runs down the left. Together they read as curled digits of a hand seen from the side. Which digits these are, and which side of the hand faces the viewer, are not determined.",
+      "uncertain": false
+    },
+    {
+      "oid": "o2",
+      "label": "wrist or arm entry with a rounded lower end",
+      "canonical": "human.arm",
+      "part_of": null,
+      "bbox_px": [118, 224, 175, 260],
+      "rows": [12, 13],
+      "size": {"rows": 2, "width_px": 57},
+      "view": "raw",
+      "spans": [
+        {"row": 12, "col0": 14, "col1": 19, "text": "/￣｀Y´"},
+        {"row": 13, "col0": 10, "col1": 17, "text": "/⌒ヽ: :〉"}
+      ],
+      "description": "The left flank continues below the hand into two rows ending at ヽ and 〉. It reads as where the wrist or forearm enters; a sleeve or cuff edge is possible but not established.",
+      "uncertain": true,
+      "alternatives": [
+        "bare wrist and heel of the hand",
+        "forearm ending in a sleeve or cuff"
+      ]
+    },
+    {
+      "oid": "o3",
+      "label": "small upright element with marks above, just over the hand",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [181, 116, 203, 152],
+      "rows": [6, 7],
+      "size": {"rows": 2, "width_px": 22},
+      "view": "raw",
+      "spans": [
+        {"row": 6, "col0": 33, "col1": 36, "text": ";;."},
+        {"row": 7, "col0": 19, "col1": 23, "text": "[l、."}
+      ],
+      "description": "A narrow upright [l with 、. to its right, under ;;. . It sits above the hand's top turn. No reading can be chosen from these marks; the grouping of row 6 with row 7 is itself a judgment.",
+      "uncertain": true,
+      "alternatives": [
+        "small item held or touched by the hand",
+        "tip of a raised digit",
+        "material falling toward the hand"
+      ]
+    },
+    {
+      "oid": "o4",
+      "label": "compact stack of rounded ends at upper right",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [155, 26, 229, 116],
+      "rows": [1, 5],
+      "size": {"rows": 5, "width_px": 74},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 38, "col1": 45, "text": "r‐ ' ノ."},
+        {"row": 2, "col0": 31, "col1": 37, "text": "＿ ) (_"},
+        {"row": 3, "col0": 29, "col1": 35, "text": "（⊂ﾆﾆ⊃)"},
+        {"row": 4, "col0": 29, "col1": 34, "text": "｀二⊃ﾉ."},
+        {"row": 5, "col0": 30, "col1": 34, "text": "（( ￣"}
+      ],
+      "description": "Short rounded bars piled over one another, with a broken top. The forms are visible; their identity is not. The alternatives are offered without preference.",
+      "uncertain": true,
+      "alternatives": [
+        "curled digits of a second hand",
+        "a ribbed, knotted or segmented object"
+      ]
+    },
+    {
+      "oid": "o5",
+      "label": "period-and-colon tonal field left of the upper stack",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [88, 8, 188, 134],
+      "rows": [0, 6],
+      "size": {"rows": 7, "width_px": 100},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 9, "col1": 30, "text": ".......:::::::::::..."},
+        {"row": 1, "col0": 11, "col1": 38, "text": ".... .........::::::::::..."},
+        {"row": 2, "col0": 9, "col1": 31, "text": ".... .........::::::::"},
+        {"row": 3, "col0": 10, "col1": 29, "text": "...　..... ......:::"},
+        {"row": 4, "col0": 11, "col1": 29, "text": "..... ......: ::::"},
+        {"row": 5, "col0": 11, "col1": 29, "text": "..... ......: ::::"},
+        {"row": 6, "col0": 11, "col1": 31, "text": "..... ......: ::::::"}
+      ],
+      "description": "An organized soft field. It could be vapour, smoke, a trail or background shade; the glyphs alone do not decide, and the smoking term in the page name is not evidence for this entry.",
+      "uncertain": true
+    },
+    {
+      "oid": "o6",
+      "label": "single far-left period",
+      "canonical": "uncertain",
+      "part_of": null,
+      "bbox_px": [8, 170, 11, 188],
+      "rows": [9, 9],
+      "size": {"rows": 1, "width_px": 3},
+      "view": "raw",
+      "spans": [
+        {"row": 9, "col0": 0, "col1": 1, "text": "."}
+      ],
+      "description": "One period at the start of row 9, far from all other marks. No depictive function established.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o5"],
+      "roles": ["tone_core", "tone_mid", "tone_fringe"],
+      "plan_functions": ["bounded_tone"],
+      "field_tone": ["stipple_dots", "graded_tone"],
+      "spans": [
+        {"row": 0, "col0": 9, "col1": 30, "text": ".......:::::::::::..."},
+        {"row": 1, "col0": 11, "col1": 38, "text": ".... .........::::::::::..."},
+        {"row": 2, "col0": 9, "col1": 31, "text": ".... .........::::::::"},
+        {"row": 3, "col0": 10, "col1": 29, "text": "...　..... ......:::"},
+        {"row": 4, "col0": 11, "col1": 29, "text": "..... ......: ::::"},
+        {"row": 5, "col0": 11, "col1": 29, "text": "..... ......: ::::"},
+        {"row": 6, "col0": 11, "col1": 31, "text": "..... ......: ::::::"}
+      ],
+      "bbox_px": [88, 8, 188, 134],
+      "size": {"rows": 7, "width_px": 100},
+      "glyphs": "periods on the left, colon runs on the right, row by row",
+      "description": "Colons make the dense side: x116-149 on row 0, then between x143 and x179 on rows 1-6. Periods, broken by spaces, run out to the left as far as x88 on row 3. Row 0 is a cap of the field with periods on both sides and its colons further left than in the rows below; row 1 also places three periods between the colons and the r that opens the upper stack. Against glyphs-materials-tone.md §8 (name reading, organization, owner): organization is clear (density rising rightward, rounded top), the reading is a soft field, and the owner is not established. proportional-sjis.md §15.7.3 allows a density transition to carry the left edge without an outline, which is what happens here. Contrast te-komono-02/resK-449 TXT rows 3-4, where colon runs sit between ,）…ノ and （…ソ outline glyphs and read as enclosed puffs: this field has no outline on its left or top, so that enclosed reading is not transferred. resK-449 is a context witness only, not an operator-approved one.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o4"],
+      "roles": ["rim_cap", "opening_paper_gap"],
+      "plan_functions": ["contour"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 38, "col1": 45, "text": "r‐ ' ノ."},
+        {"row": 2, "col0": 31, "col1": 37, "text": "＿ ) (_"}
+      ],
+      "bbox_px": [175, 26, 229, 62],
+      "size": {"rows": 2, "width_px": 54},
+      "glyphs": "r‐ / ' / ノ. over ＿ / ) / (_",
+      "description": "r‐ starts a short high edge, then paper, a lone high ', paper again and ノ with a period at the far right. Below, the low ＿ sits left of an opposed ) and ( pair with a half space between them and a short _ tail. The top of the stack is therefore broken and alternates high and low marks, so it is read as turns seen in pieces rather than one closed end. This follows the endpoint and in-box-height checks of glyphs-materials-tone.md §4.4 and the rounded-constructions.md Transfer note not to force every curve closed. It continues downward into p3, which supplies the closed end forms this passage lacks.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o4"],
+      "roles": ["rim_cap", "return_base", "opening_paper_gap"],
+      "plan_functions": ["contour", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 3, "col0": 29, "col1": 35, "text": "（⊂ﾆﾆ⊃)"},
+        {"row": 4, "col0": 29, "col1": 34, "text": "｀二⊃ﾉ."},
+        {"row": 5, "col0": 30, "col1": 34, "text": "（( ￣"}
+      ],
+      "bbox_px": [155, 62, 226, 116],
+      "size": {"rows": 3, "width_px": 71},
+      "glyphs": "（⊂ﾆﾆ⊃) / ｀二⊃ﾉ. / （( ￣",
+      "description": "Row 3 builds a whole short bar: ⊂ and ⊃ are its two round ends, ﾆﾆ its paired upper and lower edges (horizontal strokes in the sense of proportional-sjis.md §15.6, not letters), inside an outer （ ) pair. Row 4 repeats the right half: ｀ enters, 二 carries the two edges, ⊃ rounds the end and ﾉ turns back. Row 5 closes underneath with doubled left curves and a high ￣ running right. Compare te-komono-02/resK-432 TXT rows 19-24, where digit-like bars are long ￣ or ─ rails each begun by one end form such as (￣, r＜, ｘ or ＞. Here the rails are one or two glyphs long and ⊂ ⊃ make the ends, giving compact beads or stubs. The comparison shows how rail plus end form builds a bar; it does not establish that these bars are fingers.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o3"],
+      "roles": ["side"],
+      "plan_functions": ["contour"],
+      "field_tone": [],
+      "spans": [
+        {"row": 6, "col0": 33, "col1": 36, "text": ";;."},
+        {"row": 7, "col0": 19, "col1": 23, "text": "[l、."}
+      ],
+      "bbox_px": [181, 116, 203, 152],
+      "size": {"rows": 2, "width_px": 22},
+      "glyphs": ";;. over [l、.",
+      "description": "[ (5 px) and l (3 px) stand together as a narrow upright body; per proportional-sjis.md §15.6 they are read as strokes, not as letters. 、 and . trail to the right. The ;;. above is separated from the upper stack's last row and may belong to this group or be its own accent. The group lies directly over the ,ｨつ of p5 (x182-207), which is why it is read with the hand's top, without claiming contact or a grip.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o1"],
+      "roles": ["rim_cap", "shoulder", "opening_paper_gap"],
+      "plan_functions": ["contour", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 8, "col0": 16, "col1": 20, "text": "／,ｨつ"},
+        {"row": 9, "col0": 16, "col1": 23, "text": ",∠∠Z'_つ"}
+      ],
+      "bbox_px": [146, 152, 213, 188],
+      "size": {"rows": 2, "width_px": 67},
+      "glyphs": "／,ｨつ over ,∠∠Z'_つ",
+      "description": "Row 8 rises on ／, ticks through , and ｨ and turns over in つ. Row 9 uses two wide ∠ to make a long slanting edge, then Z'_ to reach a second つ whose cell ends 6 px further right than the first. Each つ is one right-facing turn, so two separate curled ends read one above the other. Compare te-ude-03/resK-154 TXT rows 4 and 7: there a digit end is a /⌒ヽ cap over two upright l sides. The ends here face right and are each a single kana, so only the principle of one distinct end construction per digit-like form carries over, not that spelling or any anatomy.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o1"],
+      "roles": ["flank", "rim_cap", "fold_crease", "tone_core"],
+      "plan_functions": ["contour", "shade"],
+      "field_tone": ["form_shade"],
+      "spans": [
+        {"row": 10, "col0": 14, "col1": 23, "text": "/ .r─-'-っ"},
+        {"row": 11, "col0": 14, "col1": 24, "text": "/　 ）:::厂 ´"}
+      ],
+      "bbox_px": [132, 188, 208, 224],
+      "size": {"rows": 2, "width_px": 76},
+      "glyphs": "/ … .r─-'-っ over / … ）:::厂 ´",
+      "description": "After the left / and a gap of paper, row 10 climbs from a low . through r into a long ─ and an uneven -'- to the small っ, a third right-facing end, set lower in its cell and narrower than the つ above. Row 11 has ） as the back of an inner turn, three colons, then 厂 giving a top-and-left corner and ´ lifting away at the right. Under glyphs-materials-tone.md §8 the colons read as a small pocket of shade, organized as one adjacent run and owned by the hand; that shade reading is an interpretation. They are a cluster, unlike the single ー or -‐ interior cues in resK-154 TXT rows 3, 6 and 7, so they are not read as a joint tick.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p7",
+      "depicts": ["o2"],
+      "roles": ["shoulder", "flank", "opening_paper_gap"],
+      "plan_functions": ["contour", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 12, "col0": 14, "col1": 19, "text": "/￣｀Y´"},
+        {"row": 13, "col0": 10, "col1": 17, "text": "/⌒ヽ: :〉"}
+      ],
+      "bbox_px": [118, 224, 175, 260],
+      "size": {"rows": 2, "width_px": 57},
+      "glyphs": "/￣｀Y´ over /⌒ヽ: :〉",
+      "description": "Row 12 turns from the flank along ￣ into ｀Y´, where a falling and a rising mark meet around Y. Row 13 opens a convex ⌒ヽ after its flank, leaves two separated colons and closes the right side with 〉. The /⌒ヽ start is the same spelling that caps digit ends in resK-154 TXT rows 4 and 7, but here it is at the arm end of the figure, so the fingertip role does not transfer. construction-examples.md states that joins are contextual and that a cap is not a contact junction; Y here helps the rows read as connected without proving a physical joint.",
+      "operator_rect": null,
+      "uncertain": true
+    },
+    {
+      "pid": "p8",
+      "depicts": ["o1", "o2"],
+      "roles": ["flank"],
+      "plan_functions": ["continuation", "silhouette"],
+      "field_tone": [],
+      "spans": [
+        {"row": 8, "col0": 16, "col1": 17, "text": "／"},
+        {"row": 9, "col0": 16, "col1": 18, "text": ",∠"},
+        {"row": 10, "col0": 14, "col1": 15, "text": "/"},
+        {"row": 11, "col0": 14, "col1": 15, "text": "/"},
+        {"row": 12, "col0": 14, "col1": 15, "text": "/"},
+        {"row": 13, "col0": 10, "col1": 11, "text": "/"}
+      ],
+      "bbox_px": [118, 152, 182, 260],
+      "size": {"rows": 6, "width_px": 64},
+      "glyphs": "／ / ,∠ / / / / / / /",
+      "description": "Reading upward, the four / cells start at x118, 126, 132 and 138: shifts of 8, 6 and 6 px against an 8 px advance. Above them , and ∠ start at x146 and the wide ／ at x166. In the native image these read as one broken diagonal that is the back of the arm and hand. This is the spacing-and-glyph placement described in proportional-sjis.md §15.4 rule 4. The §15.8 limit of 3 px between continuing strokes concerns ink, which was not measured here; only the visual read is claimed. These glyphs are also selected by p5-p7; this passage adds their cross-row relationship, not a second count of ink.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p9",
+      "depicts": ["o6"],
+      "roles": [],
+      "plan_functions": [],
+      "field_tone": [],
+      "spans": [
+        {"row": 9, "col0": 0, "col1": 1, "text": "."}
+      ],
+      "bbox_px": [8, 170, 11, 188],
+      "size": {"rows": 1, "width_px": 3},
+      "glyphs": ".",
+      "description": "Same codepoint as the p1 field periods but not part of that field: its cell ends at x11, while the field starts at x88 and the next mark on this row (the , of p5) at x146. No organization or owner can be named for it, so no role is assigned. It is kept because it is in the source; whether it is a deliberate accent, a positioning aid or a stray mark is unknown.",
+      "operator_rect": null,
+      "uncertain": true
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "src:y9-fl4918-reference-art:L2223:hand-te-komono-02-resK-448",
+      "record_id": "y9-fl4918-reference-art:L2223:hand-te-komono-02-resK-448",
+      "list_id": "y9-fl4918-reference-art",
+      "source_locator": "~/asciicker-Y9-2@effe5e1f12:docs/agent/2026-10-01-true-ff-shallot-port/reference-art-and-vocabulary.md#L2223",
+      "source_sha256": "303344cf2ecc9931deab77e6d2c2f490659fe2f469f0a18e687853a711250cee",
+      "authority": "operator_selection",
+      "author": "agent transcription of operator chat message (Claude session 7d1a859c, trueff-shallot); the Part 2 export is an assistant-produced transcript, typos preserved",
+      "verbatim": "OK WELL resK-154\nresK-231\nresK-247\nresK-462\nresK-458\nresK-448\nresK-432\nresK-431\nARE JUST SOME FUCKIG EXAMPLES THAT IT SHOULD LOOK LIKE. FOR EVERY SUBJECT: TREE: MOUNTAIN, PIETA/STATUE, BOAT/VEHICLE, FLAMES, GRASS, WATER/OCEAN, OPEN RELATED AAHUB ARCHIVE",
+      "verdict": "approved",
+      "kind": "limited",
+      "scope": "Operator names eight resK ids as examples of what hands should look like (target look), and says to open related AAHub archive for every subject (tree, mountain, Pietà/statue, boat/vehicle, flames, grass, water/ocean). Approval is as a hand-style example only; no rows, regions or glyph exclusions are given. Does not approve the other subjects pieces the agent later gathered.",
+      "source_uncertainty": [
+        "collection is not stated by the operator; agent resolved at L2241 and L2266-2271: te-ude-03 154/231/247 are bare hands, te-komono-02 431/432/448/458/462 hands with objects; same ids 154/231/247 in te-komono-02 are a figure, a champagne bottle and a pistol",
+        "verbatim spans L2223-L2231"
+      ],
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "A whole-entry hand-style selection. It names no object, glyph or region in this drawing and approves none of the readings above."
+    }
+  ],
+  "relations": [
+    {"a": "o1", "rel": "attaches_to", "b": "o2"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Identity of the upper-right rounded stack (o4) and of the small upright group (o3).",
+    "Whether the period-and-colon field is vapour, smoke, motion or shade, and which form owns it.",
+    "Whether the lower two rows are bare wrist or include a sleeve or cuff; digit identities and hand orientation.",
+    "Function of the single far-left period.",
+    "No original-artist identity or process, motion, LOD series, TRAIN admission or runtime result is established."
+  ]
+}

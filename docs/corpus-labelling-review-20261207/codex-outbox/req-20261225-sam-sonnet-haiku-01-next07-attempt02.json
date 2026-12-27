@@ -1,0 +1,39 @@
+{
+  "request_id": "req-20261225-sam-sonnet-haiku-01-next07-attempt02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:15",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-haiku-01-next07/annotation.json",
+  "annotation_sha256": "91afc425debc2165cc164d42e1d58e7b16fb5d8db6a51ab11f6087d7cff8fb9e",
+  "author": "Claude Sonnet",
+  "author_session_id": "a3772a36-b77b-401e-8ea7-c3eef9eca4e2",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex reviewer D; root adjudication",
+  "reviewed_at": "2026-12-25",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0015.png",
+    "native_image_sha256": "e10df42708149e0bf02a1c47c7d7960e45990a93aa3fa8e19ab0c1ecb3712711",
+    "scope": "D personally read entire current39640byte annotation/all17rows/all7objects14passages4relations158spans/current ancillary/original2961/all14SAMmetadata/full applicable skills/full direct witnesses/fresh boxes and actual initial+repair production. Root personally read entire current annotation/all17rows/INTERVALS/HANDOFF/SAM/full final report, physical2961, full native/operator/q03 overlay/both fresh boxed PNGs and full selected witness pairs resK154/hood194/fish327 in this continuing review, plus actual six repair Edit inputs/results and Read evidence inventory. Root does not claim a separate full initial-log or full skill-bundle replay."
+  },
+  "independent_review": {
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next07-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "ee04ce713a89d8282afacc1b2063fbfb391701549bc62cf1fccb3390e02dc96e"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next07-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next07-attempt02/boxed-view.html",
+    "boxed_view_sha256": "a8a35130e306e2a30a46aa6f66698c1eb954684e4b8b6dc60f4213e84aae6ea7",
+    "boxed_png_sha256": "8346080cbb9f6d36334903da29896d6a09f602e0e94280faab49422613aef879"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-haiku-01-next07-attempt02/production-audit.json",
+    "production_replay_sha256": "8711573ef8fe403f54b3802a76f3d38b555f73b1aaf584656e4f4de7ec44827f",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_producing_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "a3772a36-b77b-401e-8ea7-c3eef9eca4e2"
+  },
+  "findings": "Cap/flank, hooked ridges, offset courses and their paper, qualified receding arm courses, widening horizontal bundle, contextual Y meeting, sparse diagonals and finite line-bounded colon field agree with the native. Finger identity/handedness and lower-surface anatomy/material stay unresolved. Original author now actually opened complete fish327 original TXT/new projection/provenance before a bounded p5 comparison and truthful later-inspection metadata. Comparison distinguishes a longer changing-steepness flank from this two-row shifted course and transfers no anatomy/style/pitch or process. Hand and hood comparisons remain construction-specific.",
+  "source_boundary": "Original2961 whole-entry yes/empty note/example-good and both unlabelled rectangles with their separate tags are preserved. Selected paper and full crossing glyphs are not whole-object boundaries. No written rationale/anatomical identity is invented. q03 face proposal is a false positive on a fist, not relabelled as a hand detection. Other negatives do not establish absence. Native ink bbox remains null/unmeasured, advance extents distinct.",
+  "chronology_and_integration": "Actual early goal44/47,guard48/53,README50/55 precede INTERVALS410/417 and outputs; HANDOFF corrects its compacted-context false chronology without inventing a prerequisite breach. Actual decision11/25 and fish TXT48/57/new PNG50/63/provenance52/60/fullrounded54/66 precede first repair Edit107/114. No initial witness Read or merge receipt is fabricated. Final integration requires original-session new decision and primary Reads then genuine unchanged guarded merge.",
+  "limits": "Historical127df rejection unchanged. D replayed all12 successful mutations to all4files and all158spans/21extents pass; those checks supplement direct visual review. No NPZ pixel decode, measured physical contact, removal experiment, animation/LOD/runtime or new browser-hover proof. Changed bytes require fresh review."
+}
