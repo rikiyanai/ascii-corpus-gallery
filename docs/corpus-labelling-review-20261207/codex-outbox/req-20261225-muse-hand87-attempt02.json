@@ -1,0 +1,39 @@
+{
+  "request_id": "req-20261225-muse-hand87-attempt02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:87",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand87/annotation.json",
+  "annotation_sha256": "8e20f91f5c18269acc63048d6fe281e7c5d223a32994b8875325cc9bd927728c",
+  "author": "Muse native HAND87 manual author and correction",
+  "author_session_id": "fe91e2e3-5bdd-4583-ac37-e331c9384f93",
+  "status": "codex_review_approved",
+  "decision": "accept",
+  "reviewer": "Independent Codex A; root completion adjudication",
+  "reviewed_at": "2026-12-25T22:11:10.008843+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0087.png",
+    "native_image_sha256": "2078270ecf64daa3785288cec8f919a7db1ddb463e3e642d5f8a71a05d64149c",
+    "scope": "Full A exact current tuple/source/native/operator/complete13rows/all66SAM/full applicable skills/new hash-bound boxes/actual two-stage native replay. Root full report/current content/source/rows/images/SAM, literal replay and unchanged skill bindings; honest cumulative final exposure retained."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand87-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "40663f0f8923e6c65a7a1f1c9d4e21c7e1aad976fc1e48588c3c5dad3430bf05",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand87-attempt02/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "fa90ca3fa1a5173582ca75ee27f1d377b2d3183b318b7a12319f05f28dbaae3c"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand87-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand87-attempt02/boxed-view.html",
+    "boxed_view_sha256": "913570ae8f2acd5a8d240475577e95f6a7d594902e06513dec7b618feb3475ac"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand87-attempt02/production-and-mechanics.json",
+    "production_replay_sha256": "9de049a274590168147d65fa3e50a066c2e844d00489442fdc2a55421cf0949a",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_muse_session_id": "fe91e2e3-5bdd-4583-ac37-e331c9384f93"
+  },
+  "findings": "All R1–R5 resolved. Exact row literal and paper extent, six original bindings, actual request identities and bounded overlay reach, interrupted peak construction. Local anatomy/contact remain uncertain; actual mixed/cumulative final content exposure recorded.",
+  "integration_limits": "Strict finite actual two-stage producer verification and one-piece guarded integration remain required. No fabricated historical ACK/hooks; changed bytes require fresh review."
+}

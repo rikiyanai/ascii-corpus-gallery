@@ -1,0 +1,62 @@
+{
+  "request_id": "req-20261226-codex-takeover-hand104-attempt02",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:104",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hand104/annotation.json",
+  "annotation_sha256": "041eea19b56bd2ba6ee81c047d37c3264766748956980b5a10abb6cd014194e3",
+  "annotation_bytes": 38042,
+  "author": "Codex /root/review_church73_new",
+  "author_session_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Codex root adjudication after genuine different-agent A full review and root full-current source inspection",
+  "reviewed_at": "2026-12-26T00:57:40Z",
+  "frozen_files": {
+    "annotation.json": {
+      "sha256": "041eea19b56bd2ba6ee81c047d37c3264766748956980b5a10abb6cd014194e3",
+      "bytes": 38042
+    },
+    "INTERVALS.md": {
+      "sha256": "ce915a7f2d0a6aa5e661355ca55b653a9ed85ae7518b5f01584ba63b4008911a",
+      "bytes": 8391
+    },
+    "sam-corrections.json": {
+      "sha256": "f94502d889ed6696eb68e433d1c83039ef1f4681999ec1a919fba8eb74620d2b",
+      "bytes": 2158
+    },
+    "HANDOFF.md": {
+      "sha256": "a3efbe268c6c143557afbf923c0a40b67abe82935cc57e9f7d799fb394a24d87",
+      "bytes": 6541
+    }
+  },
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand104-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "602a0a7fefda50ab6ba289dc72ad9e128ef06cd5221fcb6f28d039a6a4428df7"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0104.png",
+    "native_image_sha256": "babfff033baf26b43535467a0eb2e870a2ad8e17b4ff5f92e98761b55226470e",
+    "scope": "Full native/operator/legacy/JPEG/all24rows/all12objects15passages155spans27extents4relations/original reconciliation and caption/all66SAM/applicable cumulative full skills/actual12nativechanges. Root actually viewed current27-region155-rectangle full source and unpinned p7 hover at481,569 with nine exact tone selections, saved description/skill context and explicit no regional original note. No source verdict exists; caption remains attributed interpretation."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand104-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand104-attempt02/boxed-view.html",
+    "boxed_view_sha256": "918df6b2403577a56fc5512bb71d4bec3fcb1dd682d3ed58d87e0634a85db779",
+    "root_supplementary_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand104-attempt01/independent-review/ROOT-ADJUDICATION.md",
+    "root_supplementary_report_sha256": "47e57d6f3bfcc0de4e5f99e798207a4dade354e514a4bf343349f070437b18c4"
+  },
+  "production_review": {
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_native_change_count": 12,
+    "prefix_through_line": 13473,
+    "prefix_bytes": 109285906,
+    "prefix_sha256": "608dabb8e0964b7d70d0b3f7f71b3b789722bfc5d962767211b37e9710806db7"
+  },
+  "findings": "Qualified arm/low hand-like construction, separate curl courses, local tone, finite central paper and hollow graphic lettering are supported. Actual later paper refinement and BICUBIC display recipe are truthfully disclosed; original evidence preserved. No remaining concrete annotation defect.",
+  "integration_limits": "Finite producer/caller verification and actual guarded one-piece import required. This decision supplies no canonical/gallery increment, public release or invented Claude receipt. Changed bytes require fresh review.",
+  "metadata_resubmission_of": "req-20261226-codex-takeover-hand104-attempt01",
+  "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0104.png",
+  "native_image_sha256": "babfff033baf26b43535467a0eb2e870a2ad8e17b4ff5f92e98761b55226470e"
+}

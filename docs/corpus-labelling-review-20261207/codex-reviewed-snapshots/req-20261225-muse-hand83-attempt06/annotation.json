@@ -1,0 +1,353 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:83",
+  "aliases": ["resK-83", "res83"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "index": 83,
+    "entry": "aa[83].value",
+    "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+    "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+    "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+  },
+  "native": {
+    "rows": 10,
+    "codepoints": 278,
+    "native_text": "available",
+    "text_sha256_of_value": "bb323905d5ca1f9d9ae0a934bfce0db17d8cbc898a403805cb865c0f038d1f13",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "bb323905d5ca1f9d9ae0a934bfce0db17d8cbc898a403805cb865c0f038d1f13",
+  "native_size": {
+    "width_px": 372,
+    "height_px": 196,
+    "rows": 10,
+    "occupied_rows": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "ink_bbox_px": null,
+    "ink_bbox_note": "raster ink NOT measured with native-only tools; null by rule; canvas size is not ink",
+    "nonspace_advance_bbox_px": null,
+    "nonspace_advance_bbox_note": "full-picture nonspace advance extent NOT measured; all bbox_px below are hand-selected advance extents of already-chosen intervals from original-glyph-geometry-readable.json, pending root measurement, never ink"
+  },
+  "media": {
+    "png": "media/d0b4ab5a/0083.png",
+    "png_sha256": "bc07f72b0ba0df0f31efb74379be3dab95547cebc9b8b3e0a59a53db7de2b04b",
+    "operator_overlay": "media/d0b4ab5a/0083.operator-rects.png",
+    "operator_overlay_sha256": "9073c2260355ae7ab2561bcfacafa6d710118bf322a501c5558ddd62f05dab5c",
+    "txt": "media/d0b4ab5a/0083.txt",
+    "txt_sha256": "bb323905d5ca1f9d9ae0a934bfce0db17d8cbc898a403805cb865c0f038d1f13",
+    "rows_txt": "media/d0b4ab5a/0083.rows.txt",
+    "rows_txt_sha256": "89d882d350b877604b37448028cbd977ddda916cc1902d1921f8176c2667e29b",
+    "glyphs": "media/d0b4ab5a/0083.glyphs.json",
+    "glyphs_sha256": "200f7682985ede49f3ab12d6d6cf23f154abb54a816b0594d7e52c70e0f05e58"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "inspected": {
+    "native_text_checked": true,
+    "crops": [],
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "rows_txt",
+      "txt",
+      "positive_query_metadata_q01-t0.15_json",
+      "sam_overlay_q01",
+      "reconciliation_json",
+      "source_json",
+      "source_png_queue_repair_open",
+      "frames_00000_jpg_queue_repair_open",
+      "complete_source_bindings_repair_open",
+      "all_66_sam_metadata_compact_to_EOF",
+      "skill_ascii-art-authoring_initial_full_plus_repair01_router_sparse_proportional_construction_morphology_plus_repair02_transfer-index-full_aa004-full",
+      "original_glyph_geometry_readable",
+      "vocabulary_labels_v1_morphology_roles",
+      "repair03_png_operator-overlay_txt_rows_txt_reopen",
+      "repair03_complete_source_bindings_reread",
+      "repair03_router_plus_annotation-evidence_repair-process_source-roots",
+      "repair04_png_operator-overlay_txt_rows_txt_reopen",
+      "repair04_complete_source_bindings_reread",
+      "repair04_root_binding_completion_note",
+      "repair04_claim_plus_attempt05_return"
+    ]
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "top caption: seal name",
+      "canonical": "lettering.caption",
+      "description": "Top in-piece caption row naming the seal. Linguistic label, not a depicted object; evidence of the source's own seal framing, not operator approval.",
+      "part_of": null,
+      "rows": [0, 0],
+      "bbox_px": [8, 8, 40, 26],
+      "size": {"rows": 1, "width_px": 32},
+      "spans": [
+        {"row": 0, "col0": 0, "col1": 3, "text": "【金】"}
+      ],
+      "uncertain": false,
+      "view": "raw"
+    },
+    {
+      "oid": "o2",
+      "label": "clasped-hands seal, whole",
+      "canonical": "human.hand",
+      "description": "Whole clasped-hands seal rows 1-9: split-tip apex triangle over a horizontal interlace bar-band with central knot, opposed lower returns coursing toward a small Y with paper gaps remaining, and long forearm sweeps leaving nearly horizontally to both frame edges. Reads as two hands clasped in a seal; individual digit identities, handedness, meeting and any physical contact are unresolved, no digit is named, and the Y's intrinsic fork alone does not establish that the returns meet or share contact.",
+      "part_of": null,
+      "rows": [1, 9],
+      "bbox_px": [24, 26, 364, 188],
+      "size": {"rows": 9, "width_px": 340},
+      "spans": [
+        {"row": 1, "col0": 16, "col1": 23, "text": " , ^!^､"},
+        {"row": 2, "col0": 15, "col1": 21, "text": "／ ,ハ　ヽ"},
+        {"row": 3, "col0": 13, "col1": 23, "text": ",．'　／　　＼ ＼"},
+        {"row": 4, "col0": 8, "col1": 31, "text": "＿,．-‐'　_,∠＿＿,.．-`‐　ヽ、＿＿"},
+        {"row": 5, "col0": 3, "col1": 34, "text": ",．'´ ￣　　　　　 ‐､＿＿｀二二フ´ 　 　　　　 ｀ヽ"},
+        {"row": 6, "col0": 2, "col1": 35, "text": "／　 　 　 　　　　　＿ ヽ、　　　 /　 　　　　　　　　　＼"},
+        {"row": 7, "col0": 14, "col1": 32, "text": "￣__｀,)(´_￣ ｀ ｰ'-｀'"},
+        {"row": 8, "col0": 5, "col1": 36, "text": "／｀ヽ、　　,．- ＜ ヽ. 　/ /｀ヽ、　　　 ,．- ､"},
+        {"row": 9, "col0": 9, "col1": 31, "text": "￣　　 　 　 ヽ_Y_ノ　　　｀ ー '´"}
+      ],
+      "uncertain": true,
+      "view": "raw"
+    },
+    {
+      "oid": "o3",
+      "label": "left forearm sweep",
+      "canonical": "human.arm",
+      "description": "Left forearm sweep rows 4-9: gentle nearly-horizontal course from the interlace band to the left frame edge. Sleeve versus bare arm unresolved; recorded as arm-context, uncertain.",
+      "part_of": null,
+      "rows": [4, 9],
+      "bbox_px": [24, 80, 145, 188],
+      "size": {"rows": 5, "width_px": 121},
+      "spans": [
+        {"row": 4, "col0": 8, "col1": 14, "text": "＿,．-‐'"},
+        {"row": 5, "col0": 3, "col1": 9, "text": ",．'´ ￣"},
+        {"row": 6, "col0": 2, "col1": 3, "text": "／"},
+        {"row": 8, "col0": 5, "col1": 9, "text": "／｀ヽ、"},
+        {"row": 9, "col0": 9, "col1": 10, "text": "￣"}
+      ],
+      "uncertain": true,
+      "view": "raw"
+    },
+    {
+      "oid": "o4",
+      "label": "right forearm sweep",
+      "canonical": "human.arm",
+      "description": "Right forearm sweep rows 4-9: mirror course from the interlace band to the right frame edge. Sleeve versus bare arm unresolved; recorded as arm-context, uncertain.",
+      "part_of": null,
+      "rows": [4, 9],
+      "bbox_px": [257, 80, 364, 188],
+      "size": {"rows": 5, "width_px": 107},
+      "spans": [
+        {"row": 4, "col0": 27, "col1": 31, "text": "ヽ、＿＿"},
+        {"row": 5, "col0": 32, "col1": 34, "text": "｀ヽ"},
+        {"row": 6, "col0": 34, "col1": 35, "text": "＼"},
+        {"row": 8, "col0": 31, "col1": 36, "text": ",．- ､"},
+        {"row": 9, "col0": 25, "col1": 31, "text": "｀ ー '´"}
+      ],
+      "uncertain": true,
+      "view": "raw"
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o1"],
+      "passage_kind": "construction",
+      "description": "Caption row only: the three-codepoint seal name. No construction, tone or motion; kept separate from the depicted seal so the heading cannot become the picture's identity.",
+      "bbox_px": [8, 8, 40, 26],
+      "size": {"rows": 1, "width_px": 32},
+      "spans": [
+        {"row": 0, "col0": 0, "col1": 3, "text": "【金】"}
+      ],
+      "glyphs": "【金】",
+      "field_tone": [],
+      "plan_functions": [],
+      "roles": [],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o2"],
+      "passage_kind": "construction",
+      "description": "Raised paired courses converge row by row to the split tip (r1 `, ^!^､`) through `／ ,ハ ヽ` into `,．' ／ ＼ ＼`; the open diamond-like interval between the courses stays protected paper. Compare art-construction §2.1 (gesture plus protected negative shapes) and construction-examples cooperating joins and caps (a cap/tip alone is not the whole hand; meetings are constructed jointly across neighbouring rows) with glyphs-materials-tone §4.4 (endpoint continuation and tangent across adjacent rows, in-box position). The resK-83 agent caption names this an apex triangle of raised fingers; that caption is agent evidence (authority agent_caption), not operator testimony, and no digit name is adopted from it.",
+      "bbox_px": [151, 26, 254, 80],
+      "size": {"rows": 3, "width_px": 103},
+      "spans": [
+        {"row": 1, "col0": 16, "col1": 23, "text": " , ^!^､"},
+        {"row": 2, "col0": 15, "col1": 21, "text": "／ ,ハ　ヽ"},
+        {"row": 3, "col0": 13, "col1": 23, "text": ",．'　／　　＼ ＼"}
+      ],
+      "glyphs": ", ^!^､ / ／ ,ハ ヽ / ,．' ／ ＼ ＼ beside protected paper",
+      "field_tone": [],
+      "plan_functions": ["continuation", "protected_negative_space", "gesture"],
+      "roles": ["rim_cap", "opening_paper_gap"],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": true
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o2"],
+      "passage_kind": "construction",
+      "description": "Horizontal interlace band: the r4 double-＿ course with `_,∠` turn and `ヽ、＿＿` return continues into the narrowed r5 `‐､＿＿｀二二フ´` bar and the r6 `＿ ヽ、` plus r7 `￣__｀,)(´_￣ ｀ ｰ'-｀'` knot row; neighbouring rows share turns and the central `,)(` knot sits among the band courses with paper gaps remaining. Paper between the bars stays open. Compare sparse-line-rules §1 construct-then-articulate with meetings/continuations handled jointly (not another forced checklist), and glyphs-materials-tone §4.4/§8 (selected interior runs, mark-purpose test: the bars and knot carry the clasp read; removal would lose it) with proportional-sjis §15.5 (＿/￣ runs as this medium's combination library) kept distinct from §15.6 (二 as letters-as-shapes hatching read in context, not the same library), not a transferred smoke meaning. Repair scope note: final p3 narrows the whole r5 to cols 15-24 and omits the initially selected r6 slash, which remains in whole o2; no new span expansion or script chooser is claimed. Static clasp only; no grip force, removal test, or artist-process claim. Unsupported morphology is left empty rather than forced.",
+      "bbox_px": [96, 80, 318, 152],
+      "size": {"rows": 4, "width_px": 222},
+      "spans": [
+        {"row": 4, "col0": 8, "col1": 31, "text": "＿,．-‐'　_,∠＿＿,.．-`‐　ヽ、＿＿"},
+        {"row": 5, "col0": 15, "col1": 24, "text": "‐､＿＿｀二二フ´"},
+        {"row": 6, "col0": 14, "col1": 18, "text": "＿ ヽ、"},
+        {"row": 7, "col0": 14, "col1": 32, "text": "￣__｀,)(´_￣ ｀ ｰ'-｀'"}
+      ],
+      "glyphs": "＿＿ / 二二フ / ,)( knot / ∠ turn / ヽ、 returns beside protected paper",
+      "field_tone": [],
+      "plan_functions": ["continuation", "protected_negative_space", "gesture"],
+      "roles": ["opening_paper_gap"],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": true
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o2"],
+      "passage_kind": "construction",
+      "description": "Lower opposed returns (`＜ ヽ.` from the left, `/ /｀ヽ、` from the right) course toward the small `ヽ_Y_ノ` with its `｀ ー '´` tail, with paper gaps remaining; the Y sits at the bottom without proven meeting or shared contact. The resK-83 agent caption is paraphrased here as thumbs meeting at a small Y — actual caption wording is 'the thumbs meet at a small Y at the bottom', followed by its glyph example — retained as attributed agent evidence (authority agent_caption), not adopted. The drawing alone establishes only opposed returns near the Y, so no thumb/index naming, no meeting, and no contact claim is adopted. Compare construction-examples cooperating joins and caps (a cap/tip alone is not the whole hand; fit the complete local relationship including the void between the returns; a branch-shaped glyph such as Y does not prove two surfaces intersect) and art-construction §2.1 protected negative shapes. No physical-contact verification is claimed. Morphology contact_junction is left empty as unsupported against its definition (where two forms meet/attach); continuation/paper/return accounts remain.",
+      "bbox_px": [159, 152, 301, 188],
+      "size": {"rows": 2, "width_px": 142},
+      "spans": [
+        {"row": 8, "col0": 15, "col1": 27, "text": "＜ ヽ. 　/ /｀ヽ、"},
+        {"row": 9, "col0": 17, "col1": 31, "text": "ヽ_Y_ノ　　　｀ ー '´"}
+      ],
+      "glyphs": "＜ / ヽ. / / / ｀ヽ、 / ヽ_Y_ノ / ｀ ー '´",
+      "field_tone": [],
+      "plan_functions": ["continuation", "junction", "protected_negative_space"],
+      "roles": ["return_base", "opening_paper_gap"],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": true
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o3", "o2"],
+      "passage_kind": "construction",
+      "description": "Left sweep leaves the band (r4 `＿,．-‐'`, r5 `,．'´ ￣`) through the r6 `／` turn and the r8 `／｀ヽ、` return into the r9 `￣` tail, stepping almost horizontally to the left frame edge with matching shallow shifts. Compare sparse-line-rules §2 anchor order and proportional-sjis §15.4 whitespace law (the long paper gaps are placement, not missing ink) with art-construction §2.1 gesture hierarchy (supporting sweep ranked below apex/band/Y identity). No sleeve, cuff, or material claim.",
+      "bbox_px": [24, 80, 145, 188],
+      "size": {"rows": 5, "width_px": 121},
+      "spans": [
+        {"row": 4, "col0": 8, "col1": 14, "text": "＿,．-‐'"},
+        {"row": 5, "col0": 3, "col1": 9, "text": ",．'´ ￣"},
+        {"row": 6, "col0": 2, "col1": 3, "text": "／"},
+        {"row": 8, "col0": 5, "col1": 9, "text": "／｀ヽ、"},
+        {"row": 9, "col0": 9, "col1": 10, "text": "￣"}
+      ],
+      "glyphs": "＿,．-‐' → ,．'´ ￣ → ／ → ／｀ヽ、 → ￣",
+      "field_tone": [],
+      "plan_functions": ["continuation", "protected_negative_space"],
+      "roles": ["opening_paper_gap"],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": true
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o4", "o2"],
+      "passage_kind": "construction",
+      "description": "Right sweep mirrors the left (r4 `ヽ、＿＿`, r5 `｀ヽ`, r6 `＼`, r8 `,．- ､`, r9 `｀ ー '´`), stepping almost horizontally to the right frame edge; the two sweeps plus the band set the wide low format. Same comparisons as p5: sparse-line-rules runs with per-row shift, §15.4 paper as placement, §2.1 supporting-role hierarchy. No symmetry proof beyond this still, no sleeve/cuff/material claim.",
+      "bbox_px": [257, 80, 364, 188],
+      "size": {"rows": 5, "width_px": 107},
+      "spans": [
+        {"row": 4, "col0": 27, "col1": 31, "text": "ヽ、＿＿"},
+        {"row": 5, "col0": 32, "col1": 34, "text": "｀ヽ"},
+        {"row": 6, "col0": 34, "col1": 35, "text": "＼"},
+        {"row": 8, "col0": 31, "col1": 36, "text": ",．- ､"},
+        {"row": 9, "col0": 25, "col1": 31, "text": "｀ ー '´"}
+      ],
+      "glyphs": "ヽ、＿＿ → ｀ヽ → ＼ → ,．- ､ → ｀ ー '´",
+      "field_tone": [],
+      "plan_functions": ["continuation", "protected_negative_space"],
+      "roles": ["opening_paper_gap"],
+      "operator_rect": null,
+      "operator_context_refs": [],
+      "uncertain": true
+    }
+  ],
+  "relations": [
+    {"a": "o3", "b": "o2", "rel": "continues_into"},
+    {"a": "o4", "b": "o2", "rel": "continues_into"}
+  ],
+  "operator_links": [],
+  "whole_picture": {
+    "caption": "Small 【金】 caption over a wide low clasped-hands seal: split-tip apex triangle, horizontal interlace band with central knot, opposed lower returns coursing toward a small Y with paper gaps remaining (no meeting/contact proof), forearm sweeps leaving nearly horizontally to both frame edges. Static seal still; no motion. The resK-83 agent caption's thumbs-meeting wording (actual: 'the thumbs meet at a small Y at the bottom') is retained only as attributed agent evidence elsewhere, not adopted here; no digit is named.",
+    "composition": "Caption row 0 stands alone. The seal envelope spans rows 1-9: apex rows 1-3 narrow at the split tip and widen downward; the band rows 4-7 carry the clasp across the full width; the Y rows 8-9 sit at the bottom without proven closure/contact; the sweeps continue rows 4-9 outward to both edges. Boxes and spans select glyph-advance extents including relevant paper and neighbouring marks, not exclusive object masks or ink boundaries.",
+    "subjects": ["caption", "clasped-hands seal", "apex triangle", "interlace band", "Y bottom (no thumb proof)", "forearm sweeps"],
+    "subjects_canonical": ["lettering.caption", "human.hand", "human.arm", "uncertain"],
+    "setting": "Original source page 手・腕03（攻撃・技・負傷・特殊な手）. The page and caption are source context; the seal read is supported by the native construction independently.",
+    "page_heading_or_caption_text": "【金】 (in-piece caption). Preceding-piece 九字 heading and page 手・腕03 path are context only.",
+    "medium": "proportional Japanese AA, Saitamaar 16px/18px rows/pad8 review raster",
+    "view": {
+      "framing": "tight still of a symmetric hand seal on open paper",
+      "orientation": "The seal reads upright in the page; no calibrated camera, vanishing point, or compass direction is established.",
+      "projection": "stylized",
+      "setting": "unknown"
+    },
+    "negative_space": "Paper inside the apex diamond, between the band bars, around the central knot and the Y, and along both sweeps is protected negative space that keeps volumes and courses separate; no fill is claimed.",
+    "tone": "No bounded tone field is claimed. Band bars are stroke construction, knot and Y are join/return construction, sweeps are line courses thinning into paper. These are observed organizations, not measured density, light direction, or artist-process claims.",
+    "field_tone": [],
+    "lod": "One still only; no LOD series, animation, or runtime claim.",
+    "source_notes": "Original aa[83].value, all 10 rows, exactly equals the saved raw TXT. No operator verdict exists. Agent caption resK-83 is agent evidence only."
+  },
+  "uncertain": [
+    "Digit identities (index/thumb), handedness, and any physical hand contact are unresolved; whole-seal human.hand is recorded with uncertainty and no digit is named.",
+    "Forearm sleeve versus bare arm, and any material/cuff reading, are unresolved; o3/o4 stay arm-context with uncertainty.",
+    "Exact per-glyph cols/boxes are hand-selected from original glyph geometry and pending root measurement; ink_bbox_px stays null by rule.",
+    "No artist identity/process, photograph, motion timing, calibrated camera/light/density, LOD series, or runtime result is established."
+  ],
+  "source_notes": "Original aa[83].value (10 rows, 278 codepoints) exactly equals the saved raw TXT (raw sha bb323905… per original-reconciliation.json; stripped sha a148c56c… per source-inputs.json); native text binding preserved from reconciliation, not recomputed here. Initial session 13786707 authored the four owned files; later complete-source-bindings.json was created AFTER that authorship as separate read-only mechanical-hash evidence (not proof any author had read it) and is read here for the first time as new repair evidence, never an old ACK. Repair opens record: queue source.png and frames/00000.jpg EXIST and were opened natively in repair (source.png sha bc07f72b…, frames JPG sha 5cc48c6a…), superseding the initial false-absence record; source.png is byte-equal to the native render bytes; frames JPG shares the 372x196 depiction but is compressed JPEG bytes, not byte-equal. No operator verdict or rectangle exists on this piece: operator overlay shows no rects and operator_links is empty (not a rejection of any form). Preceding-piece 九字 heading and te-ude-03 page path are identification clues only, not approval, boundary, contact, or mechanism. Agent caption resK-83 thumbs-meeting wording (actual: 'the thumbs meet at a small Y at the bottom') is referenced agent evidence (authority agent_caption), never operator testimony or taxonomy; no digit is adopted from it. The aa159 pinky correction belongs to a different source and is not transferred. SAM q01 nose proposal (ID0, score 0.16544416546821594, normalized box retained) is a rejected misfire (see sam-corrections.json with corrected digests); all other 65 queries returned no_detection, which is model silence only — no NPZ decode, no IoU/area, no absent-object proof. Aggregate annotation hash is intentionally omitted: it cannot be computed with native-only tools here and is left to the independent reviewer rather than fabricated. Repair03 adds only media.rows_txt_sha256 89d882d350b877604b37448028cbd977ddda916cc1902d1921f8176c2667e29b from complete-source-bindings.json beside existing rows_txt; no semantic group/span/extent/role/relation/description/SAM disposition or original source is changed. Earlier attempt03 semantic acceptance stays historical; no import occurred because the required rows digest was absent, and no guard pass is claimed. Original actual db70 primary input was queue/source.png, byte-equal to media 0083.png, not a Read of that other media pathname. New native png/operator-overlay/txt/rows_txt plus complete-source-bindings views are repair03 current views only. Repair04 adds only media.glyphs_sha256 200f7682985ede49f3ab12d6d6cf23f154abb54a816b0594d7e52c70e0f05e58 (glyphs 16686B) and media.operator_overlay_sha256 9073c2260355ae7ab2561bcfacafa6d710118bf322a501c5558ddd62f05dab5c (overlay 2216B) from complete-source-bindings.json beside existing png/txt/rows digests, which stay exact; no semantic group/span/extent/role/relation/description/SAM disposition or original source is changed. Root missed-preflight note is a builder-binding return, not a new semantic defect. Attempt05 codex approval covers prior bytes only; changed repair04 bytes await different independent exact-hash review with no import/gallery/guard claim.",
+  "provenance": {
+    "annotator": "Muse manual label author hand83 (muse-spark-1.3); initial session 13786707-7720-45e6-ab00-4023b64d804b bound through hand83-author/claim.json, repair01 session db70f2d8-2f96-4813-84ce-6d5b9086e2a3 bound through hand83-author/claim-repair01.json, repair02 session ab701e1f-babb-4f10-a16e-243d681cf83a bound through hand83-author/claim-repair02.json, repair03 session 67a00b29-c9a0-4c06-844f-2919c22f337a bound through hand83-author/claim-repair03.json, repair04 session 6d813b53-b6fd-4920-bf1c-0ef66ab0262b bound through hand83-author/claim-repair04.json; not a Claude continuation",
+    "batch": "hand83",
+    "date": "2026-12-25",
+    "reviewer": "pending different independent exact-hash reviewer (not self-approved)",
+    "assertion_status": "visually_inspected_interpretation",
+    "authority": "semantic readings are interpretations; no operator verdict or rectangle exists on this piece, and the resK-83 agent caption remains agent evidence only (authority agent_caption)",
+    "sources": [
+      "collections/aahub/te-ude-03/resK-83.render.json#caption (agent caption, authority agent_caption)",
+      "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz (source bytes)",
+      "hand83-author/claim-repair02.json (repair02 SID ab701e1f-babb-4f10-a16e-243d681cf83a, read before repair02 edits; preserves initial 13786707 and repair db70 histories)",
+      "codex-outbox/req-20261225-muse-hand83-attempt02.json + independent-review/REVIEW.md + ROOT-ADJUDICATION.md (immutable R1-R5 return, read before repair02 edits; earlier wrong-path Reads failed with no Read credit and are preserved as failed attempts, not ACKs; root ambiguous beside-prompt/shortened locators contributed to those failed lookups)",
+      "hand83-author/claim-repair03.json (repair03 SID 67a00b29-c9a0-4c06-844f-2919c22f337a, read before repair03 edits; preserves initial 13786707, repair db70, and repair02 ab701e1f histories)",
+      "codex-outbox/req-20261225-muse-hand83-attempt04.json + codex-reviewed-snapshots/req-20261225-muse-hand83-attempt04/ROOT-ADJUDICATION.md (required rows-digest return, read before repair03 edits; attempt03 semantic acceptance stays historical, no import happened, no field/Read/ACK fabricated)",
+      "complete-source-bindings.json reread in repair03 as source of media.rows_txt_sha256 89d882d350b877604b37448028cbd977ddda916cc1902d1921f8176c2667e29b (rows 717B)",
+      "hand83-author/claim-repair04.json (repair04 SID 6d813b53-b6fd-4920-bf1c-0ef66ab0262b, read before repair04 edits; preserves initial 13786707, repair db70, repair02 ab701e1f, and repair03 67a00b29 histories)",
+      "reviews/ROOT-HAND83-VIEWER-BINDING-COMPLETION.md (gallery-builder binding return for missing glyphs/overlay digests, read before repair04 edits; roots missed preflight, not a semantic defect)",
+      "codex-outbox/req-20261225-muse-hand83-attempt05.json (prior-bytes codex approval only, read before repair04 edits; no import/gallery claim for changed bytes)",
+      "complete-source-bindings.json reread in repair04 as source of media.glyphs_sha256 200f7682985ede49f3ab12d6d6cf23f154abb54a816b0594d7e52c70e0f05e58 (glyphs 16686B) and media.operator_overlay_sha256 9073c2260355ae7ab2561bcfacafa6d710118bf322a501c5558ddd62f05dab5c (overlay 2216B)"
+    ]
+  },
+  "review": {
+    "hand": {
+      "worker": "Muse manual label author hand83 (muse-spark-1.3)",
+      "date": "2026-12-25",
+      "changes": [
+        "Initial 13786707 authorship opened native PNG, operator overlay, full rows/TXT, legacy resK-83 PNG/TXT/render.json, queue source.json, reconciliation, source-inputs, all 66 SAM metadata lines to EOF, the single positive q01 JSON plus its saved overlay, format example (format only), vocabulary, goal, ascii-art-authoring skill plus routed refs, and (after INTERVALS) the original glyph geometry for measurement of already-chosen intervals only; queue source.png/frames were wrongly recorded absent and routed full-read scope was overstated.",
+        "Repair01 history (preserved): corrected the wrong copied q01 metadata digest to its actual binding (NPZ typo remained for repair02); removed unregistered support_entry; removed unsupported p3 periodic_band/fold_crease and p4 contact_junction per definitions/drawing with continuation/paper/return accounts retained; qualified all thumb-Y/meeting/close wording with paper gaps remaining while retaining attributed resK-83 thumbs wording as agent evidence (verbatim claim corrected in repair02 to paraphrase with actual wording); split §15.5 ＿/￣ from §15.6 二 and corrected p3 sparse joint locator toward §2 (further corrected in repair02 to sparse §1; p5 anchor-order §2 already correct); recorded narrowed r5/omitted r6-slash scope change with no new expansion; opened queue source.png + frames/00000.jpg + complete-source-bindings + morphology roles to EOF as new repair evidence; initial-session full skill readings stay credited there — repair01 newly read only router plus sparse/proportional/construction and morphology definitions to EOF, not a new full glyphs-materials-tone/art-construction/repair-process read; preserved honest INTERVALS history as superseded where wrong.", "Repair02 (this candidate): corrected NPZ digest typo to actual 48d9dcfedd95dc998f2de5f00cc25adaaba0e5440cc40237c35acc23e648b6d5; corrected p3 locator to sparse §1 construct-then-articulate (p5 anchor-order §2 stays); qualified source.png as byte-equal while frames JPG is compressed JPEG bytes sharing the 372x196 depiction, not byte-equal; corrected claimed-verbatim paraphrase to actual caption wording; bound repair02 SID ab701e1f-babb-4f10-a16e-243d681cf83a to hand83-author/claim-repair02.json while preserving initial 13786707 and repair db70 histories; acknowledged root ambiguous beside-prompt/shortened locators contributed to earlier failed wrong-path lookups without inventing an earlier ACK; read annotation-transfer-index.md lines 1-229 and aa004-corpus-routing.md in FULL as new repair02 evidence while preserving genuine earlier full reference readings cumulatively; local skills are source-bound rules, not pose or anatomy authority. No geometry/span/bbox change.",
+        "Repair03 (this candidate): added only media.rows_txt_sha256 89d882d350b877604b37448028cbd977ddda916cc1902d1921f8176c2667e29b beside existing rows_txt per complete-source-bindings.json; no semantic group/span/extent/role/relation/description/SAM disposition or original-source change. Bound repair03 SID 67a00b29-c9a0-4c06-844f-2919c22f337a to hand83-author/claim-repair03.json while preserving initial 13786707, repair db70, and repair02 ab701e1f histories; attempt03 acceptance stays historical with no import and no guard pass claimed; original db70 primary input queue/source.png stays byte-equal to media 0083.png without claiming a Read of that other pathname. Reopened native png/operator-overlay/txt/rows_txt and reread complete-source-bindings plus router/annotation-evidence/repair-process/source-roots; other skill views stay prior cumulative history. Conventional valid JSON; no parser/hash/test result claimed.",
+        "Repair04 (this candidate): added only media.glyphs_sha256 200f7682985ede49f3ab12d6d6cf23f154abb54a816b0594d7e52c70e0f05e58 and media.operator_overlay_sha256 9073c2260355ae7ab2561bcfacafa6d710118bf322a501c5558ddd62f05dab5c per complete-source-bindings.json; existing png/txt/rows digests stay exact; no semantic group/span/extent/role/relation/description/SAM disposition or original-source change. Bound repair04 SID 6d813b53-b6fd-4920-bf1c-0ef66ab0262b to hand83-author/claim-repair04.json while preserving initial 13786707, repair db70, repair02 ab701e1f, and repair03 67a00b29 histories; attempt05 approval covers prior bytes only with no import/gallery/guard claim for changed bytes. Reopened native png/operator-overlay/txt/rows_txt, reread complete-source-bindings, and read root binding-completion note plus claim-repair04/attempt05; skill views stay prior cumulative history. Conventional valid JSON; no parser/hash/test result claimed."
+      ],
+      "result": "hand-authored candidate awaiting different independent exact-hash reviewer; nothing merged, approved, or published"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "request_id":"req-20261226-codex-takeover-hand102-attempt01",
+  "piece_id":"aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:102",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hand102/annotation.json",
+  "annotation_sha256":"dbf2bee72683d462fc2a5d42587be377cacb65ce7615c7c07b4d116291e47a12","annotation_bytes":26034,
+  "author":"Codex /root/review_sonnet_120_132","author_session_id":"01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision":"accept","status":"codex_review_approved","reviewed_at":"2026-12-26T02:03:00Z",
+  "reviewer":"Codex root adjudication after genuine independent D full review and root visual completion",
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0102.png","native_image_sha256":"8656fac34178f4485600138db584e8844d87fa39d45ac754baba4eda555b8a45",
+  "frozen_files":{
+    "annotation.json":{"sha256":"dbf2bee72683d462fc2a5d42587be377cacb65ce7615c7c07b4d116291e47a12","bytes":26034},
+    "INTERVALS.md":{"sha256":"8381de4af669159ebf7a27caf44c338901df6ae86ae95a9a87aa65eb04ee48a3","bytes":7514},
+    "sam-corrections.json":{"sha256":"7508896b2d7f2801ab306b1373eaa7d37a787787b6e8fd4a9ee51f71980c7176","bytes":8964},
+    "HANDOFF.md":{"sha256":"cd18932f16ea1bb2fbb4e6fb792bb590eae24a56a39e819386987c7fb11a872d","bytes":8147}},
+  "independent_review":{"agent_id":"/root/review_church73_new","thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c","report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand102-attempt01/independent-review/REVIEW.md","report_sha256":"cb35490a03874c45fdf41130ec4cafc0177b7a488e3402967a8a23d8686125bc"},
+  "visual_review":{"native_image_path":"collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0102.png","native_image_sha256":"8656fac34178f4485600138db584e8844d87fa39d45ac754baba4eda555b8a45","scope":"Genuine independent D full current4/native/operator/all24rows/4objects8passages36spans12extents3relations/all66SAM/full applicable skill/actual seven native changes. Root separate original operator and SAM-overlay visual completion plus exact frozen literal-hash full source/p6 hover; local return and anatomical uncertainty preserved. Earlier failed Muse source is not this Codex producer."},
+  "evidence":{"approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand102-attempt01/annotation.json","approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand102-attempt01/boxed-view.html","boxed_view_sha256":"453d3e5ba37f86d401c4b4f291ea9cbaa66bc67a157990a2ca82112ac188b90b","root_supplementary_report":"docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/reviews/ROOT-THREE-FROZEN-HAND-PACKETS.md"},
+  "integration_limits":"Exact tuple only; unchanged strict finite producer and actual guarded one-piece import required. No selfapproval, new operator approval, public release or count increment from this decision."
+}

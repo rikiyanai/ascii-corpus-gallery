@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261225-codex-takeover-effect138-attempt01",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:138",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/effect138/annotation.json",
+  "annotation_sha256": "4e70ad4c0e20f89045ff1624e6f6dcffced5a08d33db30d4affae59410c7ef81",
+  "author": "Codex /root/review_sonnet_120_132",
+  "author_session_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "reviewed_at": "2026-12-25T21:13:44.936019+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0138.png",
+    "native_image_sha256": "908254bf2126707d0d9c00c288365c1dda5d42d9963bfd48b8fa20b24742032b",
+    "scope": "Complete D different-agent fourfiles/24rows/allimages/operator/originals/68SAM/full applicable skills/new boxes/actual native calls; root complete fourfiles/24rows/fullD/native+overlayL+legacy+JPEG+positive/newbox/originalowner-caption-verdict/all68SAM/actual6change literal replay. Precise limits in report."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect138-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "090799f328ab158220f1eefa6303afa6263d3414e03fb2f7d77844532e4d878f",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect138-attempt01/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "e4eb11c2422a5a014fd5f54876dd86dafad5f5620fadd442a143f5754b5ad7d1"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect138-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect138-attempt01/boxed-view.html",
+    "boxed_view_sha256": "7cd53928a886cdad3851e72350158e8e2008bee50ac0597c8f9889be312a0124"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-codex-takeover-effect138-attempt01/production-and-mechanics.json",
+    "production_replay_sha256": "3d974f79d1934908244bad970039b7e26155a1075fe6b58418a5513134ce247b",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_author_agent_id": "/root/review_sonnet_120_132",
+    "actual_author_thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "actual_author_turn_id": "01a2aef0-bd6f-7470-aa66-1d76bf20be5c"
+  },
+  "findings": "Source-specific line-led course/neighbor/turn/paper explanations; all exact spans/source/SAM bindings supported; old age/projectile/wind advice attributed and qualified.",
+  "integration_limits": "Only existing separately verified actual one-piece transport, exact native p-loop recognition still required without fake call/helper bypass; preserve prior canonical records. Changed bytes need fresh review. No import/browser/publication inferred."
+}

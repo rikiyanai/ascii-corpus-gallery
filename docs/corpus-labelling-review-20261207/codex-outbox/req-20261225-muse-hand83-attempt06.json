@@ -1,0 +1,47 @@
+{
+  "request_id": "req-20261225-muse-hand83-attempt06",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:83",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand83/annotation.json",
+  "annotation_sha256": "6efefae801a0c02c0e74fbdf0389e79e315813a53879deca9621015f9fa57b7e",
+  "author": "Muse native HAND83 source-binding completion, earlier authors retained",
+  "author_session_id": "6d813b53-b6fd-4920-bf1c-0ef66ab0262b",
+  "replacement_of": {
+    "request_id": "req-20261225-muse-hand83-attempt05",
+    "annotation_sha256": "9db324f9e12076a8889a99dc68773379fd12c781c1914a5022836fbe0eca6746",
+    "canonical_record_sha256": "100ed793317117cdc59eb1712a0f5f0853569eb935e6477f444bdae0e933532a",
+    "transport_call_id": "call_22ab406d12a24a9b907790e21d9ef78b",
+    "scope": "metadata_binding_correction"
+  },
+  "status": "codex_review_approved",
+  "decision": "accept",
+  "reviewer": "Independent Codex D; root source-binding completion adjudication",
+  "reviewed_at": "2026-12-25T22:24:58.762892+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0083.png",
+    "native_image_sha256": "bc07f72b0ba0df0f31efb74379be3dab95547cebc9b8b3e0a59a53db7de2b04b",
+    "scope": "Full new D/root metadata/history delta/currenttuple/native/operator10rows/freshhashboxes/12actualnativeEdits+all4replay; prior complete source/semantics/all66SAM/skills genuinely cumulative and exactlyunchanged vs05."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt06/independent-review/REVIEW.md",
+    "report_sha256": "bbbb069e36889c47b996fb78b625c6679f9d358a87acc91495beae33c78877e0",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt06/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "e43b4e739c7c2382b6467f6876e3dcf281b9e6b53ab4604cf9d3fff898a92ce5"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt06/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt06/boxed-view.html",
+    "boxed_view_sha256": "adf04f520296b2475c4e3948f90d30794036a1cada8a93107e97663f87bd83e1"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt06/production-and-mechanics.json",
+    "production_replay_sha256": "f2195445ec1b3a9b2b75a0a5b24e0f5c3ee49fc76e277db9c11f4b4be2f4c6bf",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "actual_muse_session_id": "6d813b53-b6fd-4920-bf1c-0ef66ab0262b",
+    "prior_full_production_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand83-attempt05/production-and-mechanics.json"
+  },
+  "findings": "Two exact original source hashes completed; all semantics/source/SAM unchanged, truthful new actor/history only. Honest final HANDOFF read/edit scope preserved. Root preflight miss acknowledged.",
+  "integration_limits": "ONLY independently reviewed exact metadata replacement route bound to replacement_of and seven explicit allowed paths. Old acceptance/import remain immutable; all other canonical raw bytes/order/count preserved. No ordinary-add replay or fabricated ACK/guard/browser result."
+}

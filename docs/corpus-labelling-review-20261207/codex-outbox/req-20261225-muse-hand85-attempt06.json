@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261225-muse-hand85-attempt06",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:85",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand85/annotation.json",
+  "annotation_sha256": "216e1fbd6108b508d19f4365c6ad8d6175604999abf0bb75e5b7e4df7f4ee575",
+  "annotation_bytes": 27548,
+  "author": "Muse native hand85 manual author/correction",
+  "author_session_id": "41f5334f-b3f0-4a5b-a175-417c632d46b6",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewer": "Independent Codex A; root full-current visual/source/native-completion adjudication",
+  "reviewed_at": "2026-12-25T23:28:14.246824+00:00",
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0085.png",
+    "native_image_sha256": "f631f3a035a90cd86a376697efa33b9cd68110a2e99a79a86dd7f30a8cdd8fe3",
+    "scope": "A full currentfour/native/operator/all13rows/allSAM/full applicable cumulative skills/fresh hash boxes/six actual native histories. Root full currentfour/report/13rows/native+operator exact pixel comparison/legacy/JPEG/fourpositiveoverlays/newbox/current10 literal edits replayed. Honest cumulative final read scope, no source approval/digit transfer/contact/runtime proof."
+  },
+  "independent_review": {
+    "agent_id": "/root/review_sonnet_120_132",
+    "thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/independent-review/REVIEW.md",
+    "report_sha256": "6532957fd069111e7174fd95001f3f0c07462e21c31d974f1dc7f32cbf55340d",
+    "root_adjudication_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/independent-review/ROOT-ADJUDICATION.md",
+    "root_adjudication_report_sha256": "7a944f77bcfb8d1d8a72a43981ab4e912bf3e147f15e7764509b3b54a4d3033c"
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/boxed-view.html",
+    "boxed_view_sha256": "95927c4857d97fa912646314af95deb2abd9dc22d62e493786813df1ca4ad4b0"
+  },
+  "production_review": {
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/production-and-mechanics.json",
+    "production_replay_sha256": "abe938c57eeeca3fe364acf1f96906ced7c96a1f87a22e1d3e1d18d8e7391ea6",
+    "root_actual_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-muse-hand85-attempt06/ROOT-ACTUAL-CURRENT-REPLAY.json",
+    "root_actual_replay_sha256": "90d06aa89da0456d70c10dc8dbb47ee2aae25c8933b5b55a994c39c72b9dd816",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false
+  },
+  "findings": "Both prior metric/dash occurrence-link explanations corrected; other qualified hand construction, exact source selections, uncertainty and SAM preserved. Different full current review passes.",
+  "integration_limits": "Finite actual producer/caller proof and genuine guarded one-piece integration required; no count increase until actual success, no invented historical ACK or direct canonical write."
+}
