@@ -1,8 +1,8 @@
 {
-  "source_checkpoint": "a6156ca96059cb45931101a9623eb75f968140fc",
-  "canonical_sha256": "72ae7c015f15bce3be3cd1f9aa795adc8f2e3031d02d91c4fe9a536c09ca88c5",
-  "canonical_records": 465,
-  "accepted": 443,
+  "source_checkpoint": "31c4116d2717d25fd61e9ff1f978ba93c3791115",
+  "canonical_sha256": "e9ad971b5ba3ee5664c191f4cf362b050d5a45398bf89401cfa08d222a58ac08",
+  "canonical_records": 473,
+  "accepted": 451,
   "pending_reinspection": 22,
   "catalog_entries": 17978,
   "reference_priority_entries": 13650,
@@ -24,25 +24,17 @@
   ],
   "reviewed_label_delta": {
     "requests": [
-      "req-20261225-codex-takeover-effect138-attempt01",
-      "req-20261225-codex-takeover-effect139-attempt01",
-      "req-20261225-codex-takeover-effect140-attempt01",
-      "req-20261225-codex-takeover-effect141-attempt01",
-      "req-20261225-codex-takeover-effect142-attempt01",
-      "req-20261225-codex-takeover-effect143-attempt01",
-      "req-20261225-codex-takeover-effect144-attempt01",
-      "req-20261226-codex-takeover-hand102-attempt01",
-      "req-20261226-codex-takeover-hand104-attempt02",
-      "req-20261226-codex-takeover-hand11-attempt01",
-      "req-20261226-codex-takeover-hand236-attempt01",
-      "req-20261225-muse-hand83-attempt06",
-      "req-20261225-muse-hand85-attempt06",
-      "req-20261225-muse-hand86-attempt03",
-      "req-20261225-muse-hand87-attempt02",
-      "req-20261225-muse-hand88-attempt04"
+      "req-20261226-codex-takeover-hood205-attempt02",
+      "req-20261226-codex-takeover-hand433-attempt01",
+      "req-20261226-muse-hand434-attempt03",
+      "req-20261226-codex-takeover-hand460-attempt02",
+      "req-20261226-muse-effect31-attempt04",
+      "req-20261226-codex-takeover-effect62-attempt01",
+      "req-20261226-codex-takeover-effect94-attempt01",
+      "req-20261226-codex-takeover-hand16-attempt01"
     ],
-    "previous_source_checkpoint": "17dab2213ec772462c4119d483f35f842739782f",
-    "previous_public_checkpoint": "b897b45356d3e411a330052cc164fe6422d1dc8d",
+    "previous_source_checkpoint": "a6156ca96059cb45931101a9623eb75f968140fc",
+    "previous_public_checkpoint": "2d1301b6d3541fafb8f88cb4736ade997c4f0cf7",
     "preserved_source_inventory": true,
     "source_rebuild": false
   }

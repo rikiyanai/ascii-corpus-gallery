@@ -1,0 +1,41 @@
+{
+  "request_id": "req-20261226-codex-takeover-hand16-attempt01",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:16",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hand16/annotation.json",
+  "annotation_sha256": "16ea9dcc8fd679a5c48622233054fddaa3e6492476bc71865697f9a7bc02c271",
+  "annotation_bytes": 39438,
+  "author": "Codex /root/review_sonnet_120_132",
+  "author_session_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-26T02:42:22Z",
+  "reviewer": "Root adjudication after genuine independent D full review and separate root actual visual completion",
+  "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0016.png",
+  "native_image_sha256": "3a5311ab151f83ae774c8fe570ef0b75b5feda4e7a7376114db4bfd65dd4c843",
+  "frozen_files": {
+    "annotation.json": {"sha256": "16ea9dcc8fd679a5c48622233054fddaa3e6492476bc71865697f9a7bc02c271", "bytes": 39438},
+    "INTERVALS.md": {"sha256": "8919cf7dbd0e41f33ceca059673ceacc98a6c36f6644146eb500ba41c8348beb", "bytes": 5512},
+    "sam-corrections.json": {"sha256": "8db8d1aa203ac6c4648064d5bcc813fd5463b5cf658b6ccf4cd8c9c477351209", "bytes": 9553},
+    "HANDOFF.md": {"sha256": "d94c07d8d6867a02c791eba941ab9e6a11a777e4c0a2a0d93a656182295b0e6a", "bytes": 8407}
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand16-attempt01/independent-review/REVIEW.md",
+    "report_sha256": "c50cb56d899c1beb8fc3a33ad4d6937238bec008e921de0f538266277707662b"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/d0b4ab5a/0016.png",
+    "native_image_sha256": "3a5311ab151f83ae774c8fe570ef0b75b5feda4e7a7376114db4bfd65dd4c843",
+    "scope": "D full current-four/native/operator/all44rows/11objects15passages133spans10relations/all SAM/original2962/cumulative applicable skill/actual eight native changes. Root separately full native/operator/rows and current-hash visual completion, then actual corrected immutable packet p5 hover650,375 with exact amber spans/dashed extent/qualified skill context. Root is adjudicator, not Codex author independent reviewer. Mixed top bad-example and good principles retained; no new digit/material/contact claim."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand16-attempt01/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand16-attempt01/boxed-view.html",
+    "boxed_view_sha256": "ca45809579b8381a3b1d99e2d8abfd77b47738c66d5e65d581214cc566914304",
+    "root_supplementary_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand16-attempt01/independent-review/ROOT-VISUAL-COMPLETION.md",
+    "root_supplementary_report_sha256": "5ec4c5dcc77e22c5c658b76cfbef282927e6f3256ccf15983d0effec02bb5bf6"
+  },
+  "packet_limits": "Initial relocated snapshot had a broken relative region JSON URL; failed artifact/hash/check preserved. Corrected HTML changes only PNG and region URLs relative to actually observed original view; actual JSON/PNG HTTP bodies and corrected packet hover now verified. No annotation edit or invented earlier hover.",
+  "integration_limits": "Exact tuple only; unchanged strict finite producer and guarded one-piece import required. Neither author selfapproves. This decision supplies no canonical/gallery/public increment or fabricated historical receipt. Changed bytes require fresh review."
+}

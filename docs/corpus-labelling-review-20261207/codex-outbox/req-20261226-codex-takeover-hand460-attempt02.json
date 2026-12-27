@@ -1,0 +1,51 @@
+{
+  "request_id":"req-20261226-codex-takeover-hand460-attempt02",
+  "piece_id":"aahub-mlt:6775d242ca60cb329a702637f378461c:460",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hand460/annotation.json",
+  "annotation_sha256":"bcdcef236f82ed7ccedef4e89629921ac8b0d64dc56a13e306f3062468bd6967",
+  "annotation_bytes":32735,
+  "author":"Codex /root/review_sonnet_120_132",
+  "author_agent_id":"/root/review_sonnet_120_132",
+  "author_session_id":"01a2aa99-da01-7fe0-b390-f72123408781",
+  "author_thread_id":"01a2aa99-da01-7fe0-b390-f72123408781",
+  "author_turn_id":"01a2b04b-f88b-71c2-8ece-dec3b6dce042",
+  "production_log":"/Users/rikihernandez/.codex/sessions/2026/12/24/rollout-2026-12-24T19-28-59-01a2aa99-da01-7fe0-b390-f72123408781.jsonl",
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0460.png",
+  "native_image_sha256":"9e2abf6658fb35e3cd442c6b5dc3aa663c551332dbd694bec4eecdcc4ad373f1",
+  "assigned_independent_reviewer":{"agent_id":"/root/review_church73_new","thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c"},
+  "status":"codex_review_approved",
+  "decision":"accept",
+  "reviewer":"Root adjudication after genuine independent Codex D full review and actual root standard-view browser completion",
+  "reviewed_at":"2026-12-26T03:41:27Z",
+  "frozen_files":{
+    "annotation.json":{"sha256":"bcdcef236f82ed7ccedef4e89629921ac8b0d64dc56a13e306f3062468bd6967","bytes":32735},
+    "INTERVALS.md":{"sha256":"197813520faa1c1b1e07b4ad9795ec05f468d7d38cc2e97938bb8bbc21bd896e","bytes":12746},
+    "sam-corrections.json":{"sha256":"11ff97c4ccc690c0d2c54e8f0bdb0205a9a88669e52d23eaed0298787485caf0","bytes":6270},
+    "HANDOFF.md":{"sha256":"966761af97b031d0b344b92b63482582ed3cb09865827b2eaed3d266810274eb","bytes":8544}
+  },
+  "independent_review":{
+    "agent_id":"/root/review_church73_new",
+    "thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand460-attempt02/independent-review/REVIEW.md",
+    "report_sha256":"8a39439e52fae20ddcb89b1b70eb472c1f9a1b643d04001cfd49314266fecd8f"
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0460.png",
+    "native_image_sha256":"9e2abf6658fb35e3cd442c6b5dc3aa663c551332dbd694bec4eecdcc4ad373f1",
+    "scope":"D full native/legacy/JPEG/all18rows/current4/all7objects12passages75spans6relations/all68SAM/original history/full applicable cumulative skills and actual13nativeperfilechanges8items/final4EOF. Root actual complete original operator display, current source/fields/rows/report and unpinned p12/p9/all19boxes in byte-identical01standardview; root receipt copied unchanged. Exact02 HTML/regions/native dependencies checked separately. No second hover or new semantic review invented."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand460-attempt02/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand460-attempt02/boxed-view.html",
+    "boxed_view_sha256":"2477ae06d38d739745338508b7ff3acbc8c5841d5bbc4d57595d032e2ec483ba",
+    "root_browser_completion":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand460-attempt02/ROOT-BROWSER-COMPLETION.md",
+    "root_browser_completion_sha256":"2dd3be894e8a0b9f7da11c5e4742662e53809c68bc785b790ef28c94702abb59"
+  },
+  "integration_limits":"Exact reviewed source only. Finite producer/publisher registration and ordinary guarded one-piece integration required, no selfapproval or script semantics. The genuine H78 importer_failed operation must be honestly resolved before further imports; no replay or synthetic completion. Preserve all active drafts and old decisions. Changed semantic bytes require fresh independent review.",
+  "metadata_correction":{
+    "request_id":"req-20261226-codex-takeover-hand460-attempt01",
+    "request_sha256":"a46acd5669ca538588148b4b066590448f5522f4d1a8415e8621f0e7d92b6acc",
+    "decision_sha256":"aa787c67af57c023ba5c7df0ac4df67d9bf6ae0c2bf73e716fc7ac7ca680e253",
+    "scope":"Root correction of required transport status/author/independent-report/snapshot-view fields. Invalid01 is preserved and is not claimed as eligible guarded approval. No original_review chain, whole-piece withdrawal, new author ACK, new semantic review or source mutation."
+  }
+}

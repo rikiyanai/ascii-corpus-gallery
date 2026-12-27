@@ -1,0 +1,73 @@
+{
+  "request_id": "req-20261226-codex-takeover-hood205-attempt02",
+  "piece_id": "aahub-mlt:1861b534e0b188d3bf67802d0f337a57:205",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hood205/annotation.json",
+  "annotation_sha256": "023eb2724a88f9cd767c1671162797e086481c415744b98037d8954e77c2172e",
+  "annotation_bytes": 34868,
+  "native_image_path": "collections/aahub-analyses/corpus-labelling/media/1861b534/0205.png",
+  "native_image_sha256": "739f1e48cd29b9e4bfdab78a3d648b45230d51fbe727755cf366839cef19cfd7",
+  "assigned_independent_reviewer": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c"
+  },
+  "status": "codex_review_approved",
+  "requested_by": "Same actual A thread, original semantic turn plus actual native19707/19709 assertion/HANDOFF completion. Genuine D fullc8ff review and new bounded1226completion; no new semantic label/span/source change or invented pre-edit formalACK.",
+  "author": "Codex /root/review_sonnet_120_132",
+  "author_agent_id": "/root/review_sonnet_120_132",
+  "author_session_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "author_thread_id": "01a2aa99-da01-7fe0-b390-f72123408781",
+  "author_turn_id": "01a2b07c-3d52-78b1-b96c-657c0fea953c",
+  "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/24/rollout-2026-12-24T19-28-59-01a2aa99-da01-7fe0-b390-f72123408781.jsonl",
+  "root_content_and_visual_report": {
+    "path": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt01/independent-review/ROOT-CONTENT-AND-VISUAL-COMPLETION.md",
+    "sha256": "e6c0b8288ffaafba07d0f1edfcffaaadfac99604f602e1c47fcdfad8a0932c7b"
+  },
+  "original_semantic_author_turn_id": "01a2b061-adb7-7072-8505-338cec08c141",
+  "cumulative_author_turn_ids": [
+    "01a2b061-adb7-7072-8505-338cec08c141",
+    "01a2b07c-3d52-78b1-b96c-657c0fea953c"
+  ],
+  "decision": "accept",
+  "reviewed_at": "2026-12-26T04:44:02Z",
+  "reviewer": "Codex root adjudication after genuine independent reviewer D full and bounded exact-hash reviews",
+  "frozen_files": {
+    "annotation.json": {
+      "sha256": "023eb2724a88f9cd767c1671162797e086481c415744b98037d8954e77c2172e",
+      "bytes": 34868
+    },
+    "INTERVALS.md": {
+      "sha256": "16b74950415936a5ad3cd65b305f92e0405bd2c266a4e6ae2b0accaed174a460",
+      "bytes": 13118
+    },
+    "sam-corrections.json": {
+      "sha256": "7819fd75e35fd2dc2cc9caf827121e54e2aa847295e732ef6c26653da96c1aa4",
+      "bytes": 8262
+    },
+    "HANDOFF.md": {
+      "sha256": "daeb20b0586afe256628f0e77b6defd6515bc04c66c88203ca88f8380415b198",
+      "bytes": 13206
+    }
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "1226a77d27279dc67777a09b49afea780ce2e6decd4fc1196ead943d6c5709e3",
+    "preceding_full_review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt02/independent-review/PRECEDING-FULL-REVIEW.md",
+    "preceding_full_review_sha256": "c8ff143efa9727282ccf3506e941d34db9cf5e9b17b224bcc115a2fd07eb0fd2"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/1861b534/0205.png",
+    "native_image_sha256": "739f1e48cd29b9e4bfdab78a3d648b45230d51fbe727755cf366839cef19cfd7",
+    "scope": "Original genuine D fullsource/currentfour/27rows/13objects14passages94spans11relations/original/SAM/skills/nativeproduction review remains cumulative. New independent D bounded completion proves only assertion_status scalar and truthfulHappend changed, real same-thread19707/19709/nativeimage19696/final4EOF, no false pre-edit formalACK. Root original actual27region/source p8/p11/p12 interactions remain original274a scope; new023eb packet HTML/JSON/native are mechanically HTTP verified but fresh root current packet hover is not yet claimed. Root subsequently opened actual current02 frozen URL and personally hovered p8 at660,637: current023eb hash, native image, amber saved spans/dashed extent, unpinned Pin control, exact finger-course versus fold qualification and local skill/original-note scope verified."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt02/boxed-view.html",
+    "boxed_view_sha256": "56d380daafecbe0882a39d59305f3fbf4deff61e841d4435dfd5a8e9144fe3c0",
+    "preceding_root_content_and_visual_report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hood205-attempt02/independent-review/ROOT-ORIGINAL-CONTENT-AND-VISUAL-COMPLETION.md",
+    "preceding_root_content_and_visual_report_sha256": "e6c0b8288ffaafba07d0f1edfcffaaadfac99604f602e1c47fcdfad8a0932c7b",
+    "root_current_completion_report": "docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/reviews/root-hood205/ASSERTION-COMPLETION.md"
+  },
+  "integration_limits": "Exact content acceptance only. Ordinary finite cumulative author-turn/source/transport validation and one-piece guarded integration remain required. Preserve original01 technical return and all prior reviews. No selfapproval, identity substitution, invented ACK or import claim. Current H434 transport failure must be genuinely resolved before further imports."
+}

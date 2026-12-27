@@ -1,0 +1,65 @@
+{
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:31",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/effect31/annotation.json",
+  "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0031.png",
+  "native_image_sha256": "a6805a98254dcafb8027b4fe994b628543c6014142d7e19461d36e080014c627",
+  "request_id": "req-20261226-muse-effect31-attempt04",
+  "annotation_sha256": "c8d47574514404f116b272031927118221c673636f5a8674d65cfc5e5e37f2b9",
+  "annotation_bytes": 28699,
+  "author": "Muse native source-exclusive manual authors with cumulative literal syntax repairs",
+  "author_session_id": "579c15ca-25c5-4650-80bc-39555d733356",
+  "production_log": "/Users/rikihernandez/.local/share/muse/sessions/2026/12/25/579c15ca-25c5-4650-80bc-39555d733356/session.jsonl",
+  "historical_author_sessions": [
+    "9a1ce13d-a927-4a44-bc3b-af1de3ffa480",
+    "0f39aff0-07f2-4589-8633-249755ce9adc",
+    "063e3c52-0c55-423e-b7e2-643417fc5118"
+  ],
+  "assigned_independent_reviewer": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c"
+  },
+  "status": "codex_review_approved",
+  "requested_by": "Exact frozen syntax-corrected current four; genuine cumulative D independent review plus separate actual root standard-view completion. No source/semantic changes by packet preparation.",
+  "decision": "accept",
+  "reviewer": "Independent Codex D full cumulative review; root adjudication and actual current/frozen view completion",
+  "reviewed_at": "2026-12-26T04:33:49Z",
+  "frozen_files": {
+    "annotation.json": {
+      "sha256": "c8d47574514404f116b272031927118221c673636f5a8674d65cfc5e5e37f2b9",
+      "bytes": 28699
+    },
+    "INTERVALS.md": {
+      "sha256": "2915e03a64efb22fbc10c95d421a59dacbe7823f32726ee060abbcbeff0b71be",
+      "bytes": 14142
+    },
+    "sam-corrections.json": {
+      "sha256": "093f7b00f6dc9bbce1db8b1ddb97e7a1b5dbd58319b1880780934ddd6227e4e6",
+      "bytes": 5250
+    },
+    "HANDOFF.md": {
+      "sha256": "64fc57a745784587703fbbcc6dfb18c7eabdb9ac447e1acbe6a915c6fd1c67b0",
+      "bytes": 10239
+    }
+  },
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "thread_id": "01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-effect31-attempt04/independent-review/REVIEW.md",
+    "report_sha256": "6046eaef834bf918f3a24f061d5951def990cba087cf4c4d563c9b83b51ec746",
+    "preceding_full_review": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-effect31-attempt04/independent-review/PRECEDING-FULL-CURRENT-REVIEW.md",
+    "preceding_full_review_sha256": "792226a8a4ccf980e9fd0c0e8cecc3b0bbddcefa8994c8bd85b0eaf0095c306f"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0031.png",
+    "native_image_sha256": "a6805a98254dcafb8027b4fe994b628543c6014142d7e19461d36e080014c627",
+    "scope": "D genuine cumulative full source/native/operator/all38rows/source/SAM/skills/currentfields/actualfour-stage history with bounded exact current syntax completion. Actual20completed Edit operations include15byte changes and5identity-match checks;8failures zero-effect. Entire annotation delta exactly4removed commas; root reviewed actual argument/result replay and fresh standard current source/all17bounds/unpinnedp2 highlight. First replacement retained2/omitted3 separators as explicitly qualified. No fresh author-side parser receipt, repeated unchanged source/skiIl read, borrowed reviewer/ACK or second frozen-URL hover invented. Root separately actually opened the exact frozen5484 attempt04 URL and hovered unpinned p2 before this decision, observing amber samples/dashed extent and the qualified skill/context card."
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-effect31-attempt04/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-effect31-attempt04/boxed-view.html",
+    "boxed_view_sha256": "eb1d0a69e48402528da98bf04352f4819d4dbc6b044e319b597639f81479c33a",
+    "root_completion": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-effect31-attempt04/independent-review/ROOT-COMPLETION.md",
+    "root_completion_sha256": "771cdcf4ffd98596693ede2d0a524178e2b78ac3a10d5a1fec0b744e396c2e64"
+  },
+  "integration_limits": "Only this exact frozen tuple is approved. True complete four-stage producer history, legitimate historical packet bindings and ordinary finite guarded integration remain mandatory. No old rejection/ACK/read/failure is rewritten, and no successful canonical import/gallery addition is asserted by this decision."
+}

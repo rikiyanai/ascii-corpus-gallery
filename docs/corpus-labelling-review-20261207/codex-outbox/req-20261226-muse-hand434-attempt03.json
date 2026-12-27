@@ -1,0 +1,46 @@
+{
+  "request_id":"req-20261226-muse-hand434-attempt03",
+  "piece_id":"aahub-mlt:6775d242ca60cb329a702637f378461c:434",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261225-muse-takeover/hand434/annotation.json",
+  "annotation_sha256":"0a96a752e614b81147fccb644e9a17a91f2ad53284a43bec97f89e59ae9239c5",
+  "annotation_bytes":26999,
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0434.png",
+  "native_image_sha256":"d3090d377a079f8d01914b58bf7abd3747b82e995eeb77d3f5ff55c9a82588fc",
+  "assigned_independent_reviewer":{"agent_id":"/root/review_church73_new","thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c"},
+  "status":"codex_review_approved",
+  "author":"Muse native manual author with actual cumulative source-exclusive repairs",
+  "author_session_id":"8c30c9bc-de1c-4bad-a295-a44bfe92de99",
+  "production_log":"/Users/rikihernandez/.local/share/muse/sessions/2026/12/25/8c30c9bc-de1c-4bad-a295-a44bfe92de99/session.jsonl",
+  "historical_author_sessions":["ee1f8cfc-51c3-40db-b9aa-95d773b0d7a0","f39a16e9-1350-4e79-bb2b-c40687f14ef1"],
+  "decision":"accept",
+  "reviewed_at":"2026-12-26T04:22:34Z",
+  "reviewer":"Independent Codex D; root adjudication and actual current/frozen browser completion",
+  "frozen_files":{
+    "annotation.json":{"sha256":"0a96a752e614b81147fccb644e9a17a91f2ad53284a43bec97f89e59ae9239c5","bytes":26999},
+    "INTERVALS.md":{"sha256":"aa6892e6e4dfa1172e6b20fe1c42eb0e6c27acb9666cf919dafeb9767038d796","bytes":8283},
+    "sam-corrections.json":{"sha256":"8f92133912f76a19b88fb853fdf67addd7dd4c42e8d9bb08f101f1b6017f74e1","bytes":6331},
+    "HANDOFF.md":{"sha256":"5188748bdf5fc0fa1ce0acb81d517c62a51589da1005ec93dc8ac9909c47abde","bytes":12133}
+  },
+  "independent_review":{
+    "agent_id":"/root/review_church73_new",
+    "thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-hand434-attempt03/independent-review/REVIEW.md",
+    "report_sha256":"cd83ca41eb0b42a79111799f91359af7871cdd9cd507be4369d991ccf1d0b710",
+    "preceding_full_review":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-hand434-attempt03/independent-review/PRECEDING-FULL-REVIEW.md",
+    "preceding_full_review_sha256":"d8128f184fde025041ef4ce71aabd4128d807a30e11672691413bca449a9b3ae"
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0434.png",
+    "native_image_sha256":"d3090d377a079f8d01914b58bf7abd3747b82e995eeb77d3f5ff55c9a82588fc",
+    "scope":"Complete D source/current4/all28rows/all labels61spans10extents/original evidence/SAM/skills and actual producing history reviewed. Root entire D report/current delta/all25actual Edits/final4EOF replay independently checked. Root actual full current view/p5 unpinned hover/p7 spanless context complete; actual frozen5484 attempt03 boxed URL separately opened with exactSHA and unpinned p5 amber/dashed/source-note/skill context before this decision. D browser limitation remains explicit."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-hand434-attempt03/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-hand434-attempt03/boxed-view.html",
+    "boxed_view_sha256":"6f4f68f571e937cb142b376cf10c082832fb970a27a2a362e90e293955de53b8",
+    "root_supplementary_report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-muse-hand434-attempt03/independent-review/ROOT-CONTENT-AND-VISUAL-COMPLETION.md",
+    "root_supplementary_report_sha256":"be5062a3663ef28a3751069789ed553d8f996795237118f717ae71849602432a"
+  },
+  "resolved_findings":["C1 strict SAM syntax and copied digests","C2 unsupported borders edges removed","C3 supported original source link","C4 truthful five-short-Write history","C5 inherited citation corrected with reviewer responsibility preserved"],
+  "integration_limits":"Only this exact tuple is approved; strict full-history native producer and finite guarded transport remain required. No selfapproval, fabricated old ACK, guard waiver or successful import/gallery claim. All rejected snapshots and original evidence remain immutable."
+}

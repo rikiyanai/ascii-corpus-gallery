@@ -1,0 +1,474 @@
+{
+"schema": "aa.corpus_labelling.annotation.v1",
+"piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:31",
+"aliases": ["E #31", "resK-31", "res31"],
+"locator": {
+"collection": "aahub-mlt",
+"page": "a60392576bd5eefca3ed22d55606b85f",
+"index": 31,
+"entry": "aa[31].value",
+"page_url": "https://aahub.org/mlt/a60392576bd5eefca3ed22d55606b85f",
+"page_name": "爆発・煙",
+"page_path": "汎用AA/エフェクト/爆発・煙",
+"source_file": "collections/aahub-mlt/a6/a60392576bd5eefca3ed22d55606b85f.json.gz",
+"source_file_sha256": "0c012d511cb0ebd2239907e855159b4b7a4ad45d664d8966be3852c3ce96d60a",
+"section": "【爆発】",
+"callout": "bakuhatsu explosion"
+},
+"identity": {
+"raw_text_sha256": "e15402b749e334afd9e1cae236b23fa94f30144f648d9a77b59008b2ae4e3623",
+"text_sha256_rstrip_newlines": "c848d270cfa1226f9b6cc1a4524e30b8b84c74f4049acdf9a004d1e35d0c35b3",
+"rows": 38,
+"codepoints": 2318,
+"numeric_decoded": 0,
+"named_or_malformed_literal": 0,
+"decoded_view": "identical_to_raw"
+},
+"media": {
+"png": "media/a6039257/0031.png",
+"png_sha256": "a6805a98254dcafb8027b4fe994b628543c6014142d7e19461d36e080014c627",
+"operator_overlay": "media/a6039257/0031.operator-rects.png",
+"operator_overlay_sha256": "2ac988589f385c0cf604a36018434e0c69a918c78a7bcb5e2ed706e834ae15ce",
+"txt": "media/a6039257/0031.txt",
+"txt_sha256": "e15402b749e334afd9e1cae236b23fa94f30144f648d9a77b59008b2ae4e3623",
+"rows_txt": "media/a6039257/0031.rows.txt",
+"rows_txt_sha256": "6969229f628185f5d316fcf7e67fff2949de7137aff6c69cf523c18b9c4274f2",
+"glyphs": "media/a6039257/0031.glyphs.json",
+"glyphs_sha256": "9c9baf51cfdf4c86b97d608eef1c89858032adbc07f80d501d20ed6d30172a42"
+},
+"render_recipe": {
+"font": "Saitamaar",
+"px": 16,
+"line_px": 18,
+"pad_px": 8,
+"note": "native coordinate raster per 0031.glyphs.json recipe and the swipe-audit event raster (Saitamaar 16px, 18px rows, 8px pad); legacy resK-31 is a separate 17px-row display of byte-identical text"
+},
+"native_size": {
+"rows": 38,
+"width_px": 587,
+"height_px": 700,
+"occupied_rows": [0, 37],
+"ink_bbox_px": null,
+"ink_bbox_note": "not measured: no ink-coverage measurement was run; the advance-cell envelope of all glyphs is x 8-579, y 8-692 from 0031.glyphs.json, which is placement, not raster ink, and is not reported as ink"
+},
+"inspected": {
+"media_viewed": ["png", "operator_overlay", "rows_txt", "codepoints_listing", "legacy_png", "legacy_txt", "legacy_render_json", "model_jpeg", "swipe_audit_verdict_line"],
+"crops": [],
+"crops_note": "no new crops, renders, enlargements or banks were produced (storage hold: existing cached images only)"
+},
+"whole_picture": {
+"caption": "A tall vertical explosion-effect motif: a dense striped shaft rises under a broad open halo of dotted cap courses and spreads at its base into angular outlined fragments with sparse dot fields, ending on a full-width ground rule.",
+"subjects": ["explosion-effect column composition"],
+"subjects_canonical": ["effect.explosion"],
+"view": {
+"projection": "uncertain",
+"framing": "head-on effect motif centred on the shaft, ground rule at row 37",
+"notes": "no camera claim; the page title and section are clues only, not labels"
+},
+"medium": "proportional Japanese AA (Saitamaar)",
+"composition": "halo/cap courses rows 0-3, dense shaft rows 4-27, spreading foot rows 28-36, ground rule row 37, diagonal streak bands both lower sides, cap-flank sweeps and side field courses rows 4-20 around the shaft",
+"tone": "dense 州/i patterned shaft fill against sparse dotted/dashed halo, field and foot-dot passages",
+"negative_space": "protected paper pockets flank the upper shaft and open halo interior; the shaft interior itself is filled, not open",
+"lod": "single scale; fine punctuation carries halo/field/foot reads while kanji 州 carries the shaft fill",
+"page_heading_or_caption_text": null
+},
+"objects": [
+{
+"oid": "o1",
+"label": "tall explosion-effect column composition",
+"canonical": "effect.explosion",
+"part_of": null,
+"bbox_px": [8, 8, 579, 692],
+"rows": [0, 37],
+"spans": [],
+"size": {"rows": 38, "width_px": 571},
+"view": "",
+"description": "Spanless context envelope for the whole depiction: halo, shaft, foot, streaks and ground rule together. Not an exact physical-object boundary or an exact selected-cell union; owned passages and children below carry the exact spans.",
+"uncertain": false
+},
+{
+"oid": "o2",
+"label": "dense vertical-striped shaft fill with wall guards",
+"canonical": null,
+"part_of": "o1",
+"bbox_px": [191, 80, 398, 512],
+"rows": [4, 27],
+"spans": [
+{"row": 4, "col0": 43, "col1": 55, "text": "|!i州i州i州i州i|"},
+{"row": 5, "col0": 38, "col1": 49, "text": "|!州ｉ州ｉ州ｉ州ｉ|"},
+{"row": 6, "col0": 33, "col1": 46, "text": "|!i州ｉ州ｉ州i州i∨|"},
+{"row": 7, "col0": 30, "col1": 40, "text": "|!州州州州州州i!"},
+{"row": 8, "col0": 32, "col1": 46, "text": "|!州i州i州i州ｉ州ｉi|"},
+{"row": 9, "col0": 25, "col1": 36, "text": "|!州州州州i州州i|"},
+{"row": 10, "col0": 25, "col1": 38, "text": "|∨州ｉ州i州州州ｉ州i!"},
+{"row": 11, "col0": 22, "col1": 35, "text": "|!州州ｉ州州州州ｉ州i|"},
+{"row": 12, "col0": 26, "col1": 41, "text": "|!州州州i州i州i州i州i|"},
+{"row": 13, "col0": 25, "col1": 40, "text": "|!州州州i州i州l州l州i|"},
+{"row": 14, "col0": 29, "col1": 44, "text": "|!州州州ｉ州ｉ州i州i州i|"},
+{"row": 15, "col0": 30, "col1": 42, "text": "|!州州州州州州州州i|"},
+{"row": 16, "col0": 37, "col1": 53, "text": "|!州州i州i州ｉ州ｉ州ｉ州i|"},
+{"row": 17, "col0": 27, "col1": 40, "text": "|!州州州州州州州i州i|"},
+{"row": 18, "col0": 21, "col1": 35, "text": "|!州州州州州州i州l州i|"},
+{"row": 19, "col0": 33, "col1": 47, "text": "|!州州州州州州ｉ州ｉ州i|"},
+{"row": 20, "col0": 32, "col1": 49, "text": "|∨州州州州i州i州i州l州i∨|"},
+{"row": 21, "col0": 28, "col1": 44, "text": "|l州州州州州州州州ｉ州ｉ州ｌ|"},
+{"row": 22, "col0": 18, "col1": 35, "text": "|l州州州州州州州州l州l州ｉｌ|"},
+{"row": 23, "col0": 18, "col1": 35, "text": "|l州州州州州州州i州ｉ州|州ｌ|"},
+{"row": 24, "col0": 23, "col1": 38, "text": "|l州州州州州州州州州州州∨|"},
+{"row": 25, "col0": 19, "col1": 38, "text": "|l州州州州州州州i州i州|州ｉ州i|"},
+{"row": 26, "col0": 21, "col1": 41, "text": "|l州i州i州i州i州i州州州州州州ｌ|"},
+{"row": 27, "col0": 20, "col1": 38, "text": "州i州i州＿州..|!州州州州州州|"}
+],
+"size": {"rows": 24, "width_px": 207},
+"view": "",
+"description": "Depicted dense patterned shaft, not a solid-tower or material claim: 州-kanji fill with i/ｉ/l separators between | and ∨/! wall guards. Read with the skill's proportional dense-fill comparison (proportional-sjis.md section 15.6: narrow i/l read as strokes/hatching in context, judged complete-glyph-plus-neighbors in target metrics) and the mark-purpose test (glyphs-materials-tone.md section 8: reading plus organization plus owner; here striped fill plus wall guards plus the shaft region).",
+"uncertain": false
+},
+{
+"oid": "o3",
+"label": "open halo and cap courses above the shaft",
+"canonical": null,
+"part_of": "o1",
+"bbox_px": [81, 8, 405, 80],
+"rows": [0, 3],
+"spans": [
+{"row": 0, "col0": 37, "col1": 61, "text": "-＝ﾆﾞﾞﾆ--- -......,,,,,_、"},
+{"row": 1, "col0": 13, "col1": 27, "text": "-ｰ''''^ﾞﾞ二rｉ'ﾆ"},
+{"row": 2, "col0": 21, "col1": 40, "text": "_,,,.. --ｰ''''.\"ﾞ.´"},
+{"row": 3, "col0": 36, "col1": 55, "text": ".,,,,..uuii､;;;;;;y"}
+],
+"size": {"rows": 4, "width_px": 324},
+"view": "",
+"description": "Open dotted/dashed courses arching over the shaft with a central uuii;;;;;;y wisp (row 3). Read as cap/halo courses, not closed contours: ends feather into protected paper. Compared with the proportional idiom table (proportional-sjis.md section 15.5: dotted/dashed runs as sub-cell steps and lobe entries) and the mark-purpose test (glyphs-materials-tone.md section 8: each dot group's reading, organization and owner named; here sparse arc courses plus the wisp accent own the halo read).",
+"uncertain": false
+},
+{
+"oid": "o4",
+"label": "spreading foot of angular outlined fragments with dot fields",
+"canonical": null,
+"part_of": "o1",
+"bbox_px": [41, 512, 542, 674],
+"rows": [28, 36],
+"spans": [
+{"row": 28, "col0": 18, "col1": 50, "text": "ヾ<州州州州/Υ 〉　!|州i||_州..|]i州l州ー　'´/"},
+{"row": 29, "col0": 20, "col1": 53, "text": "}l州州州　〈_::」/　 :!:i:州〈/州i州l＿_州州ｌ {"},
+{"row": 30, "col0": 14, "col1": 53, "text": "/,州i州l＿州州州...:|.:|:州州州i_ﾉ::::＼＼州､ヽ.　＿_／"},
+{"row": 31, "col0": 13, "col1": 60, "text": "＼ー　'州州..「::::://州州. :.:|:.:.v!:州州i ＼:::::/／州州ｰ州"},
+{"row": 32, "col0": 14, "col1": 64, "text": ")　)州州 〈::::://州州　: ::!:.: .:|: :州州州i￣州州州i州州i州iー　'／"},
+{"row": 33, "col0": 3, "col1": 6, "text": "＼ ､"},
+{"row": 33, "col0": 10, "col1": 65, "text": "／／　l7州州￣州ｉ　: :|: :: :!: :. :|: : :州州州州i l>州 ｉｌ州l州l州iﾌ∠／"},
+{"row": 34, "col0": 6, "col1": 67, "text": "＼ー　'i州i州i!州州州州州..ﾞ: : :|!: : |..: . :l : く]: . i州州州州　!il州州州／／"},
+{"row": 35, "col0": 9, "col1": 71, "text": "＼＼州州iｌ 、〈〉州i　. . : <＞!|: :,' .:: .: | : : !: : !州州州州ﾉiﾘ州州／／　l7"},
+{"row": 36, "col0": 11, "col1": 77, "text": "）:.:＼i|l八:.＼_　人　)､ : : ﾉ.:V.: : .::.: :!: :人 八,､ ノl|l|／ : ﾉ,､ ／: （"}
+],
+"size": {"rows": 9, "width_px": 501},
+"view": "",
+"description": "Angular bracket/outline fragments (ヾ<, /Υ 〉, 〈_::」/, //州州, l>州, く], 〈〉, ﾉiﾘ, ノl|l|/) each carrying short 州 runs and sparse colon/dot fields, fanning wider down to the ground rule. Joins are read per occurrence from neighboring rows and paper gaps (construction-examples.md: cooperating joins compared across complete rows, not per isolated glyph); no fragment is assumed connected across paper. The agent caption's 'base debris outlines partly absorbed into the fill' is retained as the caption's statement, not adopted as a process claim.",
+"uncertain": true
+},
+{
+"oid": "o5",
+"label": "full-width ground rule",
+"canonical": "frame.rule",
+"part_of": "o1",
+"bbox_px": [19, 674, 579, 692],
+"rows": [37, 37],
+"spans": [
+{"row": 37, "col0": 1, "col1": 36, "text": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣"}
+],
+"size": {"rows": 1, "width_px": 560},
+"view": "",
+"description": "Thirty-five fullwidth ￣ cells grounding the foot. Read as the depiction's baseline in this composition; no physical contact mechanics claimed.",
+"uncertain": false
+},
+{
+"oid": "o6",
+"label": "cap-flank sweeps and side field courses around the shaft",
+"canonical": null,
+"part_of": "o1",
+"bbox_px": [38, 80, 537, 314],
+"rows": [4, 16],
+"spans": [
+{"row": 4, "col0": 14, "col1": 24, "text": "._,,..yr‐ "},
+{"row": 5, "col0": 13, "col1": 24, "text": "-''',ﾞ..r''"},
+{"row": 6, "col0": 10, "col1": 15, "text": "_..- "},
+{"row": 12, "col0": 4, "col1": 11, "text": "｀'-､、,."},
+{"row": 5, "col0": 64, "col1": 71, "text": "｀'''ｰ､、"},
+{"row": 6, "col0": 64, "col1": 67, "text": "｀'ゝ"},
+{"row": 7, "col0": 58, "col1": 59, "text": "ヽ"},
+{"row": 14, "col0": 47, "col1": 59, "text": "__ii;;;;;;ﾆ二"},
+{"row": 16, "col0": 55, "col1": 66, "text": "三ﾞﾞ........"}
+],
+"size": {"rows": 13, "width_px": 499},
+"view": "",
+"description": "Bounded sample of the substantial outer/underside sweeps and side field courses that the halo and shaft samples alone do not cover: left descending dash/quote sweeps (rows 4-6) returning as the row-12 ｀'-､ turn, right shoulder turns (rows 5-7 ｀'''ｰ､、, ｀'ゝ, ヽ), and right field courses (rows 14, 16 __ii;;;;;;ﾆ二, 三ﾞﾞ........). Each course is read with its neighboring rows and the protected paper between course and shaft wall (PAPER-VOID-L/R); feathered ends are kept as paper, no closed halo claimed. Compared with proportional-sjis.md 15.5 (dotted/dashed runs as sub-cell steps; ｀ヽ lobe/shoulder entries) and sparse-line-rules.md section 2 (straight parts as one repeated unit plus per-row shift, not re-chosen glyph by glyph).",
+"uncertain": false
+}
+],
+"passages": [
+{
+"pid": "p1",
+"depicts": ["o3"],
+"roles": ["tone_fringe"],
+"plan_functions": ["gesture", "continuation"],
+"field_tone": ["graded_tone"],
+"bbox_px": [319, 8, 405, 80],
+"size": {"rows": 4, "width_px": 86},
+"sample_rows": 2,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected repeated-field sample rows",
+"spans": [
+{"row": 0, "col0": 47, "col1": 61, "text": "-......,,,,,_、"},
+{"row": 3, "col0": 36, "col1": 55, "text": ".,,,,..uuii､;;;;;;y"}
+],
+"glyphs": "-......,,,,,_、 and .,,,,..uuii､;;;;;;y",
+"description": "Sparse outer dot/dash courses and the central uuii;;;;;;y wisp: the halo's thinning marks where tone dissolves toward paper. Compared with proportional-sjis.md 15.5 idioms and the section-8 mark-purpose test (reading plus organization plus owner).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p2",
+"depicts": ["o2"],
+"roles": ["periodic_band"],
+"plan_functions": ["texture", "bounded_tone"],
+"field_tone": [],
+"bbox_px": [191, 80, 397, 494],
+"size": {"rows": 23, "width_px": 206},
+"sample_rows": 3,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected repeated-field sample rows",
+"spans": [
+{"row": 4, "col0": 43, "col1": 55, "text": "|!i州i州i州i州i|"},
+{"row": 15, "col0": 30, "col1": 42, "text": "|!州州州州州州州州i|"},
+{"row": 26, "col0": 21, "col1": 41, "text": "|l州i州i州i州i州i州州州州州州ｌ|"}
+],
+"glyphs": "州 with i/ｉ/l separators between | walls",
+"description": "Explicit repeated-field samples (head, mid, lower shaft), not a claim that every shaft course is boxed. The dense 州 rhythm is a depicted patterned fill; no tone_mid grade is assigned (tone_mid is defined as a thinning band, which this is not) and no physical solid-tower reading follows. Compared with proportional-sjis.md 15.6 (i/l as in-context strokes) and 15.7 (bounded declared-material tone stays available, judged by its own boundary).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p3",
+"depicts": ["o2"],
+"roles": ["side"],
+"plan_functions": ["contour", "continuation"],
+"field_tone": [],
+"bbox_px": [330, 116, 396, 458],
+"size": {"rows": 19, "width_px": 66},
+"sample_rows": 2,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected sample rows",
+"spans": [
+{"row": 6, "col0": 44, "col1": 46, "text": "∨|"},
+{"row": 24, "col0": 36, "col1": 38, "text": "∨|"}
+],
+"glyphs": "∨|",
+"description": "Two sampled straight wall-turn occurrences (rows 6, 24): each ∨ kink meets the | wall guard and the fill resumes on its own neighboring rows. The two kinks are 18 rows apart and are separate samples; no local 3px center measurement was made here. The 15.5 vertical-combination note (distinct-glyph stacks with centres within 3px, found 5949 times at 0px offset in the corpus) is a descriptive corpus observation, not local proof or a tolerance. Compared under structural-line-selection.md (named feature path continued across adjacent rows) and proportional-sjis.md 15.5 idioms.",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p4",
+"depicts": ["o2"],
+"roles": ["side"],
+"plan_functions": ["continuation", "junction"],
+"field_tone": [],
+"bbox_px": [192, 188, 256, 386],
+"size": {"rows": 11, "width_px": 64},
+"sample_rows": 2,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected sample rows",
+"spans": [
+{"row": 10, "col0": 25, "col1": 28, "text": "|∨州"},
+{"row": 20, "col0": 31, "col1": 35, "text": "i|∨州"}
+],
+"glyphs": "|∨州 and i|∨州",
+"description": "Short left-boundary kink strokes where the shaft wall guard turns (rows 10, 20): |∨州 meets the fill and the wall resumes on neighboring rows. Read as boundary turns with continuation, not as an interior fold, crease or joint; no material or anatomical claim. Compared under the structural-line-selection.md relationship map (what must connect versus stay separate, proven by neighboring-row cues) and proportional-sjis.md 15.3 (glyph advance is placement distance, not ink width).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p5",
+"depicts": ["o4"],
+"roles": ["side"],
+"plan_functions": ["contour", "junction", "continuation", "protected_negative_space"],
+"field_tone": [],
+"bbox_px": [157, 512, 367, 566],
+"size": {"rows": 3, "width_px": 210},
+"spans": [
+{"row": 28, "col0": 18, "col1": 28, "text": "ヾ<州州州州/Υ 〉"},
+{"row": 29, "col0": 26, "col1": 32, "text": "〈_::」/"},
+{"row": 30, "col0": 37, "col1": 39, "text": "_ﾉ"}
+],
+"glyphs": "ヾ< /Υ 〉 〈_::」/ _ﾉ",
+"description": "Foot outline brackets beside short 州 runs; each read with its own neighboring rows and the paper gaps around it (sparse-line-rules.md: joins are contextual, e.g. 人/レ/Y only where whole ink plus neighbors support the read; construction-examples.md general cooperating-join comparison across complete rows, not an isolated-glyph rule). Fragment-to-fragment joins across paper gaps stay uncertain; no attached-forms contact is claimed because no two meeting forms with supporting neighboring courses are identified here.",
+"operator_rect": null,
+"uncertain": true
+},
+{
+"pid": "p6",
+"depicts": ["o4"],
+"roles": ["tone_core"],
+"plan_functions": ["bounded_tone", "texture"],
+"field_tone": ["stipple_dots"],
+"bbox_px": [196, 566, 235, 602],
+"size": {"rows": 2, "width_px": 39},
+"spans": [
+{"row": 31, "col0": 22, "col1": 29, "text": "::::://"},
+{"row": 32, "col0": 21, "col1": 28, "text": "::::://"}
+],
+"glyphs": "::::://",
+"description": "Bounded interior colon bands (::::://) against the // edge strokes of one outlined lower fragment: the foot's dot-field sample for this occurrence, kept distinct from the shaft fill (annotation-evidence.md T #92 note qualification: a selected target does not transfer to the whole tonal treatment). The colons form a bounded patch with the // strokes as their legible boundary, not sparse outer marks dissolving into paper. Compared under glyphs-materials-tone.md section 8 (each dot group's reading, organization and owner named; here colon patch plus // edge own the fragment-edge read) and proportional-sjis.md 15.7 (a tone group states its function, owner and organization; the boundary is carried by the // edge in context). No removal test is inferred.",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p7",
+"depicts": ["o1"],
+"roles": ["effect_line"],
+"plan_functions": ["gesture", "continuation"],
+"field_tone": [],
+"bbox_px": [107, 458, 468, 512],
+"size": {"rows": 3, "width_px": 361},
+"spans": [
+{"row": 25, "col0": 9, "col1": 10, "text": "＼"},
+{"row": 26, "col0": 46, "col1": 47, "text": "／"},
+{"row": 27, "col0": 14, "col1": 17, "text": "＼　＿"}
+],
+"glyphs": "＼, ／, ＼＿",
+"description": "Diagonal streak marks running down-left and down-right toward and past the foot (rows 25 ＼, 26 ／, 27 ＼＿ノ with neighboring ＼ courses rows 24-28 and ／ courses rows 24-29). Depicted streak direction only; no physical trajectory, fragment velocity or mathematical topology is claimed. Compared under sparse-line-rules.md section 2 (a straight part is one repeated unit plus a per-row shift; / runs carry the natural diagonal; rows are not re-chosen glyph by glyph) and structural-line-selection.md (relationship map: what must connect versus stay separate, proven by adjacent-row continuation).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p8",
+"depicts": ["o5"],
+"roles": ["side"],
+"plan_functions": ["continuation"],
+"field_tone": [],
+"bbox_px": [19, 674, 579, 692],
+"size": {"rows": 1, "width_px": 560},
+"spans": [
+{"row": 37, "col0": 1, "col1": 36, "text": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣"}
+],
+"glyphs": "￣ x35",
+"description": "Grounding baseline under the foot debris: the rule reads as the depiction's baseline, and the debris reads as visually grounded just above it. The last fragment row carries advance-cell ink through y672 and the rule sits at y675 with paper rows 673-674 between them, so no literal touching or attachment point is identified; no load claim follows. Compared under structural-line-selection.md (attachment is not construction: preserving a support relation requires the participating forms and their depth order, not one object alone) and proportional-sjis.md 15.3 (advance cells are placement, not ink).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p9",
+"depicts": ["o1"],
+"roles": ["opening_paper_gap"],
+"plan_functions": ["protected_negative_space"],
+"field_tone": [],
+"bbox_px": [215, 152, 243, 188],
+"size": {"rows": 2, "width_px": 28},
+"spans": [
+{"row": 8, "col0": 29, "col1": 33, "text": "i　 |"},
+{"row": 9, "col0": 21, "col1": 26, "text": " i!　|"}
+],
+"glyphs": "ink landmarks bounding empty paper (half and full spaces between i/!/| guards)",
+"description": "Protected paper pocket left of the upper shaft (PAPER-VOID-L sample): the i/!/| guards bound deliberately empty half/full-space cells separating halo/field courses from the shaft wall, part of the depiction, not packing space (art-construction.md section 2.1: protected negative shapes).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p10",
+"depicts": ["o6"],
+"roles": ["periodic_band"],
+"plan_functions": ["continuation", "texture"],
+"field_tone": [],
+"bbox_px": [38, 80, 152, 242],
+"size": {"rows": 9, "width_px": 114},
+"sample_rows": 4,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected sample rows",
+"spans": [
+{"row": 4, "col0": 14, "col1": 24, "text": "._,,..yr‐ "},
+{"row": 5, "col0": 13, "col1": 24, "text": "-''',ﾞ..r''"},
+{"row": 6, "col0": 10, "col1": 15, "text": "_..- "},
+{"row": 12, "col0": 4, "col1": 11, "text": "｀'-､、,."}
+],
+"glyphs": "._,,..yr‐  and -''',ﾞ..r'' and _..-  and ｀'-､、,.",
+"description": "Left descending sweep sample: dash/quote courses (rows 4-6 ._,,..yr‐, -''',ﾞ..r'', _..-) continue downward beside protected paper and return as the row-12 ｀'-､ turn above the shaft wall. Each course stops or turns where its neighboring rows change; courses never cross the PAPER-VOID-L pocket. Compared with proportional-sjis.md 15.5 (dotted/dashed runs as sub-cell steps; ｀ヽ lobe/shoulder entries) and sparse-line-rules.md section 2 (straight parts as one repeated unit plus per-row shift).",
+"operator_rect": null,
+"uncertain": false
+},
+{
+"pid": "p11",
+"depicts": ["o6"],
+"roles": ["periodic_band"],
+"plan_functions": ["continuation", "texture"],
+"field_tone": [],
+"bbox_px": [381, 98, 537, 314],
+"size": {"rows": 12, "width_px": 156},
+"sample_rows": 5,
+"size_convention": "size.rows is the full bounding row extent (max_row-min_row+1); sample_rows counts the explicitly selected sample rows",
+"spans": [
+{"row": 5, "col0": 64, "col1": 71, "text": "｀'''ｰ､、"},
+{"row": 6, "col0": 64, "col1": 67, "text": "｀'ゝ"},
+{"row": 7, "col0": 58, "col1": 59, "text": "ヽ"},
+{"row": 14, "col0": 47, "col1": 59, "text": "__ii;;;;;;ﾆ二"},
+{"row": 16, "col0": 55, "col1": 66, "text": "三ﾞﾞ........"}
+],
+"glyphs": "｀'''ｰ､、 and ｀'ゝ and ヽ and __ii;;;;;;ﾆ二 and 三ﾞﾞ........",
+"description": "Right shoulder and field sample: the row-5 ｀'''ｰ､、 shoulder closes through row-6 ｀'ゝ to the row-7 ヽ beside the shaft head, while lower field courses (rows 14, 16 __ii;;;;;;ﾆ二, 三ﾞﾞ........) run outward above the protected paper right of the shaft (PAPER-VOID-R). Each course is bounded by its neighboring rows; none is boxed as a whole side. Compared with proportional-sjis.md 15.5 (dotted/dashed runs; ｀ヽ shoulder entries) and the structural-line-selection.md relationship map (turns proven by adjacent-row continuation).",
+"operator_rect": null,
+"uncertain": false
+}
+],
+"operator_links": [
+{
+"ref": "L1649:r1",
+"event_line": 1649,
+"verbatim": "",
+"verdict": "yes",
+"scope": "whole-entry yes; this rect selects only its own box and covered rows 31-37 glyph group (base debris plus ground rule), never the whole foot, shaft or picture",
+"covered_objects": ["o4", "o5"],
+"covered_passages": [],
+"interpretation": "my reading, marked as interpretation: the operator pointed at the lower-left base-debris courses and the left end of the ground rule; the box intersects lower-left o4 courses and the left end of the p8 rule but covers no passage whole",
+"kind": "unlabelled_region"
+},
+{
+"ref": "L1649:r2",
+"event_line": 1649,
+"verbatim": "",
+"verdict": "yes",
+"scope": "whole-entry yes; this rect selects only its own box and covered rows 24-33 glyph group (left streak courses plus foot head), never the whole shaft or foot",
+"covered_objects": ["o1", "o4"],
+"covered_passages": [],
+"interpretation": "my reading, marked as interpretation: the operator pointed at the left diagonal streak band where it meets the foot's upper fragments; the box intersects p7's left accents (row 25 ＼) and o4's far-left edge courses but covers no passage whole",
+"kind": "unlabelled_region"
+}
+],
+"relations": [
+{"a": "o2", "rel": "part_of", "b": "o1"},
+{"a": "o3", "rel": "part_of", "b": "o1"},
+{"a": "o4", "rel": "part_of", "b": "o1"},
+{"a": "o5", "rel": "part_of", "b": "o1"},
+{"a": "o2", "rel": "continues_into", "b": "o4"},
+{"a": "o6", "rel": "part_of", "b": "o1"}
+],
+"vocabulary_gaps": [
+"depicted dense striped shaft (o2): no canonical shaft/column subject exists; effect.explosion covers the whole (o1) and the shaft stays canonical null rather than force-fit",
+"open halo/cap courses (o3): kept canonical null; atmosphere.cloud would miscast dotted cap courses as cloud, so no mapping is asserted",
+"angular foot fragments (o4): kept canonical null; effect.particle (scattered particles/debris) would miscast outlined bracket fragments as scatter, so no mapping is asserted",
+"cap-flank sweeps and side field courses (o6): kept canonical null; no sweeping-course or field-course subject fits the dotted cap/flank runs, so no mapping is asserted"
+],
+"agent_caption": {
+"record": "collections/aahub/bakuhatsu-kemuri/resK-31.render.json#caption",
+"authority": "agent caption, not operator decision, not taxonomy",
+"verbatim": "Side by side with resK-30, this shows what filling the column costs: the dense '州i州i' texture makes the stem read as a solid tower, flattens the base debris into the fill, and competes with the cap for attention. The cap and skirt strands stay identical and still read. For True FF, a filled column is only acceptable as a short-lived 'peak brightness' frame for Y8 fire; the steady state must return to the hollow stem of resK-30.",
+"scope": "descriptive caption of one rendered piece; the resK-30 identity comparison and the timed peak-brightness/steady-state recipe are retained as the caption's statements, not adopted as observed process, physical light, actual equality, or animation proof; resK-30's paired PNG/TXT was not opened so no identical-strand claim is made here"
+},
+"uncertain": [
+"foot fragment-to-fragment joins across paper gaps (o4/p5): each fragment is read from its own outline plus neighboring rows, and connections across empty paper are not assumed",
+"whether the halo side courses (rows 0-2) terminate or feather: ends are kept as protected paper, no closure claimed",
+"cap-flank sweep ends (o6/p10/p11): sampled courses are read where they turn or continue on neighboring rows; feathered ends are kept as protected paper, no closure claimed"
+],
+"provenance": {
+"assertion_status": "visually_inspected_interpretation",
+"review_status": "pending_independent_review",
+"annotator": "Muse, powered by Meta Muse Spark (muse-spark-1.3)",
+"claim": "/Users/rikihernandez/ascii-art-archive/docs/corpus-labelling-review-20261207/sam31-20261216/manual-corrections-20261224/muse-takeover-20261225/effect31-author/claim-repair01.json",
+"prior_author_exposure": "retired Sonnet bytes preserved under preserved-old-draft-bindings.json only, per the claim-repair01.json rejected_four_files binding; no old semantic body was opened or copied",
+"repair_round": "bounded R1-R6 native correction by the new claim-repair01 actor; exact-hash review still pending, no acceptance or import",
+"no_acceptance_or_reviewer_identity": true
+}
+}

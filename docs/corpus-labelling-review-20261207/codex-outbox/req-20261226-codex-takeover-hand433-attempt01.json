@@ -1,0 +1,41 @@
+{
+  "request_id":"req-20261226-codex-takeover-hand433-attempt01",
+  "piece_id":"aahub-mlt:6775d242ca60cb329a702637f378461c:433",
+  "annotation_path":"collections/aahub-analyses/corpus-labelling/continuation-20261225-codex-takeover/hand433/annotation.json",
+  "annotation_sha256":"66906133a25d1e5fa0a6c5e048704d404387fd846eddc8df4a40378d65e541bf",
+  "annotation_bytes":32874,
+  "author":"Codex /root/review_sonnet_120_132",
+  "author_session_id":"01a2aa99-da01-7fe0-b390-f72123408781",
+  "decision":"accept",
+  "status":"codex_review_approved",
+  "reviewed_at":"2026-12-26T03:06:31Z",
+  "reviewer":"Root adjudication after genuine independent D full review and separate actual root visual completion",
+  "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0433.png",
+  "native_image_sha256":"3db7ecfa99f3189b052db2b3287ed015c2d010c6509bbcd3f1caedfab85b37eb",
+  "frozen_files":{
+    "annotation.json":{"sha256":"66906133a25d1e5fa0a6c5e048704d404387fd846eddc8df4a40378d65e541bf","bytes":32874},
+    "INTERVALS.md":{"sha256":"861e1c218114cbfdc9248afd081dcf294d66e50ed05c8cccf4afc3c0575b95fc","bytes":6434},
+    "sam-corrections.json":{"sha256":"7d889b74304e92178d51f8696fddd1215f07a62f4f87bf012906b2081eb903b5","bytes":11466},
+    "HANDOFF.md":{"sha256":"3f2bf4cadffca879f244737eb4ee253cff60422548250114387d64ebde9213c0","bytes":7530}
+  },
+  "independent_review":{
+    "agent_id":"/root/review_church73_new",
+    "thread_id":"01a2ab71-caf4-7731-bc25-085dc5b8be3c",
+    "report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand433-attempt01/independent-review/REVIEW.md",
+    "report_sha256":"e410de5c52695d66e95e60d911bddef083289fcab081d86d9a30d89248683c8f"
+  },
+  "visual_review":{
+    "native_image_path":"collections/aahub-analyses/corpus-labelling/media/6775d242/0433.png",
+    "native_image_sha256":"3db7ecfa99f3189b052db2b3287ed015c2d010c6509bbcd3f1caedfab85b37eb",
+    "scope":"D full different-agent review of all current four files, full original source/history/all29rows/all117spans/24extents/11relations/all68SAM and136original producing records, actual five native changes/final EOF. Root independently checked current4=Dfreeze, full native/operator via8779, all29rows and current interval/annotation content; actual ordinary p4hover492,444/p7hover622,534/all24boxes and exact local skill context. Root additionally actually opened this exact frozen5484 packet, loaded full source/literal66906133 hash and verified p4 exact amber/dashed hover492,444. Root adjudication does not replace D identity or claim D calls as its own."
+  },
+  "evidence":{
+    "approved_annotation_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand433-attempt01/annotation.json",
+    "approved_boxed_view_snapshot":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand433-attempt01/boxed-view.html",
+    "boxed_view_sha256":"3dd97fc9ee3d4a6de8cd9ada53dd1cf201ddbafc8f36e0c9683224b1c652d019",
+    "root_supplementary_report":"docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261226-codex-takeover-hand433-attempt01/independent-review/ROOT-VISUAL-COMPLETION.md",
+    "root_supplementary_report_sha256":"805a6e6fa2d9f4e1171edca17bbc30189dd86c1a60838e13c9c23c2debfbb932"
+  },
+  "packet_limits":"Unusual digit arrangement/top continuations preserved without forced thumb/pinky/count/laterality. Package frame/lettering/emblem remain contextual; no material/contact proof. Original style selection is not a swipe rectangle or regional approval. Immutable provisional viewer badge is not the acceptance mechanism.",
+  "integration_limits":"Exact tuple only; finite unchanged producer and normal guarded one-piece import required. No selfapproval, canonical/gallery/public increment or fabricated historical receipt. Changed bytes require fresh review."
+}
