@@ -1,0 +1,414 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1:8",
+  "aliases": ["resK-08", "res8"],
+  "review_status": "pending_independent_review",
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "index": 8,
+    "entry": "aa[8].value",
+    "page_url": "https://aahub.org/mlt/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1",
+    "page_name": "手・腕03（攻撃・技・負傷・特殊な手）",
+    "page_path": "汎用AA/体/手・腕/手・腕03（攻撃・技・負傷・特殊な手）",
+    "source_file": "collections/aahub-mlt/d0/d0b4ab5a7c00f0c7ffc3fea8b8a4e3b1.json.gz",
+    "source_file_sha256": "a751b16c835ffe90137c5dbe54da8d4d324fb207e6d25a53b6b2c1d214b5c993"
+  },
+  "native": {
+    "text_sha256_of_value": "34fc11c1016cfae03ff27b3512c21654af8cc4f8d336f1d3357cae53d0057907",
+    "rows": 6,
+    "codepoints": 83,
+    "native_text": "available",
+    "entities": {
+      "numeric_decoded": 0,
+      "named_or_malformed_literal": 0
+    },
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "34fc11c1016cfae03ff27b3512c21654af8cc4f8d336f1d3357cae53d0057907",
+  "text_sha256": "765186b88bcb4b25b6901dd52a608e6311edd40b1f798118e74aa285484039f1",
+  "media": {
+    "png": "media/d0b4ab5a/0008.png",
+    "png_sha256": "6639ba7c2b5f0f9a5cb34611630f4a37d415605e6c7d9b5d95202be6a7c2663f",
+    "txt": "media/d0b4ab5a/0008.txt",
+    "txt_sha256": "34fc11c1016cfae03ff27b3512c21654af8cc4f8d336f1d3357cae53d0057907",
+    "rows_txt": "media/d0b4ab5a/0008.rows.txt",
+    "rows_txt_sha256": "52db984897300517a756c95f6b93b0d29fce5b35c934bc4e3b9e5922395a1dbb",
+    "glyphs": "media/d0b4ab5a/0008.glyphs.json",
+    "glyphs_sha256": "428bcbe88d13b05f454f02a7cc731682c7197c986ee723248f8c1c84f2a215d6",
+    "operator_overlay": "media/d0b4ab5a/0008.operator-rects.png",
+    "operator_overlay_sha256": "56766eebeb1d6bf9a4fe2e26adcb816f26e646a5462853dfeecd26c956be8b0b"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16,
+    "line_px": 18,
+    "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint, float pen",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white",
+    "matches": "swipe audit rectangle raster (tools/aahub-swipe-audit/index.html)"
+  },
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Sonnet 5.6 (claude-sonnet-5-6), job sonnet-haiku-02-next05, lane haiku-02",
+    "reviewer": null,
+    "batch": "sonnet-haiku-02-next05",
+    "date": "2026-12-25",
+    "sources": [
+      "collections/aahub/te-ude-03/resK-08.render.json#caption",
+      "collections/aahub-analyses/aahub-swipe-audit-20261008/verdicts.jsonl"
+    ],
+    "crops": "none; the native 155x124 PNG and the operator overlay were viewed directly",
+    "authority": "semantic readings are interpretations; operator decisions are quoted verbatim in operator_links and remain the only operator judgments"
+  },
+  "inspected": {
+    "media_viewed": [
+      "png",
+      "operator_overlay",
+      "rows_txt",
+      "txt",
+      "glyphs_json (value-identical readable copy, opened after INTERVALS.md was written)",
+      "original_operator_event_L2954"
+    ],
+    "crops": [],
+    "native_text_checked": true
+  },
+  "native_size": {
+    "rows": 6,
+    "width_px": 155,
+    "height_px": 124,
+    "occupied_rows": [0, 5],
+    "ink_bbox_px": null,
+    "ink_bbox_note": "Not measured: the author had no pixel tool and the supplied geometry gives advance boxes only.",
+    "nonspace_advance_bbox_px": [8, 8, 147, 116]
+  },
+  "whole_picture": {
+    "caption": "A clenched fist, drawn without a forearm, with horizontal marks trailing to its left on all six rows, read as a punch travelling to the right. Four rounded finger rolls are stacked at the right. A bent segment lies across their left part and reads as a thumb, with less certainty.",
+    "subjects": [
+      "clenched fist",
+      "four stacked finger rolls",
+      "thumb-like bent segment (uncertain)",
+      "trailing motion marks"
+    ],
+    "subjects_canonical": ["human.hand", "human.hand.finger", "effect.motion"],
+    "view": {
+      "projection": "uncertain",
+      "framing": "close view of an isolated hand using the full height of the entry, with the motion trail on the left",
+      "orientation": "uncertain",
+      "setting": null,
+      "notes": "The finger rolls face the right, the apparent direction of travel. Which side of the hand faces the viewer is not settled: the agent caption calls it a front view, and the drawing does not establish that. No ground, wall or background is drawn, so no setting is recorded."
+    },
+    "medium": "proportional Japanese AA, Saitamaar 16px, 18px rows, pad 8 review raster",
+    "composition": "The trail occupies the left of every row. It stops well short of the hand on rows 2 and 3 and runs up to or into the contour elsewhere. The upper contour climbs from the trail through a step and a flat top. The finger rolls form a column at the right, the thumb-like segment sits in the middle, and a long low line closes the hand underneath.",
+    "tone": "No shading or fill. The repeated horizontal marks are read as motion, not as surface tone.",
+    "negative_space": "Paper inside each roll keeps the fingers separate. Blank paper around the y mark and left of the thumb-like segment separates the hand from the trail. The hand has no outline on its left between the upper and lower contours, so that side stays open.",
+    "lod": "One still. No size series, motion sequence or animation is established.",
+    "page_heading_or_caption_text": "【格闘・破壊】",
+    "source_notes": "No caption or lettering is drawn inside the entry. The section heading 【格闘・破壊】 and the callout 'hands (hand contours)' come from operator event L2954 metadata; the page is 手・腕03（攻撃・技・負傷・特殊な手）. These are recognition clues, not proof of the action. Agent caption src:aahub-render-captions:te-ude-03/resK-08 (authority agent_caption, author not stated, source sha256 30b233b36c9a29d1a8ddef44cd77e6698ed50344598edbb5467bf9149266da0c), verbatim: \"Curled fingers seen from the front are stacked horizontal rolls (＿) / (＿＿_) / (＿＿), each a closed little capsule, and the thumb is a separate y-marked lobe {___」 lying across them. The renderer should draw a front-facing fist as a column of closed capsules, one per finger, decreasing in width toward the little finger, with the thumb as its own outlined shape on top; this is the opposite of fragmenting fingers into loose strokes.\" Author's qualifications: the front view is not established; the upper two rolls have no closed left side of their own; measured roll widths are 25, 29, 47 and 42 px from top to bottom, so they do not decrease steadily; the y sits on row 1, above the {___」 run on row 2; thumb identity is uncertain."
+  },
+  "objects": [
+    {
+      "oid": "o1",
+      "label": "clenched fist",
+      "canonical": "human.hand",
+      "part_of": null,
+      "bbox_px": [51, 8, 147, 116],
+      "rows": [0, 5],
+      "size": {"rows": 6, "width_px": 96},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 6, "col1": 11, "text": "/￣￣ヽ＿"},
+        {"row": 1, "col0": 4, "col1": 14, "text": "─/　　y　 }＿)"},
+        {"row": 2, "col0": 7, "col1": 15, "text": "ﾉ{___」＿)"},
+        {"row": 3, "col0": 7, "col1": 14, "text": "-､(＿＿_)"},
+        {"row": 4, "col0": 4, "col1": 12, "text": "＿　　　(＿＿)"},
+        {"row": 5, "col0": 5, "col1": 12, "text": "`ー──‐'\""}
+      ],
+      "description": "The hand itself: upper contour, stacked finger rolls, the bent segment across them and the lower contour. The first ─ on row 1 and ＿ on row 4 are also held by the motion marks, because each leads from the trail into the contour. No forearm or wrist boundary is drawn.",
+      "uncertain": false
+    },
+    {
+      "oid": "o2",
+      "label": "trailing motion marks",
+      "canonical": "effect.motion",
+      "part_of": null,
+      "bbox_px": [8, 8, 69, 116],
+      "rows": [0, 5],
+      "size": {"rows": 6, "width_px": 61},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 1, "col1": 5, "text": "-＝ﾆ二"},
+        {"row": 1, "col0": 1, "col1": 5, "text": "-=三─"},
+        {"row": 2, "col0": 0, "col1": 4, "text": "-＝ﾆ二"},
+        {"row": 3, "col0": 0, "col1": 4, "text": "-＝ﾆ二"},
+        {"row": 4, "col0": 1, "col1": 5, "text": "-=三＿"},
+        {"row": 5, "col0": 1, "col1": 5, "text": "-＝ﾆ二"}
+      ],
+      "description": "A cluster of horizontal marks on each row, short stroke first and denser marks toward the hand. Rows 2 and 3 start further left than the others. Read as a speed trail. Leading full-width spaces are placement and are not included.",
+      "uncertain": false
+    },
+    {
+      "oid": "o3",
+      "label": "thumb-like bent segment",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [85, 26, 126, 80],
+      "rows": [1, 3],
+      "size": {"rows": 3, "width_px": 41},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 8, "col1": 9, "text": "y"},
+        {"row": 2, "col0": 7, "col1": 13, "text": "ﾉ{___」"},
+        {"row": 3, "col0": 7, "col1": 9, "text": "-､"}
+      ],
+      "description": "A forked mark, then a slanted left edge, a bent lower bar with a turned end, and a small return below left. Together they read as a thumb folded across the fingers. The registered vocabulary has no thumb id, so the finger id is used.",
+      "uncertain": true,
+      "alternatives": [
+        "a folded finger in front of the other rolls",
+        "a palm-side ridge with a separate forked crease"
+      ]
+    },
+    {
+      "oid": "o4",
+      "label": "finger roll 1 (top)",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [121, 8, 146, 44],
+      "rows": [0, 1],
+      "size": {"rows": 2, "width_px": 25},
+      "view": "raw",
+      "spans": [
+        {"row": 0, "col0": 10, "col1": 11, "text": "＿"},
+        {"row": 1, "col0": 11, "col1": 14, "text": "}＿)"}
+      ],
+      "description": "Upper edge, inner end, lower edge and right cap of the top roll. It has no closed left side beyond the brace. Numbered by position; which finger it is stays unassigned.",
+      "uncertain": true
+    },
+    {
+      "oid": "o5",
+      "label": "finger roll 2",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [118, 26, 147, 62],
+      "rows": [1, 2],
+      "size": {"rows": 2, "width_px": 29},
+      "view": "raw",
+      "spans": [
+        {"row": 1, "col0": 12, "col1": 13, "text": "＿"},
+        {"row": 2, "col0": 12, "col1": 15, "text": "」＿)"}
+      ],
+      "description": "Shares roll 1's lower ＿ as its upper edge; 」＿) gives the turned inner end, lower edge and cap. The 」 is shared with the thumb-like segment. Which finger it is stays unassigned.",
+      "uncertain": true
+    },
+    {
+      "oid": "o6",
+      "label": "finger roll 3",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [100, 44, 147, 80],
+      "rows": [2, 3],
+      "size": {"rows": 2, "width_px": 47},
+      "view": "raw",
+      "spans": [
+        {"row": 2, "col0": 9, "col1": 14, "text": "___」＿"},
+        {"row": 3, "col0": 9, "col1": 14, "text": "(＿＿_)"}
+      ],
+      "description": "Upper edge formed by ___」＿, shared with the thumb-like segment and roll 2; (＿＿_) closes it below with a cap at each end. The widest roll. Which finger it is stays unassigned.",
+      "uncertain": true
+    },
+    {
+      "oid": "o7",
+      "label": "finger roll 4 (bottom)",
+      "canonical": "human.hand.finger",
+      "part_of": "o1",
+      "bbox_px": [100, 62, 142, 98],
+      "rows": [3, 4],
+      "size": {"rows": 2, "width_px": 42},
+      "view": "raw",
+      "spans": [
+        {"row": 3, "col0": 10, "col1": 13, "text": "＿＿_"},
+        {"row": 4, "col0": 8, "col1": 12, "text": "(＿＿)"}
+      ],
+      "description": "Shares roll 3's lower edge; (＿＿) closes it below. Its right cap sits about 4 to 5 px inside the others and its left cap lines up with roll 3's. Which finger it is stays unassigned.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1",
+      "depicts": ["o1"],
+      "roles": ["shoulder", "rim_cap"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 6, "col1": 10, "text": "/￣￣ヽ"},
+        {"row": 1, "col0": 4, "col1": 6, "text": "─/"}
+      ],
+      "bbox_px": [51, 8, 126, 44],
+      "size": {"rows": 2, "width_px": 75},
+      "glyphs": "─ into / on row 1, then / ￣￣ ヽ on row 0",
+      "description": "The upper contour of the fist: a level mark from the trail runs into a slant, steps up to the next row's slant, flattens across the top and turns down. ─ and / abut; the two slants overlap by 1 px in advance. Comparison: glyphs-materials-tone.md §4.4 (endpoint continuation and turn across adjacent rows) and proportional-sjis.md §15.5 (￣＼ shoulder idiom, of which ￣ヽ is a local variant read by the author). art-construction.md §2.1 applies to treating this as a selected silhouette path. The idiom table gives no hand-specific reading.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p2",
+      "depicts": ["o4", "o5", "o6", "o7"],
+      "roles": ["flank", "return_base"],
+      "plan_functions": ["contour", "protected_negative_space"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 10, "col1": 11, "text": "＿"},
+        {"row": 1, "col0": 11, "col1": 14, "text": "}＿)"},
+        {"row": 2, "col0": 12, "col1": 15, "text": "」＿)"},
+        {"row": 3, "col0": 9, "col1": 14, "text": "(＿＿_)"},
+        {"row": 4, "col0": 8, "col1": 12, "text": "(＿＿)"}
+      ],
+      "bbox_px": [100, 8, 147, 98],
+      "size": {"rows": 5, "width_px": 47},
+      "glyphs": "＿ / }＿) / 」＿) / (＿＿_) / (＿＿)",
+      "description": "Stacked rolls. Each underscore run is the lower edge of one roll and the upper edge of the next, and the runs on adjacent rows overlap in x. The ) caps repeat, the lowest stepping inward. The paper inside each roll does the separating. Comparison: proportional-sjis.md §15.2 (_ and ‾ as complements, full-width ＿ and ￣) and rounded-constructions.md 'Transfer' (choose cap, flank, return and enclosed paper for the particular form; do not force every curve closed). The shared underscores are whole strokes used as common boundaries. art-construction.md 'Split-stroke ownership' is a related comparison only: it concerns different parts of one glyph, and no such case is identified here.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p3",
+      "depicts": ["o3"],
+      "roles": ["fold_crease", "return_base"],
+      "plan_functions": ["contour", "junction", "occlusion"],
+      "field_tone": [],
+      "spans": [
+        {"row": 1, "col0": 8, "col1": 9, "text": "y"},
+        {"row": 2, "col0": 7, "col1": 13, "text": "ﾉ{___」"},
+        {"row": 3, "col0": 7, "col1": 9, "text": "-､"}
+      ],
+      "bbox_px": [85, 26, 126, 80],
+      "size": {"rows": 3, "width_px": 41},
+      "glyphs": "y above ﾉ{___」 above -､",
+      "description": "The bent segment lying over the left part of the rolls. y reads as a short joint or crease cue, ﾉ{ as the left edge, ___」 as the lower edge with a turned end, and -､ as a small return below. That it is a thumb and lies in front is the author's reading. Comparison: construction-examples.md 'Four important AA construction patterns', rows 'Sparse interior cues' and 'Cooperating joins and caps' (fit the local relationship across rows and the void between forms; hand resK-154 is the cited witness). Its digit identities, including the corrected pinky, belong to that source and are not transferred here. art-construction.md §2.2 (selected interior strokes without boxing every feature). The operator marked junction good on a rect that holds most of this passage but not 」; see p6.",
+      "operator_rect": null,
+      "operator_context_refs": ["L2954:r1"],
+      "uncertain": true
+    },
+    {
+      "pid": "p4",
+      "depicts": ["o2"],
+      "roles": ["effect_line"],
+      "plan_functions": ["gesture", "emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 1, "col1": 5, "text": "-＝ﾆ二"},
+        {"row": 1, "col0": 1, "col1": 5, "text": "-=三─"},
+        {"row": 2, "col0": 0, "col1": 4, "text": "-＝ﾆ二"},
+        {"row": 3, "col0": 0, "col1": 4, "text": "-＝ﾆ二"},
+        {"row": 4, "col0": 1, "col1": 5, "text": "-=三＿"},
+        {"row": 5, "col0": 1, "col1": 5, "text": "-＝ﾆ二"}
+      ],
+      "bbox_px": [8, 8, 69, 116],
+      "size": {"rows": 6, "width_px": 61},
+      "glyphs": "-＝ﾆ二 and -=三 clusters, six rows",
+      "description": "Staggered horizontal clusters that trail the hand and give it direction. Comparison: proportional-sjis.md §15.6 records ﾆ, 二 and runs such as -=ﾆ as horizontal hatching in the corpus and says to judge each by context; here the context reads them as motion, not tone. glyphs-materials-tone.md §8 mark-purpose test: reading = motion, organization = one staggered cluster per row, owner = the fist.",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p5",
+      "depicts": ["o1"],
+      "roles": ["return_base"],
+      "plan_functions": ["contour", "silhouette", "continuation"],
+      "field_tone": [],
+      "spans": [
+        {"row": 4, "col0": 4, "col1": 5, "text": "＿"},
+        {"row": 5, "col0": 5, "col1": 12, "text": "`ー──‐'\""}
+      ],
+      "bbox_px": [51, 80, 142, 116],
+      "size": {"rows": 2, "width_px": 91},
+      "glyphs": "＿ on row 4, then ` ー ─ ─ ‐ ' \" on row 5",
+      "description": "The lower contour: a low mark at the bottom of row 4 drops to the backtick at the top of row 5 (2 px apart in advance), runs long and level, then lifts with '\" to the right edge under the bottom roll. Comparison: glyphs-materials-tone.md §4.4 (stair-step endpoints fitted across adjacent rows) and §4.6 (' placed high in the line box to lift a line end); proportional-sjis.md §15.5 (small stair idioms such as '´, a related comparison and not the same spelling).",
+      "operator_rect": null,
+      "uncertain": false
+    },
+    {
+      "pid": "p6",
+      "depicts": ["o1", "o3", "o6"],
+      "roles": [],
+      "plan_functions": ["contour", "junction", "emphasis"],
+      "field_tone": [],
+      "spans": [
+        {"row": 0, "col0": 7, "col1": 10, "text": "￣￣ヽ"},
+        {"row": 1, "col0": 6, "col1": 11, "text": "　　y　 "},
+        {"row": 2, "col0": 6, "col1": 12, "text": "　ﾉ{___"},
+        {"row": 3, "col0": 6, "col1": 11, "text": " -､(＿"}
+      ],
+      "bbox_px": [75, 8, 126, 80],
+      "size": {"rows": 4, "width_px": 51},
+      "glyphs": "Operator rect r1 saved covered text",
+      "description": "Exact selection of operator rect L2954:r1, including its paper. It takes in the top contour, the y mark, most of the thumb-like segment and the left cap of roll 3, and stops before 」. The plan functions are the operator's own tags mapped through labels.v1.7 swipe_principles (contour, junction, emphasis); economy and hierarchy have no mapped function and stay in the operator link. No morphology role is inferred. Constructions inside it are described in related passages p1 and p3, which carry the skill comparisons as the author's readings. annotation-evidence.md (record region, retain, reject and intended transfer) governs the scope.",
+      "operator_rect": "L2954:r1",
+      "uncertain": false
+    }
+  ],
+  "operator_links": [
+    {
+      "ref": "L2954:note",
+      "event_line": 2954,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "retained",
+      "principles": {"hierarchy": "good"},
+      "example": "partial",
+      "scope": "Whole-entry verdict yes with an empty note, entry-level principles hierarchy good, entry-level example 'partial'.",
+      "covered_objects": [],
+      "covered_passages": [],
+      "interpretation": "The entry is retained. The operator wrote no reason and did not say what 'partial' excludes, so none is supplied. The construction readings in this file are the author's."
+    },
+    {
+      "ref": "L2954:r1",
+      "event_line": 2954,
+      "verbatim": "",
+      "verdict": "yes",
+      "kind": "retained",
+      "principles": {
+        "economy": "good",
+        "emphasis": "good",
+        "junction": "good",
+        "hierarchy": "good",
+        "contour": "good"
+      },
+      "example": "good",
+      "rect_px": [82, 19, 35, 47],
+      "rect_rows": [0, 3],
+      "covered_text": "0: ￣￣ヽ\n1: 　　y　 \n2: 　ﾉ{___\n3:  -､(＿",
+      "scope": "This box and covered text only (x 82-117, y 19-66, rows 0-3). The rect label is empty; the judgment is carried by the tags. It partly covers the fist, the thumb-like segment and roll 3, and bounds none of them.",
+      "covered_objects": ["o1", "o3", "o6"],
+      "covered_passages": ["p6"],
+      "context_passages": ["p1", "p3"],
+      "interpretation": "Region: the central contour and thumb-like area. Retained: the five tags as recorded. Rejected: nothing recorded. Intended transfer: none stated."
+    }
+  ],
+  "relations": [
+    {"a": "o3", "rel": "part_of", "b": "o1"},
+    {"a": "o4", "rel": "part_of", "b": "o1"},
+    {"a": "o5", "rel": "part_of", "b": "o1"},
+    {"a": "o6", "rel": "part_of", "b": "o1"},
+    {"a": "o7", "rel": "part_of", "b": "o1"},
+    {"a": "o4", "rel": "overlaps", "b": "o5"},
+    {"a": "o5", "rel": "overlaps", "b": "o6"},
+    {"a": "o6", "rel": "overlaps", "b": "o7"},
+    {"a": "o3", "rel": "overlaps", "b": "o5"},
+    {"a": "o3", "rel": "overlaps", "b": "o6"},
+    {"a": "o2", "rel": "overlaps", "b": "o1"}
+  ],
+  "temporal_candidates": [],
+  "uncertain": [
+    "Which side of the hand faces the viewer, and the projection, are unresolved.",
+    "Whether o3 is the thumb, and whether y is a joint crease, part of the thumb or a separate mark, is unresolved.",
+    "The four rolls are numbered by position only; no anatomical finger is assigned.",
+    "─ on row 1 and ＿ on row 4 are held by both the motion marks and the hand contour.",
+    "} on row 1 may be roll 1's inner end or a separate crease.",
+    "The overlaps relations record shared glyphs or regions only, with no depth or physical contact claim.",
+    "No temporal, motion-sequence, LOD, artist-process or runtime result is established."
+  ]
+}

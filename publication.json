@@ -1,8 +1,8 @@
 {
-  "source_checkpoint": "b2f43fa283403bf0a09750f829c96ee63aeb05ff",
-  "canonical_sha256": "41ae5c63c024daee8db694a5a4657eeb96cc9d00bd0c1efc6fb467f3b24578f9",
-  "canonical_records": 417,
-  "accepted": 395,
+  "source_checkpoint": "57f172e74b44065edd3700a0bb1754798458fe54",
+  "canonical_sha256": "56ae6d6f8e1d79f6aff23053100d7f0944d9218adca37b297ca8cd54982cf5d9",
+  "canonical_records": 424,
+  "accepted": 402,
   "pending_reinspection": 22,
   "catalog_entries": 17978,
   "reference_priority_entries": 13650,
@@ -24,13 +24,16 @@
   ],
   "reviewed_label_delta": {
     "requests": [
-      "req-20261225-sam-sonnet-haiku-02-next04-attempt01",
-      "req-20261225-sam-sonnet-haiku-01-next05-attempt01",
-      "req-20261225-sam-haiku-03-next03-attempt02",
-      "req-20261225-sam-sonnet-haiku-01-next04-attempt02"
+      "req-20261225-sam-sonnet-03-next06-attempt03-binding01",
+      "req-20261225-sam-sonnet-02-next05-attempt02",
+      "req-20261225-sam-sonnet-02-next06-attempt03",
+      "req-20261225-sam-sonnet-01-next04-attempt03",
+      "req-20261225-sam-sonnet-01-next05-attempt03-binding01",
+      "req-20261225-sam-sonnet-haiku-01-next06-attempt03-binding01",
+      "req-20261225-sam-sonnet-haiku-02-next05-attempt01-binding01"
     ],
-    "previous_source_checkpoint": "2eb1601c56c68378ff398881008a45117e67072d",
-    "previous_public_checkpoint": "37bbc27a72985cf1556be6049436c47826e33b87",
+    "previous_source_checkpoint": "b2f43fa283403bf0a09750f829c96ee63aeb05ff",
+    "previous_public_checkpoint": "3220cbe820a89fe964f888420660610ef8d2e708",
     "preserved_source_inventory": true,
     "source_rebuild": false
   }

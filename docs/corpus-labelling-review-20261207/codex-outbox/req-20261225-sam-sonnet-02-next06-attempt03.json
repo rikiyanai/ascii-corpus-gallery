@@ -1,0 +1,46 @@
+{
+  "request_id": "req-20261225-sam-sonnet-02-next06-attempt03",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:87",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02-next06/annotation.json",
+  "annotation_sha256": "7045d7d763d85e5b1950b71382689fe4ee6d6414a117043a174e4d7bfd677a22",
+  "author": "Claude Sonnet",
+  "author_session_id": "ae0ebdd7-fe81-4d91-8fd7-7b99eaaa11b5",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next06-attempt03/independent-review/REVIEW.md",
+    "report_sha256": "c9e0ac298eada33b1cea28547f57c21f5e9637e0299c9c0e9ec4c907e0df805a",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next06-attempt03/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next06-attempt03/boxed-view.html",
+    "boxed_view_sha256": "b3b7e2b89ddd120a98ef3bb15a0795ebcc0c118754ac8602a3ab2cf3a2c4290b",
+    "boxed_png_sha256": "51fac7d0189ca5249be2eeb2ae9ca2414c3a49341530dda4f14c13f1077b4cc5"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0087.png",
+    "native_image_sha256": "47fec686384e9e76d458bafc352ea24dd076b9e82c02d606131e1724e93d90a3",
+    "root_scope": "Entire current annotation in complete chunks, all26rows, full native/operator images, physical event1707, actual SAM overlay, both fresh hash-bound selected-cell PNGs and complete independent report personally inspected. Root independently remeasured native pixel bbox [8,15,943,475]. Independent reviewer inspected all original sources/SAM metadata/full applicable skills and cumulative actual producing calls/results. No separate full root production-log or skill replay claimed.",
+    "objects_reviewed": 8,
+    "passages_reviewed": 12,
+    "relations_reviewed": 6,
+    "exact_spans_reviewed": 194,
+    "sampling_limit": "Sky and ground fields use explicitly labelled representative samples, not exhaustive whole-field cell spans. The 2569 unspanned background repetition cells are not claimed individually labelled."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "actual_author_session_id": "ae0ebdd7-fe81-4d91-8fd7-7b99eaaa11b5",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next06-attempt03/production-replay.json",
+    "production_replay_sha256": "f22ddb9662c05dfad1269855428c5966a5f3d240541827213e90cba60956d30e",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "All3 native producing streams reproduce all4files exactly. Actual return02 decision/native Reads precede its2successful Edits. Author truthfully attributes pixel extent to independent measurement; source metadata corrects an unmeasured placeholder, with no changed semantic spans. Initial geometry-before-INTERVALS and failed out-of-range Read remain disclosed, not credited as compliance."
+  },
+  "findings": "Actual pixel extent now matches native. Prior literal-space correction, p9 occurrence comparison and complete p12 saved selection remain correct. Crest/shoulder/curl/return courses, narrow stem, spreading base, sparse overhead layer, ground strokes and bounded field samples agree with full native and neighboring rows. Source-bound relation readings do not infer physical contact from broad boxes. Existing194spans and selected bounds match; annotation correctness is based on visual/source review, not those checks alone.",
+  "source_approval_boundary": "Original event1707 is yes with empty note and one unlabelled [270,52,378,392] selection. P12 preserves complete saved glyphs/paper across rows2–24, not a whole-object boundary or invented praise. Agent caption remains separate authority. SAM face proposal covers only partial cap and has wrong identity; negative smoke queries do not negate visible construction.",
+  "limits": "Representative-field scope is explicit. Overhead identity/membership, flat-stroke ownership and base smoke/dust/debris remain uncertain. No NPZ decode/IoU, performed removal, artist-process, physical glow, animation/LOD/runtime or live browser-hover proof. Both prior rejections remain immutable."
+}

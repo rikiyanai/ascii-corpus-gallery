@@ -1,0 +1,48 @@
+{
+  "request_id": "req-20261225-sam-sonnet-02-next05-attempt02",
+  "piece_id": "aahub-mlt:a60392576bd5eefca3ed22d55606b85f:32",
+  "annotation_path": "collections/aahub-analyses/corpus-labelling/continuation-20261224-sam-corrections/sonnet-02-next05/annotation.json",
+  "annotation_sha256": "d82dbabb563bdbdf84b82fc3e0bfd7d0795ed651af290faadd31bff9990e6ea8",
+  "author": "Claude Sonnet",
+  "author_session_id": "05d1ed37-ec64-40b3-9628-fc94abf831a1",
+  "decision": "accept",
+  "status": "codex_review_approved",
+  "reviewed_at": "2026-12-25",
+  "reviewer": "Independent Codex /root/review_church73_new; root adjudication",
+  "independent_review": {
+    "agent_id": "/root/review_church73_new",
+    "report": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next05-attempt02/independent-review/REVIEW.md",
+    "report_sha256": "ae9f46b770d23edf6858108718a203549afb127a6c620edc2ddad46842bcd31f",
+    "entire_annotation_native_rows_and_evidence_personally_read": true
+  },
+  "evidence": {
+    "approved_annotation_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next05-attempt02/annotation.json",
+    "approved_boxed_view_snapshot": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next05-attempt02/boxed-view.html",
+    "boxed_view_sha256": "f6153e04c67c1028e2c4422504f970edf82d2cd58a85ab96385d114c1d7aa2b4",
+    "boxed_png_sha256": "07d2b4c60577ab4bb8f84445356e23dcbc7ec8af6baea6929e1adbad661a6c66"
+  },
+  "visual_review": {
+    "native_image_path": "collections/aahub-analyses/corpus-labelling/media/a6039257/0032.png",
+    "native_image_sha256": "7c1a9dd06f357ff5721d5e5f59b06b00bb0e54734d17a88c8a288dc934a3e55c",
+    "full_native_and_operator_overlay_viewed_by": ["/root/review_church73_new", "Codex root"],
+    "complete_rows_reviewed": 29,
+    "objects_reviewed": 7,
+    "passages_reviewed": 17,
+    "all_fields_spans_labels_relations_personally_reviewed_by": ["/root/review_church73_new", "Codex root"],
+    "root_review_scope": "Entire new annotation personally read in complete chunks during this continuing review, all29rawrows, native/operator images, physical event1650, actual both positive SAM overlays, both fresh exact-hash boxed PNGs and full independent report. Independent reviewer additionally read full applicable skills, original gzip/caption, all14actualSAMmetadata and all actual producing call bodies/results. No separate full root production-log or skill replay claimed.",
+    "browser_limit": "No live browser hover verification claimed."
+  },
+  "production_review": {
+    "actual_producing_model": "claude-sonnet-5-6",
+    "requested_effort": "high",
+    "actual_author_session_id": "05d1ed37-ec64-40b3-9628-fc94abf831a1",
+    "production_replay": "docs/corpus-labelling-review-20261207/codex-reviewed-snapshots/req-20261225-sam-sonnet-02-next05-attempt02/production-replay.json",
+    "production_replay_sha256": "5b644ac5fb6b36cacb5ba91e8d164b2bec08f4405752b555035368d4266ca39f",
+    "literal_successful_production_replay_matches_exact_bytes": true,
+    "scripted_semantic_generation_found": false,
+    "history": "Initial4Write3Edit plus original-session8successful native repairEdits replay all4currentfiles exactly. Repair adds seven occurrence comparisons and handoff, not new spans/taxonomy. Geometry-before-INTERVALS and author reading importer selection convention remain explicit historical limitations."
+  },
+  "findings": "Seven returned missing occurrence comparisons p7/p8/p11/p12/p14/p15/p16 are now specific to actual puff turns, lost-and-found returns, interior cues and protected paper, bounded base panels and widening foot. Already valid p4/p10 shared context remains valid. Complete cap/bands/unequal lobe courses/interior stroke groups/base panels and open foot agree with native; all185spans and24selected bounds match. Right foot positions are correctly described as overall drift, not strict monotonic row-by-row movement. No page-title-only identification or physical cause asserted.",
+  "source_approval_boundary": "Physicalevent1650 wholeyes empty rationale; one unlabelled [166,29,390,146] rectangle selects rows1–9 including leading paper, not row0 or wholeobject. Saved completecell union differs from rectangle and remains verbatim. Legacycaption is agent interpretation. SAM person/face proposals are partial smoke-body false semantic labels; zero smoke/cloud results do not negate visible construction.",
+  "limits": "Stored named ink_bbox_px is explicitly qualified glyphadvance/rowcell [104,8,541,530], not measured rasterink; independent measured nonwhite extent [104,11,538,529] remains distinct. Building/debris/base-tone/material/flow alternatives remain uncertain. No decoded NPZ/IoU, artistprocess, removalexperiment, animation, LOD or runtime proof. Historical attempt01 rejection and withdrawn advisoryPASS are preserved and never retroactively approved."
+}
