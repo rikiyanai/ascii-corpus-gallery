@@ -1,0 +1,3435 @@
+{
+  "context_length": 32,
+  "queries_checked": 855,
+  "maximum_tokens": 32,
+  "over_budget": [],
+  "tokenizer_sha256": "2e42bb558c95903c3425a372c3d336cecd95cde7e5f32b4f7611855c99ea4328",
+  "bpe_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+  "queries": [
+    {
+      "query": "Aleksey Yeryomenko portrait",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "Amazon lily",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Angraecum orchid",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Angry Boy statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Archduke Franz Ferdinand portrait",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Arthur de Richemont portrait",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Ashura statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Astana burial face covering",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Atelier plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Athena statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Ayman al-Zawahiri portrait",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Baozhi statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Bishamonten statue",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Buddha statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Buddhist altar",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Buddhist statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Bugaku mask 二ノ舞 咲",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "Bugaku mask 二ノ舞 腫",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "Bugaku mask 地久",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "Bugaku mask 崑崙八仙",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "Bugaku mask 抜頭",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Bugaku mask 採桑老",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Bugaku mask 散手",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Bugaku mask 新鳥蘇",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Bugaku mask 皇仁庭",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Bugaku mask 納曾利",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Bugaku mask 胡徳楽",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Bugaku mask 胡徳楽 勧杯",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "Bugaku mask 胡徳楽 瓶子取",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "Bugaku mask 胡飲酒",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Bugaku mask 貴徳",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Bugaku mask 退宿徳",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Bugaku mask 還城楽",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Bugaku mask 陵王",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Charles IV statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Chesapeake and Ohio H-8 Allegheny locomotive",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Colonel Sanders doll",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Creation of Adam",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Daruma doll",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "David statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Dixi mask 樊梨花",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Dixi mask 薛丁山の宝馬",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "Dixi mask 薛仁貴",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Dixi mask 関羽",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Dragon Quest plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Egyptian mural",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Eric Clapton portrait",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Final Fantasy VII vegetable",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Fudo Myoo statue",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Gigaku mask 力士",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Gigaku mask 呉公",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Gigaku mask 太狐児",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "Gigaku mask 師子子",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Gigaku mask 治道",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Gigaku mask 迦楼羅",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Gigaku mask 酔胡従",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Gigaku mask 酔胡王",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "Gigaku mask 金剛",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Granblue Fantasy fruit",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Guy Fawkes mask",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Hammurabi stele",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Henry Moore sculpture",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Hiro Tsunoda portrait",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Homunculus loxodontus sculpture",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Hongshan face sculpture",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "In Tam portrait",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Ivan IV portrait",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "James Brown portrait",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Jinsha gold mask",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Jizo statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Kannon hanging scroll",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Keihan 3000 Oigawa Railway train",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Kongara Doji statue",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Kublai Khan portrait",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Lady Justice statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Laocoon statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Liangzhu jade figure",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Liao gold mask",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Lon Nol portrait",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Long Boret portrait",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Madoka Magica Online background",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Maitreya statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Meguro Fudo talisman",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "Miroku Bosatsu statue",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Moai statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Muhammad Saeed al-Sahhaf portrait",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Muhammad portrait",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Nagoya subway Tsurumai 3000 train",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Nguyen Van Thieu portrait",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Nicolas Sarkozy portrait",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Ninomiya Kinjiro statue",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "Nio guardian statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Nuo mask 和尚",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Nuo mask 山王",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Nuo mask 炳霊",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Nuo mask 竜王",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Nyoirin Kannon statue",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Olmec colossal head",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "One Piece Devil Fruit",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Orchis italica",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Peace Statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "Pennsylvania Railroad S1 locomotive",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Pennsylvania Railroad T1 duplex locomotive",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Pui Pui Molcar boost carrot",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "Richard Nixon portrait",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "SNCF BB15000 locomotive",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Sak Sutsakhan portrait",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Sangu Express Railway 2200 train",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Sanxingdui bronze head",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Sanxingdui bronze mask",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Sanxingdui gold mask",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Shinto shrine altar",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Sisowath Sirik Matak portrait",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "Son Ngoc Thanh portrait",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "South Manchuria Railway Pashina 757 locomotive",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "Statue of Liberty",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Taoist talisman",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "The Thinker statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Todaiji Agyo statue",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "Todaiji Ungyo statue",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "Tutankhamun mask",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "U19A-936 railway container",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "Union Pacific Big Boy locomotive",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "Venus de Milo statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "Venus flytrap",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Virgin Mary statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Winged Victory statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "Yu-Gi-Oh Arc-V background",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "academy building",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "acerola",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "aconite",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "akabeko",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "akebia fruit",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "amulet",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "apple",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "apple tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "aquatic plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "arhat statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "artichoke",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "asparagus",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "avocado",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "azalea",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "balcony",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bamboo",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bamboo mat",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bamboo shoot",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "banana",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "baobab tree",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "barley",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bean",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bean sprout",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bear bell",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "beckoning cat figurine",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "beckoning monkey figurine",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "begonia",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "bell",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bell pepper",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bellflower",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "blue fruit",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "blueberry",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bogie",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bok choy",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "bonsai tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "broccoli",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "bronze head",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bronze mask",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "bronze mask ornament",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "buckwheat plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "building",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "burdock",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "butterbur bud",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "buttercup",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cabbage",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cactus",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "camellia",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "carnation",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "carrot",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cassava",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cattail",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cauliflower",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cedar tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "celandine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "celery",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "character Marboh",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "character Yanboh",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "character スキゾイドちゃん",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "character テシラ＝ラスネ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "character リノ＝ライト",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "character 囚人A",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "character 戦犯ちゃん",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "character 鍵山雛",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "cherry",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cherry blossom",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cherry tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "chestnut",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "chili pepper",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "chive",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "chrysanthemum",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "clover",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "coastal town",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cockscomb flower",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "coffee dripper",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "coffee pot",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "coffee server",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "columbine flower",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "control panel",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "corn",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cosmos flower",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cotton plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "coupler",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "cucumber",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "cyclamen",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "daffodil",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "daikon radish",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "daisy",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "dandelion",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "daphne flower",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "departure board",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "diesel locomotive",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "dining car",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "dogu figurine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "dogwood",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "dogwood tree",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "door",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "dragon",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "dragon statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "drawing mannequin",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "durian",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "edelweiss",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "eggplant",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "electric locomotive",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "ema votive plaque",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "eryngium",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "face covering",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "fallen doll",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "farm",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "fatsia plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "female statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "fern",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "fig",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "fingernail",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "fingertip",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "flower",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "flower ホタルブクロ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "forget-me-not flower",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "four o'clock flower",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "fruit",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "garden",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "gargoyle statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "garlic",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "gentian",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "gift envelope",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "ginger",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "ginkgo",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "goddess face sculpture",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "gold mask",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "gourd",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "grape",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "guardian lion dog statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "guardian pole",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "hand",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "hand gesture",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "hand seal",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "handle",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "haniwa figurine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "harbor",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "hemp plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "hibiscus",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "holly",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "honeysuckle",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "horned bronze head sculpture",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "horsetail plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "hydrangea",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "incense stick",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "index finger",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "inlaid gemstone",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "iris flower",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "jade burial head covering",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "jade figure",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "kiwi fruit",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "knotweed",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "knuckle",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "komainu statue",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "konjac plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "konjac tuber",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "kumquat",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "landscape",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lavender",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "leek",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lemon",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lighthouse",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lily",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lily of the valley",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "little finger",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "locomotive",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "loquat",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "lotus",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "lotus root",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "lychee",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "madder plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "magnolia",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "mandarin orange",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mango",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "mangosteen",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mannequin トージ君",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "maple leaf",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "maple tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mask",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "mask 伎楽面 崑崙(東大寺蔵)",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "mask 伎楽面 師子(御調八幡宮蔵)",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "mask 伎楽面 酔胡従(東大寺蔵)",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "mask 伎楽面「治道」",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "mask 儺戯の仮面 和尚 (奇州省真県)",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "mask 儺戯の仮面(道真県隆興鎮)",
+      "tokens_including_start_end": 31
+    },
+    {
+      "query": "mask 儺戯の仮面(遵義県泗渡村)",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "mask 地戯に使われる面 魚嘴道人",
+      "tokens_including_start_end": 31
+    },
+    {
+      "query": "mask 女面 (南方神社蔵)",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "mask 尉面 (南方神社蔵)",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "mask 狂言面 乙",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 狂言面 武悪",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "mask 能面 せん丸",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 万媚",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 三光尉",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 今若",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 俊寛",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 十六",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 喝食",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 増女",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 子牛尉",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "mask 能面 孫次郎",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 能面 小面",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 平太",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "mask 能面 弱法師",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 能面 景清",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 曲見",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 朝倉尉",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "mask 能面 木賊尉",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "mask 能面 深井",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 石王尉",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 能面 神体",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "mask 能面 笑尉",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 翁",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "mask 能面 腰巻尉",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 能面 舞尉",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 般若",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "mask 能面 若女",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 能面 邯鄲男",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 能面 雛尉",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "mask 舞楽面 綾切(住吉大社蔵)",
+      "tokens_including_start_end": 31
+    },
+    {
+      "query": "mask 行道面 帝釈天",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 行道面 綱引",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 行道面 菩薩",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 行道面 蠅払",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "mask 道真の儺戯の仮面",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "melon",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "memorial portrait",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "memorial tablet",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "middle finger",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mint plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "morning glory",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mugwort",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "mushroom",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "mushroom オクトダケ",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "myoga",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "nandina",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "napa cabbage",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "nemophila",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "nigella flower",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "ofuda talisman",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "okra",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "onion",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "orchid",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "palm tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pansy",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pantograph",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "paper tiger figurine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "paulownia",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "peach",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "peach tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pear",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "peony",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "persimmon",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "piggy bank",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pine tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pineapple",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "pinky finger",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pitcher plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "plant",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "plant イチヤクソウ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "plant ガガイモ",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "plant キケマン",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "plant クマガイソウ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "plant コウゾリナ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "plant センノウ",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "plant ダイコンソウ",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "plant ツクバネソウ",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "plant ニガナ",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "plant ネジバナ",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "plant ハゼラン",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "plant フクジュソウ",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "plant ホソバオオアマナ",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "plant マイヅルソウ",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "plant レイジンソウ",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "plum",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "plum blossom",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "plum tree",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pomegranate",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "poppy",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "potato",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "prayer wheel",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "priest king statue",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "protruding eyes mask",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "prune",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "pumpkin",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "rafflesia",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "railway crossing",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway platform",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway scene",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway shipping container",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "railway signal",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway station",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway track",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway vehicle",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "railway wagon ウ",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "railway wagon タ",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "rapeseed flower",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "raspberry",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "reclining figure sculpture",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "red cow figurine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "rice plant",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "ring finger",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "ritual object 翻壇",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "robot ガンギャラド",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "robot ステルスクロウ",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "robot ストームソーダFX",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "robot プテラスボマー",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "robot マーキュリー",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "roly-poly doll",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "roof",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "rooftop",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "rose",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "sakaki branch",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "sarubobo doll",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "scabiosa flower",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "sculpture",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "sculpture 堕天",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "sex doll",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "shaved ice machine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "shiso leaf",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "skunk cabbage",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "soba steamer",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "sorghum",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "speedwell flower",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "sphinx statue",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "spider lily",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "spinach",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "starfruit",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "station kiosk",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "station noticeboard",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "statue 将軍標",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "steam locomotive",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "strawberry",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "sunflower",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "sweet potato",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "talking woman mask",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "tanuki figurine",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "tanuki sculpture",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "terracotta warrior",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "thistle",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "ticket gate",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "ticket machine",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "tomato",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "totem pole",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "train 103系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 103系1000番代（常磐線）",
+      "tokens_including_start_end": 28
+    },
+    {
+      "query": "train 105系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 107系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 113系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 113系2000番代",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 113系3800番代",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 115系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 115系 岡オカG編成 クモハ114",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 117系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 119系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 123系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 153系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 157系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 165系/169系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 185系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 2000系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train 2000系（TSE）",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 201系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 203系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 205系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 205系1000番代（阪和線）",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 205系3000番代",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 207系900番代（JR東日本）",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 207系（JR西日本）",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 209系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 20系",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train 211系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 213系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 215系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 221系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 223系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 225系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 227系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 24系",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train 24系25形",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "train 255系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 281系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 283系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 285系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 301系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 313系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 323系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 373系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 415系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 419系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 455系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 485系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 485系3000番代",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 5000系（JR四国）",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 50系",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train 521系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 583系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 681系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 683系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 7000系（JR四国）",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 701系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 7100",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "train 711系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 721系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 72系",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train 785系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 787系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 789系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 813系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 815系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 817系",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train 9600",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "train C11",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train C55",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train C56",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train C61",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train C62",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train D51",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DD50",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DD51",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DE10",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DE11",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DE15",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train DF50",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train E127系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E217系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E231系（近郊型）",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train E231系（通勤型）",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "train E233系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E257系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E351系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E653系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train E751系",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train ED75",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train ED79",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train EF58 61",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train EF63",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train EF65-1000",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train EF66-0",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train EF66-100",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train EF81",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train EH10",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train carriage",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train carriage interior",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "train crew timetable",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "train dining table",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "train door",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train driver cab",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "train exterior",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train handrail",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "train seat",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train window",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "train のと鉄道 NT100形",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train のと鉄道 NT200形",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train ゆいレール（沖縄都市モノレール）",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train アラスカ鉄道（アメリカ）",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "train オハ31",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train オハ61",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train オハユニ61",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "train オユ14",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train キ100",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ100",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train キハ110",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train キハ120",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train キハ150",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train キハ181系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ183系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ183系（N183）",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train キハ183系（NN183）",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train キハ185系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ189系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ200系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ23/45/53",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train キハ25",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ281系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ283系",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train キハ35",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ37",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ40",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ43000",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train キハ52",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ54",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ58",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ75",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ81",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ82",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キハ85",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train キロシ47 「或る列車」",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train クモハ12052/12053",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "train クモハ42",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train クモハ52",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train コキフ10000",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "train シキ70",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train ソ80",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "train タム500",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train タム6000",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train ツム1000",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train テム300",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train デキ三形電気機関車",
+      "tokens_including_start_end": 26
+    },
+    {
+      "query": "train トキ",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train トムフ1",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train トラ",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "train ナハネ10",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train ヒ300",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train ホキ9800",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train ポム1",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train ヨ9000",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "train レム5000",
+      "tokens_including_start_end": 10
+    },
+    {
+      "query": "train ワサ",
+      "tokens_including_start_end": 7
+    },
+    {
+      "query": "train ワフ21000",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train ワム6000",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train ワム80000",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train ワム90000",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "train ワラ1",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "train 下北交通 キハ85",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 京急 1000形（新）",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "train 京急 1000形（旧）",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "train 京急 2100形",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京急 600形（新）",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 京急 600形（旧）",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 京急 700形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 京成 3000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京成 3300系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京成 3500系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京成 3600系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京成 3700系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京王 3000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京王 5000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京王 6000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京王 8000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京王 9000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京福電鉄（嵐電） モボ611形",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 京都市交通局 東西線 50系",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 京都市交通局 烏丸線 10系",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 京阪 10000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 京阪 1900系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 2200系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 3000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 6000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 7200系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 8000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 京阪 800系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 伊予鉄道",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "train 伊豆急行 100系",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 伊豆急行 2100系",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 北大阪急行電鉄 8000系",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 北総開発鉄道 7000系",
+      "tokens_including_start_end": 27
+    },
+    {
+      "query": "train 北陸鉄道 「しらさぎ」",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 南海 10000系 「サザン」",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 南海 1000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 1521系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 2000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 21000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 南海 22000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 南海 2200系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 50000系 「ラピート」",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 南海 6000系/6100系",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 南海 6200系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 7100系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南海 8200系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 南部縦貫鉄道 キハ101",
+      "tokens_including_start_end": 26
+    },
+    {
+      "query": "train 叡山電鉄 デオ200形",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 叡山電鉄 デオ300形",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 叡山電鉄 デオ600形",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 叡山電鉄 デオ720形",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 叡山電鉄 デオ800形",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 叡山電鉄 デオ900形 「きらら」",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 叡山電鉄 デナ21形",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 名鉄 1600系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 名鉄 590形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 名鉄 600形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 名鉄 7000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 名鉄 7700系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 名鉄 870形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 名鉄 880形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 名鉄 キハ8000系 「北アルプス」",
+      "tokens_including_start_end": 28
+    },
+    {
+      "query": "train 名鉄 キハ8500系 「北アルプス」",
+      "tokens_including_start_end": 28
+    },
+    {
+      "query": "train 営団地下鉄 丸の内線 02系",
+      "tokens_including_start_end": 28
+    },
+    {
+      "query": "train 営団地下鉄 丸の内線 500形",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 営団地下鉄 半蔵門線 08系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 営団地下鉄 日比谷線 3000系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 営団地下鉄 東西線 5000系",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 営団地下鉄 銀座線 2000形",
+      "tokens_including_start_end": 31
+    },
+    {
+      "query": "train 大阪市交通局（現・Osaka Metro） 新20系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 小田急 10000系 HiSE",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "train 小田急 1000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 小田急 2200系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 小田急 30000系 EXE",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "train 小田急 3000系 SE",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 小田急 3000系（新）",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 小田急 3100系 NSE",
+      "tokens_including_start_end": 19
+    },
+    {
+      "query": "train 小田急 4000形（二代目）",
+      "tokens_including_start_end": 26
+    },
+    {
+      "query": "train 小田急 5000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 小田急 7000系 LSE",
+      "tokens_including_start_end": 18
+    },
+    {
+      "query": "train 小田急 8000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 小田急（形式不明）",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 山陽 2000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 山陽 2300系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 山陽 3000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 山陽 3050系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 山陽 5000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 山陽 820形",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 広島電鉄 1900形",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 広島電鉄 3900形",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 広島電鉄 5000形 「グリーンムーバー",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 広島電鉄 570形",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 広島電鉄 800形",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 新京成電鉄 8000系",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 新京成電鉄 800系",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 新京成電鉄 8800系",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 新京成電鉄 8900系",
+      "tokens_including_start_end": 23
+    },
+    {
+      "query": "train 新幹線 0系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 新幹線 100系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 新幹線 300系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 新幹線 500系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 新幹線 700系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 新幹線 E5系/H5系",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 新幹線 E7系/W7系",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 新幹線 N700系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 札幌市交通局 330形（市電）",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 札幌市交通局 南北線2000形",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 札幌市交通局 東西線6000形",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 東京地下鐵道一〇〇〇形電車",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 東京都交通局 三田線 6000系",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 東京都交通局 新宿線 10-000系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 東京都交通局 浅草線 5000系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 東京都交通局 浅草線 5200系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 東京都交通局 浅草線 5300系",
+      "tokens_including_start_end": 32
+    },
+    {
+      "query": "train 東京都交通局 都電",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 東急 3000系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 3400系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 5080系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 5200系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 7000系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 8500系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 9000系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東急 デハ80形（玉電）",
+      "tokens_including_start_end": 24
+    },
+    {
+      "query": "train 東武 10000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 東武 1720系 DRC 「きぬ」",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "train 東武 1800系 「りょうもう」",
+      "tokens_including_start_end": 25
+    },
+    {
+      "query": "train 東武 30000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 東武 6000系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 東武 8000系",
+      "tokens_including_start_end": 14
+    },
+    {
+      "query": "train 江ノ電 300形",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 泉北高速 3000系",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 泉北高速 5000系",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 泉北高速 7000系",
+      "tokens_including_start_end": 22
+    },
+    {
+      "query": "train 相鉄 7000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 相鉄 9000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 神鉄 1100系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 神鉄 3000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 草軽電鉄 デキ12形（L電）",
+      "tokens_including_start_end": 30
+    },
+    {
+      "query": "train 西武 20000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 西武 2000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 西武 5000系 「レッドアロー」",
+      "tokens_including_start_end": 25
+    },
+    {
+      "query": "train 西武 6000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 西武 701系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 西武 801系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 近鉄 10100系 「ビスタカー」",
+      "tokens_including_start_end": 25
+    },
+    {
+      "query": "train 近鉄 1481系 鮮魚列車",
+      "tokens_including_start_end": 27
+    },
+    {
+      "query": "train 近鉄 16000系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 近鉄 21000系 「アーバンライナー」",
+      "tokens_including_start_end": 27
+    },
+    {
+      "query": "train 近鉄 22000系 「ACE」",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "train 近鉄 22600系",
+      "tokens_including_start_end": 17
+    },
+    {
+      "query": "train 近鉄 26000系 「さくらライナー」",
+      "tokens_including_start_end": 29
+    },
+    {
+      "query": "train 近鉄 2680系 鮮魚列車",
+      "tokens_including_start_end": 27
+    },
+    {
+      "query": "train 近鉄 30000系 「ビスタカー」",
+      "tokens_including_start_end": 25
+    },
+    {
+      "query": "train 近鉄 3200系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 3220系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 50000系 「しまかぜ」",
+      "tokens_including_start_end": 26
+    },
+    {
+      "query": "train 近鉄 5200系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 620系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 近鉄 6600系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 6820系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 7000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 8000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 860系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 近鉄 8810系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 近鉄 モト90",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 長野電鉄0系 OSカー",
+      "tokens_including_start_end": 21
+    },
+    {
+      "query": "train 開拓使",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "train 阪急 5000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 阪急 6300系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 阪急 7000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 阪急 8000系",
+      "tokens_including_start_end": 16
+    },
+    {
+      "query": "train 阪神 2000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 阪神 5000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 阪神 5500系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 阪神 8000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 阪神 9000系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 阪神 9300系",
+      "tokens_including_start_end": 15
+    },
+    {
+      "query": "train 鹿児島市交通局",
+      "tokens_including_start_end": 20
+    },
+    {
+      "query": "tree-lined road",
+      "tokens_including_start_end": 6
+    },
+    {
+      "query": "trillium",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "tuber",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "tulip",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "turnip",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "vajra",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "vajra bell",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "vegetable",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "vegetable クワイ",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "vegetable ゼンマイ",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "vegetable ワラビ",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "veranda",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "village",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "viola flower",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "walnut",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "waratah",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "wasabi",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "water lily",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "watercress",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "watermelon",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "window",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "wintergreen plant",
+      "tokens_including_start_end": 5
+    },
+    {
+      "query": "wisteria",
+      "tokens_including_start_end": 4
+    },
+    {
+      "query": "zucchini",
+      "tokens_including_start_end": 3
+    },
+    {
+      "query": "儺公 mask",
+      "tokens_including_start_end": 8
+    },
+    {
+      "query": "儺母 mask",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "大鑼笙 mask",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "山王取魂 mask",
+      "tokens_including_start_end": 13
+    },
+    {
+      "query": "張家壇 mask",
+      "tokens_including_start_end": 11
+    },
+    {
+      "query": "撮泰吉 baby mask",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "撮泰吉 mother mask",
+      "tokens_including_start_end": 12
+    },
+    {
+      "query": "秦童 mask",
+      "tokens_including_start_end": 9
+    },
+    {
+      "query": "陰陽道九字 hand gesture",
+      "tokens_including_start_end": 16
+    }
+  ],
+  "status": "passed_no_truncation",
+  "map_sha256": "02d718efc070215a0875623b25868abf5e6736bf0e283e8f9f7a82fabc3b5f9a",
+  "semantic_acceptance": false,
+  "execution": "CPU tokenizer from installed SAM checkout on existing Alex runtime; no GPU allocation",
+  "sam_source_commit": "a922b94a49a24e442a452361d1cc661bd969d2f4"
+}
