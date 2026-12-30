@@ -1,0 +1,37 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:dcd1e5ea629209861c16c400953d0bae:13",
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "dcd1e5ea629209861c16c400953d0bae",
+    "index": 13,
+    "entry": "aa[13].value",
+    "page_url": "https://aahub.org/mlt/dcd1e5ea629209861c16c400953d0bae",
+    "page_name": "遠景01（街・村のみ）",
+    "page_path": "汎用AA/背景・風景/街・村・一次産業/遠景01（街・村のみ）",
+    "source_file": "collections/aahub-mlt/dc/dcd1e5ea629209861c16c400953d0bae.json.gz"
+  },
+  "native": {"text_sha256_of_value": "89402fd602fb6a32a0dca98cc60d6110b98898634dbc5763526cc6f873760786", "rows": 20, "codepoints": 1912, "native_text": "available", "decoded_view": "not established"},
+  "media": {"png": "docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-106/source.png", "png_sha256": "62ea3cc12e8357382e26b833eb13c61c64edb9982f7987bd7fbd7ace3e059432", "model_input": "docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-106/frames/00000.jpg", "model_input_sha256": "cf9c021c6f70bf6c305b520cf60d328432d2822daa6e959e26d51354425442bb", "txt": "collections/aahub-y8/dcd1e5ea629209861c16c400953d0bae/aa-0013.txt"},
+  "provenance": {"assertion_status": "pending independent exact-hash review", "annotator": "Codex /root/terra_sam_train_fish", "authority": "Visual interpretation, not operator approval or a model verdict."},
+  "native_size": {"rows": 20, "width_px": 712, "height_px": 376},
+  "whole_picture": {"caption": "A long train crosses the lower foreground of a city scene, with repeated windows and wheels, diamond-shaped roof details and a rail below. Buildings and patterned fields occupy the background.", "view": {"projection": "stylized", "framing": "wide side view of the train against a city backdrop"}, "composition": "The train occupies the lower band; this candidate scopes the train and its immediate contextual marks only. Background buildings, sky, fields and bottom rail remain outstanding.", "tone": "Within the locomotive front, dense semicolon runs contrast with open passenger-car interiors. The distant fields are outside this candidate.", "negative_space": "Spaces between roof diamonds, around repeated windows, and inside the wheel circles separate the parts.", "lod": "One still; no motion or scale series is established.", "source_notes": "The preceding entry is another drawing, not a heading. The source page category is context, not an approval."},
+  "objects": [
+    {"oid": "o1", "label": "train with roof diamonds, body and wheels", "part_of": null, "bbox_px": [8, 278, 685, 350], "rows": [15, 18], "size": {"rows": 4, "width_px": 677}, "view": "raw", "description": "This contextual box includes the six roof diamonds omitted by the SAM train mask, the locomotive, passenger cars and visible wheel row; it also includes paper and adjacent trailing marks. It is not a pixel-accurate segmentation or exclusive glyph ownership."},
+    {"oid": "o2", "label": "repeated roof diamonds", "part_of": "o1", "bbox_px": [67, 278, 584, 296], "rows": [15, 15], "size": {"rows": 1, "width_px": 517}, "view": "raw", "description": "Six small ＜＞ pairs interrupt long connected roof strokes; their paper interiors and intervening underscores are part of the read. Their exact mechanical identity is not established."},
+    {"oid": "o3", "label": "locomotive and passenger-car body", "part_of": "o1", "bbox_px": [24, 296, 643, 332], "rows": [16, 17], "size": {"rows": 2, "width_px": 619}, "view": "raw", "description": "The left front is denser; repeated 田 windows flank ┌┐ door tops. A long lower line breaks around the door sides, maintaining the train's connected broad course. The right bound includes adjacent trailing marks where the carriage end is uncertain."},
+    {"oid": "o4", "label": "visible train wheel row", "part_of": "o1", "bbox_px": [35, 332, 643, 350], "rows": [18, 18], "size": {"rows": 1, "width_px": 608}, "view": "raw", "description": "Open ○ and ◎ wheels, ∪ shapes and long horizontal connectors form a repeated undercarriage course; the circles retain white interiors. Not every mark is asserted to be a physical wheel."}
+  ],
+  "passages": [
+    {"pid": "p1", "depicts": ["o1", "o2", "o3", "o4"], "roles": [], "bbox_px": [8, 278, 685, 350], "size": {"rows": 4, "width_px": 677}, "spans": [
+      {"row": 15, "col0": 0, "col1": 46, "text": "　。＿＿_＜＞ ＿＿＿＜＞＿＿＿＿＜＞＿＿＿＿＜＞＿＿＿＿＿＜＞＿＿＿＿＜＞ ＿＿　三 ≡─"},
+      {"row": 16, "col0": 0, "col1": 58, "text": "　 |日=　-Ｐ::￣Jｒ::::ii　田┌┐田　田┌┐田|　田┌┐田　田┌┐田|　田┌┐田　田┌┐ 田 三　　≡─"},
+      {"row": 17, "col0": 0, "col1": 124, "text": "　 |)＿l|＿ヽ＿;;;;;;;;;;;|______,| |,|___＿_＿.| |,|__,,,,|______,| |.|___＿_＿.| |,|__,,,,|______,| |,|___________| |,|_;:;:_三 三 ≡─"},
+      {"row": 18, "col0": 0, "col1": 47, "text": "　　 ○◎∪○○─○∪◎○~○○ﾞ────\"◎○~○○ﾞ────\"◎○~○○ﾞ────\"○○~"}
+    ], "description": "Full contextual rows include trailing horizontal marks and paper; they are not an exclusive segmentation. Roof underscores and the six ＜＞ pairs cooperate above repeated 田 windows and ┌┐ doors. On the next row vertical door sides meet low underscores and commas; beneath them open circles and connecting lines give a recurring undercarriage. The train is legible through these repeated relations and preserved openings, not isolated glyphs. Compare ascii-art-authoring references art-construction.md §2.1 and §3 on construction and overlaps; glyphs-materials-tone.md §4.4 on combinations; proportional-sjis.md §15.3–15.5 on actual advances and width-bearing spaces. No animation, physical material, lighting, operator approval or artist process is inferred.", "operator_rect": null, "uncertain": true}
+  ],
+  "operator_links": [],
+  "relations": [{"a": "o2", "rel": "part_of", "b": "o1"}, {"a": "o3", "rel": "part_of", "b": "o1"}, {"a": "o4", "rel": "part_of", "b": "o1"}],
+  "temporal_candidates": [],
+  "uncertain": ["The physical names of the roof diamonds and every undercarriage mark are not established.", "Background-city, sky, fields and track require separate annotation.", "No independent review or whole-piece acceptance has occurred."]
+}

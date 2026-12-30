@@ -1,0 +1,32 @@
+{
+  "piece_id": "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93",
+  "scope": "Flower group and central supported motif. Masks remain original model proposals.",
+  "queries": [
+    {
+      "directory": "docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-055",
+      "query": "q06", "prompt": "cloud",
+      "metadata_sha256": "ec5d76f9d669e31cfa6bebdcce418469ea6e8241a33c1377be86bf8e2ce9f6d6",
+      "npz_sha256": "8decd90e885b2fd337d7d2ff1a5ab1e2750fb3f01f37d1108e267f85fd34ad90",
+      "overlay_sha256": "91929c9958930ea32af2ffea3ea9b819f4fba448ea6f5c9f9c74b63d04fb33ed",
+      "instances": [
+        {"id": 0, "disposition": "false_positive", "context": ["o3", "p3"], "note": "The mask covers the decorated rounded top. The cap, curved sides, geometric marks and narrow support below read as a supported ornament. The mask excludes its support and foot. A cloud is unsupported."}
+      ]
+    },
+    {
+      "directory": "docs/corpus-labelling-review-20261207/sam31-20261216/batch363/queue-35814",
+      "query": "q08", "prompt": "flower",
+      "metadata_sha256": "8e9794b6d25f7f21999621c4c66a48df34abacefcd2fb009b80a029ec584aca4",
+      "npz_sha256": "bf93380ef79d215dcce4af2fa7990865de915cee9a2bf11f4e42a955b1bbd683",
+      "overlay_sha256": "dda22232c486686d24de66084c3435133230902d5e82a916a37c2f624c7aad01",
+      "instances": [
+        {"id": 0, "disposition": "useful_coarse", "context": ["o1", "p1"], "note": "Lower left lobed blossom. The central crossing and open caps are legible, but the mask does not establish exact petal ownership."},
+        {"id": 1, "disposition": "mixed_extent", "context": ["o1", "p1"], "note": "Upper left overlapping caps. The proposal covers adjoining lobes, so it cannot supply a single exact blossom boundary."},
+        {"id": 2, "disposition": "useful_coarse", "context": ["o2", "p2"], "note": "Lower blossom on the right stem. The open turns surround a central crossing and meet the stem."},
+        {"id": 3, "disposition": "mixed_extent", "context": ["o2", "p2"], "note": "Upper right spray. Several adjacent turns and the stem junction occupy the region; the mask is not a separate petal boundary."},
+        {"id": 4, "disposition": "mixed_extent", "context": ["o1", "p1"], "note": "Middle left lobe returns overlap the upper group and approach the narrow stem. The proposal is useful for location, with uncertain boundaries."}
+      ]
+    }
+  ],
+  "remaining": "Other query masks and the figure, border, hanging marks and lower forms remain unreviewed here. No mask is adopted as a native glyph boundary.",
+  "review_status": "pending_independent_review"
+}

@@ -1,0 +1,41 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "candidate": "collections/aahub-analyses/corpus-labelling/continuation-20261230-sam-refinement/terra-train-fish/fish291/annotation.json",
+  "sha256": "eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb",
+  "semantic_judgment": "PASS scoped fish and body-tail correction. The box and contextual full rows cover the fish silhouette and belly return, with open paper included. Tail, body, upper oval, eye and part-of relations are plausible; inner oval anatomy remains unresolved.",
+  "views": "Personally viewed full source PNG, model JPEG, q01 overlay and current boxed PNG; HTML names exact candidate SHA. The mask covers most upper body, head and tail but misses a large part of lower-left belly interior and contour. Boxed PNG displays contextual advance bounds, not exclusive mask.",
+  "array": {
+    "npz_sha256": "7853ec16b6c123851f2e8487f582b9f5ee5c4f33cb739119260a19b254e2d181",
+    "dtype": "|b1",
+    "shape": [
+      1,
+      196,
+      390
+    ],
+    "fortran_order": false,
+    "true_pixels": 36735,
+    "bbox_xyxy_exclusive": [
+      19,
+      42,
+      379,
+      187
+    ],
+    "method": "stdlib zipfile, struct and ast independently decoded masks.npy"
+  },
+  "source": "Read original aa[291] all 10 rows and aa[290] heading; every one of 9 spans is exact against native source. Read full goal, skill and relevant rounded construction, approved-sources, art, glyph and proportional references. The source-specific lost-and-found ellipse reference supplies construction evidence, not full-piece operator approval.",
+  "production": {
+    "status": "PASS unchanged verify_codex_authorship",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-56-01a2c5da-20da-7683-99f1-61a8038a81c6.jsonl",
+    "image_call_line": 330,
+    "successful_add_line": 359,
+    "successful_update_line": 373,
+    "turn": "01a2c5e2-57b7-7a73-8612-b36e28513999",
+    "thread": "01a2c5da-20da-7683-99f1-61a8038a81c6",
+    "notes": "Actual completed native add and update replay to final hash; update replaces five spacing-affected spans; final exact checks pass. Failed calls earn no credit."
+  },
+  "remaining": [
+    "This review does not establish whole-piece operator approval, canonical integration or corpus completion.",
+    "The exact anatomy of the interior oval is uncertain.",
+    "Shallot upstream goal read failed because installed Git rejects --no-lazy-fetch; working-tree copy read."
+  ]
+}

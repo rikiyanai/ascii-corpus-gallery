@@ -1,0 +1,24 @@
+{
+  "candidate": "collections/aahub-analyses/corpus-labelling/continuation-20261230-sam-refinement/terra-train-fish/annotation.json",
+  "sha256": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
+  "reviewer": "/root/terra_independent_refinement_review",
+  "semantic_judgment": "PASS scoped train correction only",
+  "production_proof": {
+    "status": "PASS strict verify_codex_authorship",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-56-01a2c5da-20da-7683-99f1-61a8038a81c6.jsonl",
+    "line": 247,
+    "ordinal": 246,
+    "thread": "01a2c5da-20da-7683-99f1-61a8038a81c6",
+    "turn": "01a2c5de-2d19-7330-b888-2787d05d32c9"
+  },
+  "view_inspection": "Personally viewed current boxed PNG, source PNG, model JPEG, q07 and q12 overlays. The outer box captures contextual four rows; six roof pairs are inside o2. Body and wheel boxes cover their visible courses, including adjacent marks. q07 mask misses most roof diamonds; q12 marks individual circles, not all wheel-row marks. Old x63–594 roof box also appears to contain all six; no established roof-tip clipping.",
+  "source_checks": "Native aa[13] equals full 20-row TXT; all four text spans match exact source rows. Read full goal, skill and cited reference files, source metadata, JSON and NPZ archive contents.",
+  "limitations": [
+    "Boxes select contextual glyph groups, not exclusive segmentation. Exact mechanical identity of roof diamonds and trailing marks remains uncertain.",
+    "Background city, sky, fields and bottom rail remain unannotated; no whole-picture or corpus completion.",
+    "No piece-specific operator approval established.",
+    "NPZ archive members inspected, but numerical arrays not decoded: system Python lacks numpy. Overlays and JSON were inspected.",
+    "Upstream Shallot goal read failed: installed git rejects --no-lazy-fetch; working-tree goal read."
+  ],
+  "outcome": "Scoped semantics and strict production proof pass; not canonical integration or full-piece acceptance."
+}

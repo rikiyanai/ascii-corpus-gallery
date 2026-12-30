@@ -1,0 +1,123 @@
+{
+  "status": "Different-agent scoped semantic and native-production review passed; canonical integration not performed",
+  "records": {
+    "aahub-mlt:dcd1e5ea629209861c16c400953d0bae:13": [
+      {
+        "scope": "Train course, roof diamonds, body and undercarriage; exact contextual rows and construction explanation",
+        "remaining": "City, sky, fields and bottom rail; no whole-piece acceptance",
+        "display_limit": null,
+        "author": "/root/terra_sam_train_fish",
+        "reviewer": "/root/terra_independent_refinement_review",
+        "annotation_sha256": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
+        "links": {
+          "annotation": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/annotation.json",
+          "boxed_view": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/boxed-view.html",
+          "review": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/review.json",
+          "handoff": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/HANDOFF.md",
+          "mask_review": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/supplement-mask.json"
+        },
+        "hashes": {
+          "annotation": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
+          "boxed_view": "56bcc830b8d228f8dcae77751df0744bb15851b41e099c0acc07b0ffb5f7bbf5",
+          "review": "7b3514f1f3e6fbc3da39dff4b010bb09c7f8c7dad4b14735224e0243a4a00eb9",
+          "handoff": "7535352e55905f2112f86a2eb0c1e31a0670bada21ef29db829c8e5f109f5544",
+          "mask_review": "e4adde09d3f4c546912518942321c3663430a22c5f7260a73eab54d5407ca2dd"
+        }
+      }
+    ],
+    "aahub-mlt:0c9c032ed7bbbc5ca01dbc0a1b46843a:258": [
+      {
+        "scope": "Reject two false eye locations and one false nose location; bounded lower-right face/head and fringe context",
+        "remaining": "Individual eyes and other body unresolved; no exact raised-form anatomy, whole-piece acceptance or positive bank admission",
+        "display_limit": "Viewer highlights selected glyph spans; face rectangle is not a whole-head segmentation enclosing every child fringe span",
+        "author": "/root/luna_sam_faces",
+        "reviewer": "/root/terra_independent_refinement_review",
+        "annotation_sha256": "fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c",
+        "links": {
+          "annotation": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/annotation.json",
+          "boxed_view": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/boxed.html",
+          "review": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/review.json",
+          "handoff": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/HANDOFF.md",
+          "corrections": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/sam-corrections.json"
+        },
+        "hashes": {
+          "annotation": "fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c",
+          "boxed_view": "5297313ccf52905b324f7ea6e5e1bd9e513d93841ddc3cda54b6a044c35114b1",
+          "review": "b7a4395ae7040c001ae012d8771fc750dccdaa1cbe8ad7951fc8f6472b9a2b5b",
+          "handoff": "255133a7a9d85bdf8720d7c8ff44c3533b6875cc2faea904d79b9f4c09fae28f",
+          "corrections": "d18fb4f0f7b58414dcb78eec81457f3ed0f4f404f7c2e0a9c54e957bc44c40f7"
+        }
+      }
+    ],
+    "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:291": [
+      {
+        "scope": "Fish body/tail context, lower belly/return and paper, upper field/oval and head/eye; exact original contextual rows",
+        "remaining": "Precise internal anatomy and exclusive pixel-mask boundary unresolved; no whole-piece/operator approval inferred",
+        "display_limit": null,
+        "author": "/root/terra_sam_train_fish",
+        "reviewer": "/root/terra_independent_refinement_review",
+        "annotation_sha256": "eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb",
+        "links": {
+          "annotation": "reviewed-scopes/eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb/annotation.json",
+          "boxed_view": "reviewed-scopes/eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb/boxed-view.html",
+          "review": "reviewed-scopes/eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb/review.json",
+          "handoff": "reviewed-scopes/eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb/HANDOFF.md"
+        },
+        "hashes": {
+          "annotation": "eceba34f4f3ca98ea17686c0cf5082a0127ae36545c191e923a38636a6e36efb",
+          "boxed_view": "7c87c124bd7940c00a9b8d7ee0f21b036e24ec013c150627dc9ec64acdf23c6f",
+          "review": "6afb446e19c970d4eeaf7188e126b779c74a21307dbd329f4ba7468e68a9dbb8",
+          "handoff": "79e97483e0be0e17f9be3db1ba0d2474cefff8f9e6268a328ffef51c1654da2f"
+        }
+      }
+    ],
+    "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93": [
+      {
+        "scope": "Reject unsupported cloud at decorated supported motif; per-instance coarse/mixed dispositions for five flower proposals; exact contextual flower/ornament passages",
+        "remaining": "Support/foot rows19-20 not yet individually transcribed; figure, border, lower forms, other masks and precise blossom boundaries remain outstanding",
+        "display_limit": null,
+        "author": "/root/luna_sam_faces",
+        "reviewer": "/root/terra_independent_refinement_review",
+        "annotation_sha256": "213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5",
+        "links": {
+          "annotation": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/annotation.json",
+          "boxed_view": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/boxed.html",
+          "review": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/review.json",
+          "handoff": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/HANDOFF.md",
+          "corrections": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/sam-corrections.json"
+        },
+        "hashes": {
+          "annotation": "213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5",
+          "boxed_view": "b07f3d7ff0552141c38de12c7a6554593df2eb975c87a0e85069ba68f560a61e",
+          "review": "fdaa1b4ada971e1acac523967ef6c8756a90920e5cb61b2f18a1027d0eef6f82",
+          "handoff": "139e9dea86d5256480eba9ee5ff50bb3c13e9656b00825db0eab49f1da734563",
+          "corrections": "2a4f29fd48bf3e2703fde7be1212648e316036aedfc7a2760960bf4875dd9f0a"
+        }
+      }
+    ],
+    "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:33": [
+      {
+        "scope": "One upper-left cloud-like outline segment plus manual dispositions for all 16 q06 mask instances; raw-array counts, boxes and overlap checked",
+        "remaining": "Rest of scene lacks complete passage annotation; identities/boundaries and physical causes remain uncertain; not 16 independently established clouds",
+        "display_limit": null,
+        "author": "/root/terra_sam_train_fish",
+        "reviewer": "/root/terra_independent_refinement_review",
+        "annotation_sha256": "c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5",
+        "links": {
+          "annotation": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/annotation.json",
+          "boxed_view": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/boxed-view.html",
+          "review": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/review.json",
+          "handoff": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/HANDOFF.md",
+          "corrections": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/sam-corrections.json"
+        },
+        "hashes": {
+          "annotation": "c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5",
+          "boxed_view": "c95abeda5bd8b49e0b8e975a8cadc82fdff58ec901cccb625d1679af85159e58",
+          "review": "557d41138774083481f3890f0b53f8cf6a1c0346d38b0cd154d1f26b39401b6a",
+          "handoff": "9462b4cbf5a5a7d8df82cd71a25002cb8590803dd6d4117256a78676a90a7e40",
+          "corrections": "78148d0f0ae6ad4d45138162ff2d5f1ea61e5c2141e32bc35ff12f53cd889044"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_id": "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:33",
+  "hashes": {
+    "annotation.json": "c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5",
+    "sam-corrections.json": "78148d0f0ae6ad4d45138162ff2d5f1ea61e5c2141e32bc35ff12f53cd889044",
+    "boxed-view.html": "c95abeda5bd8b49e0b8e975a8cadc82fdff58ec901cccb625d1679af85159e58",
+    "instances-contact-sheet.png": "8e4a3df913266e217416eeade8013968ec56f7dea7a488e83ae940fdc6f46fa8"
+  },
+  "semantic_judgment": "PASS bounded upper-left lobe annotation and cautious 16-instance audit. The instance classifications are plausible local descriptions, not evidence of 16 separate clouds or a physical cause.",
+  "visual_evidence": "Personally viewed complete source, model input, combined overlay, all 16 individually overlaid contact-sheet panels and current boxed PNG; HTML names exact annotation hash. ID11 contains conspicuous dotted field between outline sections. Its mixed-field classification is supported.",
+  "array": "Independently decoded |b1 C-order 16x556x829 NPZ SHA 6a520ce8370b44362a12c8a460772fc9adb94ec269a2ac4d3433f9e4620fc1e2 using stdlib zipfile/ast/struct. All 16 counts and half-open bboxes and scores match sidecar and JSON. Every pair of pixel sets has zero overlap; certain bounding boxes do intersect.",
+  "text": "Read all 30 original rows and earlier separate entry. Source contains 30 numeric references. Existing decode_rows maps four selected decoded spans back to raw intervals [7,19), [6,24), [20,22), [21,26) on rows 4–7; exact raw and decoded slices agree, with no entity inside selected slices. Read goal and applicable full skill references.",
+  "production": {
+    "annotation": "PASS unchanged verify_codex_authorship, line 538 ordinal 537, turn 01a2c5e8-7aab-7150-85d1-e47f5b57fc47",
+    "sam_corrections": "PASS unchanged verify_codex_authorship, line 656 ordinal 655, turn 01a2c5eb-77af-7022-9663-e990fec6e252",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-56-01a2c5da-20da-7683-99f1-61a8038a81c6.jsonl",
+    "authorized_thread": "01a2c5da-20da-7683-99f1-61a8038a81c6"
+  },
+  "remaining": [
+    "Only selected upper-left segment has a passage; other forms, accents, patterned field and lower band lack full scene annotation. Sidecar audit is not full glyph-boundary delineation.",
+    "Reference coverage reports zero original human events; cloud scan is candidate measurement, not approval.",
+    "No canonical integration, whole-piece acceptance or positive bank admission.",
+    "Upstream Shallot goal retrieval failed because installed Git rejects --no-lazy-fetch; working copy was read."
+  ]
+}

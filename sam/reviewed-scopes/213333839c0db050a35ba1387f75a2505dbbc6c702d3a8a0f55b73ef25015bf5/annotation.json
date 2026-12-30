@@ -1,0 +1,154 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93",
+  "aliases": ["profile position 30", "aa[93]", "profile-circle-30"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "5cb42e8a1adf7fc1d97b8f776debbff4",
+    "index": 93,
+    "entry": "aa[93].value",
+    "page_url": "https://aahub.org/mlt/5cb42e8a1adf7fc1d97b8f776debbff4",
+    "page_name": "花",
+    "page_path": "汎用AA/動植物/植物/花",
+    "source_file": "collections/aahub-mlt/5c/5cb42e8a1adf7fc1d97b8f776debbff4.json.gz",
+    "source_file_sha256": "2136f01d0eac4ca072cb601e1700d392c8648fc86277a50be926a865f4574b0f"
+  },
+  "native": {
+    "text_sha256_of_value": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+    "rows": 28,
+    "codepoints": 1544,
+    "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+  "text_sha256": "e42ff6f00267214a0d319963efa45243c187ed03e887fdb5aa08b2a1887f18a8",
+  "text_sha256_check": "rstrip_newline",
+  "media": {
+    "png": "media/5cb42e8a/0093.png",
+    "png_sha256": "211201f46e3c3965401cac49f9db1dffa1c98e6bb4514f4b2807ccc046b3a000",
+    "txt": "media/5cb42e8a/0093.txt",
+    "txt_sha256": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+    "rows_txt": "media/5cb42e8a/0093.rows.txt",
+    "rows_txt_sha256": "73940d29bbb9721b82ee60bb13a4228f4d61ef4c62f2a696f6c3e951969a2c16",
+    "glyphs": "media/5cb42e8a/0093.glyphs.json",
+    "glyphs_sha256": "1af1e0f14f902e5e23ac20a1f495ecc1fbf5d1989b7f0c85e1508c4e2a909840"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16, "line_px": 18, "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white"
+  },
+  "native_size": {"rows": 28, "size_px": [547, 520]},
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Codex /root/luna_sam_faces",
+    "author_thread": "01a2c5d9-da75-7640-8429-a0201f0193ba",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-38-01a2c5d9-da75-7640-8429-a0201f0193ba.jsonl",
+    "reviewer": null,
+    "review_status": "pending_independent_review",
+    "date": "2026-12-30"
+  },
+  "whole_picture": {
+    "caption": "A decorated frame surrounds a flower-like spray on the left, a rounded patterned ornament on a narrow support below it, and a cartoon figure at right. Small isolated marks and hanging shapes occupy the open space.",
+    "subjects": ["overlapping flower-like blossoms", "thin stems", "patterned round ornament and support", "cartoon figure", "repeating border"],
+    "view": {"projection": "stylized", "orientation": "Front-facing graphic arrangement. No calibrated view or physical scale is established."},
+    "composition": "The left spray repeats rounded lobes at different widths and heights. A separate patterned round form sits lower and nearer the middle. The right figure and frame remain outside the detailed passage review.",
+    "tone": "Punctuation is concentrated in the round ornament and right head band. The blossoms use mostly open interiors and short turns.",
+    "negative_space": "Paper separates the small open blossom lobes, the two stem groups, the ornament support and the right figure.",
+    "lod": "One still. No motion or scale series is established."
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "left overlapping blossom group", "canonical": null,
+      "part_of": null, "bbox_px": [18, 76, 120, 276], "rows": [4, 13],
+      "spans": [],
+      "description": "Several lobed forms overlap at the upper left. The separate lower blossom has a broad top, central crossing and rounded side returns. Exact species and blossom count in the overlap are uncertain.",
+      "uncertain": true
+    },
+    {
+      "oid": "o2", "label": "right hanging blossom group", "canonical": null,
+      "part_of": null, "bbox_px": [116, 76, 240, 261], "rows": [4, 13],
+      "spans": [],
+      "description": "The upper right cluster has staggered rounded turns around a central junction. A narrow double stem continues to a lower open-lobed blossom. The line continues below that blossom.",
+      "uncertain": true
+    },
+    {
+      "oid": "o3", "label": "rounded patterned form on a stem and base", "canonical": null,
+      "part_of": null, "bbox_px": [140, 275, 243, 390], "rows": [15, 20],
+      "spans": [],
+      "description": "A shallow cap and curved sides enclose diamond, triangle and star marks. A narrow support and wider rounded foot sit below. It resembles a decorated vessel or ornament; its precise identity is uncertain. No cloud is established.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o1"], "roles": [],
+      "plan_functions": ["contour", "continuation", "negative_space"],
+      "spans": [
+        {"row": 4, "col0": 3, "col1": 11, "text": "(⌒'^)'/′"},
+        {"row": 5, "col0": 2, "col1": 15, "text": "(´　')' (⌒y'⌒)"},
+        {"row": 6, "col0": 2, "col1": 12, "text": "弋,ノて__ｿ､⌒)"},
+        {"row": 7, "col0": 3, "col1": 15, "text": ",ﾊ\u0060ｙ‐(,_,ﾉ｀´"},
+        {"row": 8, "col0": 2, "col1": 15, "text": "/´ゝv'､.,ﾉ､_,＞"},
+        {"row": 9, "col0": 2, "col1": 12, "text": "\u0060ぐ.,ﾉ､,,ﾉ\u0060"},
+        {"row": 10, "col0": 2, "col1": 7, "text": "《ｿ |!"},
+        {"row": 11, "col0": 2, "col1": 8, "text": "(＾ヾj|）"},
+        {"row": 12, "col0": 1, "col1": 10, "text": ".(´ノ（＾Y＾)"},
+        {"row": 13, "col0": 1, "col1": 8, "text": "くﾐ（⌒大⌒)"}
+      ],
+      "description": "The upper shallow caps in rows 4–5 turn into short hooked returns in row 6. Rows 7–9 offset the inward turns so the overlapping lobes remain separate. Below the thin stem, rows 11–13 use the Y and paired ⌒ caps around 大 to spread the lower blossom. Open paper inside the lobes keeps them distinct. Compare art-construction §2.1 and rounded-constructions on turns. The interpretation is local and does not establish a species.",
+      "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o2"], "roles": [],
+      "plan_functions": ["contour", "continuation", "negative_space"],
+      "spans": [
+        {"row": 4, "col0": 14, "col1": 28, "text": "＜⌒ヾ､{i⌒）_,.─-、"},
+        {"row": 5, "col0": 17, "col1": 30, "text": "冫‐(　｀y' ､_）¨´"},
+        {"row": 6, "col0": 14, "col1": 27, "text": "ゞ ''（,､ﾉ､_ﾉヾ》"},
+        {"row": 7, "col0": 18, "col1": 28, "text": "{_, ｲ　,)ヾ｀"},
+        {"row": 8, "col0": 21, "col1": 24, "text": "｀ｉ|"},
+        {"row": 9, "col0": 23, "col1": 30, "text": "||,（｀'）"},
+        {"row": 10, "col0": 18, "col1": 27, "text": "{ヾ( _｀ﾒ⌒)"},
+        {"row": 11, "col0": 18, "col1": 27, "text": "(冫(,_人_,）"},
+        {"row": 12, "col0": 18, "col1": 24, "text": "{ﾉ |ﾄ》"}
+      ],
+      "description": "The upper spray alternates shallow ⌒ caps and inward hooks across rows 4–7. The short upright pair in rows 8–9 links the upper group to the lower lobe turns in rows 10–11. The open intervals between the returns keep the petals from reading as one solid mass. Compare construction-examples §4.4 and art-construction §2.1. The stem and petal ownership at the junction is approximate.",
+      "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o3"], "roles": [],
+      "plan_functions": ["contour", "bounded_tone", "continuation"],
+      "spans": [
+        {"row": 15, "col0": 17, "col1": 31, "text": "／◇:.:.:.:.:.ヽ."},
+        {"row": 16, "col0": 17, "col1": 35, "text": ",（:.:.△:.:.＊ :.: ）"},
+        {"row": 17, "col0": 12, "col1": 26, "text": "（.:.:ヾ､;.＿＿,;ノ"},
+        {"row": 18, "col0": 13, "col1": 21, "text": "ﾞｰ='＼ ||"}
+      ],
+      "description": "The slash and shallow cap lead to a curved right return in row 15. The diamond, triangle and star interrupt the bounded colon/period field in rows 15–16. Row 17 bends left and closes with a low underscore course; the double upright below leads to the support. Compare glyphs-materials-tone §8 for bounded tone and proportional-sjis §15.6 for narrow strokes. The symbols are visible decoration; their physical material is unknown.",
+      "uncertain": true
+    }
+  ],
+  "relations": [],
+  "temporal_candidates": [],
+  "operator_links": [],
+  "original_evidence": {
+    "reconciliation": "collections/aahub-analyses/corpus-labelling/reconciliation.jsonl",
+    "human_decisions": null,
+    "operator_like": "Private My MLT circle profile position 30, recorded by the morphology registry. No written note or region label is supplied.",
+    "agent_reference": "~/.agents/skills/ascii-art-authoring/references/aahub-reference-index.md#L131",
+    "agent_reference_text": "Overlapping petals, bowls, plate/vessel rims.",
+    "authority": "The feature wording is an agent interpretation. The private profile membership does not supply an anatomical or object rationale."
+  },
+  "uncertain": [
+    "The exact identity and material of the patterned supported form are unresolved.",
+    "Some overlapping petal boundaries and the number of distinct blossoms are uncertain.",
+    "The figure, border, hanging shapes and isolated marks await complete passage annotation.",
+    "No motion, physical scale, artist process or new operator judgment is established."
+  ],
+  "review": {"status": "pending_independent_review", "reviewer": null}
+}

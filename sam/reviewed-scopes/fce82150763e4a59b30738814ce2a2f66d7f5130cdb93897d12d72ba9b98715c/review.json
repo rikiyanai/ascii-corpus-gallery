@@ -1,0 +1,31 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_id": "aahub-mlt:0c9c032ed7bbbc5ca01dbc0a1b46843a:258",
+  "exact_hashes": {
+    "annotation.json": "fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c",
+    "boxed.html": "5297313ccf52905b324f7ea6e5e1bd9e513d93841ddc3cda54b6a044c35114b1",
+    "sam-corrections.json": "d18fb4f0f7b58414dcb78eec81457f3ed0f4f404f7c2e0a9c54e957bc44c40f7"
+  },
+  "semantic_judgment": "PASS bounded face localization and q00/q01 false-positive correction. Lower-right head and fringe are a plausible reading in rotated view; actual eye glyphs remain unresolved. The raised end is well away from the head; no exact anatomy inferred. No positive bank admission or whole-piece acceptance.",
+  "views": "Personally inspected native source, actual model JPEG, q00 and q01 overlays, rotated source and screenshot of hash-bound boxed HTML. Box view displays span-derived bounds, not stored bbox: o2 blue spans cover the sparse face region while o3 green spans extend outside that blue rectangle; the stored o2 bbox contains o3. This display distinction is not a whole-head segmentation claim.",
+  "raw_arrays": {
+    "q00": "|b1 C-order shape 2x556x666; instance counts 989 and 333; exclusive bboxes [546,61,584,97] and [624,42,646,65].",
+    "q01": "|b1 C-order shape 1x556x666; count 1073; exclusive bbox [546,61,585,97].",
+    "method": "Decoded masks.npy from NPZ with stdlib zipfile, struct and ast; inspected actual metadata and overlays."
+  },
+  "source": "Original compressed aa[258].value equals native TXT, 30 rows; every object and passage span matches source. Read full goal and cited skill sources. Legacy caption is agent evidence, not operator exclusion or approval.",
+  "production": {
+    "status": "PASS verify_codex_authorship with independent reviewer and author thread",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-38-01a2c5d9-da75-7640-8429-a0201f0193ba.jsonl",
+    "line": 439,
+    "ordinal": 438,
+    "thread": "01a2c5d9-da75-7640-8429-a0201f0193ba",
+    "turn": "01a2c5d9-dc63-7b31-a7e2-7a32e4676c9c",
+    "observation": "Native image call/output lines 187–190 precede FileChanges at lines 355, 369 and 439."
+  },
+  "remaining": [
+    "Individual eyes not established. Other body and overlap ownership and masks outside scope.",
+    "No original operator decision located; agent caption is not such a decision.",
+    "Shallot upstream goal read failed because installed git rejects --no-lazy-fetch; working-tree goal read."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "piece_id": "aahub-mlt:0c9c032ed7bbbc5ca01dbc0a1b46843a:258",
+  "source": "docs/corpus-labelling-review-20261207/sam31-20261216/batch940/queue-49667",
+  "source_sha256": "1c912c60e3a04753a3671c9525d0850587756af13c46c7213b0de4dbfbe570b5",
+  "model_input_sha256": "abef2ca730a5461b3998e75af98fc988ef99fe06aaccf70d2209eaf39ecd9ecf",
+  "bounded_scope": "Face localization and rejection of the two false eye proposals. Original mask files remain unchanged.",
+  "queries": [
+    {
+      "query": "q00", "prompt": "eye",
+      "metadata_sha256": "30dfaf69982eeb0396786c7619b1bd41ded5da057eaa80c297df88adca8579f8",
+      "npz_sha256": "f962b2b440761bda0782e2ba54d57638b13aa3d930538b23917153eb716e220b",
+      "overlay_sha256": "31fc59d40e384ac19ff55aa6ea610b0eb4da3f68fee1030f977af83597e624eb",
+      "instances": [
+        {"id": 0, "disposition": "false_positive", "context": ["o1", "p1"], "note": "The larger mask lies on the curved inner mark near the raised end. Its neighboring cap, colon field and taper place it outside the lower-right head."},
+        {"id": 1, "disposition": "false_positive", "context": ["o1", "p1"], "note": "The smaller mask lies farther right on the raised end's outer curl. It is not the second eye of the head. Exact anatomy of this end is unresolved."}
+      ]
+    },
+    {
+      "query": "q01", "prompt": "nose",
+      "metadata_sha256": "9b46c5758391fa898af71b51d4dcf3949dbf264c2c0acd3fe15ec8cffa25202b",
+      "npz_sha256": "a3108f507cd6cefd9c2e77b97076ca1003c6b6c32477b7d30c170be5c1ab39bd",
+      "overlay_sha256": "d18b16a06b255cd87de970503b66b61596724f50e3d864e2d61177423c686c93",
+      "instances": [
+        {"id": 0, "disposition": "false_positive", "context": ["o1", "p1"], "note": "The mask repeats the inner raised-end turn. Its location does not support a nose on the lower-right head."}
+      ]
+    }
+  ],
+  "remaining": "Other query masks and the rest of the figure await independent interpretation. A no-detection result does not establish absence.",
+  "review_status": "pending_independent_review"
+}

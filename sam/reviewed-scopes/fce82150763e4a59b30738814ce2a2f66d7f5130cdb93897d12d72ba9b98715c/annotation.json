@@ -1,0 +1,175 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:0c9c032ed7bbbc5ca01dbc0a1b46843a:258",
+  "aliases": ["resK-258", "res258"],
+  "locator": {
+    "collection": "aahub-mlt",
+    "page": "0c9c032ed7bbbc5ca01dbc0a1b46843a",
+    "index": 258,
+    "entry": "aa[258].value",
+    "page_url": "https://aahub.org/mlt/0c9c032ed7bbbc5ca01dbc0a1b46843a",
+    "page_name": "その他動物キャラ",
+    "page_path": "汎用AA/動植物/その他動物キャラ",
+    "source_file": "collections/aahub-mlt/0c/0c9c032ed7bbbc5ca01dbc0a1b46843a.json.gz",
+    "source_file_sha256": "25facfa3a69d4743f5859dd0d846310a175ee5b13bb2b743f4d72ce4a4dba78b"
+  },
+  "native": {
+    "text_sha256_of_value": "adf0a7e87bf88b7c228821d00979b0b88767a339ccb3966330f2660c1c5afd81",
+    "rows": 30,
+    "codepoints": 2469,
+    "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0},
+    "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "adf0a7e87bf88b7c228821d00979b0b88767a339ccb3966330f2660c1c5afd81",
+  "text_sha256": "adf0a7e87bf88b7c228821d00979b0b88767a339ccb3966330f2660c1c5afd81",
+  "media": {
+    "png": "media/0c9c032e/0258.png",
+    "png_sha256": "1c912c60e3a04753a3671c9525d0850587756af13c46c7213b0de4dbfbe570b5",
+    "txt": "media/0c9c032e/0258.txt",
+    "txt_sha256": "adf0a7e87bf88b7c228821d00979b0b88767a339ccb3966330f2660c1c5afd81",
+    "rows_txt": "media/0c9c032e/0258.rows.txt",
+    "rows_txt_sha256": "341f4ee3cdba9c4beb54509861cadfb2b9d8e7dcbf3b01e222935d7b4c198202",
+    "glyphs": "media/0c9c032e/0258.glyphs.json",
+    "glyphs_sha256": "fca6c9b3afb3aaa9a68eac37e01b88c9b39752f41ddfad879dddb5ac465da5c9"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf",
+    "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16, "line_px": 18, "pad_px": 8,
+    "advances": "PIL ImageFont.getlength per codepoint",
+    "y": "PAD + row*LINE + 1, anchor la",
+    "ink": "#111 on white"
+  },
+  "native_size": {"rows": 30, "size_px": [666, 556]},
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation",
+    "annotator": "Codex /root/luna_sam_faces",
+    "author_thread": "01a2c5d9-da75-7640-8429-a0201f0193ba",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-38-01a2c5d9-da75-7640-8429-a0201f0193ba.jsonl",
+    "reviewer": null,
+    "review_status": "pending_independent_review",
+    "date": "2026-12-30"
+  },
+  "whole_picture": {
+    "caption": "Sideways figure-like drawing with a head and hair-like strokes at the lower right and a long raised form reaching the upper right. A turn of the page makes the head upright. The raised end is not an eye pair.",
+    "subjects": ["figure-like composition", "lower-right head and face", "raised form of uncertain identity"],
+    "view": {"projection": "stylized", "orientation": "Head reads upright when the image is turned counterclockwise. All coordinates retain the original orientation."},
+    "composition": "The head lies at the lower right of the native view. The raised end lies well above it, with a long dotted form between the end and the central body.",
+    "tone": "Colon fields follow the broad forms. The head has diagonal and horizontal strokes among the punctuation, with open paper toward the face.",
+    "negative_space": "The face and spaces between the raised and central forms remain comparatively open.",
+    "lod": "One still; no scale series or motion is established."
+  },
+  "objects": [
+    {
+      "oid": "o1", "label": "raised form end, identity uncertain", "canonical": null,
+      "part_of": null, "bbox_px": [520, 26, 646, 100], "rows": [1, 4],
+      "spans": [
+        {"row": 1, "col0": 53, "col1": 64, "text": "(: :(: :Y:ヽ"},
+        {"row": 2, "col0": 51, "col1": 67, "text": "∠、:} : : : ´ : )"},
+        {"row": 3, "col0": 49, "col1": 63, "text": "/'⌒ヽ : : : r　´"},
+        {"row": 4, "col0": 52, "col1": 68, "text": "__ ノ.- ､_丿: : :/"}
+      ],
+      "description": "Upper-right tip and curved interior mark within a larger tapered form. The two q00 masks cover different parts of this end, away from the head. A foot-like reading is possible in the turned view, but the exact anatomy is uncertain.",
+      "uncertain": true
+    },
+    {
+      "oid": "o2", "label": "sideways head and face region", "canonical": null,
+      "part_of": null, "bbox_px": [470, 344, 658, 554], "rows": [19, 29],
+      "spans": [
+        {"row": 20, "col0": 70, "col1": 78, "text": "i　　 \u3000 __"},
+        {"row": 21, "col0": 76, "col1": 87, "text": "|　　 ´　　ヽｱ´￣"},
+        {"row": 22, "col0": 70, "col1": 74, "text": "/　,{"},
+        {"row": 23, "col0": 68, "col1": 73, "text": "V⌒ヽ:}"},
+        {"row": 24, "col0": 65, "col1": 69, "text": "｛｀ーｕ"},
+        {"row": 25, "col0": 64, "col1": 66, "text": "^ヽ"},
+        {"row": 27, "col0": 68, "col1": 72, "text": "ヽ -1"},
+        {"row": 28, "col0": 80, "col1": 84, "text": "}　 }"}
+      ],
+      "description": "The lower-right head has an open face area beside the denser diagonal fringe. Turning the native image counterclockwise helps the head read upright. Individual eye ownership within the small interior marks remains uncertain.",
+      "uncertain": true
+    },
+    {
+      "oid": "o3", "label": "diagonal fringe and edge of head", "canonical": null,
+      "part_of": "o2", "bbox_px": [534, 350, 658, 554], "rows": [19, 29],
+      "spans": [
+        {"row": 19, "col0": 83, "col1": 99, "text": "=≦:.:.:.:--:.､:＼"},
+        {"row": 20, "col0": 82, "col1": 94, "text": "＞:.:--:.、:.ヽ"},
+        {"row": 21, "col0": 83, "col1": 100, "text": "ヽｱ´￣: : : : ｝:.∠."},
+        {"row": 22, "col0": 84, "col1": 100, "text": "fi: : :ヽ}:.:.:.}"},
+        {"row": 23, "col0": 77, "col1": 92, "text": "代ヽ:ﾘ: :／:.:.:.ｲ"},
+        {"row": 24, "col0": 73, "col1": 88, "text": "L ７ ／:.:.:.／:.L"},
+        {"row": 25, "col0": 75, "col1": 86, "text": "／:.:.:.／.:／"},
+        {"row": 26, "col0": 70, "col1": 88, "text": "∠:.:.:.:ィ:.:.:./^ー"},
+        {"row": 27, "col0": 77, "col1": 87, "text": "∠:／:.ノ:／＿＿"},
+        {"row": 28, "col0": 90, "col1": 101, "text": "＞:^:.:.:┬―一"},
+        {"row": 29, "col0": 77, "col1": 96, "text": "≧=ﾆ :＿:.:.:.:.:.:.／"}
+      ],
+      "description": "Staggered diagonal courses and shallow caps form the dense hair-like edge around the open face. The edge is an interpretive reading of the turned view.",
+      "uncertain": true
+    }
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o1"], "roles": [], "plan_functions": ["contour", "bounded_tone"],
+      "spans": [
+        {"row": 1, "col0": 53, "col1": 64, "text": "(: :(: :Y:ヽ"},
+        {"row": 2, "col0": 51, "col1": 67, "text": "∠、:} : : : ´ : )"},
+        {"row": 3, "col0": 49, "col1": 63, "text": "/'⌒ヽ : : : r　´"},
+        {"row": 4, "col0": 52, "col1": 68, "text": "__ ノ.- ､_丿: : :/"}
+      ],
+      "description": "The shallow cap and small turns in rows 1–2 sit above the broad /'⌒ヽ turn in row 3. Row 4 joins a low broken course to the right-sloping boundary. The colons stay inside the end and continue into the taper. These are rounded end marks, not eyes; q00's two masks do not localize the face. Art §2.1 and construction-examples §4.4 support reading the neighboring turns together. Exact anatomy remains uncertain.",
+      "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o2"], "roles": [], "plan_functions": ["contour", "negative_space"],
+      "spans": [
+        {"row": 20, "col0": 70, "col1": 78, "text": "i　　 \u3000 __"},
+        {"row": 21, "col0": 76, "col1": 87, "text": "|　　 ´　　ヽｱ´￣"},
+        {"row": 22, "col0": 70, "col1": 74, "text": "/　,{"},
+        {"row": 23, "col0": 68, "col1": 73, "text": "V⌒ヽ:}"},
+        {"row": 24, "col0": 65, "col1": 69, "text": "｛｀ーｕ"},
+        {"row": 25, "col0": 64, "col1": 66, "text": "^ヽ"},
+        {"row": 27, "col0": 68, "col1": 72, "text": "ヽ -1"}
+      ],
+      "description": "These sparse turns beside the fringe bound the open facial area in the turned view. The V and ⌒ in row 23 meet the brace return, followed by the lower curved brace and short horizontal in row 24. The paper between these marks and the fringe separates the readings. No individual eye glyph is established here. Art §2.1 and construction-examples on split-stroke ownership apply to the neighboring marks and gaps.",
+      "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "bounded_tone"],
+      "spans": [
+        {"row": 19, "col0": 83, "col1": 99, "text": "=≦:.:.:.:--:.､:＼"},
+        {"row": 20, "col0": 82, "col1": 94, "text": "＞:.:--:.、:.ヽ"},
+        {"row": 21, "col0": 83, "col1": 100, "text": "ヽｱ´￣: : : : ｝:.∠."},
+        {"row": 22, "col0": 84, "col1": 100, "text": "fi: : :ヽ}:.:.:.}"},
+        {"row": 23, "col0": 77, "col1": 92, "text": "代ヽ:ﾘ: :／:.:.:.ｲ"},
+        {"row": 24, "col0": 73, "col1": 88, "text": "L ７ ／:.:.:.／:.L"},
+        {"row": 25, "col0": 75, "col1": 86, "text": "／:.:.:.／.:／"},
+        {"row": 26, "col0": 70, "col1": 88, "text": "∠:.:.:.:ィ:.:.:./^ー"},
+        {"row": 27, "col0": 77, "col1": 87, "text": "∠:／:.ノ:／＿＿"},
+        {"row": 28, "col0": 90, "col1": 101, "text": "＞:^:.:.:┬―一"},
+        {"row": 29, "col0": 77, "col1": 96, "text": "≧=ﾆ :＿:.:.:.:.:.:.／"}
+      ],
+      "description": "The caps and angled returns in rows 19–22 lead into the staggered slashes and dotted strips in rows 23–27. Short angular turns and horizontal endings in rows 28–29 close the outer fringe. The intervening paper and the open face prevent the bounded tone from becoming a solid block. Compare art §2.1, glyphs-materials-tone §§4.4 and 8, and proportional-sjis §15.6. Hair is a visual interpretation, with no material or lighting claim.",
+      "uncertain": true
+    }
+  ],
+  "relations": [{"a": "o3", "rel": "part_of", "b": "o2"}],
+  "temporal_candidates": [],
+  "operator_links": [],
+  "original_evidence": {
+    "reconciliation": "collections/aahub-analyses/corpus-labelling/reconciliation.jsonl",
+    "human_decisions": null,
+    "agent_caption_source": "collections/aahub/sonota-doubutsu/resK-258.render.json#caption",
+    "agent_caption_sha256": "9791910200e5711170611e861e99de47718502e09edae999f58eb8b6cb958f45",
+    "agent_caption_verbatim": "Explicit adult content: exclude from all banks and Y8 reference sets. No structure is taken from it.",
+    "authority": "Agent caption, author not stated. Its exclusion is an agent decision, not operator approval or a current bank decision."
+  },
+  "uncertain": [
+    "The raised end may be a foot-like extremity in the turned view. Its exact identity and laterality remain unresolved.",
+    "The face is localized to the lower-right head. Individual eyes and their exact glyph boundaries remain unconfirmed.",
+    "Other limbs, body, overlap ownership and remaining passages are outside this bounded correction.",
+    "No motion, physical material, provenance beyond the recorded source, or operator approval is inferred."
+  ],
+  "review": {"status": "pending_independent_review", "reviewer": null}
+}

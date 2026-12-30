@@ -1,0 +1,22 @@
+{
+  "candidate_sha256": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
+  "raw_npz_sha256": "84e163486920b476dff43e27e2265202744b99d14e374ad3b4527b90d9951bb8",
+  "inspection": "Viewed raw-C07-m0.png; decoded masks.npy independently with stdlib zipfile, struct and ast.",
+  "array": {
+    "dtype": "|b1",
+    "fortran_order": false,
+    "shape": [
+      1,
+      376,
+      712
+    ],
+    "true_pixels": 30660,
+    "tight_bbox_xyxy_exclusive": [
+      24,
+      282,
+      650,
+      347
+    ]
+  },
+  "result": "Matches case C07 bindings. The mask covers the train course and a small upper intrusion but misses most roof diamonds. Supersedes the original review limitation that the array was not decoded."
+}
