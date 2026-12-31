@@ -1,0 +1,25 @@
+{
+  "piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:21",
+  "queries":[
+    {"directory":"batch08/queue-381","query":"q12","prompt":"circle","npz_sha256":"f47471a0a25240052fb137132e5e1929892468f2fcf225370a4046de5bd02979","instances":[
+      {"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"Right lower @ turns around an inner mark."},
+      {"id":1,"disposition":"true_positive","context":["o2","p2"],"note":"Left @ has a round outer turn."},
+      {"id":2,"disposition":"true_positive","context":["o2","p2"],"note":"The next @ sits inward from the left fitting."},
+      {"id":3,"disposition":"true_positive","context":["o2","p2"],"note":"The upper left @ turns around an inner mark."},
+      {"id":4,"disposition":"true_positive","context":["o2","p2"],"note":"The right @ forms a separate fitting."},
+      {"id":5,"disposition":"true_positive","context":["o2","p2"],"note":"The upper right round mirrors the left fitting."},
+      {"id":6,"disposition":"true_positive","context":["o2","p2"],"note":"The lower right ◎ has a ring around its center."},
+      {"id":7,"disposition":"true_positive","context":["o2","p2"],"note":"The lower left ◎ is separate from the central mark."},
+      {"id":8,"disposition":"true_positive","context":["o2","p2"],"note":"The central (.) group has a round enclosing turn."},
+      {"id":9,"disposition":"false_positive","context":["o2","p2"],"note":"The upper right dot has no ring."},
+      {"id":10,"disposition":"false_positive","context":["o2","p2"],"note":"The upper left dot sits along a horizontal band."},
+      {"id":11,"disposition":"false_positive","context":["o2","p2"],"note":"The small lower mark is a punctuation dot between fittings."},
+      {"id":12,"disposition":"false_positive","context":["o2","p2"],"note":"The leftmost upper dot has no enclosing curve."},
+      {"id":13,"disposition":"false_positive","context":["o2","p2"],"note":"The right fitting tick lacks a circular turn."},
+      {"id":14,"disposition":"false_positive","context":["o2","p2"],"note":"The upper middle-left dot belongs to the short band."},
+      {"id":15,"disposition":"false_positive","context":["o2","p2"],"note":"The left middle mark is a dot beside the central bars."}
+    ]},
+    {"directory":"batch384/queue-36328","query":"q00","prompt":"eye","npz_sha256":"e5dc699824f749e7a4c2d81c89f31841cc678f25f09785f871a848a43106d536","instances":[{"id":0,"disposition":"false_positive","context":["o2","p2"],"note":"The central round ornament is framed by bars and paired curls. An eye is not separately established."}]}
+  ],
+  "remaining_queries":"Other saved queries returned no masks. Silence does not establish absence.","review_status":"pending_independent_review"
+}

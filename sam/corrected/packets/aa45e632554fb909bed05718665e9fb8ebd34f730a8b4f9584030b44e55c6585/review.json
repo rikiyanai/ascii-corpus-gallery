@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:74"],
+ "semantic_judgment":"PASS for representative central recess and surrounding chapel passages. The revision distinguishes the higher row 4 cap from the smaller row 8 interior turn; all 18 saved queries report zero detections.",
+ "remaining":"The scene is sampled, not exhaustively annotated. Internal ornament identity remains uncertain, and zero detections do not establish absence. The profile like supplies no written rationale or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:74","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-033/frames/00000.jpg","sha256":"d2f7edcfbbb3668bbbfb9b98e5650dc127d7bee394f0cd4ca4968c4b078e54cc"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-74/revision04/annotation.json","sha256":"feb8cdb2c9d593a8831d10ccf4227217dcb50537470b490b35724350a4ceff1a"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-74/sam-corrections.json","sha256":"9d29144a8d8b25d06bb0f45fd2ff7a502d0622b65c332dd7c58eb94b23a4e056"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-74/revision04/boxed.png","sha256":"dde1768d1bd10351c65d7ab13de41e3e070d88a66afcc4fa4cca539ea0965d18"}
+ }
+}

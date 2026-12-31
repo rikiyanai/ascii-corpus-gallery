@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:61c3c2f5b2de9783de0981411fba022c:21"],
+ "semantic_judgment":"PASS for representative cabinet lattice, central ornament and stepped pedestal, and the individual circle and false-eye proposal dispositions. The central group may suggest an icon but separate face and limbs are not established.",
+ "remaining":"The original YES is a whole-entry verdict with no written rationale or region-specific mask approval. The annotation is representative, and anatomical identity remains unresolved.",
+ "images":[{"piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:21","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch384/queue-36328/source.png","sha256":"74f91982f08d5f64ac34578f08e55a027a86c5d610ab17f2567fd4985ea9d6e1"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/21/revision02/annotation.json","sha256":"d2ee2c8bf9fb74356d77c0058af87da6d8e1c9f1b6313bf6a5f71f16ba81c59e"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/21/revision02/sam-corrections.json","sha256":"36fa6062d8c42a8a440574d9499bde2a0f2d23e23a924edc89eaf57bc390e10e"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/21/revision02/boxed.png","sha256":"4df7b0a892753667e7e496a39c935c53d64fe4a30d6497319b07a4a96d62c661"}
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:74","native_sha256":"9703446b0f45d51f3ff922d900e84abf81b0382eddcbe185e84c0f9523c3136d",
+  "whole_picture":{"caption":"A richly marked chapel interior has an arched central recess and patterned side walls. The foreground floor widens toward the viewer.","view":"Frontal interior with receding side walls.","tone":"Colon and dot fields stop at the central frame and floor divisions.","negative_space":"The central recess and floor channels remain open between dense fields.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"chapel interior","uncertain":false,"bbox_px":[8,26,660,510],"spans":[{"row":2,"col0":36,"col1":50},{"row":3,"col0":30,"col1":45},{"row":24,"col0":30,"col1":65}],"description":"The central arch rises between patterned side walls. The floor extends toward the foreground."},
+    {"oid":"o2","label":"central arched frame and interior","uncertain":false,"bbox_px":[260,52,415,326],"spans":[{"row":4,"col0":37,"col1":40},{"row":7,"col0":34,"col1":47},{"row":8,"col0":51,"col1":57},{"row":13,"col0":40,"col1":56},{"row":16,"col0":35,"col1":44}],"description":"A high curved boundary surrounds the recess. Shorter turns and paired uprights appear inside it."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":4,"col0":37,"col1":40},{"row":7,"col0":34,"col1":47},{"row":8,"col0":51,"col1":57},{"row":13,"col0":40,"col1":56},{"row":16,"col0":35,"col1":44}],"description":"The higher ／⌒＼ turn suggests the recess cap. The smaller /V⌒Ｖﾊ in row 8 sits within the recess and may be an interior ornament. Paired uprights and middle || continue below.","skill_links":["rounded-constructions.md#L37-L42 — compare the high cap with the smaller internal turns.","art-construction.md#L66-L76 — preserve the paper inside the frame."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":2,"col0":36,"col1":50},{"row":3,"col0":30,"col1":45},{"row":24,"col0":30,"col1":65}],"description":"The ｡o≦==≧o｡ group sits above slanted runs. Lower colon fields break around the receding floor gap.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare bounded fields.","structural-line-selection.md#L151-L159 — cap and slants join above the separate floor channel."]}
+  ],
+  "source_evidence":"Reconciliation line 4568 records operator_like for index L127 and profile-circle-12. The like does not approve any mask or specify a rationale.","uncertain":["The central ornament's exact identity is unclear."],"review":{"status":"pending_independent_review"}
+}

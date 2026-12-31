@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:130",
+  "native_sha256":"17d796879b9a47a6f65f6067a080fc1c46ee55ad29a6b25dcb734d0dcb31e343",
+  "whole_picture":{"caption":"A temple ruin has a tall stepped central façade between sloping side structures. A broad stair rises to its ornamented roof.","view":"Frontal with a projecting right side.","tone":"Dotted strips and repeated short strokes shade the masonry.","negative_space":"Open vertical strips separate the central doorway and outer columns.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"Sewu temple structures","uncertain":false,"bbox_px":[8,27,786,476],"spans":[{"row":6,"col0":24,"col1":48},{"row":7,"col0":40,"col1":56},{"row":8,"col0":32,"col1":56},{"row":9,"col0":32,"col1":48}],"description":"The central roof rises in stacked turns. Long diagonal lines mark the side roof plane."},
+    {"oid":"o2","label":"central stepped roof and entrance","uncertain":false,"bbox_px":[260,34,486,450],"spans":[{"row":10,"col0":32,"col1":56},{"row":11,"col0":32,"col1":56},{"row":12,"col0":32,"col1":56},{"row":17,"col0":64,"col1":80}],"description":"Repeated caps and bars gather above the open doorway. A short shaded panel lies between upright supports."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":10,"col0":32,"col1":56},{"row":11,"col0":32,"col1":56},{"row":12,"col0":32,"col1":56},{"row":17,"col0":64,"col1":80}],"description":"The curved caps sit over repeated horizontal courses. Vertical edges descend beside the ZZZZ panel.","skill_links":["rounded-constructions.md#L37-L42 — compare the cap and return.","glyphs-materials-tone.md#L189-L207 — read the bounded fields."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":6,"col0":24,"col1":48},{"row":7,"col0":40,"col1":56},{"row":8,"col0":32,"col1":56},{"row":9,"col0":32,"col1":48}],"description":"The left sloping strokes and right stepped diagonals separate wall faces. The middle curves rise above these slopes.","skill_links":["structural-line-selection.md#L151-L159 — compare the roof junctions and protected space beside the central rim.","art-construction.md#L66-L76 — keep the spaces between planes."]}
+  ],
+  "source_evidence":"Reconciliation line 4581 records operator_like for profile-circle-17 and index L128. The like does not supply a rationale or region approval.",
+  "uncertain":["The small curled roof marks do not establish the function of individual fittings."],
+  "review":{"status":"pending_independent_review"}
+}

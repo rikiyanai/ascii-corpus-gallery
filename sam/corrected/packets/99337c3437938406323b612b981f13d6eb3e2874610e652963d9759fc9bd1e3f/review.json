@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:61c3c2f5b2de9783de0981411fba022c:13"],
+ "semantic_judgment":"PASS for the bounded plaque and small figure interpretation and individually qualified model proposals. Corrected eye-query instance positions match the Boolean arrays; the dots and curved body marks do not establish detailed anatomy.",
+ "remaining":"The original operator verdict is NO for the whole entry, with no written rationale or region verdict. This scoped machine-assisted annotation review does not reverse that verdict, confer bank admission, or establish exact limb and facial identities.",
+ "images":[{"piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:13","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch384/queue-36324/source.png","sha256":"aa89f466550741019f69c352af230b07576027ae259f92daa14b7000dbe9cc4c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/13/revision02/annotation.json","sha256":"08723e7d149b50f068aa816a32e39e8cad487405a7d4b29913f7ad90db060c1b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/13/revision03/sam-corrections.json","sha256":"01eb60ec495a731a9655c67bda3544b3da00a375d849af1b461eee621587e85e"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/13/revision02/boxed.png","sha256":"8e6f55bdaca97007aeea21d09ff3f435364c942a2994ab7bd5d5e335e401054d"}
+ }
+}
