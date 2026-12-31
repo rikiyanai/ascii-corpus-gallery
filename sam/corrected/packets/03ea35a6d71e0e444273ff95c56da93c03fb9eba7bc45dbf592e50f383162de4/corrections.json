@@ -1,0 +1,25 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:52","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-030",
+  "queries":[
+    {"query":"q14","prompt":"building","metadata_sha256":"52960b98f40180046ed6b24987a2354eff6f43403dcf24e994a2bf368c02d975","npz_sha256":"a3c6e8734c90425bb67c43b1c1bb390aaa14afc30e9a387da2249bdae9cf04d6","overlay_sha256":"adac788cc7aefcb2189b5c6df553c292ade72dc83de22f6cc23ba81839058e7d","instances":[{"id":0,"disposition":"true_positive","context":["o1","p1","o2"],"note":"The broad mask includes cathedral roof, tower and lower structure, plus street marks."}]},
+    {"query":"q15","prompt":"arch","metadata_sha256":"9fd2a670472682150422e77e65a99312513d9327b89c932701f5b8dde01e4dd8","npz_sha256":"bf325ad4df24d6894f7dcec7dc07c7989c57a01ccae393a7b4266146865c1497","overlay_sha256":"7ca2ceeb80cc8551299a0071ee735868c0da669828d75af35b295ac0f0408a4e","instances":[
+      {"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"Leftmost low arcade cap and jamb."},
+      {"id":1,"disposition":"true_positive","context":["o2","p2"],"note":"Second adjacent low bay has a separate cap."},
+      {"id":2,"disposition":"uncertain","context":["o2"],"note":"Small central mark has a curved top, with an indistinct lower boundary."},
+      {"id":3,"disposition":"true_positive","context":["o2","p2"],"note":"Small lower window beneath the right arcade has a curved head."},
+      {"id":4,"disposition":"true_positive","context":["o2","p2"],"note":"Third low arcade bay has its own rounded head."},
+      {"id":5,"disposition":"true_positive","context":["o2","p2"],"note":"A small round-headed opening sits below the tall bay."},
+      {"id":6,"disposition":"true_positive","context":["o2","p2"],"note":"The lower central doorway has a wide cap and short jambs."},
+      {"id":7,"disposition":"true_positive","context":["o2","p2"],"note":"The rightmost small lower window has a separate round head."},
+      {"id":8,"disposition":"true_positive","context":["o2","p2"],"note":"Tall right arcade opening has a rounded upper turn."},
+      {"id":9,"disposition":"true_positive","context":["o2","p2"],"note":"Left tall bay has a cap over two upright sides."},
+      {"id":10,"disposition":"true_positive","context":["o2","p2"],"note":"The next tall right bay repeats the cap and upright sides."},
+      {"id":11,"disposition":"true_positive","context":["o2","p2"],"note":"Tall bay left of the central doorway has a curved cap."},
+      {"id":12,"disposition":"true_positive","context":["o3","p3"],"note":"The shallow upper bridge arches connect the roof masses above the lower arcade."},
+      {"id":13,"disposition":"uncertain","context":["o2"],"note":"The low right mark curves above but meets the ground field."},
+      {"id":14,"disposition":"true_positive","context":["o2","p2"],"note":"The broad right portal has a curved crown and separated jambs."},
+      {"id":15,"disposition":"true_positive","context":["o2","p2"],"note":"The far right upper opening turns from its cap into short sides."}
+    ]}
+  ],
+  "empty_queries":["q00","q01","q02","q03","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q16","q17"],"review_status":"pending_independent_review"
+}

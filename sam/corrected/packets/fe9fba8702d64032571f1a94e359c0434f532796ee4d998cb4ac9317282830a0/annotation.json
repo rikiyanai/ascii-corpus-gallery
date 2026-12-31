@@ -1,0 +1,18 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:101",
+  "whole_picture":{"caption":"A pointed vaulted sanctuary with a cross above an altar table and steps.","view":"Frontal, with nested ribs rising from the wall supports.","negative_space":"The broad unmarked field separates the cross from the ribs and table."},
+  "objects":[
+    {"oid":"o1","label":"sanctuary and steps","part_of":null,"bbox_px":[8,15,550,675],"spans":[]},
+    {"oid":"o2","label":"pointed vault ribs","part_of":"o1","bbox_px":[57,17,500,300],"spans":[]},
+    {"oid":"o3","label":"cross","part_of":"o1","bbox_px":[250,348,305,442],"spans":[]},
+    {"oid":"o4","label":"altar table","part_of":"o1","bbox_px":[220,530,337,584],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":2,"col0":28,"col1":35,"text":" .／／＼＼　"},{"row":3,"col0":27,"col1":34,"text":" 　 ＼＼　　"}],"description":"Paired slants turn down from the pointed crown. Dots inside the broader outer ribs contrast with the open central vault.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare stepped diagonal courses with shallow slopes.","art-construction.md#L93-L104 — preserve the rib junction when reducing detail."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":19,"col0":28,"col1":33,"text":" |　|　"},{"row":20,"col0":28,"col1":33,"text":" l二　 "},{"row":21,"col0":28,"col1":33,"text":" |　|　"}],"description":"The short horizontal arm interrupts the paired upright strokes. The shaft continues through the rows below the arm.","skill_links":["glyphs-materials-tone.md#L56-L65 — read the join across neighboring rows."]},
+    {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":29,"col0":26,"col1":39,"text":"￣￣￣￣￣￣ ]　　　　 "},{"row":30,"col0":26,"col1":39,"text":"|￣￣|￣|￣￣|　　 　"}],"description":"A long table top caps the three short upright divisions. Paper remains between the supports.","skill_links":["art-construction.md#L51-L57 — distinguish the cap from its supporting divisions."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

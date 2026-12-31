@@ -1,0 +1,17 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "source",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_ids": ["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104"],
+  "semantic_judgment": "PASS for the representative upper altar tier and inset passages, bounded size observations, and revised uncertain q14 altar-localization disposition. The model mask follows much of the depicted altar but a separate building is not established.",
+  "remaining": "Representative passages do not exhaustively annotate the picture. The mask contains intervening paper and omits parts of the left base; depth and correspondence remain undetermined. Source interpretations are agent evidence, not operator mask approval.",
+  "images": [{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-037/frames/00000.jpg","sha256":"f6561c94f26561c8dd44c124b020f3ce684a78a555f54518ad53fb393adba9c2"}],
+  "files": {
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-104/canonical.json","sha256":"10bba0fafedf27948ab6c5d1aa8be9e439fefd785833af10cb9ceef277183bdd"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-104/mask-revision03/sam-corrections.json","sha256":"bdc3d6a75dfe9097dd451fa4ef501c842ff4fe345f69b3a8d100970cdcd4ffcb"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-104/size-revision02/size-labels.json","sha256":"adde681122fb6a30ebbee83c46d7bba2865dfae6fee5334375e3f540139425d8"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-104/source-evidence.json","sha256":"69c84af9a573e033af8bd03169c2ea262ddbc34d99165fda5893ed790bb07aa1"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-104/canonical-boxed.png","sha256":"c9102a42e3e0f0f715e41eefd7b8e773738149b0d720add48a93648c5696144c"}
+  }
+}

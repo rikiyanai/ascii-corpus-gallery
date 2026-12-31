@@ -1,0 +1,10 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:107",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-040",
+  "queries":[
+    {"query":"q03","prompt":"face","metadata_sha256":"5defaaf3a83232e874f3e750db47aa8008b52f4a99909130cc93927a9e4dfc99","npz_sha256":"9cea930f4cd1ea73846ec45b12270b4ecaffce73f4e7430eaae13184a01e6031","overlay_sha256":"4834c38755c3faed4622429622e5b3a5521fe242e6f2ad1863782b7f347a4ca0","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The left mask encloses the curled ornament, with a small round top and paired lower returns."},{"id":1,"disposition":"false_positive","context":["o1","p1"],"note":"The right mask encloses the repeated ornament. Neither has an independently drawn face."}]},
+    {"query":"q15","prompt":"arch","metadata_sha256":"0505443ae6a74b6ef4079af2ae06bc9ecd08ef6ce9044d0f1f0155d93d3daaab","npz_sha256":"eec6be072bcfc01821d59bf2bf7d587790406a2dce46d69944b69f49a70a33f2","overlay_sha256":"250ea6f255ee045170c8e94058f192d6ee51a04924e915086567ae1ee5f0c352","instances":[{"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"Left stained glass panel has a rounded cap and long jambs."},{"id":1,"disposition":"true_positive","context":["o2","p2"],"note":"Right panel repeats the cap and jambs with internal divisions."}]}
+  ],
+  "empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q14","q16","q17"],
+  "review_status":"pending_independent_review"
+}

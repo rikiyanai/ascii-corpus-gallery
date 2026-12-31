@@ -1,0 +1,10 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:101",
+  "source_sha256":"a602433ed55193bb914c33afce130561909b88bbe53afede80203339c312737a",
+  "measurement_method":"Native source PNG, grayscale below 180 in manually selected windows. Bounds use exclusive right and bottom. Fractions use the full 557 by 682 image. Rows use 8 px top padding and 18 px bands.",
+  "measurements":[
+    {"context_oid":"o2","bbox_px":[160,33,397,295],"width_px":237,"height_px":262,"occupied_rows":[1,15],"imagefraction":[0.425,0.384],"size_label":"large","criteria":"The central rib spans many rows and has a crown, slopes and near-vertical sides.","depicted_depth":"undetermined","depth_evidence":"The central rib is nested inside the wider outer rib. The frontal arrangement alone leaves their depth order unclear.","correspondence":"not_established"},
+    {"context_oid":"o3","bbox_px":[252,348,304,442],"width_px":52,"height_px":94,"occupied_rows":[18,24],"imagefraction":[0.093,0.138],"size_label":"medium","criteria":"The cross has a distinct arm and shaft across several rows, smaller than the vault.","depicted_depth":"undetermined","depth_evidence":"The isolated cross has no clear overlap with another surface.","correspondence":"not_established"},
+    {"context_oid":"o4","bbox_px":[221,531,335,583],"width_px":114,"height_px":52,"occupied_rows":[29,31],"imagefraction":[0.205,0.076],"size_label":"medium","criteria":"The table has a cap and separated supports, with fewer courses than the vault.","depicted_depth":"undetermined","depth_evidence":"The table lies below the cross and above the steps. Vertical placement alone does not establish depth.","correspondence":"not_established"}
+  ]
+}

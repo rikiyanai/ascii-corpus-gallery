@@ -1,0 +1,17 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105",
+ "whole_picture":{"caption":"A wedding scene in a church interior with paired stained-glass windows and two figure-like forms below.","view":"Frontal wall with forms overlapping the lower wall and pier bases.","negative_space":"The long clear pier faces separate the densely articulated windows."},
+ "objects":[
+  {"oid":"o1","label":"church interior and figures","part_of":null,"bbox_px":[8,26,808,532],"spans":[]},
+  {"oid":"o2","label":"paired stained-glass windows","part_of":"o1","bbox_px":[178,42,712,334],"spans":[]},
+  {"oid":"o3","label":"paired pier ornaments","part_of":"o1","bbox_px":[40,62,473,157],"spans":[]},
+  {"oid":"o4","label":"left figure-like form","part_of":"o1","bbox_px":[20,260,150,510],"spans":[]},
+  {"oid":"o5","label":"right figure-like form","part_of":"o1","bbox_px":[405,255,555,495],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":3,"col0":3,"col1":10,"text":"　 ､０ｨ.　"},{"row":4,"col0":3,"col1":10,"text":" 　_)i(_"},{"row":5,"col0":3,"col1":10,"text":"（(⌒Y⌒)）"},{"row":6,"col0":3,"col1":10,"text":"｀　)Ｉi(　"}],"description":"The paired curved parentheses turn around Y. Smaller marks above and below continue the vertical ornament, leaving paper between the lobes.","skill_links":["rounded-constructions.md#L37-L40 — compare the paired turns with a framed medallion.","glyphs-materials-tone.md#L56-L65 — read the adjacent turns and protected paper."]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":3,"col0":21,"col1":35,"text":"＾ゝ《　Υ　》ノ^))_＼."},{"row":4,"col0":21,"col1":35,"text":"((｀ヾ｀7'＼__／ﾑ'γ"},{"row":5,"col0":21,"col1":35,"text":"‐=ﾔﾆT￣Tﾆｱ=-ｧ-|"}],"description":"The opposed slants meet under the upper turns. A lower horizontal band separates the crown from the angular glass divisions.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare slanted returns with the shallow horizontal band.","art-construction.md#L93-L104 — retain the window crown and frame."]},
+  {"pid":"p3","depicts":["o4","o5"],"roles":[],"spans":[{"row":14,"col0":2,"col1":10,"text":" , ‐　､　　"},{"row":15,"col0":2,"col1":10,"text":".{,､/ヽ!　"},{"row":17,"col0":2,"col1":10,"text":" ＜ヽtｧヽ､　"},{"row":14,"col0":51,"col1":59,"text":",｡o:｡｀ヽ!"},{"row":19,"col0":52,"col1":61,"text":"んo＠ﾟ*ｨいいそ"},{"row":20,"col0":55,"col1":60,"text":"＠＊八.｜"}],"description":"Sparse turns above each lower form suggest heads. The right form widens into a punctuated lower field. The left has separate slants and short strokes below its top. Precise anatomy is unclear.","skill_links":["art-construction.md#L51-L57 — read the marks with the surrounding forms.","glyphs-materials-tone.md#L62-L65 — compare joined and separated strokes."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"},{"a":"o5","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

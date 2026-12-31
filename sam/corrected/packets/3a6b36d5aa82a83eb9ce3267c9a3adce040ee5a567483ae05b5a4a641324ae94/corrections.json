@@ -1,0 +1,15 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105",
+  "queue":"batch04/queue-038",
+  "status":"pending_independent_review",
+  "queries":[
+    {"q":"q03","prompt":"face","npz_sha256":"5114f467d38b8893ddff54ec1d36583011623a8e76dbeed44c78c8f4df356386","metadata_sha256":"4d9852836d5a168b74c4072f5f74127cd436b1b10697706baf347c686f5f88c0",
+     "instances":[{"ids":[0,3],"status":"false_positive","read":"Matching paired-lobe ornaments on the piers. The central Y and curved sides repeat without eyes or a mouth."},{"ids":[1],"status":"uncertain","read":"Head-like marks above a figure in the lower right. The mask does not resolve eyes and mouth."},{"ids":[2],"status":"uncertain","read":"Short head-like marks above the left foreground figure, too sparse to identify a face."}]},
+    {"q":"q12","prompt":"circle","npz_sha256":"00aaf2e123a57dbb54f622c26ccd62244f4c38a6521ac65640ec3b54f07dcb75","metadata_sha256":"936462fe6af644f16b6fd75e88ba15fc9f7f6675234e2e9c7d87563ea7202f9a",
+     "instances":[{"ids":[0,1,2],"status":"uncertain","read":"The masks select small @ and neighboring punctuation in the figure. Their loops are visible, but a separate depicted circular object is unclear."}]},
+    {"q":"q15","prompt":"arch","npz_sha256":"fd777218fc468182e23d2d88ee93419a2436d9edb7dc6d10f37b8057b64d8a30","metadata_sha256":"b02a36b00e9492870a5f19b2642426a97c9abcc6723f502fa96f4cb53d2c8b57",
+     "instances":[{"ids":[0],"status":"valid","read":"Left glass panel has a shallow curved crown and straight sides. The mask extends below the frame."},{"ids":[1],"status":"valid","read":"Right glass panel has a shallow arched crown and straight vertical frame."}]}
+  ],
+  "mask_limit":"Paired ornaments are distinct from the lower figure. The window masks include the glass interior, and the left reaches onto lower marks.",
+  "other_queries":"All other saved queries returned no masks. This does not establish absence."
+}

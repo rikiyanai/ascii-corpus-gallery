@@ -1,0 +1,7 @@
+{
+ "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104",
+ "queue":"batch04/queue-037","status":"pending_independent_review",
+ "queries":[{"q":"q14","prompt":"building","npz_sha256":"dc967529636fac1d960813a257e53b14e9ae3ef53dd2bb90dc90e144f7276fad","metadata_sha256":"b96b24b7f76f52d79b99b7860d2c70bb6c3b8629345c80c0427eddaa11a109af","instances":[{"ids":[0],"status":"uncertain","read":"The mask follows the altar from its top to the base, including flanking posts. This is useful localization of the structure, but the caption identifies an altar and a separate building is not established."}]}],
+ "mask_limit":"The broad proposal includes paper between the posts and misses portions at the left base.",
+ "other_queries":"All other saved queries returned no masks. This does not establish absence."
+}

@@ -1,0 +1,15 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:52","native_sha256":"560a2215fe1134457ba98921f5dd8a7b753c1444b0e8df4392c36d4107397b2e",
+  "whole_picture":{"caption":"Aachen Cathedral rises behind a lower street. A rounded central roof sits between a long pitched roof and a tall pointed spire.","view":"Front and side elevations overlap.","tone":"Colon fields fill roof planes and walls within their borders.","negative_space":"Paper separates arcade openings and projecting roof planes.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"Aachen Cathedral and street","uncertain":false,"bbox_px":[8,45,712,508],"spans":[{"row":9,"col0":30,"col1":35},{"row":10,"col0":30,"col1":35},{"row":12,"col0":10,"col1":24},{"row":15,"col0":10,"col1":38}],"description":"The central dome and pitched roof have different caps. The pointed spire rises behind the lower arcade."},
+    {"oid":"o2","label":"lower arcade and doorway","uncertain":false,"bbox_px":[264,352,581,482],"spans":[{"row":20,"col0":47,"col1":73},{"row":21,"col0":42,"col1":78},{"row":24,"col0":56,"col1":86}],"description":"Short round caps turn into jambs. Narrow wall strips divide the openings."},
+    {"oid":"o3","label":"upper bridge arches","uncertain":false,"bbox_px":[444,314,465,330],"spans":[{"row":17,"col0":52,"col1":57}],"description":"Two shallow turns connect the dome area to the spire above the lower arcade."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":9,"col0":30,"col1":35},{"row":10,"col0":30,"col1":35},{"row":12,"col0":10,"col1":24},{"row":15,"col0":10,"col1":38}],"description":"γ⌒ヽ turns over {＿＿} above the dotted dome. The pitched roof to the left has a long ridge and slanted ends.","skill_links":["rounded-constructions.md#L37-L42 — compare cap and return.","glyphs-materials-tone.md#L189-L207 — retain the bounded dotted roof field."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":20,"col0":47,"col1":73},{"row":21,"col0":42,"col1":78},{"row":24,"col0":56,"col1":86}],"description":"Repeated |⌒| bays have separate wall strips. ／⌒＼ makes the wider portal cap and side returns.","skill_links":["structural-line-selection.md#L151-L159 — compare cap-to-jamb joins and paper between runs.","art-construction.md#L66-L76 — keep the paper between bays."]},
+    {"pid":"p3","depicts":["o3"],"spans":[{"row":17,"col0":52,"col1":57}],"description":"|⌒ｉ⌒ｉ forms two shallow upper bridge turns between the larger roof masses.","skill_links":["rounded-constructions.md#L37-L42 — the shallow caps turn into short sides.","glyphs-materials-tone.md#L59-L65 — the two adjacent caps form a short run."]}
+  ],
+  "source_evidence":"Reconciliation line 4564 records operator_like for index L126, profile-circle-05 and role sh-mlt05-dome-flat-base. These likes do not approve individual masks or establish a rationale.","uncertain":["Small arch masks include partial caps and adjacent wall. Exact architectural function is uncertain."],"review":{"status":"pending_independent_review"}
+}

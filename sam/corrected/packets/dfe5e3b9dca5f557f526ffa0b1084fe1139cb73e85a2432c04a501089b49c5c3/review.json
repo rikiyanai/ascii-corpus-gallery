@@ -1,0 +1,13 @@
+{
+  "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+  "piece_ids":["aahub-mlt:39813187550a6a2c814e7b4caa7fb874:488","aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65","aahub-mlt:568af59e4284a17e7ede771d09062ec1:213","aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:9"],
+  "images":[
+    {"piece_id":"aahub-mlt:39813187550a6a2c814e7b4caa7fb874:488","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-052/frames/00000.jpg","sha256":"a13d22619432f0ec7046b7aec025824e27d75b74f3aa235751cc6ec8a0bb5cb1"},
+    {"piece_id":"aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-053/frames/00000.jpg","sha256":"552123b273c60f3d6f6f38cb769490ace0ba95b3f1eda19bafcb176e2ee91fd4"},
+    {"piece_id":"aahub-mlt:568af59e4284a17e7ede771d09062ec1:213","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-054/frames/00000.jpg","sha256":"560fcca190a2c888fd5cd202a098e980abf1fe9abed8341e36c5a0b3044f77b3"},
+    {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:9","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-056/frames/00000.jpg","sha256":"885a7c1b255050ff02df20c07ba5e488a7007d854e1d9f8e345c0e7235825f09"}
+  ],
+  "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/COMPARISON.md","sha256":"66ed0797772636fc18e34d8fe6c8c8bbbbd147cc5b48b82d7e99b4a8b955f010"}},
+  "semantic_judgment":"PASS for the group comparison. Portrait and crowned figure have distinct facial arrangements, the panel interrupts the second figure, and the fish has a separate eye and gill. Selected size windows reflect local articulation. Only the panel and brim provide overlap cues.",
+  "remaining":"Source-level masks, measurements and evidence require separate approval. No same-feature scale transition or physical distance is established."
+}

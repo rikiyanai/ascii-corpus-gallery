@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source",
+ "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:107"],
+ "semantic_judgment":"PASS for representative repeated curled ornaments and stained-glass panel passages. Both face proposals follow ornaments rather than established faces; both arch proposals follow panel crowns and jambs. Native masks and source view support these scoped dispositions.",
+ "remaining":"The passages sample the repeated scene rather than exhaustively describe it. An operator selection does not establish a rationale or approve model masks; no scale sequence or facial anatomy is established.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:107","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-040/frames/00000.jpg","sha256":"c572787098fea07c39c4c6b5727e7b3adf8731431b3f8e6744193f2011140472"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-107/revision02/annotation.json","sha256":"01907ef44290d5c1d37dd938e186b399ae2a1be8a6759bb390e14cd47fcbcc35"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-107/sam-corrections.json","sha256":"05757bb08cd38c200e607a2cc534999574133a4b839b6339202492ded728aeed"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-107/revision02/boxed-full.png","sha256":"8a4ddd1675666143ccd357ddda2832335170fa7c891a60110e49fe96fc40a560"}
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:106"],
+  "semantic_judgment":"PASS for sampled paired ornaments, window crowns and seating, per-instance face and arch mask decisions, and bounded size and depth observations.",
+  "remaining":"Passages are representative, not exhaustive. Depth and same-object scale correspondence remain undetermined; operator crop 04 does not uniquely identify this variant or approve masks.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:106","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-039/frames/00000.jpg","sha256":"c47837013fdeb38a79c509ade4223a408c3eb11ef4543c233ea06c4a86cfac47"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-106/revision02/canonical.json","sha256":"40a4c2aec4379c3c18ffc6104b36174c88c69f8c25222e7f744e1a5a1a5b676e"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-106/sam-corrections.json","sha256":"532c56cb974d607d6493174274418e07521a4a99c7c8f8b8529f439d369d0cbb"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-106/size-revision03/size-labels.json","sha256":"682c47bf77d24d3a5ae9ffe042369e149f8aaf1911d0b00231b68f21d158ea70"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-106/revision02/source-evidence.json","sha256":"0609e830d7c608f3a382988069e0a19cfe06357e73d3f6d0b2d93ed0f088e995"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-106/revision02/canonical-boxed.png","sha256":"5d2da66c19cad218aca7e8105b47a57b489fe002db93d34cdbe43a8dc818b52b"}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:107",
+  "native_sha256":"fa485190164a337adf3a50b180f6dd38f730332513f37bdb3621c5f087e90f67",
+  "whole_picture":{"caption":"Two repeated stained glass panels stand between slender posts and small curled ornaments.","view":"Frontal repeated pair.","tone":"Open line work without a filled field.","negative_space":"The open posts separate the densely marked glass panels.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"curled ornaments","uncertain":false,"bbox_px":[43,65,473,157],"spans":[{"row":3,"col0":5,"col1":9},{"row":4,"col0":4,"col1":10},{"row":5,"col0":3,"col1":11},{"row":6,"col0":3,"col1":10},{"row":7,"col0":4,"col1":10}],"description":"Paired curling strokes and a low diamond repeat between the upright posts."},
+    {"oid":"o2","label":"stained glass panels","uncertain":false,"bbox_px":[177,42,700,334],"spans":[{"row":2,"col0":18,"col1":35},{"row":3,"col0":20,"col1":36},{"row":4,"col0":19,"col1":39},{"row":10,"col0":18,"col1":35},{"row":18,"col0":16,"col1":35}],"description":"Rounded upper caps meet double jambs. Angular and curved pieces cross the interior."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":3,"col0":5,"col1":9},{"row":4,"col0":4,"col1":10},{"row":5,"col0":3,"col1":11},{"row":6,"col0":3,"col1":10},{"row":7,"col0":4,"col1":10}],"description":"The small round top, paired curls and lower angled return make an ornament. The same construction repeats to the right.","skill_links":["rounded-constructions.md#L37-L42 — compare the paired cap and return.","art-construction.md#L66-L76 — preserve the space between ornament and post."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":2,"col0":18,"col1":35},{"row":3,"col0":20,"col1":36},{"row":4,"col0":19,"col1":39},{"row":10,"col0":18,"col1":35},{"row":18,"col0":16,"col1":35}],"description":"The cap rises over closely spaced uprights. Slanted internal divisions and the low horizontal return bound the glass.","skill_links":["structural-line-selection.md#L151-L159 — distinguish the rim joins from internal divisions.","glyphs-materials-tone.md#L74-L81 — compare the stepped turns across rows."]}
+  ],
+  "source_evidence":"Reconciliation line 4577 records operator_selection for index L212, L350 and role sa-church107-paired-lobes. Selection does not establish a rationale or approve a SAM mask.",
+  "uncertain":["The curled ornament has no established facial anatomy."],
+  "review":{"status":"pending_independent_review"}
+}

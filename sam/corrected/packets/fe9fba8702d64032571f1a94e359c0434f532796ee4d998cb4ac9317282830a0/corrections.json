@@ -1,0 +1,13 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:101",
+  "queue":"batch04/queue-036",
+  "status":"pending_independent_review",
+  "queries":[{"q":"q15","prompt":"arch","npz_sha256":"d9b9c844ae8520a252dc9c9d7edb89e605620b2497b3061c81dd5e57d0812cd9","metadata_sha256":"a6934dc3344809229dd925c97fb9723ccc6011045879a152bf307aea4895bc56",
+    "instances":[
+      {"ids":[0],"status":"valid","read":"Right outer rib descends in a broad curve to its support. This mask covers one side of the arch."},
+      {"ids":[1],"status":"valid","read":"Central pointed arch with opposed sides meeting at the crown and descending toward the piers."},
+      {"ids":[2],"status":"valid","read":"Left outer rib curves toward its support. The upper end is separated from the central crown."}
+    ]}],
+  "mask_limit":"The outer selections cover individual rib sides. The middle selection follows both sides of the pointed arch.",
+  "other_queries":"All other saved queries returned no masks. This does not establish absence."
+}

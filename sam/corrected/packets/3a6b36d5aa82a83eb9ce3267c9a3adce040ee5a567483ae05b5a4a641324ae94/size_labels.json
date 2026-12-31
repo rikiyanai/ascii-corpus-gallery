@@ -1,0 +1,10 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105",
+  "source_sha256":"095cd73708cfa118bbf446df8dbff3901d2fe0cc4c38e8d5ff72e0353200962b",
+  "measurement_method":"Native PNG ink below grayscale 180 in manually selected windows. Bounds exclude right and bottom. Fractions use 816 by 556 pixels and rows use 8 px padding and 18 px bands.",
+  "measurements":[
+    {"context_oid":"o2","bbox_px":[559,42,711,334],"width_px":152,"height_px":292,"occupied_rows":[1,18],"imagefraction":[0.186,0.525],"size_label":"large","criteria":"The selected right panel has a crown, full sides and many angular glass divisions.","depicted_depth":"background","depth_evidence":"The panel lies in the wall behind the lower figures.","correspondence":"not_established"},
+    {"context_oid":"o3","bbox_px":[413,66,473,157],"width_px":60,"height_px":91,"occupied_rows":[3,8],"imagefraction":[0.074,0.164],"size_label":"medium","criteria":"The selected right ornament has paired lobes and small marks above and below, fewer divisions than the glass.","depicted_depth":"background","depth_evidence":"It sits on the pier face beside the window, above the overlapping figure.","correspondence":"not_established"},
+    {"context_oid":"o5","bbox_px":[431,261,494,356],"width_px":63,"height_px":95,"occupied_rows":[14,19],"imagefraction":[0.077,0.171],"size_label":"medium","criteria":"The selected upper part of the right figure has several short turns, with little facial detail. The measurement excludes its lower field.","depicted_depth":"foreground","depth_evidence":"The form overlaps the lower wall and the base of the pier.","correspondence":"not_established"}
+  ]
+}

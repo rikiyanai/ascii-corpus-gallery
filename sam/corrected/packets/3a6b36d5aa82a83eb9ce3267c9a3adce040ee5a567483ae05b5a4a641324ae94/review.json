@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105"],
+ "semantic_judgment":"PASS for representative windows, pier ornaments, and two figure-like forms with narrowed figure spans, plus the bounded size/depth comparisons and individual mask dispositions. Face identity remains uncertain for sparse lower marks and the paired pier ornaments are false face proposals.",
+ "remaining":"The selected spans are representative, not exhaustive. Exact anatomy and correspondence are unresolved; the shared operator crop does not uniquely identify this variant or approve a model mask.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-038/frames/00000.jpg","sha256":"6ffd1e207e37552be8bbced2b6dd1cabe59021f5d3cff60e5c1e7e4430e0f5cb"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-105/revision03/canonical.json","sha256":"66b0a2d5d0cffd4203ca1b0523c00749b1e728b0a1f2b156a1f8e3156f1a6a8c"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-105/sam-corrections.json","sha256":"1640d667aa045cd3b15c4679e71675b7c4f790348c1766580602236735d6feae"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-105/revision02/size-labels.json","sha256":"81682dd9c685cdfc916b2808c03bb0fe1d1e4cc631bb4e5c0f43527e71484d13"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-105/revision03/source-evidence.json","sha256":"2ded2cbe32a52fb61c8c5c162deab22493b99326b02a6313dd98eaabcbea4057"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/2f0353dc-105/revision03/canonical-boxed.png","sha256":"0bd5d2a6b1bbd96fb29d9500f2bd36ab5cef5691152175a0047f4e59283c8ee6"}
+ }
+}

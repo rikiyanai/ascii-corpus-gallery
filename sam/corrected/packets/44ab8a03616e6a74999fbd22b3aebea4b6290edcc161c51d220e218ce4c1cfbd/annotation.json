@@ -1,0 +1,18 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:106",
+  "whole_picture":{"caption":"Church interior with paired stained-glass windows and decorated piers. The caption specifies no people.","view":"Frontal wall with low seating at right.","negative_space":"The broad unmarked lower wall contrasts with the divided glass and pier ornaments."},
+  "objects":[
+    {"oid":"o1","label":"church interior","part_of":null,"bbox_px":[8,26,808,532],"spans":[]},
+    {"oid":"o2","label":"paired stained-glass windows","part_of":"o1","bbox_px":[178,42,712,334],"spans":[]},
+    {"oid":"o3","label":"paired pier ornaments","part_of":"o1","bbox_px":[40,62,473,157],"spans":[]},
+    {"oid":"o4","label":"pier and base","part_of":"o1","bbox_px":[395,42,490,431],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":3,"col0":3,"col1":10,"text":"　 ､０ｨ.　"},{"row":4,"col0":3,"col1":10,"text":" 　_)i(_"},{"row":5,"col0":3,"col1":10,"text":"（(⌒Y⌒)）"},{"row":6,"col0":3,"col1":10,"text":"｀　)Ｉi(　"}],"description":"Curved parentheses meet around Y. Short marks above and below link the ornament vertically, with paper between the lobes.","skill_links":["rounded-constructions.md#L37-L40 — compare paired turns and the framed medallion.","glyphs-materials-tone.md#L56-L65 — read adjacent turns and protected paper."]},
+    {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":3,"col0":21,"col1":35,"text":"＾ゝ《　Υ　》ノ^))_＼."},{"row":4,"col0":21,"col1":35,"text":"((｀ヾ｀7'＼__／ﾑ'γ"},{"row":5,"col0":21,"col1":35,"text":"‐=ﾔﾆT￣Tﾆｱ=-ｧ-|"}],"description":"Opposed slants meet below the upper turns. The horizontal band separates the crown from angular glass divisions.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare slanted returns and the shallow horizontal band.","art-construction.md#L93-L104 — retain the window crown and frame."]},
+    {"pid":"p3","depicts":["o1"],"roles":[],"spans":[{"row":19,"col0":54,"col1":61,"text":"＿＿_　　　　"},{"row":20,"col0":54,"col1":61,"text":"l「￣ ! 　"}],"description":"The short top strokes turn down at the seating. The clear wall above separates the low seating from the glass.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the join across neighboring rows."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

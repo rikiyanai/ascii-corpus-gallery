@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:52"],
+ "semantic_judgment":"PASS for representative cathedral roof, lower arcade and newly separate upper bridge turns. The q15 id12 mask is now associated with the upper bridge rather than the lower arcade; other per-instance decisions remain bounded by the observed partial masks.",
+ "remaining":"The passages are representative rather than exhaustive. Small arches include partial caps and neighboring wall; their architectural function is uncertain. Profile likes do not approve individual masks or establish a rationale.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:52","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-030/frames/00000.jpg","sha256":"de5b6059156d1ad6d61bc004a0648759489c34f943286d260b639f79a91f85ad"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-52/revision03/annotation.json","sha256":"45f68e40585fa48ab395359f41cc7bb8cd507d19a502d71023353b64f0f3efcc"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-52/revision03/sam-corrections.json","sha256":"f3e02b42d75679498f1be8101b7ea76c655f009fdcd027e84c198d7a6ee4da1e"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-52/revision03/boxed.png","sha256":"dc470a3374b71c033d2ed372e83a0743948a9a8600665fd0497309751ca7e5f9"}
+ }
+}

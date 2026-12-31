@@ -1,0 +1,16 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104",
+  "whole_picture":{"caption":"An altar with a stepped architectural top and a broad decorated base.","view":"Frontal and approximately symmetric.","negative_space":"Clear panels between the uprights keep the central decorated inset distinct."},
+  "objects":[
+    {"oid":"o1","label":"altar","part_of":null,"bbox_px":[108,30,499,387],"spans":[]},
+    {"oid":"o2","label":"upper tier","part_of":"o1","bbox_px":[179,30,427,246],"spans":[]},
+    {"oid":"o3","label":"central lower inset","part_of":"o1","bbox_px":[253,278,358,371],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":7,"col0":30,"col1":46,"text":"!　　 |　 　 ._i i_."},{"row":8,"col0":30,"col1":46,"text":"／￣＼..:　i乂i　::..／"}],"description":"A peaked course meets the short paired uprights. Crossing strokes sit below it, with dotted wall on either side.","skill_links":["glyphs-materials-tone.md#L56-L65 — compare the join across adjacent rows.","art-construction.md#L51-L57 — distinguish the supporting course from its ornament."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":15,"col0":30,"col1":39,"text":"|￣＞―＜￣| |"},{"row":16,"col0":30,"col1":39,"text":"|／≧三≦＼| |"},{"row":17,"col0":30,"col1":41,"text":"||≧≦ .≧≦|| "},{"row":18,"col0":30,"col1":39,"text":"|＼≧三≦／| |"},{"row":19,"col0":30,"col1":39,"text":"|＿＞―＜＿| |"}],"description":"Opposed pointed ends frame the inset. Slants and repeated ≧≦ turns fill the middle between straight sides.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare connected and separated strokes.","art-construction.md#L93-L104 — retain the inset frame and internal junctions."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}
