@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:328"],
+ "semantic_judgment":"PASS for the one-row dash run and false face proposal. The corrected audit records the nearly full-frame 1,864-pixel background-heavy mask and binds the actual q03 metadata.",
+ "remaining":"The marks do not establish a face or scale sequence. The construction-reference selection does not approve masks; the separate eight-query run is silent.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:328","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-095/source.png","sha256":"d45a780dbe4cb2a1d2ec7f63d22a19b5f719a5b3a59c43331ada2b96dec848f9"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-328/revision02/annotation.json","sha256":"e046f4c0017d206f350a3a1d0a8ec0a485f47d2a2e8a2eee46abab652e87448c"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-328/revision03/sam-corrections.json","sha256":"688ca9b9406873732a6bc2a559bc9464d3d6b2106247b538cc420649a7a50278"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-328/revision02/source-evidence.json","sha256":"7556daf3f139e4a67a7da29e5236af6d2357ee1482af5ed3918af6a7413df0de"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-328/revision02/boxed.png","sha256":"11b8ca9c5403ec3c86018f02e69ccaeea6bdb1e0476248e476461b720c5048fd"}
+ }
+}

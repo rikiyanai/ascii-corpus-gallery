@@ -12719,6 +12719,163 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:328"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the one-row dash run and false face proposal. The corrected audit records the nearly full-frame 1,864-pixel background-heavy mask and binds the actual q03 metadata.",
+      "remaining": "The marks do not establish a face or scale sequence. The construction-reference selection does not approve masks; the separate eight-query run is silent.",
+      "links": {
+        "review": "packets/96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393/review.json",
+        "annotation": "packets/96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393/annotation.json",
+        "corrections": "packets/96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393/corrections.json",
+        "evidence": "packets/96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393/evidence.json",
+        "view": "packets/96096f5759de7a8d63cd0df8e2bd0ec7bd467d745fd69ba517ba5fc331d5b393/view.png"
+      },
+      "source_commit": "d8b4713f9fa1136a88ab902f41b46f0c214bdfaa",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "e046f4c0017d206f350a3a1d0a8ec0a485f47d2a2e8a2eee46abab652e87448c",
+        "corrections": "688ca9b9406873732a6bc2a559bc9464d3d6b2106247b538cc420649a7a50278",
+        "evidence": "7556daf3f139e4a67a7da29e5236af6d2357ee1482af5ed3918af6a7413df0de",
+        "view": "11b8ca9c5403ec3c86018f02e69ccaeea6bdb1e0476248e476461b720c5048fd"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:328",
+          "label": "aa[328]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/09386e1b6763cbc5f5c102485cc21faf.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.0,
+                    0.0,
+                    0.9830508232116699,
+                    0.9705882668495178
+                  ],
+                  "score": 0.17219078540802002,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-095/source.png",
+              "overlay": "batch04/queue-095/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-095/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:69"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two small three-row glyph groups and their shared lower turns, with bounded footprints. Fourteen saved queries contain no detections; the groups are visible in the original rows.",
+      "remaining": "No anatomical identity, scene depth or same-object scale sequence is established. The construction-reference selection does not approve model masks.",
+      "links": {
+        "review": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/review.json",
+        "annotation": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/annotation.json",
+        "corrections": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/corrections.json",
+        "size_labels": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/size_labels.json",
+        "evidence": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/evidence.json",
+        "view": "packets/90fb54509654b6538a727d0cf30932d311dfbdee617bb03d18396ce53147aaba/view.png"
+      },
+      "source_commit": "99eea14a929a83e7d44acb2af5177ee7afc2aa86",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "5c632e8c00834499d7fb3a7a62841c4efff3a8aba3487fddb8e3d91bc09b1659",
+        "corrections": "757d76baf141c65c06b9c3da12c679c299f7f092a3bf41eb8af3967056bbb481",
+        "size_labels": "a358bbe85e860e823bfa5b541249299c0692267be1e9a3bbd06dc0c8b33831d5",
+        "evidence": "3bdcb47e9eb78d833be6741280be697ee84a65054db5bf6c11bef020b97180be",
+        "view": "288bc38910aac7f1247a0e3ffd9d8d666339da715f6a383d0003f9b074cb378c"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:69",
+          "label": "aa[69]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/91f421d3386fea28ae50e69e17edc3c4.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:46"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative smoke, diagonal cigarette and ashtray passages. Revised spans include the near cigarette tip and both rim runs; two decoded face proposals follow smoke curls rather than facial arrangements.",
+      "remaining": "The overlapping cigarette is foreground relative to the near rim; wider scene depth and same-object scale correspondence remain undetermined. The cloud-scan study is not human mask approval.",
+      "links": {
+        "review": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/review.json",
+        "annotation": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/annotation.json",
+        "corrections": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/corrections.json",
+        "size_labels": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/size_labels.json",
+        "evidence": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/evidence.json",
+        "view": "packets/dc7b4702f754754fc51f6c9b3eb3c17abae35f9018760491de31405b9746d490/view.png"
+      },
+      "source_commit": "cd261e5e562e6a15915a40141e1052495c6ff045",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "cf371cfd681cf325de3d03c86f5e4b3b3cf9bb1debe7f7ea61d52e38d599ee99",
+        "corrections": "e36e9b7d18b6c75e0cc98cd2ad325a0f2730f7e5f4788fa1cb1d12d97e0d9c45",
+        "size_labels": "cf6d486c58295b5b794332dc693d76c4f6f53a3ad3b3505fb15a90bc61a11aa8",
+        "evidence": "824792a6920401fdf054846330001f1366e259cd6f8dee24318d8b6af2e58e69",
+        "view": "72b42b77ed8ae568e6479c6123e59dd88ba51c6f34559f69b7606e385610f568"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:46",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/小道具/娯楽系/煙草",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/bcec293510a9e35f5280c7188f61e2e0.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.29185521602630615,
+                    0.0446428582072258,
+                    0.24434390664100647,
+                    0.3526785969734192
+                  ],
+                  "score": 0.3109017610549927,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6855204105377197,
+                    0.1160714328289032,
+                    0.14479638636112213,
+                    0.1316964328289032
+                  ],
+                  "score": 0.1956009417772293,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-075/source.png",
+              "overlay": "batch04/queue-075/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-075/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

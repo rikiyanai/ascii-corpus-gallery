@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:69",
+ "whole_picture":{"caption":"Two three-row glyph groups with similar lower turns.","view":"The groups sit side by side.","negative_space":"A clear gap separates the two sets of marks."},
+ "objects":[{"oid":"o1","label":"paired groups","part_of":null,"bbox_px":[150,8,255,62],"spans":[]},{"oid":"o2","label":"left group","part_of":"o1","bbox_px":[150,8,195,62],"spans":[]},{"oid":"o3","label":"right group","part_of":"o1","bbox_px":[220,8,255,62],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":13,"col1":17,"text":"抖=ミx"},{"row":1,"col0":17,"col1":20,"text":"Viﾊ"},{"row":2,"col0":16,"col1":19,"text":"｀¨´"}],"description":"The dense upper marks narrow into a V and side turn. Three small accents return below them.","skill_links":["art-construction.md#L51-L57 — compare the cooperating rows."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":20,"col1":24,"text":".ｨぅ㍉"},{"row":1,"col0":24,"col1":27,"text":"Viﾊ"},{"row":2,"col0":24,"col1":27,"text":"｀¨´"}],"description":"A different upper run shares the left group's V and lower accents.","skill_links":["sparse-line-rules.md#L29-L43 — follow the turn across adjacent rows."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

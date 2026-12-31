@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:46"],
+ "semantic_judgment":"PASS for representative smoke, diagonal cigarette and ashtray passages. Revised spans include the near cigarette tip and both rim runs; two decoded face proposals follow smoke curls rather than facial arrangements.",
+ "remaining":"The overlapping cigarette is foreground relative to the near rim; wider scene depth and same-object scale correspondence remain undetermined. The cloud-scan study is not human mask approval.",
+ "images":[{"piece_id":"aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:46","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-075/frames/00000.jpg","sha256":"52edb3ea495e45eedf7b3de1aca8be26469025aa6470c0abf9f8d12d6251c23e"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/a3d73b49-46/revision02/canonical.json","sha256":"cf371cfd681cf325de3d03c86f5e4b3b3cf9bb1debe7f7ea61d52e38d599ee99"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/a3d73b49-46/sam-corrections.json","sha256":"e36e9b7d18b6c75e0cc98cd2ad325a0f2730f7e5f4788fa1cb1d12d97e0d9c45"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/a3d73b49-46/size-labels.json","sha256":"cf6d486c58295b5b794332dc693d76c4f6f53a3ad3b3505fb15a90bc61a11aa8"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/a3d73b49-46/revision02/source-evidence.json","sha256":"824792a6920401fdf054846330001f1366e259cd6f8dee24318d8b6af2e58e69"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/a3d73b49-46/revision02/canonical-boxed.png","sha256":"72b42b77ed8ae568e6479c6123e59dd88ba51c6f34559f69b7606e385610f568"}
+ }
+}
