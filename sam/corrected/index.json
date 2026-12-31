@@ -16381,6 +16381,670 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS only for the first-frame visible boxed forms and query audit. The saved PNG is pixel-identical to this excluded GIF's first frame and to the sparse witness's first frame; both query runs contain no instances.",
+      "remaining": "The coalesced GIF is excluded as a witness in the skill; the original rejecting message was not recovered. This first-frame review does not rehabilitate the sequence, establish its later behavior, or approve it as a target.",
+      "links": {
+        "review": "packets/49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69/review.json",
+        "annotation": "packets/49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69/annotation.json",
+        "corrections": "packets/49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69/corrections.json",
+        "evidence": "packets/49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69/evidence.json",
+        "view": "packets/49dd23198f1a2eb01ae33e44ea8c14a820593981278f715f68450612fc1fcc69/view.png"
+      },
+      "source_commit": "64bc5e9a7df55fd74fbbfa588695db2a1ad03fb3",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "388e8ac4e5d1d26c7c4019ac22e624abf85190ac7288e7b3a3b959cf93b673c7",
+        "corrections": "c3e251c4107a1ea8f641ea2b0ed10f3d5e31794443ea5c3f1a5e0130be5210c3",
+        "evidence": "138b035414eb4c487d64e08bbd4f376614b67bd15551e936b143e0913d602af2",
+        "view": "ad07a7d4aefa6e7f68a5f10e6dab3ba6f0f5252f0c92b26ce81f55ed7ff035fc"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/6623d25cff882c15590d61edbcd878c7.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-sparse"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for first-frame boxed pointed windows and lower altar front. Source PNG is pixel-identical to the sparse red-box GIF first frame; both saved query runs have no detections.",
+      "remaining": "Operator confirmation covers the annotated interior walkthrough as a scale witness, not strict nesting, renderer implementation, runtime motion or FPS. This review assesses the single saved frame.",
+      "links": {
+        "review": "packets/ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9/review.json",
+        "annotation": "packets/ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9/annotation.json",
+        "corrections": "packets/ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9/corrections.json",
+        "evidence": "packets/ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9/evidence.json",
+        "view": "packets/ff30e9a5e965ca0cfccedfb8b8a79eefb5e762b330a7b23da2237dec4eb36bd9/view.png"
+      },
+      "source_commit": "eedb868e20337a5f9ad7980df2b579044202a7f5",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "705492f041c010928f45b2743442efc6e2435b14cf0ae6c3a8160e8302fac6c7",
+        "corrections": "0072406522b6f6a8464d69026d38d0e703f9e40a1f5f6cfc6d8395a0e6f58242",
+        "evidence": "210cac080c56ecc4b66c7ff31e1648a5703b93216f8157820faf6d7329647349",
+        "view": "9afa8ecb201a350b80150cf191db08e5f71908719a4ece9a5def6e016e72cfa4"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse",
+          "label": "church-interior-sparse-red-box.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4ede95b4d3a4c1f2d43ebbba8d0fbf4d.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for first-frame boxed sanctuary windows and lower altar front. The saved PNG matches the sparse red-box GIF first frame and the separate sparse and excluded-coalesced first frames; both saved query runs are empty.",
+      "remaining": "The sparse walkthrough is a documented witness, but a single frame does not demonstrate its temporal refinement, strict nesting or runtime acceptance. The coalesced sequence remains excluded despite its identical first frame.",
+      "links": {
+        "review": "packets/0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a/review.json",
+        "annotation": "packets/0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a/annotation.json",
+        "corrections": "packets/0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a/corrections.json",
+        "evidence": "packets/0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a/evidence.json",
+        "view": "packets/0cdbf7e28c91a2a25ea981ab07bb6fae07a5aacf2e575357e9d29b06ffd8713a/view.png"
+      },
+      "source_commit": "df1b4d7c0981fb92b79e255fb55be58cc8f8265c",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "fad9c7445b4b5f8f888162398ee72b51775f7e981ffc83ab97518ebd885e1ce0",
+        "corrections": "b87dee4c2f464fbc446ff5c9e1ccc1dfac93965d243a67c6726921af6bdd3bac",
+        "evidence": "32841a56a7c345707d00bb1235f40d6796121b2b47f33358e2d1eb2b19cb31d5",
+        "view": "424183e44422818f750fd85bbc26a6a0bdf237901d1bf200d4ca5ea02c3a5a98"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4aea95666ee1ea73c3863932ef375c01.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60",
+      "kind": "source",
+      "piece_ids": [
+        "authored:hand-authored-targets-20261029/fog"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the first-frame dense left, sparse right and back-wall tone fields. The source PNG equals the authored target's rendered frame 000; both saved query runs contain no instances.",
+      "remaining": "The skill cites this as a fog tone target; this review establishes neither operator acceptance nor runtime motion or FPS. Only the selected still is assessed.",
+      "links": {
+        "review": "packets/1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60/review.json",
+        "annotation": "packets/1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60/annotation.json",
+        "corrections": "packets/1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60/corrections.json",
+        "evidence": "packets/1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60/evidence.json",
+        "view": "packets/1951883358b139652381f60e894ee340ace05adda5d5c8025e68ede09ba19b60/view.png"
+      },
+      "source_commit": "2c4931d8a9fd9bf20e82f1e058c866420209fe93",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "1117bea1cbd27b633cdd31958bad9f8bb6396f1c9509bc4ddcb2eaa9d1c326d3",
+        "corrections": "9b94ecb21c2eb56c8751cd78ccdb0dd064119fbda3a00b678ce1ca69dc12cb0f",
+        "evidence": "e5e5dcf68585341b3bcc2283182b3661d5fb223c4b6ac9f1a759750ad3897a3e",
+        "view": "a98d37d878156ab4e5f498a3895943eee238bdefd7e810249e60e9135684d869"
+      },
+      "sources": [
+        {
+          "id": "authored:hand-authored-targets-20261029/fog",
+          "label": "targets.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5ff272bf9e47f630f29ea7e24389c495.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "83bdec682995b84535ef68ad76b03c4d58d2c366707ede90e29b795dfdc101a6",
+      "kind": "group",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-sparse",
+        "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f",
+        "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box",
+        "authored:hand-authored-targets-20261029/fog"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for bounded empty face and circle query comparisons and exact selected artifact bindings. The three sparse source identities share an identical first-frame PNG; fog is a different target frame.",
+      "remaining": "The coalesced sequence remains excluded despite its matching first frame. The approved interior walkthrough is a scale witness, but these stills do not establish temporal behavior, runtime acceptance or a same-feature transition.",
+      "links": {
+        "review": "packets/83bdec682995b84535ef68ad76b03c4d58d2c366707ede90e29b795dfdc101a6/review.json",
+        "group_report": "packets/83bdec682995b84535ef68ad76b03c4d58d2c366707ede90e29b795dfdc101a6/group_report.md"
+      },
+      "source_commit": "18bb6a6e70821563e4273c5b9944b29f5db8908d",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "6c6591592d78151d85b26b0df05e8559f081af7a72dba376cbf917adde4af058"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse",
+          "label": "church-interior-sparse-red-box.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4ede95b4d3a4c1f2d43ebbba8d0fbf4d.png",
+          "results": []
+        },
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/6623d25cff882c15590d61edbcd878c7.png",
+          "results": []
+        },
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-sparse-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4aea95666ee1ea73c3863932ef375c01.png",
+          "results": []
+        },
+        {
+          "id": "authored:hand-authored-targets-20261029/fog",
+          "label": "targets.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5ff272bf9e47f630f29ea7e24389c495.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "49896c0a92727e6a09d97b0465064fb8f70c18cb60899a33788ae19cd4b6e36a",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The statue interrupts the wall, the palm interrupts the water, and the sun and crown have different local footprints. The sun has no measured physical distance. The statue mask includes more than cloth and the eye fragment remains uncertain.",
+      "remaining": "Source-level decisions remain separate. Different features do not establish a same-feature size transition.",
+      "links": {
+        "review": "packets/49896c0a92727e6a09d97b0465064fb8f70c18cb60899a33788ae19cd4b6e36a/review.json",
+        "group_report": "packets/49896c0a92727e6a09d97b0465064fb8f70c18cb60899a33788ae19cd4b6e36a/group_report.md"
+      },
+      "source_commit": "bfe36f1888a5a5aa173bc637b973b2679097988c",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "15983fd481d0c6ea6cbbae2eb92038038cb9619cb6a6327eadc7d06b82c40ba1"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+          "label": "宗教施設（教会・その他） #119",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/2c880f6c3b6fff360830988d97b9abbb.png",
+          "results": [
+            {
+              "prompt": "person",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.22604791820049286,
+                    0.04430379718542099,
+                    0.5284431576728821,
+                    0.9227848052978516
+                  ],
+                  "score": 0.2829131484031677,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q02-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q02-t0.15.json"
+            },
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.386227548122406,
+                    0.0569620244204998,
+                    0.07335329800844193,
+                    0.08734177052974701
+                  ],
+                  "score": 0.7264957427978516,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q03-t0.15.json"
+            },
+            {
+              "prompt": "statue",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.19910180568695068,
+                    0.04430379718542099,
+                    0.5568862557411194,
+                    0.9265822768211365
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q17-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q17-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.423652708530426,
+                    0.08734177052974701,
+                    0.008982036262750626,
+                    0.0025316455867141485
+                  ],
+                  "score": 0.1647634506225586,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q00-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q00-t0.15.json"
+            },
+            {
+              "prompt": "hair",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.36826348304748535,
+                    0.03670886158943176,
+                    0.18263474106788635,
+                    0.149367094039917
+                  ],
+                  "score": 0.20743033289909363,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q13-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q13-t0.15.json"
+            },
+            {
+              "prompt": "wing",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7754491567611694,
+                    0.149367094039917,
+                    0.208083838224411,
+                    0.2240506410598755
+                  ],
+                  "score": 0.22541603446006775,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q28-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q28-t0.15.json"
+            },
+            {
+              "prompt": "draped cloth",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.26047906279563904,
+                    0.04683544486761093,
+                    0.4940119981765747,
+                    0.9151898622512817
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q53-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q53-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+          "label": "R #2",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/79b0df43b30b110edfb943319a45c100.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.3815789520740509,
+                    0.030000001192092896,
+                    0.05263157933950424
+                  ],
+                  "score": 0.21712538599967957,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.32236841320991516,
+                    0.028333334252238274,
+                    0.05263157933950424
+                  ],
+                  "score": 0.23582090437412262,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q03-t0.15.json"
+            },
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.03333333507180214,
+                    0.02631578966975212,
+                    0.17000000178813934,
+                    0.21710526943206787
+                  ],
+                  "score": 0.1640816330909729,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q06-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5483333468437195,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5416666865348816,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.40166667103767395,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.445000022649765,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8366667032241821,
+                    0.5986841917037964,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6183333396911621,
+                    0.4802631735801697,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8250000476837158,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6116666793823242,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7266666889190674,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.84333336353302,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3866666853427887,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6483333706855774,
+                    0.6546052694320679,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7333333492279053,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.9183333516120911,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6213017702102661,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6800000071525574,
+                    0.7105263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 14,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7516666650772095,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 15,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3",
+          "label": "R #3",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7fc72dd12205e3bb25f7254bd8a7f6a6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7159090638160706,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.15231788158416748,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7795454263687134,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.16747967898845673,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7363635897636414,
+                    0.13235294818878174,
+                    0.029545454308390617,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8012422323226929,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-194/source.png",
+              "overlay": "batch06/queue-194/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-194/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4",
+          "label": "R #4",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/ac7481bd6e82b1f994c00cab616c88e6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.554858922958374,
+                    0.7213114500045776,
+                    0.05329153314232826,
+                    0.055737704038619995
+                  ],
+                  "score": 0.15441784262657166,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-195/source.png",
+              "overlay": "batch06/queue-195/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-195/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

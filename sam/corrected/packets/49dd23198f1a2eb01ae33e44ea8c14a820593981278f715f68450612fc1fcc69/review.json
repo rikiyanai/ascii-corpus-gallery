@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f"],
+ "semantic_judgment":"PASS only for the first-frame visible boxed forms and query audit. The saved PNG is pixel-identical to this excluded GIF's first frame and to the sparse witness's first frame; both query runs contain no instances.",
+ "remaining":"The coalesced GIF is excluded as a witness in the skill; the original rejecting message was not recovered. This first-frame review does not rehabilitate the sequence, establish its later behavior, or approve it as a target.",
+ "images":[{"piece_id":"authored:church-glyph-expansion-20261023/church-interior-sparse-REJECTED-coalesced-151f","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-132/source.png","sha256":"5d0ddc2076c99955c6f10d0fcc3230a2f5538e6f9b5af4d6a1c75328eb17e575"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-96f417d565dc44d6/church-interior-sparse-REJECTED-coalesced-151f/annotation.json","sha256":"388e8ac4e5d1d26c7c4019ac22e624abf85190ac7288e7b3a3b959cf93b673c7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-96f417d565dc44d6/church-interior-sparse-REJECTED-coalesced-151f/sam-corrections.json","sha256":"c3e251c4107a1ea8f641ea2b0ed10f3d5e31794443ea5c3f1a5e0130be5210c3"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-96f417d565dc44d6/church-interior-sparse-REJECTED-coalesced-151f/source-evidence.json","sha256":"138b035414eb4c487d64e08bbd4f376614b67bd15551e936b143e0913d602af2"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-96f417d565dc44d6/church-interior-sparse-REJECTED-coalesced-151f/boxed-full.png","sha256":"ad07a7d4aefa6e7f68a5f10e6dab3ba6f0f5252f0c92b26ce81f55ed7ff035fc"}
+ }
+}
