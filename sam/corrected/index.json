@@ -12227,6 +12227,307 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:323"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the one-row isolated glyph run. Both saved query sets contain 14 and 8 empty results; the source itself shows the small horizontal run.",
+      "remaining": "No depicted subject or scale sequence is established. The construction-reference selection is not model-mask approval.",
+      "links": {
+        "review": "packets/f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b/review.json",
+        "annotation": "packets/f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b/annotation.json",
+        "corrections": "packets/f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b/corrections.json",
+        "evidence": "packets/f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b/evidence.json",
+        "view": "packets/f7ddf784aade1b61c694650ebe74be02ccbbf1ef5583933856b1425c7f16d40b/view.png"
+      },
+      "source_commit": "99bb666a61d35f312957c016c0cecb5721feddc2",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "98f7852f08ae2294c046bcd6f3904976f10a70d97842377c23b5ca4494337e3f",
+        "corrections": "5c7cf6170c17639e0a7f28d4b5012f48f80c28f726178f9dce7b06b35019220b",
+        "evidence": "ac7eb07f67e3b45df8e5b59cfef96fed440c03e8e74d02465513c7321cde2504",
+        "view": "944e9b62ee03513b2cc2a4d968e416be3a487fb8826094d88371541ba1f1725a"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:323",
+          "label": "aa[323]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/1fb820fb56c1ac5e169533c273d5210c.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:324"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the isolated two-row strokes and false face proposal. The corrected audit records that the Boolean mask covers 2,381 of 2,548 pixels across the frame, mostly paper.",
+      "remaining": "The marks establish no face, body or scale sequence. The construction-reference citation is not a mask approval; the separate eight-query run is silent.",
+      "links": {
+        "review": "packets/b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f/review.json",
+        "annotation": "packets/b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f/annotation.json",
+        "corrections": "packets/b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f/corrections.json",
+        "evidence": "packets/b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f/evidence.json",
+        "view": "packets/b2ec02cc05e324add358ff3f7bf78e884ec8582946830190896490638a2a6d4f/view.png"
+      },
+      "source_commit": "2162ea4f6eed1055975f8abd793bcd1d09370f7b",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "b6cf964e1315bdf7569a7dda9d21354a46d353293e1512916048cbc3e0f45afd",
+        "corrections": "51781b846e7814c91bffe7d6ea84a80a0c4db190d43f879e5770b3dd0c9c1506",
+        "evidence": "b72bdd175a423d9f85290ff16cdd792a8103853a878c568273a0cdb3a9fb124c",
+        "view": "92bb5582f690ab5f393a0210a36e0151c85d1ebffbdb079e8879a9e9aae07bcd"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:324",
+          "label": "aa[324]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/78e7358f655150a217100be7e1cc28ff.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.0,
+                    0.0,
+                    0.9795918464660645,
+                    0.9807692766189575
+                  ],
+                  "score": 0.39047619700431824,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-091/source.png",
+              "overlay": "batch04/queue-091/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-091/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:325"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two rows of separated short marks and the false circle proposal. Its Boolean mask contains exactly one pixel at x40 y22, insufficient to trace a circle.",
+      "remaining": "No depicted subject or scale sequence is established. The construction-reference selection does not approve the mask; the second eight-query run is silent.",
+      "links": {
+        "review": "packets/9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006/review.json",
+        "annotation": "packets/9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006/annotation.json",
+        "corrections": "packets/9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006/corrections.json",
+        "evidence": "packets/9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006/evidence.json",
+        "view": "packets/9da41aa4249bd7a0ca4f3a36a8a3bae04b90d04dd1ed4bb355631c45387ce006/view.png"
+      },
+      "source_commit": "9cfb0d887aa1673ca3f5a6aabc416ac3a1354163",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "0a44fb9baa914b23686e00e40b8cdcee905ce59782a5e0e11ef0943271e4e3c9",
+        "corrections": "2fd8beb94fdc76cf97c2651831a7e769030f99b61df99170942523498ee55cb8",
+        "evidence": "97becbd34e91d3319865643a3bcc01b4760ae4fddd7a9550acd990d8293e50be",
+        "view": "ba6e9d42b016b2be4bf3346b978ee18ec489a967822f604fe136146ef3431288"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:325",
+          "label": "aa[325]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/a8c65a25286eef6425efc1c4a1df752d.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7142857313156128,
+                    0.42307692766189575,
+                    0.0,
+                    0.0
+                  ],
+                  "score": 0.19370077550411224,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-092/source.png",
+              "overlay": "batch04/queue-092/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-092/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the two-row horizontal pair and displaced lower slant. Both saved query sets contain 14 and 8 empty results; the source marks remain visible.",
+      "remaining": "No physical subject or scale sequence is established. The construction-reference selection does not approve model masks.",
+      "links": {
+        "review": "packets/b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e/review.json",
+        "annotation": "packets/b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e/annotation.json",
+        "corrections": "packets/b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e/corrections.json",
+        "evidence": "packets/b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e/evidence.json",
+        "view": "packets/b2c386d7463306aec121a0c10f57564c4458850ab65615aa882fbacebd39000e/view.png"
+      },
+      "source_commit": "1b5cdafb611ef4f84ff5d2bfb4028d7b55a204bc",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "dc906ef610911e2e0aeb09399252c1d564981e39f380d4304efa252347498c05",
+        "corrections": "f5f5df8d1ef3dbd977d91cd008ee395ee0aecfbad483b17d2bad594968bc8dcf",
+        "evidence": "89dd242a9f97e4413d0c1c5b54be55a10cf183caaeff3b8a0e8994a5954d30e1",
+        "view": "0ec75c26c8db129ecd36c70e6eb48808260bf49a058c357fd69b1116aa6ca0ec"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326",
+          "label": "aa[326]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/a7bc8a54831a3ddaae9d80a6150e0301.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "026d46b490564565ae77813dab2c7f17f71e7bcad2a298b4f373e3825265615c",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:434",
+        "aahub-mlt:c191f6f16d351e711a8f378034302d27:20",
+        "aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150",
+        "aahub-mlt:bcd3fef536aad52e8c5eba90b03206fb:235"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The small paired marks and broad block field differ in local articulation. The arch frames vegetation while the final dense field lacks a scene plane. The mask readings remain qualified.",
+      "remaining": "Source-level masks, measurements and evidence require separate approval. No physical distance or same-feature scale transition is established.",
+      "links": {
+        "review": "packets/026d46b490564565ae77813dab2c7f17f71e7bcad2a298b4f373e3825265615c/review.json",
+        "group_report": "packets/026d46b490564565ae77813dab2c7f17f71e7bcad2a298b4f373e3825265615c/group_report.md"
+      },
+      "source_commit": "1ed2acfb3b1feef06fbbcf9ed180a540895be260",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "6c0c8438501ea73d7f0cad5be8ebbdabec5244daefce1d80f4e38e2a5caeb8b3"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:434",
+          "label": "aa[434]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/c56f7e354ead11dc272cdd7bc430388b.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.02500000037252903,
+                    0.08870967477560043,
+                    0.824999988079071,
+                    0.8951612710952759
+                  ],
+                  "score": 0.19115324318408966,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-098/source.png",
+              "overlay": "batch04/queue-098/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-098/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:c191f6f16d351e711a8f378034302d27:20",
+          "label": "AA004 by_class dense_filled works わ・を・ん/わ/私がモテないのはどう考えてもお前らが悪い!/黒木智子/黒木智子04（ユニコード）",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/a1dfe3b51d4bba48c1106f7556332c23.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5060240626335144,
+                    0.06796116381883621,
+                    0.35542166233062744,
+                    0.30582523345947266
+                  ],
+                  "score": 0.21230769157409668,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-101/source.png",
+              "overlay": "batch04/queue-101/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-101/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150",
+          "label": "薔薇の花園",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/45d9568e78fc8e84e040fd879b596644.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:bcd3fef536aad52e8c5eba90b03206fb:235",
+          "label": "AA004 by_class text other 実在人物パロディ/実在人物パロディ政治家・軍人・王族/実在人物パロディ政治家・軍人・王族その他02（外国）",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/73ab93a711b0b25a09d3a3ee81c361f2.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two compact glyph groups and angular lower returns, with bounded small footprints. Fourteen saved queries contain no detections; the original two rows remain visible.",
+      "remaining": "No anatomy, scene depth or same-object scale transition is established. The construction-reference citation is not model-mask approval.",
+      "links": {
+        "review": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/review.json",
+        "annotation": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/annotation.json",
+        "corrections": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/corrections.json",
+        "size_labels": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/size_labels.json",
+        "evidence": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/evidence.json",
+        "view": "packets/2a81244448eeb17f2c3c3d6f60a1ea214bd08d92348ad8b63d0bc610ece226bb/view.png"
+      },
+      "source_commit": "758ca59c4b6ccd50f69e0c5f2c2ab4636c66faaa",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "852980d3310726ff75b18fa22add81bbe3a9bcc4454184034c9741c03c68f7c3",
+        "corrections": "b1dbd5b25d0ecdf74c5d61406efbb23c54cb16edf6cb08e905fcbd8ca1fa6c31",
+        "size_labels": "61f49f6272ca935ce2b0f429cb43639402f4fb53d9cf4223766f5218931f7eb0",
+        "evidence": "72635fa01338035cea767015f08f67dc3d3d34149fded4cf6be40026b20b26a5",
+        "view": "553320835487a897e583d0c723d4fccfcf012c6b6c1da70e79476cef6c0aec09"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46",
+          "label": "aa[46]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/b9f5afcc4cabf34f69c88804f6c27f14.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

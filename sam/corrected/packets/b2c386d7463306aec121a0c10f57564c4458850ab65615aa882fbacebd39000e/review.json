@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326"],
+ "semantic_judgment":"PASS for the two-row horizontal pair and displaced lower slant. Both saved query sets contain 14 and 8 empty results; the source marks remain visible.",
+ "remaining":"No physical subject or scale sequence is established. The construction-reference selection does not approve model masks.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-093/source.png","sha256":"5ca2cc08934fd25fca5283c4c9d9e359e39deb019d1774034601cfc9568cabe9"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-a7dc0cd0d415aa89/aa4a08aa-326/annotation.json","sha256":"dc906ef610911e2e0aeb09399252c1d564981e39f380d4304efa252347498c05"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-a7dc0cd0d415aa89/aa4a08aa-326/sam-corrections.json","sha256":"f5f5df8d1ef3dbd977d91cd008ee395ee0aecfbad483b17d2bad594968bc8dcf"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-a7dc0cd0d415aa89/aa4a08aa-326/source-evidence.json","sha256":"89dd242a9f97e4413d0c1c5b54be55a10cf183caaeff3b8a0e8994a5954d30e1"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-a7dc0cd0d415aa89/aa4a08aa-326/boxed.png","sha256":"0ec75c26c8db129ecd36c70e6eb48808260bf49a058c357fd69b1116aa6ca0ec"}
+ }
+}

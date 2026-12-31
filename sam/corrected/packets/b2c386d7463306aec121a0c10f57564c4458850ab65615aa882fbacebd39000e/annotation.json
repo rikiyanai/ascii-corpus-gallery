@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326","native_sha256":"d18d237786dd7ee18f59d0444f36050babd2658bfae401c7da20ef0454618ddb",
+ "whole_picture":{"caption":"Two short upper strokes sit above a single slanted mark farther right.","view":"Two native rows.","negative_space":"Clear paper separates the lower slant from the upper pair.","tone":"No filled field.","lod":"One still without a scale series."},
+ "objects":[{"oid":"o1","label":"short stroke and slant group","uncertain":true,"bbox_px":[19,24,46,29],"spans":[{"row":0,"col0":0,"col1":3},{"row":1,"col0":0,"col1":4}],"description":"The __ pair and lower ｀ occupy distinct rows."}],
+ "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":3},{"row":1,"col0":0,"col1":4}],"description":"The upper pair stays horizontal. The isolated lower slant sits beyond its right end.","skill_links":["sparse-line-rules.md#L35-L40 — compare the upper pair and displaced slant."]}],
+ "uncertain":["The marks do not identify a physical subject."],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:325","native_sha256":"62361ea0cab09cc2bfb2f29637591e49ef2326483b7e50151939a036e0947211",
+ "whole_picture":{"caption":"Two separated upper strokes sit above a shorter pair of lower strokes. A dot and another short stroke end the upper row.","view":"Two native rows.","negative_space":"The upper groups have a wide gap.","tone":"No filled field.","lod":"One still without a scale series."},
+ "objects":[{"oid":"o1","label":"paired horizontal runs","uncertain":true,"bbox_px":[8,22,47,43],"spans":[{"row":0,"col0":0,"col1":2},{"row":0,"col0":4,"col1":6},{"row":1,"col0":2,"col1":4}],"description":"The lower __ falls between the separated upper runs."}],
+ "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":2},{"row":0,"col0":4,"col1":6},{"row":1,"col0":2,"col1":4}],"description":"The upper . remains isolated before the short stroke; the lower pair has no enclosing curve.","skill_links":["sparse-line-rules.md#L35-L40 — compare separated marks and the lower run."]}],
+ "uncertain":["The isolated dot does not establish a circle."],"review":{"status":"pending_independent_review"}
+}

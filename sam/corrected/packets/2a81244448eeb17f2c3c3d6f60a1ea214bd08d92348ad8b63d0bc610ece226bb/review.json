@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46"],
+ "semantic_judgment":"PASS for two compact glyph groups and angular lower returns, with bounded small footprints. Fourteen saved queries contain no detections; the original two rows remain visible.",
+ "remaining":"No anatomy, scene depth or same-object scale transition is established. The construction-reference citation is not model-mask approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-082/frames/00000.jpg","sha256":"320506b269b6ba7e927df344a8ade90cec345b492d0841f46bab5698790e9c05"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-46/canonical.json","sha256":"852980d3310726ff75b18fa22add81bbe3a9bcc4454184034c9741c03c68f7c3"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-46/sam-corrections.json","sha256":"b1dbd5b25d0ecdf74c5d61406efbb23c54cb16edf6cb08e905fcbd8ca1fa6c31"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-46/size-labels.json","sha256":"61f49f6272ca935ce2b0f429cb43639402f4fb53d9cf4223766f5218931f7eb0"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-46/source-evidence.json","sha256":"72635fa01338035cea767015f08f67dc3d3d34149fded4cf6be40026b20b26a5"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-46/canonical-boxed.png","sha256":"553320835487a897e583d0c723d4fccfcf012c6b6c1da70e79476cef6c0aec09"}
+ }
+}

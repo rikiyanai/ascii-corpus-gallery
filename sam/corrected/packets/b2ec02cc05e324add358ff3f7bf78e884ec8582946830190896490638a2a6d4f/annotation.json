@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:324","native_sha256":"02c34cb561cba49c3ff307c4e9fa92ad279a92382541cc40c2d7e72bbbb16c43",
+ "whole_picture":{"caption":"A low horizontal mark sits above a short slanted and hooked run.","view":"Two short rows.","negative_space":"Paper separates the upper stroke from the lower marks.","tone":"No filled field.","lod":"One still without a scale series."},
+ "objects":[{"oid":"o1","label":"two-row glyph group","uncertain":true,"bbox_px":[10,24,37,37],"spans":[{"row":0,"col0":0,"col1":2},{"row":1,"col0":0,"col1":4}],"description":"The upper _ sits above the ´ -ヽ return."}],
+ "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":2},{"row":1,"col0":0,"col1":4}],"description":"The short upper stroke and lower slant have a clear row gap. The lower ヽ turns down at the right.","skill_links":["sparse-line-rules.md#L35-L40 — compare the sparse upper and lower strokes."]}],
+ "uncertain":["The marks do not establish a face or body."],"review":{"status":"pending_independent_review"}
+}
