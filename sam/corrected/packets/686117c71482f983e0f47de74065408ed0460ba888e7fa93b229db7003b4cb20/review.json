@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:15"],
+ "semantic_judgment":"PASS for selected upper marks, broken middle band and lower punctuation field; source rows and spans, fresh view and both saved empty runs checked.",
+ "remaining":"Original whole-entry NO has no note or rectangles; water/sand is an agent interpretation and physical depth is undetermined. This is representative static coverage, not runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:15","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-199/source.png","sha256":"37ca023eda3c55148106535921c0004640c35f396d2d1e0b20407e62527d9059"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-15/revision02/annotation.json","sha256":"3c7dc100cdfd1891cdc27dae044109741fdf2d944a4330dd6d673d13e7a78414"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-15/sam-corrections.json","sha256":"c71d4e0779c832f90264b76bf0f348417119e42a0f9009bebd69eabddacfbe6d"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-15/revision02/source-evidence.json","sha256":"38ed63109d6cd2a013f01502473f77d2caf748bcc04ce3c4a5ede1b343e5e7e1"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-15/revision02/boxed.png","sha256":"4f35498993d2d20e03a3bedde3d9521eb627bc4b73a1b5da4245b839bff380c4"}
+ }
+}

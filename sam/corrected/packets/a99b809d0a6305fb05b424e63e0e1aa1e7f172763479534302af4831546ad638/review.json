@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21"],
+ "semantic_judgment":"PASS for selected figure, structure and horizon passages and 12 saved mask decisions; native rows, revised view and every nonempty Boolean instance inspected.",
+ "remaining":"Original operator SKIP has no note or rectangles. Left rounded form could be an opening or separate figure; individual facial features remain unresolved. No runtime or whole-scene approval.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-202/source.png","sha256":"b35097a997e6a1bdb51cda72a1ea5f0116c588e1a65a510d9ca2942f5c7d1a30"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-21/revision02/annotation.json","sha256":"a6eddfaa72b1441152bd412e578ed7496ca4dd9e47ee9741c478f2f92d8ca3de"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-21/revision02/sam-corrections.json","sha256":"54717bad9530be692663518b2994137ca955fc0353eb2e3b7d3b314a0107d068"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-21/revision02/source-evidence.json","sha256":"aa6e3e12fa16a9f70483f86f2a9ee31de2aa37e6bc25a78e6f4d3cbb792f7203"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-21/revision02/boxed.png","sha256":"a8da65140a8f7800b6e6d764ced282fe54ffe66a95e2c4511b10b0c46b85c027"}
+ }
+}
