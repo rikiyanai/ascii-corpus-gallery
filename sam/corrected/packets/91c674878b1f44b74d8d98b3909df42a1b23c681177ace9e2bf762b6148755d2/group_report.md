@@ -1,0 +1,21 @@
+# Rounded marks in four sources
+
+Compare the saved eye and circle prompts where present. These are distinct drawings, with no established same-feature scale sequence. Size below describes the native screen footprint, using ink below grayscale 180 in the selected contextual windows. Native Saitamaar 16 px uses 18 px row spacing. Size words are local comparisons of the visible runs. Depth is undetermined where overlap or perspective does not establish ordering.
+
+* 74 has a 295 × 282 px, 17-band figure field. The 237 × 125 upper field carries paired 152 × 34 eye rounds in two bands. Open paper between the cap and rounded sides keeps the pair distinct. The lower 264 × 113 field has separate upright and cross runs. Eye IDs 0 and 3 select the rounds, while 1 and 2 select brow strokes. The nose proposals select eyes or a broad central field. The bird proposal at the left eye does not establish a bird.
+* 75 has a 296 × 282 px figure field. The left 37 × 34 eye keeps its round turns in two bands, with writing-like marks in the other eye position. The two tiny/empty eye proposals cannot supply a second eye. The broad face selection and the brow tip are not eye instances. The two brow proposals select the upper runs, while the lower line and bridge do not. These changes in the visible marks do not establish a scale transition from 74.
+* 76 has a 257 × 267 px, 15-band dense rounded field, with 224 × 159 upper and 216 × 106 lower fields. The clustered turns and interruptions suggest a rounded figure without establishing individual features. The saved prompts are silent, so the comparison is based on the native rows alone.
+* 77 has a 150 × 148 px, 10-band angular figure field. The 139 × 96 upper field contains a 101 × 18 paired window and the lower 117 × 37 field contains short hatches. The two eye selections pick the rounds, while other eye selections cover different marks. The lower hatch proposals are uncertain as teeth. The central arch-shaped selections alone do not establish architecture. The smaller footprint preserves opposed turns and intervening paper, with less separation of the lower marks than in 74.
+
+The comparisons concern drawn extent and articulation. Vertical placement within these isolated figures does not establish scene depth. The saved operator decisions concern whole entries, without region approval or written rationale. They are recorded separately from our interpretation.
+
+Each line below binds source PNG, model JPEG, then selected canonical, mask corrections, size labels and source evidence, in that order. The corrections bind the saved per-query metadata and Boolean arrays, including silent queries.
+
+* 74: 9e33f297eec87f92308ab2509276fee5adbc44b6fc460a9c302f3a3db6002275 / b9cca3459255a2c5d70cd71289a2823f77e504c3b1165a030fd5853fdbe57123
+  6afa244685ca7b8b5a773aa3bf934a3f1eed6b3d9e4bf8eb151cfd5282eb4610 / b726aa93c3fc5b8e3027acf18df435921319f802a722f9d45b3a993f0a01a7eb / cc7a94d61f829041145bf2e11affab5a07d7b96da04c4eff7e95fc78f7b03438 / 779ff4c0078bf83d5bd3bf58efd376e08d1a395f90ea72ac084d77a933a1866d
+* 75: 8aa567ecab1b51305ce8cfdf0af8db478d76521cfbfbcb40fc9adca8617e4390 / 6c818c8e4913db2a4ced9c0cd94d15d6a82f7997e1428572aea63c68c15dabe1
+  234ab5b14809c441c2320af19fefa951a492005efce03dec1d8f9a01619a3127 / d0e49dea9dd6fa07c163d72275f979e09dc2486815f7382bb0e2d8f8a68bdd66 / 5a1b65fb17a6cf6c1b2cb36f2dfcb25e2edc094b9e0e14f189ca11a632af4198 / 7446d0de3288a213b7f176f022bee8c779458e1c928c5307accc042dd7ae4476
+* 76: 5c8766f7c972ca6323b9c113bcf04ca90af4f0a3172508dd9f351f91a875233a / 17d15b48410f6f4020ca1cb0ca78277c1ad66def4223c37d3a2a47af3591f862
+  7293ad894ebd0cd07314e7c311ac82f7d61c72fefd97246a62376a242ceee2fe / 93bd49836369d154b02484178526e776bd52fb1762736a4cd0018a997ebcf20c / 1672710c9d8c4b64be5037abe676ca6077258858c82e84daac7b33d37defc911 / 71707eefbb6eee4ba82c8bbf725257a58d6ac25a48cbf043b4a8ea9b7b160a45
+* 77: 957140d0e21754c567a018b6801ce70ad454d8e0cc4ce5572ac12ba6953c45d0 / 75f10c684c79a8e699741fc6195700181b46e417721e1cafbfd5d3f7e23a8c8f
+  60f99c0352f0554b3a756a96ce39a218600821d1b0659868590d22f73e7b3310 / 595eaa012188d574471dc917b913c4cd8c851893dcad3d45e0b6d612f1e2c28c / f36243ce7ab34736380c2ef771bcd1d65b3d3938c84e2e2bc04718b0b3e00543 / 61bfdcedc2a56ad57e39883ca021ea602b5986e850e3c0f5331dd2df2debe340
