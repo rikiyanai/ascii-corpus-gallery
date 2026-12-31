@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:233"],
+ "semantic_judgment":"PASS for the scoped angular head, selected upper and lower turns, saved empty-query audit and explicitly bounded footprint windows.",
+ "remaining":"The smaller windows are clipped portions of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:233","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36836/frames/00000.jpg","sha256":"54a1c7ec2b89bc3d047050b144fde72237311360da11b5c2c9f1811d0f504b04"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/7a9ec108-233/canonical.json","sha256":"c5d39c316f7754d289c185207df2f462e118ae6b916d4008056da91621ad97ea"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/7a9ec108-233/sam-corrections.json","sha256":"a56d9fcc2947a3e0a095b8459803f1032ae735fae52cadfa6203cbcd0e1736d3"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/7a9ec108-233/size-labels.json","sha256":"912412025ea831682f8321edbfe98a61362e3c6591e8f20925c7cb19eb6625dc"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/7a9ec108-233/source-evidence.json","sha256":"c1e6c1ee697ffa6778ea0d93afbfbae5b4c0087235dda8321b35e8fd629fbe27"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/7a9ec108-233/boxed-c5d39c316f77.png","sha256":"66efaabffb22327325590a63671188583bb0ac486b472ee48a04a12de265aeaf"}
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:245",
+ "native_sha256":"975fa6839114ebc53f82828bafd111b25159841c3cc1d3b6e8360d0dfa1553fe",
+ "whole_picture":{"caption":"A compact folded flower-like head spreads across the right field.","view":"Two upper caps rise over stepped side edges and a rounded lower fold.","negative_space":"Open gaps separate the short nested turns."},
+ "objects":[{"oid":"o1","label":"folded head","part_of":null,"bbox_px":[0,0,258,124],"spans":[]}],
+ "passages":[
+ {"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":13,"col1":19,"text":"ノ⌒ア´￣)"}],"description":"The top run moves from a curve through a level mark to a turn.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the endpoint and ink position."]},
+ {"pid":"p2","depicts":["o1"],"roles":[],"spans":[{"row":5,"col0":13,"col1":21,"text":"｀¨´人＿)ｰ┘"}],"description":"The lower run closes with a level stroke and square corner.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the lower connection and turn."]}
+ ]}

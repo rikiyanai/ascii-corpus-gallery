@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:225"],
+ "semantic_judgment":"PASS for the scoped angular cluster, selected upper turn and lower fold, saved empty-query audit and explicitly bounded footprint windows.",
+ "remaining":"The upper and lower windows are clipped portions of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:225","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36828/frames/00000.jpg","sha256":"831b319d272eb6f4d9ff413c41c91a85d97ad2de084667ee70f0d300640f6920"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-297299b9598813f8/7a9ec108-225/canonical.json","sha256":"0466a84d60bff19fd9e8a15581556378ca6324118cdab100a76183cfcfd6a5c1"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-297299b9598813f8/7a9ec108-225/sam-corrections.json","sha256":"14646389044555011d5ccfc96b61398750bb21d04da3690aa0481a773c76873a"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-297299b9598813f8/7a9ec108-225/size-labels.json","sha256":"c2cc47eeb03f51150c6e556d47759151c8af9c77ab433fb28808e69ff8872702"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-297299b9598813f8/7a9ec108-225/source-evidence.json","sha256":"d50bfadbe77ec996f7557172570c224ba1c7be174f181150382457e993fef4d1"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-297299b9598813f8/7a9ec108-225/boxed-0466a84d60bf.png","sha256":"b5ac1dfdfab04e23d84b8d702761432d625dd20353999912ea749fec86cdb9f5"}
+ }
+}

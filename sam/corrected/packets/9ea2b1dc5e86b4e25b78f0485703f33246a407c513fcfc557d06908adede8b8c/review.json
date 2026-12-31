@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:245"],
+ "semantic_judgment":"PASS for the scoped folded head, selected upper and lower turns, individual saved mask dispositions and bounded footprint windows.",
+ "remaining":"The smaller windows are parts of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:245","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36848/frames/00000.jpg","sha256":"1eb95a1777063fb9b8a2aeac61d80c28815d83ca20b193f2b2b8cbbaed4f432b"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-c827fdb2d31d0c5a/7a9ec108-245/canonical.json","sha256":"4b017d04e85d5b1129bf6bdf2045835debca765aed4ffdf91112ee53d1ac152f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-c827fdb2d31d0c5a/7a9ec108-245/sam-corrections.json","sha256":"e8e5c8b5322f15ca9e8a52a9695d1e8abb572efbf8f56795b6bcd6994748e27e"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-c827fdb2d31d0c5a/7a9ec108-245/size-labels.json","sha256":"adba50ee178c2deb74544873e14c6b309e27faa1f4951783def66a9fc7d76053"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-c827fdb2d31d0c5a/7a9ec108-245/source-evidence.json","sha256":"ce2bfdb1016efaf43152cea8513140bb42a18280408b08d0935db9f36a9a9c03"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-c827fdb2d31d0c5a/7a9ec108-245/boxed-4b017d04e85d.png","sha256":"4b03330e0abbb2e1731a3fee19e106b4e810f4f5be0356cf4c57d3e58c434dd1"}
+ }
+}

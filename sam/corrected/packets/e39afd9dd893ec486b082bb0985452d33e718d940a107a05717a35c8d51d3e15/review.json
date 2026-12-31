@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:233","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:234","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:235","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:236"],
+ "semantic_judgment":"PASS for scoped native comparison of stepped caps, open notches, curved lobes and splayed returns. The four local windows and selected query results support the comparisons without establishing anatomy.",
+ "remaining":"The drawings do not establish physical depth or a shared-feature scale transition.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:233","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36836/frames/00000.jpg","sha256":"54a1c7ec2b89bc3d047050b144fde72237311360da11b5c2c9f1811d0f504b04"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:234","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36837/frames/00000.jpg","sha256":"ab48ab948bc2bcb323f74a14535bf27990b5adb73d0c29e831f8d90bac99adec"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:235","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36838/frames/00000.jpg","sha256":"ed19d8676e68b643644e0e6cc47c9f72b1fb867fe2337a54ee5ceed1f69c4d50"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:236","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch405/queue-36839/frames/00000.jpg","sha256":"779bd25b70fe13933e4a69a04c176f02fec9cc4a1056d03004b5d29d4ad88055"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b34b4c93e4a9b17d/COMPARISON.md","sha256":"6f5f231b0206002f2b8b31a497edfae9241aa50f08c6496697c220cc992db969"}}
+}
