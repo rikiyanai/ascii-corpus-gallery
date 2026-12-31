@@ -1,0 +1,25 @@
+# Hanging forms and flower fields
+
+The eye and ear masks offer a common prompt comparison. In 150 the eye masks select the separate dome fields and the ear masks include branch tips and domes. In 152 the eye array is empty and the ear masks fall on petal fields. Both arrays are empty in 154 and 156. Empty arrays have no location. Individual decisions for other saved prompts are in the correction files.
+
+150 spans twenty-four bands. Its solid upper domes sit above broad sparse dotted outlines, with open paper inside them. The left window retains the cap, angular return and some dotted edge. The source caption explicitly compares the added dotted layer with resK-140. This is a described addition, not a measured scale change. 152 spans thirty-four bands, with open petal edges and doubled-dot marks beside the stem. Its left bloom window retains the turns across eighteen bands.
+
+154 spreads a flower field across twenty-three bands. The upper six-band window holds sparse dots and a dividing run, while the lower field has repeated curls. 156 is narrow and spans sixteen bands. The head repeats mirrored dense glyphs, followed by three side units and separated nodes. The eight-band head window shows a smaller portion of that repetition. Local size labels describe the measured native windows. The drawings provide no independent scene-depth ordering or shared-feature size transition. Whole-entry operator verdicts provide no regional labels.
+
+Batch403 plan SHA256 d43e08a258af20d0da94fc65b96a7910bd86afcea7aafafa34a650c2bf3a6ea6 and input manifest 02f92e3d363b48126e6f3a832ed4e1cc3006c62502d013a4499e7d712a84d707. Source paths are relative to batch403 and selections to this report. File sequences give canonical.json, sam-corrections.json, size-labels.json and source-evidence.json. Query pairs give metadata then NPZ.
+
+150 queue-36780 aa[150].value 4782b7b9038f0b5b2e2a0914a49a9c5531db9b8e36b364d1a6908025f658b682. PNG b35632edb5682443eec282df82956f9ca37d0dfe53680b22a24ba817a225ae4b. JPEG d24119be2bef66d9031588698c7cb35bc327ea543a7ae9b1a0b297419c4ae704.
+7a9ec108-150 files ab73324ec51c2aed5136faabe78a47aa091d339a3f5e8e0f9a24b67192b2af74, f02a910507ba20610e56ad88dda4eee38577349a5e43abbf08dc60db6768c77e, a8c86650326f2cd77b41d739aad3e78430c3071c098d1aaa2fba9d38bd38398a, 034819aefe268db82bcdd2a9e79a6e128935117bb7622c3aa03a8e065bf5d300.
+q00 03fbd3528bdc3f5e9e69a574d8fe9f8ffe89a4f0ebba15673239e2fe51e6fcfc / c5eec5f59ae57d50085fe8fcb732af262f4620ff299b3819dcdcaada586e8cec; q03 c12bf7848a9d7e38960ee9820973eb92c4b1b07d5f0994f38e23cad7bdb437a0 / 2af43c88dce9f842b45fb588a23c17a80f845ec52ad97acb502c463635d55169.
+
+152 queue-36781 aa[152].value 2b21426d7068e689e9f61c2353ba78ecaafb12b660bc2514e6dad35a415adc88. PNG 64964bd7beaceb4ca84562bb8c53110f3e614705705e3d7994d6f12577616bdd. JPEG 5b9ac09dc3ae694d7aac5e9c7b5c0a15347a21a7a2aa2915ea2414f014441d13.
+7a9ec108-152 files 0e5b86493d70e34b454b442065adf7c4d0676649a493639ccc959a4286c2d967, 6cfe2de868858daf269869a5b39d8d82f01aca8e956a960eb811e94b3d84eede, 5e6e9e82a64262fc515e63bc6c0c5f2d09b9dba116a739a7bd1ef3516a854ebb, 75c60f6b15c82efe689e07c681314df294b66e08ffe57bc56cfce35c0210c082.
+q00 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 083b77d375fe9cd4724ff3d28ebb8bb58bff13e928724fb3ecfb92eb6dda5afe; q03 8f377e6790701a5ceec229097cd7fb4afbf6281384c814d1a51bbae33603f956 / c7fa93d7f5cf5d09881150a24af7e1e234e601ee2d1a996bac3da598170c1ca8.
+
+154 queue-36782 aa[154].value f8b73e094e0c7409083759959b00065079e0809129e6f9438b9b8977a03bb247. PNG 836cf8ab05f9c1969281d212d2d6833d1393cd237a49e37464bf19fb9426fca9. JPEG feefd7dec6e1633df1be120e2172d60e0600715a1729a61ae749cb423695a627.
+7a9ec108-154 files 58356ca4c39480bc8e51c4b9a6013ecb7f1eba57079da859eafb804415e8a6a4, 719377de02420d4a86c9960dfe6af7390547089b3c8e1b78661ba8ab164aad60, c84caa06cfa4d4e05146bcd96525b50125b73793dc2a07c0d7c941851d2a9c4c, e1d4a1028368f7f27feb3659c4a16968c5c38fdd3e2d14d53a0e394b200a8045.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 53b7415e6b37a5ece0ef678306be1744d1e3b1ab6ac5361d5fe74cb988fea031.
+
+156 queue-36783 aa[156].value fa3fb1f184c6cfefdcbb2e6b453b83e88a98b51744cbaa1815f0dfacc3cab077. PNG 0a277a5f0002fc9213453cbb8c322653f7765866a8c1bb19635b867d987eebce. JPEG 7cd64d3b637b8bb8232a9aaee6efef2583be27d0bb9fad21a5855eef98c941f1.
+7a9ec108-156 files 70a111266d83b82ce5161bd5f57e9a8616bd8730ae84a7c82c5e206535506786, 344b88ac007c2fcd31de3e4d96c46ac82da3fdb9fa33b4f3a8128b59cd0a2840, 4d70ad3b83cd15623ff2b80fbafdea53c1502901797bfa3d39a0045c6ffb5c54, db27915106e053222211eba5002c73c1559c8e179d9cc7155c05aaa403cfb569.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 13fed2305ae54aca648bde2c324ceb5f381d35e1f7cb228d1b85aeb8214e13d1.

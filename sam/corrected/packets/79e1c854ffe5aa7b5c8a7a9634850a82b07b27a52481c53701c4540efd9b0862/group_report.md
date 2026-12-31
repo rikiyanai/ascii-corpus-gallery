@@ -1,0 +1,11 @@
+# Blossom footprints and masks
+
+This revision incorporates COMPARISON.md SHA256 ecde39dcbf76fa76aa8028b8c4e21cc6592501d41f71eb7e5f250b2e3860bbec for source descriptions and existing exact selections. Batch402 plan a640ed059de02e13928409858d88c0fb1cd3724faf04bec39a282ddf276c179f and input manifest 8972ae2696afedb471c43a4f1fa3b4263d9f360fdf379e5a1bc7fb68ce27530b.
+
+111 has ten bands around a blossom, with the upper cap retaining a dip and open return. 112 spreads the blossoms along a diagonal. 113 has fourteen bands and four around the upper blossom. 114 has eighteen bands and a seven-band lower field. Its insect mask covers the branching field rather than an insect. Eye and ear selections in the other drawings fall on separate petal or twig turns. Empty arrays have no position. These local size descriptions use the native raster windows, some with adjoining ink. No physical depth or shared-feature size transition is established.
+
+Below each pair gives metadata then NPZ. The additional queries are bound to the selected correction files in the incorporated report.
+
+111 queue-36752 q01 5b90475b6c234d98283c0117b6b21913404d8fd4b47c77c42dad155592f7540c / 49c9e88b2e9e0aab2c21834b32b95f3edf2a81095a344312f6fbdfe22bd73362; q02 7a57567d590e2dc5fa2c4cf8ce8b4fdd3f03354be60301c69fa17c8a4980703f / d592c9a4b0ddbb55e0a04222da9378cd0862e49b5d64bef5645e74974a2fc4cc; q12 9412ca6f51ff40a457d1e1cd9086e180729770c4e933af6ff96f9c58ca129546 / a6a0b8b87519489614859e921267867e1be41c8783b0a2cd0c800eb6c9c087d7; q18 9813614f4806f3c13701ae5d845b8c426ede63793554404a706557791a93bed2 / 77f686719127a9316ef5b64289c793f193e40a06c78c34a9c06624fbd7944ef3; q25 abe0349522ae5812e19452471dfabc9176abe4da83e0e5fed082103dae730ba2 / f9fb3ed4d245090c82cfa30a309e26741515224d3f82013bcaecab59fc4eb27c.
+112 queue-36753 q01 4ddb25332caa0eaa5685f0011f080661b95167c2d48b6f3e3b0bb518a2bf3913 / 39a02f01424373e421b46c942fb6ed64e28478f368efe4c926dad139cc824f41; q12 79f1c21a3e2d69aed609f8946148d3e0006cd0639c9c7f5391271ff5234beead / f45a3d8c1ee64ac1838f3100a8f380aa8ba60df65ab7633044570b0e4637e63c.
+114 queue-36755 q25 a4466760dffb28dcd4e207349f5f56eff29778731e4ed8093820f080a9c6231a / 041b406d8a413188af22738fd4211628a8be27d328e4f751bc6ee31bb2db4dd9.

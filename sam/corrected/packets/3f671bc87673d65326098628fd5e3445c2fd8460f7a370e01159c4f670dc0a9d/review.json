@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:150","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:152","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:154","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:156"],
+ "semantic_judgment":"PASS for scoped comparison of domes, petal fields, and the narrow repeated head, with eye and ear query locations distinguished from empty arrays.",
+ "remaining":"No shared-feature scale transition, physical depth ordering, or regional operator approval is established.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:150","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch403/queue-36780/frames/00000.jpg","sha256":"d24119be2bef66d9031588698c7cb35bc327ea543a7ae9b1a0b297419c4ae704"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:152","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch403/queue-36781/frames/00000.jpg","sha256":"5b9ac09dc3ae694d7aac5e9c7b5c0a15347a21a7a2aa2915ea2414f014441d13"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:154","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch403/queue-36782/frames/00000.jpg","sha256":"feefd7dec6e1633df1be120e2172d60e0600715a1729a61ae749cb423695a627"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:156","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch403/queue-36783/frames/00000.jpg","sha256":"7cd64d3b637b8bb8232a9aaee6efef2583be27d0bb9fad21a5855eef98c941f1"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-1ab79b50450caedf/COMPARISON.md","sha256":"684b7b4d41f710658e02ccd12cdc5c3f052bdbc42b4c8e281efdff9f082079e3"}}
+}

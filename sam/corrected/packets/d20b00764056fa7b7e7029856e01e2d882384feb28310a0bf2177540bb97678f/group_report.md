@@ -1,0 +1,25 @@
+# Leaf sprays and seed forms
+
+The eye and ear queries are empty in all four sources. In 163 an insect mask covers the broad spray, with no segmented insect structure. Empty arrays give no location. The other saved queries are accounted for in the individual corrections.
+
+163 spans nineteen bands of forked blades and an ascending stem. Its clipped fan window spans eleven bands with level runs and crossing turns. 165 is a smaller native raster with nine bands including the title. Its eight-band plant window has a diagonal speckled spike above open leaf wedges. The source captions describe contrasting constructions of foliage and seed marks.
+
+167 has sixteen bands of separate flower heads on paired stems. The central window keeps a curled edge and long stalk across fourteen bands. 168 spans twenty-four bands with a dotted globe, slanted stalk and smaller forms. Seven bands in the globe window retain the dotted arcs and open centre. These are local footprint comparisons. The drawings do not establish a common feature's change of scale or independent scene-depth planes. Whole-entry operator verdicts supply no regional labels.
+
+Batch403 plan SHA256 d43e08a258af20d0da94fc65b96a7910bd86afcea7aafafa34a650c2bf3a6ea6 and input manifest 02f92e3d363b48126e6f3a832ed4e1cc3006c62502d013a4499e7d712a84d707. Source paths are relative to batch403 and selections to this report. File sequences give canonical.json, sam-corrections.json, size-labels.json and source-evidence.json. Query pairs give metadata then NPZ.
+
+163 queue-36788 aa[163].value 5bf008f201594c34f29fe97af808a9b579e88e1b2f1069ecc16e553d287aed71. PNG 6bf69adbb639db66cf83a9210fb9ffdcf225a181ac0b962856704d5f4c2952e3. JPEG 1f04c21889ebb6baa22f850a176c281a9d4d8c22fde3bba8e95f9aebe0610df5.
+7a9ec108-163 files 8895a7f6de87ea05540b3a82e8b6d507e5e6b4537020ffa56656cbf8000aeedd, 153a46d575983d8c1ec6f6092bb2d945ff7ed93fd7c545e954ee273dd289cfef, 9cd729d8a29a1721ad3538bb9eb083915d2536a3524b53c081303abd3060b408, 42d3fd70b385405d6ed432fa975f96f766c44d3124ef00f511b627ec0a901ff3.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 9744355e50ea2e327717e3bebeff6548f874ea54bff206c7913787ada197b631; q25 d6bd4f2025a4a86919c940dd8901400a1556402dfccf7ed8f0c80fad78a10260 / 896229a243e2df35e510cf7d46a7cf76fa56bb0d184ea7395daedaeb4a22ded2.
+
+165 queue-36789 aa[165].value 99ba356639b8da459127538f5ee6158430a50d3a221f645b39997c765655bdb9. PNG ceace97922431112326f304121f14aa1fef3253506c765e832c2bc924fb1afbd. JPEG abdabb875c12188eee88502200676fcad4b71076f308c472e07162ffdf1bf15d.
+7a9ec108-165 files ff92ab5efe2e3f7f782b19b54e6d78bcc5c32bdbb45db38b37fd899bc62d5771, 1ee07c05888f1085de9dc0a828fffe2bd5513a4e06f8e346b7f0c572a53ff9b9, 881ae261cf4bb8aa39844c8561208754249fd9908c8aeb3c76f88149c73bc3d7, 5da7d1200d830a6c169d5f914e8c742ed0ca23f8783868af9c40332dc49736a1.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 3ca7694db6a2e0a315c2d764385b2d3fb6cf2f0af7662e28b65f766b4c24aead.
+
+167 queue-36790 aa[167].value 266aabb7704f8aba5a08a3087924c595e03cca44f8eeba38b70b0fceabe97d1b. PNG fb9f9d11e876138c57002d69f806db061b3346089dc68b8e1a25b18c46d5ac5f. JPEG b5348aaaecf2c9233ce0976c0ed8f14fc80c5eb96d0543ca6e034a92cde5603d.
+7a9ec108-167 files 43d2740a226473e35148c11cb81de074b2442b7db1067efcc834c874a5e74a84, 1ed4e0290b27ce9a188fed3f03706f2ed1958762ad6b90fd82405f8b64115370, a5be2474ec6ebb5a683a9105c537d1e3951c03fdd654550eb3e38387e42dbd4d, 58bccfe039b3ef02cbb8549e8c20f51b5da1793118543b3ffb8396dd451e134b.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / a4152556c545d78446b10ce94833c4090e55ad6e7a05fa2fe5dab328aa2df3ba.
+
+168 queue-36791 aa[168].value 7510fbe1f12d897277846251e68dd0f6e4c6a3117e810d62fbe643a909258f9a. PNG cff975079ec8568f47fa992f544ab9345bbeb7835eb59d794c900de7a2e6b54d. JPEG 8e39299f5cb339db4824d5828fa151c10cc68deecdbb25ef7cbf1cdf8a5bd277.
+7a9ec108-168 files 5f4f01b60ddb39ee8d857fe90926b64ca707914f1b1b9ff7f691a8802947620f, 389a672f53efef597ad510232634d028d2270dca3c69bb7abebdc8067a8b9e84, bfd4d28ed713d0844cc0b281b6a3978737f774de9245fb5339d1587b1edb45a2, 398e83811e960efbd34c37c681d74b3c2c9d15a6a5a00d54c4fd67747fdfce2a.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / c8e4f41dc4324ca6612547b2ae3456cef88c70d0b28ba08db594399c989a66f3.

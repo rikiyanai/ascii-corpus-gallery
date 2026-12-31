@@ -1,0 +1,25 @@
+# Blade fields and hanging forms
+
+The eye and ear prompts give a common comparison. Both arrays are empty in 143 and 146. In 148 the ear instances select the left blade, central shoot and upper right blade. In 149 they select projecting branch tips. The eye instances in 149 cover separate hanging bodies. Their domes and lower scallops belong to the branch composition, without an established eye or ear structure. Empty arrays have no location.
+
+143 fills fifteen bands with dotted wedges and a narrow base. Sparse upper dots interrupt denser diagonal fields. 146 occupies twenty-four bands of hooked sprays and a thinning dot field. The two are distinct arrangements of marks. 148 extends across forty-two bands, with upright ribs turning into a chevron band beside a diagonal blade. The partial blade windows preserve their contrasting directions. 149 spreads its carrier and hanging bodies over sixteen bands. The central dome window has nine bands with a cap and scalloped return. These local windows include adjoining marks where disclosed in the size files.
+
+The local size descriptions use native raster footprints and visible articulation. The separate drawings do not establish a shared-feature scale transition. Their arrangement supplies attachment and page position, with scene depth undetermined. Whole-entry operator verdicts and catalog interpretations remain separate from the agent's mask readings.
+
+Batch403 plan SHA256 d43e08a258af20d0da94fc65b96a7910bd86afcea7aafafa34a650c2bf3a6ea6 and input manifest 02f92e3d363b48126e6f3a832ed4e1cc3006c62502d013a4499e7d712a84d707. Source paths are relative to batch403; selections are relative to this report. File sequences give canonical.json, sam-corrections.json, size-labels.json and source-evidence.json. Query pairs give metadata then NPZ.
+
+143 queue-36776 aa[143].value 55d743fe8bcd48dca6a124895d4f10632726cc383f9f42555445ebe3843140ca. PNG 5c9b90c388954ab74b0b8bf8a1207c27a09c3a51d8f088d0ba423de6785623cf. JPEG 2b36abd2a25d4da1b1edf55858707ed363a221664a339a8d728f7d27ab1a04ea.
+7a9ec108-143 files eacc1673a93084279d018226c6d0c94e41c436d409d60f1db045e20e49669e3c, 060dbe54b700fa879c842f2a36ace76a6bace50263e78f96b2490f3b50037029, 21a3c4dc949e4a2a06d4cc727892daa7b24aefd30863ffb3b1c842929adc0499, 689ee089a8430f662c392135a210153cc6148d284dc9740e49815bb37150afa5.
+q00 and q03 metadata 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 NPZ 4d842e6e0b824ec0e507afef42f10151dfa1bbde05cf90b511fead8eca31b609.
+
+146 queue-36777 aa[146].value 306845f2d1519e42ca727321e911b7d9f0835b9b3fdcb9eb313d46dbfdb114db. PNG a340321b7ba126ea23f7e891b199550644925596f92712f2c4185a89670b1034. JPEG 9c8026e25186abe7b3190a5e111eb42b710f08ca3c1ee15de051f0e9c11c9d5b.
+7a9ec108-146 files c4e27c91859a97f7511e403785839ec102e72ab657893ac485e213623db2965c, c4809f042216402471b435b7a9ade7434aca58ced470597b986cf4d6e29b26cc, 2d432df091ab36635ad99a805d9ab22429e413d157a43426bfde27f4336b3cda, 351b55e82dfdbc7ad901e0c80d7a230e877da2aceaf027c9a14539c32e85d786.
+q00 and q03 metadata 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 NPZ bdb04cd4516fc271d109bcfa1c194b67cb47bf91159ac304c1f86ade4cc01a82.
+
+148 queue-36778 aa[148].value 6ee0507e9fd9170440dcee0cce60462f62ababe970b24ed6383240eec47fcf4f. PNG 0e3aef0291d6ba41286de438567a7fa74bf6bf778cb3c77f7146425b8dfa4b67. JPEG 567fc7af4860590e9ec24dd0f24cdcdf3ed3f87bd9793c6615a51b22c28c823e.
+7a9ec108-148 files 0cbd83abf56d5ffbd599cbb00e3b53f906b216b5da7550b58fed33bfc153a562, d488c879bff7f14433e432b14faab62ced36c3e0761c25c530069d4a5b3da349, b62e8c2f78326e1bece586d41a51bcb5609d0f7d631e935a0a8243df769604fa, ca9d2a7c45f8e7fe1a7f8fab72c23af388b1c9b84559f95e9db9fbf1f1e83601.
+q00 metadata 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 NPZ db99c8964b68ad891d7359d8bf24ddbcef014b6d578d6cf665be249e79b7dbd6; q03 metadata 5286a55a33fc4d21b8806dd32cc1c202456ac4c64b26d784facecacb388dd546 NPZ fa189cab4845687613cbb6db1513fcf457cc9c0495cfe0f6bffa862805d8df89.
+
+149 queue-36779 aa[149].value c3714700812841b9feaff084222933bf9832bdc9a8a503e830354dfd2afe28b7. PNG a6007c3b10acab5e640c5e5d6677c6262f5c9c19f22b9d912fd0e6fdcc0deb69. JPEG 2c3cf25d8f5a3cf1e224348e6b0971102699e0bbce18b670e3d4854a69de39f6.
+7a9ec108-149 files 6c28c6b730cb8fc8ffe7aea2570fc70d120906cf7d464ba7613b71cce933a0eb, c88e5f417ab00842d598f1e75a18b1a503c0f7bce2927eacbdd6137c90d65404, efac0bcc7710169d0e3e26e65067601e0e194711fc6c7cdd601c015ec25eae0c, 683a098049266b6768e631ee9331c0ed7cb559c73e98dda4849d508f5c323881.
+q00 metadata cc4b6bfdde09f296b19a93fcbc354726cf77092814ab5f5f5dcfda7306df214e NPZ e5509a6a237f25e5d8a7ae4168889a06acea2090c7fadfc69edb418018c84474; q03 metadata ec411aad261dbfc07ab10bbb540e6c62626a0c9e290afb60c3c549e08acd4cb8 NPZ 197788e60ecc40ca11711436824c2b6df1436eaaf551a501ea183838ef455e25.
