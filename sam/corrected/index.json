@@ -17045,6 +17045,55 @@
           ]
         }
       ]
+    },
+    {
+      "id": "b33256b874c7f720eb2b67e9d9c006fbf55f43edc0e99d60a404041c2c4f034d",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:32"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The compact central turn, pointed plant field, broad cliff and left bank have distinct local footprints. The water interruptions and pale cove support the limited overlap readings. No shared feature or physical distance is established.",
+      "remaining": "Source-level mask and annotation decisions require separate review. Silent prompts do not establish absence.",
+      "links": {
+        "review": "packets/b33256b874c7f720eb2b67e9d9c006fbf55f43edc0e99d60a404041c2c4f034d/review.json",
+        "group_report": "packets/b33256b874c7f720eb2b67e9d9c006fbf55f43edc0e99d60a404041c2c4f034d/group_report.md"
+      },
+      "source_commit": "e6fc037c8d2f5ec03a50de0946aa09cec6d912fb",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "75678422b33003ad48d0947af002ef801410e4b87b435169b0f778ee4c948ece"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+          "label": "R #26",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d3a3e04ea62521fc3dba29adecea9523.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27",
+          "label": "R #27",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/8cbca260c4d0f58ecabde82baf4490ea.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30",
+          "label": "R #30",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/1c646907d053cbbce2bb2e569ed26f7f.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:32",
+          "label": "R #32",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/213c1f70873b221e892f4e60e13747d7.png",
+          "results": []
+        }
+      ]
     }
   ]
 }
