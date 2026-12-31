@@ -1,0 +1,10 @@
+{
+ "piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:21","source_sha256":"acaa7e062dce53d666b450a0aabb804c9f7d2adcfac67f141efda1c3e38eb9d4",
+ "measurement_method":"Native PNG grayscale below 180 within stated windows, right and bottom exclusive. Row bands begin at 8 with stride 18. Fractions are width and height of the image.",
+ "measurements":[
+ {"context_oid":"o1","measurement_window_px":[15,15,385,570],"bbox_px":[19,24,381,565],"width_px":362,"height_px":541,"occupied_rows":[0,30],"imagefraction":[0.914,0.943],"size_label":"large","criteria":"Thirty-one bands hold open lobes, upper pointed forms and a long stem.","depicted_depth":"undetermined","depth_evidence":"The isolated flower-like form has no separate scene planes.","correspondence":"not_established"},
+ {"context_oid":"o2","measurement_window_px":[125,15,385,165],"bbox_px":[125,24,381,165],"width_px":256,"height_px":141,"occupied_rows":[0,8],"imagefraction":[0.646,0.246],"size_label":"medium","criteria":"Nine bands hold pointed buds and a long diagonal attachment, with adjoining marks.","depicted_depth":"undetermined","depth_evidence":"The upper position does not establish distance.","correspondence":"not_established"},
+ {"context_oid":"o3","measurement_window_px":[15,110,330,340],"bbox_px":[19,110,321,340],"width_px":302,"height_px":230,"occupied_rows":[5,18],"imagefraction":[0.763,0.401],"size_label":"large","criteria":"Fourteen bands hold broad open lobes and several short returns.","depicted_depth":"undetermined","depth_evidence":"The lobe arrangement has no clear front or back overlap.","correspondence":"not_established"},
+ {"context_oid":"o4","measurement_window_px":[170,332,205,570],"bbox_px":[179,333,195,565],"width_px":16,"height_px":232,"occupied_rows":[18,30],"imagefraction":[0.04,0.404],"size_label":"small","criteria":"Thirteen bands form a narrow paired stem with little internal articulation.","depicted_depth":"undetermined","depth_evidence":"The stem continues below the lobes without a separate scene plane.","correspondence":"not_established"}
+ ]
+}

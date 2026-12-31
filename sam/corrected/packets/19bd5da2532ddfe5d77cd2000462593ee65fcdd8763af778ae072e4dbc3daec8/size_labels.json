@@ -1,0 +1,9 @@
+{
+ "piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:16","source_sha256":"8391690f5c61f4862a76ce9f03fb2bb1df5304751ec49695a97f3ea1d829aa35",
+ "measurement_method":"Native PNG grayscale below 180 within stated windows, right and bottom exclusive. Row bands begin at 8 with stride 18. Fractions are width and height of the image.",
+ "measurements":[
+ {"context_oid":"o1","measurement_window_px":[8,8,240,245],"bbox_px":[19,10,236,241],"width_px":217,"height_px":231,"occupied_rows":[0,12],"imagefraction":[0.875,0.924],"size_label":"large","criteria":"Thirteen bands hold a clustered crown and broad leaves on a narrow stem.","depicted_depth":"undetermined","depth_evidence":"The isolated sprig supplies no separate scene plane.","correspondence":"not_established"},
+ {"context_oid":"o2","measurement_window_px":[50,8,238,140],"bbox_px":[50,10,236,140],"width_px":186,"height_px":130,"occupied_rows":[0,7],"imagefraction":[0.75,0.52],"size_label":"medium","criteria":"Eight bands hold short angled caps and small rounds. The window clips the leftmost crown edge.","depicted_depth":"undetermined","depth_evidence":"The crown's upper position does not establish depth.","correspondence":"not_established"},
+ {"context_oid":"o3","measurement_window_px":[15,130,235,245],"bbox_px":[19,130,232,241],"width_px":213,"height_px":111,"occupied_rows":[6,12],"imagefraction":[0.859,0.444],"size_label":"medium","criteria":"Seven bands hold broad leaf returns and paired stem marks, with some crown ink at the top.","depicted_depth":"undetermined","depth_evidence":"Leaves below the crown do not establish scene distance.","correspondence":"not_established"}
+ ]
+}

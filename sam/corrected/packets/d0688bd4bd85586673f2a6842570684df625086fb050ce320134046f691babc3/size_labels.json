@@ -1,0 +1,10 @@
+{
+ "piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:17","source_sha256":"097c25b79b70db4b6e917a5b6a4dac9683deef48231c53463f04d1a4c4b3e161",
+ "measurement_method":"Native PNG grayscale below 180 within stated windows, right and bottom exclusive. Row bands begin at 8 with stride 18. Fractions are width and height of the image.",
+ "measurements":[
+ {"context_oid":"o1","measurement_window_px":[8,8,240,265],"bbox_px":[19,10,236,258],"width_px":217,"height_px":248,"occupied_rows":[0,13],"imagefraction":[0.875,0.925],"size_label":"large","criteria":"Fourteen bands include the crown, leaves, stem and separate lower marks.","depicted_depth":"undetermined","depth_evidence":"The ground row contacts the stem in the drawing but does not order scene planes.","correspondence":"not_established"},
+ {"context_oid":"o2","measurement_window_px":[50,8,238,140],"bbox_px":[50,10,236,140],"width_px":186,"height_px":130,"occupied_rows":[0,7],"imagefraction":[0.75,0.485],"size_label":"medium","criteria":"Eight bands carry the repeated small crown turns. The window clips the leftmost edge.","depicted_depth":"undetermined","depth_evidence":"Upper position supplies no scene-depth cue.","correspondence":"not_established"},
+ {"context_oid":"o3","measurement_window_px":[15,130,235,205],"bbox_px":[19,130,232,205],"width_px":213,"height_px":75,"occupied_rows":[6,10],"imagefraction":[0.859,0.28],"size_label":"medium","criteria":"Five bands hold angled leaf edges and a thin stem, with crown contact above.","depicted_depth":"undetermined","depth_evidence":"The leaf arrangement does not establish front or back.","correspondence":"not_established"},
+ {"context_oid":"o4","measurement_window_px":[35,205,215,265],"bbox_px":[63,207,205,258],"width_px":142,"height_px":51,"occupied_rows":[11,13],"imagefraction":[0.573,0.19],"size_label":"small","criteria":"Three bands hold the small symbols and repeated ground uprights.","depicted_depth":"undetermined","depth_evidence":"The lower row provides contact without a physical distance.","correspondence":"not_established"}
+ ]
+}

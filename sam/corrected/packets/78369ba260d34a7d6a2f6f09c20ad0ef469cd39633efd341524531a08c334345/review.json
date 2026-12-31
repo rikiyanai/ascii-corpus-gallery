@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:16","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:17","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:19","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:21"],
+ "semantic_judgment":"PASS for scoped source-specific mask, size and articulation comparison; native rows 0–10 of 16 and 17 match at the same font scale.",
+ "remaining":"Shared rows do not establish a size transition; unrelated sources do not establish common-feature correspondence or physical depth. Bare operator decisions have whole-entry scope.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:16","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36692/frames/00000.jpg","sha256":"cf2225f9a1bb39d42dd50f7a8afcf09ee4653c1076ce04adf4d7aec13e911a02"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:17","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36693/frames/00000.jpg","sha256":"08ae58d5bb83e8cd15f59cb965cf83586abd215236d287130ccbdb1012e21818"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:19","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36694/frames/00000.jpg","sha256":"3089dc09cc845718f27c1d492a639ff22a749e7b1b26409b1cac772c54341def"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:21","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36695/frames/00000.jpg","sha256":"24c0ade799dc194e2a9ea408331e94f4405c49c2e152c5f8ce9e17345c03220c"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b987563f3f9639c4/COMPARISON-r02.md","sha256":"f15cfe3f42008213320b6b715b8fac4212e143a767eae151f1b432e3504e26d3"}}
+}

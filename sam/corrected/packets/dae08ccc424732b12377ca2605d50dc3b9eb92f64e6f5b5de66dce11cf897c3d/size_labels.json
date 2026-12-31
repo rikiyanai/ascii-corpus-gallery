@@ -1,0 +1,10 @@
+{
+ "piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:19","source_sha256":"af96f30010aff5d9cbde2254af5d766fe59e6b6ab35c0935709105e17b239ff6",
+ "measurement_method":"Native PNG grayscale below 180 within stated windows, right and bottom exclusive. Row bands begin at 8 with stride 18. Fractions are width and height of the image.",
+ "measurements":[
+ {"context_oid":"o1","measurement_window_px":[8,8,555,445],"bbox_px":[19,9,550,427],"width_px":531,"height_px":418,"occupied_rows":[0,23],"imagefraction":[0.94,0.933],"size_label":"large","criteria":"Twenty-four bands carry broad leaves and a dense central cluster above lower lobes.","depicted_depth":"undetermined","depth_evidence":"The flat arrangement does not establish separate depth planes.","correspondence":"not_established"},
+ {"context_oid":"o2","measurement_window_px":[15,8,260,260],"bbox_px":[19,9,260,259],"width_px":241,"height_px":250,"occupied_rows":[0,13],"imagefraction":[0.427,0.558],"size_label":"large","criteria":"Fourteen bands hold the broad left and upper leaf turns. The top is cut by the image edge.","depicted_depth":"undetermined","depth_evidence":"The leaf positions do not show a definite depth ordering.","correspondence":"not_established"},
+ {"context_oid":"o3","measurement_window_px":[190,85,550,290],"bbox_px":[190,85,550,290],"width_px":360,"height_px":205,"occupied_rows":[4,15],"imagefraction":[0.637,0.458],"size_label":"large","criteria":"Twelve bands include dense characters, their curved boundary and adjoining leaf ink.","depicted_depth":"undetermined","depth_evidence":"Texture contrast separates fields without proving their scene planes.","correspondence":"not_established"},
+ {"context_oid":"o4","measurement_window_px":[130,270,555,445],"bbox_px":[143,270,549,427],"width_px":406,"height_px":157,"occupied_rows":[14,23],"imagefraction":[0.719,0.35],"size_label":"large","criteria":"Ten bands hold dotted lobes, upright boundaries and short base turns. The upper edge meets the center.","depicted_depth":"undetermined","depth_evidence":"Lower position alone does not establish a nearer lobe.","correspondence":"not_established"}
+ ]
+}
