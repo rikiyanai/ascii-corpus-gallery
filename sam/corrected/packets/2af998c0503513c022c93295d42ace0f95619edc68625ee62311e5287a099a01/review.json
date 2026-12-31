@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151"],
+ "semantic_judgment":"PASS for representative nested upper arch and entrance passages, bounded size observations and undetermined scene depth. All 18 saved queries report no detections; the native drawing still visibly contains the selected forms.",
+ "remaining":"The passages sample a dense façade, not every ornament. A single still does not establish a scale transition or matching object; private profile membership provides no rationale or region approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-047/frames/00000.jpg","sha256":"d1485157f712f11660f0280e5e57212e0cba36f6d1939383f4e663e8a705c43e"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-151/canonical.json","sha256":"10fa3183a2e2a221061e52a7b96cfd56295e8df7a6aa515bc073dab8198b2ed7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-151/sam-corrections.json","sha256":"03998d05a816d22b6f4c7c72ebcc3e657ec98a4e52eb25146a42c702fae1bfbe"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-151/size-labels.json","sha256":"0ce0487e1ecb4488e55cb609061b5821bbfee087acf0d00f2447a4ea1542e40a"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-151/source-evidence.json","sha256":"2dab161e08dac1f9ae4030c53f4f204b6ce17e9c869f93b478753de5f29d9702"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-151/canonical-boxed.png","sha256":"00b3efae9ca321f606b2040fd24f8861af92ae958c59fdbc802878f7f6c5ae79"}
+ }
+}

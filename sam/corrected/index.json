@@ -7994,6 +7994,220 @@
           ]
         }
       ]
+    },
+    {
+      "id": "98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative dome crown and central architectural front passages, measured footprint and bounded size judgments, and the false person and two false face proposals. Decoded masks follow the building and its distinct architectural fields.",
+      "remaining": "Representative spans do not exhaust the picture; position alone does not establish depth or correspondence. Private profile membership supplies no rationale, region label or mask approval.",
+      "links": {
+        "review": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/review.json",
+        "annotation": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/annotation.json",
+        "corrections": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/corrections.json",
+        "size_labels": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/size_labels.json",
+        "evidence": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/evidence.json",
+        "view": "packets/98afab63d29c82a53ca92ad712f4dda24bd41c5a3e77adccbecd4e7671407b16/view.png"
+      },
+      "source_commit": "b7abcf43083240af51fcad329577a44d9896fd56",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "25df8fe7ac430c7ec3ac8f07be513ba9bad8b29db31415da35862cf50a8ab458",
+        "corrections": "3cdfca59ae3d026def6b03b9c5c6e7d366ed22c8d86c554162f52f20f0a31e58",
+        "size_labels": "9183000685d26d041515d8df66de727760e784253fc591bf38afb2efc2e8695d",
+        "evidence": "68b56da9493d37f392a7cd562483bed2868cba88b44ddeb9a33ab292b32d615e",
+        "view": "bce32199d8527aede2d23be002d056bf4da966dce02004cf409dba45428258fb"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134",
+          "label": "profile position 19,20",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/dd3806ca3e201e903de0f974a6576b26.png",
+          "results": [
+            {
+              "prompt": "person",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.03242320567369461,
+                    0.11277174204587936,
+                    0.9334470629692078,
+                    0.811141312122345
+                  ],
+                  "score": 0.17352701723575592,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-044/source.png",
+              "overlay": "batch04/queue-044/q02-t0.15-overlay.png",
+              "metadata": "batch04/queue-044/q02-t0.15.json"
+            },
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.4146757423877716,
+                    0.11277174204587936,
+                    0.17918087542057037,
+                    0.09782608598470688
+                  ],
+                  "score": 0.39906105399131775,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.298634797334671,
+                    0.42798912525177,
+                    0.39078497886657715,
+                    0.260869562625885
+                  ],
+                  "score": 0.33506494760513306,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-044/source.png",
+              "overlay": "batch04/queue-044/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-044/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative tower cap and lower arcade, bounded size observations and undetermined relative depth. All 18 saved queries report no detections, without implying absence of depicted forms.",
+      "remaining": "The drawing is sampled rather than exhaustively annotated. A single still does not establish correspondence or a scale transition; private profile membership provides no region label, rationale or mask approval.",
+      "links": {
+        "review": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/review.json",
+        "annotation": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/annotation.json",
+        "corrections": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/corrections.json",
+        "size_labels": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/size_labels.json",
+        "evidence": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/evidence.json",
+        "view": "packets/4fd18725957c3483a2b9a61aaa95ee5ce5f6b757f071411696342364b3da49f5/view.png"
+      },
+      "source_commit": "22a665a19d9deb29201ad1132e88ac3a50eb5159",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "dd83023623491b04f7801c54c9bfe55c633dcb98ad5b4bc7b2ebbc7cc558cadf",
+        "corrections": "ad1b106310904b452f43bf8c574ca2f9988e6de2bd076ffa0955015859f1e1dc",
+        "size_labels": "e257439f657f2f1c9abca62072ce4eb9b011cc241085dd0e9ec9c2c586cffb44",
+        "evidence": "cd3db7936c654d2d6a2c8a0b5ba860f41002bf9900870917ced96c5b29d9a9d8",
+        "view": "a437cde5087b088961d314ce93b7604ff6f324d61cd4d4fb21b12ec624b22ab3"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135",
+          "label": "profile position 21,29",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/17b82f382ed93d99ca959c92e73b34cf.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:147"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative crescent-like round and tall masonry passages, the coarse circle proposal and bounded relative-size observations. The decoded circle mask covers the round including its clear inner field and dotted rim.",
+      "remaining": "The annotations sample the scene. Physical identity and relative distance are not established by size or placement; no same-object scale transition is implied. Private profile membership has no region label or mask approval.",
+      "links": {
+        "review": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/review.json",
+        "annotation": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/annotation.json",
+        "corrections": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/corrections.json",
+        "size_labels": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/size_labels.json",
+        "evidence": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/evidence.json",
+        "view": "packets/a8715e0023cdc3c0d44c4c68f3186ac33fc5eec600e624305d899ce259d0595f/view.png"
+      },
+      "source_commit": "8d2ac0e7c3d95a56ff12f34fffc28cab5f4bd670",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "8d30c2590574c3461cdd9ec441d5dc0266dbacb901dec3aea80726d103efceec",
+        "corrections": "039e2d06f7c8010924ac5d6758252d04ae7514d2bc821a71a84890f42b712301",
+        "size_labels": "2c69b683c1290aa04de9801c5dd1be8f88833372a9ac77796d8b71961476b789",
+        "evidence": "2d59f6fc6bc8fdea8f108bc4c98d3fccf3545e978ca6e60091c400f87285d8a7",
+        "view": "c0e1920ccd6511cb9e378ab3c27c4576fc1282ec2d65c0b5ace4d50bffb3786f"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:147",
+          "label": "profile position 22",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/f7fc3d090c8de8537b2a14022f6569e9.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.4818577766418457,
+                    0.0657370537519455,
+                    0.15965166687965393,
+                    0.21912351250648499
+                  ],
+                  "score": 0.3298429250717163,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-046/source.png",
+              "overlay": "batch04/queue-046/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-046/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative nested upper arch and entrance passages, bounded size observations and undetermined scene depth. All 18 saved queries report no detections; the native drawing still visibly contains the selected forms.",
+      "remaining": "The passages sample a dense façade, not every ornament. A single still does not establish a scale transition or matching object; private profile membership provides no rationale or region approval.",
+      "links": {
+        "review": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/review.json",
+        "annotation": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/annotation.json",
+        "corrections": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/corrections.json",
+        "size_labels": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/size_labels.json",
+        "evidence": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/evidence.json",
+        "view": "packets/2af998c0503513c022c93295d42ace0f95619edc68625ee62311e5287a099a01/view.png"
+      },
+      "source_commit": "fd80103fd2626e3e6070f4eab20fa28bee547810",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "10fa3183a2e2a221061e52a7b96cfd56295e8df7a6aa515bc073dab8198b2ed7",
+        "corrections": "03998d05a816d22b6f4c7c72ebcc3e657ec98a4e52eb25146a42c702fae1bfbe",
+        "size_labels": "0ce0487e1ecb4488e55cb609061b5821bbfee087acf0d00f2447a4ea1542e40a",
+        "evidence": "2dab161e08dac1f9ae4030c53f4f204b6ce17e9c869f93b478753de5f29d9702",
+        "view": "00b3efae9ca321f606b2040fd24f8861af92ae958c59fdbc802878f7f6c5ae79"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151",
+          "label": "profile position 23",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/05896a8d58811861de4d5af18dac1c18.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

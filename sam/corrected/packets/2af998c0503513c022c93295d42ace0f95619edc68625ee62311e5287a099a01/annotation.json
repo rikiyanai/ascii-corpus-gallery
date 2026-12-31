@@ -1,0 +1,16 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151",
+  "whole_picture":{"caption":"Ajanta cave architecture, captioned in Japanese. A layered carved arch frames a central opening.","view":"Frontal view of the carved façade and lower entrance.","negative_space":"The central opening is separated from the surrounding patterned stone by straight jambs."},
+  "objects":[
+    {"oid":"o1","label":"Ajanta carved façade","part_of":null,"bbox_px":[8,26,640,465],"spans":[]},
+    {"oid":"o2","label":"layered upper arch","part_of":"o1","bbox_px":[210,45,440,260],"spans":[]},
+    {"oid":"o3","label":"central entrance","part_of":"o1","bbox_px":[275,311,360,423],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":3,"col0":29,"col1":49,"text":"￣￣≫ﾟ　　x=＝＝=x　ﾟ' ≪￣￣￣"},{"row":4,"col0":32,"col1":59,"text":"==ｧ'’　｡s个　{　　}　 个s｡　｀'<===="},{"row":5,"col0":24,"col1":45,"text":",ｱ　 xく⌒＞-乂乂-＜⌒^'>､　寸ニ"},{"row":6,"col0":24,"col1":48,"text":"′,ｲ⌒>'ﾟ,.イニニニﾐh､'く⌒心,　ﾏｚ"}],"description":"Opposed slants and 乂 turns meet at the crown. Broader ニ courses follow the turn below, with small gaps between the carved bands.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare the slants and horizontal bulges.","rounded-constructions.md#L42-L42 — read thickness through the nested carved bands."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":17,"col0":54,"col1":67,"text":"||7777777||.:"},{"row":18,"col0":46,"col1":59,"text":"::||///////||"},{"row":19,"col0":53,"col1":66,"text":"::||///////||"}],"description":"Paired vertical jambs bound the repeated diagonal strokes. The 777 course above differs from the slanted interior rows.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the connected jambs and enclosed strokes.","art-construction.md#L93-L104 — preserve the opening and its structural contacts."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

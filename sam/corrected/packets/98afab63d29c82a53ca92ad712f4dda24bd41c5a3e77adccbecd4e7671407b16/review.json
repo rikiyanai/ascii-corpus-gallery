@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134"],
+ "semantic_judgment":"PASS for representative dome crown and central architectural front passages, measured footprint and bounded size judgments, and the false person and two false face proposals. Decoded masks follow the building and its distinct architectural fields.",
+ "remaining":"Representative spans do not exhaust the picture; position alone does not establish depth or correspondence. Private profile membership supplies no rationale, region label or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-044/frames/00000.jpg","sha256":"2dc60190d3569075b92726658385f936b8c3e997ab31da0205b3be6d7c5e851e"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-134/canonical.json","sha256":"25df8fe7ac430c7ec3ac8f07be513ba9bad8b29db31415da35862cf50a8ab458"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-134/sam-corrections.json","sha256":"3cdfca59ae3d026def6b03b9c5c6e7d366ed22c8d86c554162f52f20f0a31e58"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-134/size-labels.json","sha256":"9183000685d26d041515d8df66de727760e784253fc591bf38afb2efc2e8695d"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-134/source-evidence.json","sha256":"68b56da9493d37f392a7cd562483bed2868cba88b44ddeb9a33ab292b32d615e"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-134/canonical-boxed.png","sha256":"bce32199d8527aede2d23be002d056bf4da966dce02004cf409dba45428258fb"}
+ }
+}

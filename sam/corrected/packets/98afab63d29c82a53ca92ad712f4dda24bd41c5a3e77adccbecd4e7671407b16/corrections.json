@@ -1,0 +1,9 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134","queue":"batch04/queue-044","status":"pending_independent_review",
+  "queries":[
+    {"q":"q02","prompt":"person","npz_sha256":"59087f698b8a526591f3601e6c68b945eef6f49a1ea4148b242ef9c489bf844b","metadata_sha256":"02920182f5e8407a219faa49bc92448fd6b99c7d72ad9a0f8cc36f2d7badc46e","instances":[{"ids":[0],"status":"false_positive","read":"The mask covers the broad dome and front of the building. The arch courses and wall divisions do not form a person."}]},
+    {"q":"q03","prompt":"face","npz_sha256":"c129438ac21bf478b25a0ab90f9fef18817187e395b56633cd2af1643d75f2d4","metadata_sha256":"0acb635b16ae3ecac2d80d4c1ec6948db44ba8acde3fec36608708650aa8d601","instances":[{"ids":[0],"status":"false_positive","read":"The small crown inset contains short paired strokes inside a curved border. No eyes or mouth are visible."},{"ids":[1],"status":"false_positive","read":"The central front has arch courses and paired openings. The mask covers the façade, with no facial arrangement."}]}
+  ],
+  "mask_limit":"Both face selections follow architectural fields. The broad person selection includes much of the dome and façade.",
+  "other_queries":"All other saved queries returned no masks. This does not establish absence."
+}

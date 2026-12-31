@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135"],
+ "semantic_judgment":"PASS for representative tower cap and lower arcade, bounded size observations and undetermined relative depth. All 18 saved queries report no detections, without implying absence of depicted forms.",
+ "remaining":"The drawing is sampled rather than exhaustively annotated. A single still does not establish correspondence or a scale transition; private profile membership provides no region label, rationale or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-045/frames/00000.jpg","sha256":"4f245143ba2af7112d6a2efde2772779724bb5f6a01c1eb26ca822c3b65d8fa8"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-135/canonical.json","sha256":"dd83023623491b04f7801c54c9bfe55c633dcb98ad5b4bc7b2ebbc7cc558cadf"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-135/sam-corrections.json","sha256":"ad1b106310904b452f43bf8c574ca2f9988e6de2bd076ffa0955015859f1e1dc"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-135/size-labels.json","sha256":"e257439f657f2f1c9abca62072ce4eb9b011cc241085dd0e9ec9c2c586cffb44"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-135/source-evidence.json","sha256":"cd3db7936c654d2d6a2c8a0b5ba860f41002bf9900870917ced96c5b29d9a9d8"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/2f0353dc-135/canonical-boxed.png","sha256":"a437cde5087b088961d314ce93b7604ff6f324d61cd4d4fb21b12ec624b22ab3"}
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135",
+  "whole_picture":{"caption":"The Umayyad Mosque in Damascus, with a tall right tower and repeated arched bays.","view":"An oblique view along the lower arcade toward the larger tower.","negative_space":"Open intervals between the piers distinguish the repeated arches."},
+  "objects":[
+    {"oid":"o1","label":"mosque complex","part_of":null,"bbox_px":[8,25,780,474],"spans":[]},
+    {"oid":"o2","label":"tall tower and cap","part_of":"o1","bbox_px":[525,25,686,210],"spans":[]},
+    {"oid":"o3","label":"lower arcade","part_of":"o1","bbox_px":[8,350,290,460],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":51,"col1":60,"text":" ｡o≦三三三ミ､"},{"row":5,"col0":48,"col1":65,"text":"-=ﾆ二_,,|_∩　∩　|: ＼"}],"description":"The sloping cap turns into a short horizontal band. Two ∩ marks sit below the band, separated by a strip of wall.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare shallow slope and bulge with the upright supports.","rounded-constructions.md#L37-L40 — distinguish a cap from a complete round."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":19,"col0":4,"col1":20,"text":"＾Y＾Y Y＾Y＾Y Y＾ＹＹ|"},{"row":20,"col0":4,"col1":20,"text":"└┴┘└┘|:||ﾆ||ﾆ||二"},{"row":21,"col0":4,"col1":20,"text":"　｀ＹＹ⌒Ｙ Ｙ⌒YY}┬┬rr"}],"description":"The repeated Y turns meet short lower strokes. Adjacent uprights separate the bays while the cap course runs across them.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare connected turns and the paper between the piers.","art-construction.md#L93-L104 — retain the repeated supports and cap junctions."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

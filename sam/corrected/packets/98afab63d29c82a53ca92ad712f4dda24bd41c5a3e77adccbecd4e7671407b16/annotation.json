@@ -1,0 +1,16 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134",
+  "whole_picture":{"caption":"Hagia Sophia, captioned in Japanese. A broad dome rises over layered arched fronts.","view":"Frontal view with the central dome above a smaller front arch.","negative_space":"Dotted fields lie between the ribs and the open arch courses."},
+  "objects":[
+    {"oid":"o1","label":"Hagia Sophia façade and dome","part_of":null,"bbox_px":[8,28,578,728],"spans":[]},
+    {"oid":"o2","label":"dome crown detail","part_of":"o1","bbox_px":[235,77,359,161],"spans":[]},
+    {"oid":"o3","label":"central arched front","part_of":"o1","bbox_px":[170,312,410,510],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":5,"col0":69,"col1":89,"text":"{　　 /:i:i:i:i:ﾊ　　 }´"},{"row":6,"col0":65,"col1":85,"text":":ﾟ, 　 乂i:i:i:i:ｿ 　 /"},{"row":7,"col0":67,"col1":80,"text":": ＼ 　 ￣ 　 ／ :"}],"description":"The short i strokes sit between bent sides. The lower slants turn toward a flat return, with a dotted field around the crown.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare endpoint continuation and protected negative shape at the crown.","glyphs-materials-tone.md#L74-L81 — compare the flat stroke with its slanted returns."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":23,"col0":45,"col1":65,"text":"_|:/::ｎ::ｎ::ｎ::ｎＶ:/＿"},{"row":24,"col0":59,"col1":66,"text":"ヽ￣￣￣γ⌒:"},{"row":25,"col0":62,"col1":87,"text":"::::::::}:ｉ＾ｉｉ＾ｉｉ＾ｉ{: : ."}],"description":"The small n turns repeat below the broad arch. The following row joins cap strokes to paired uprights, leaving dotted wall between them.","skill_links":["art-construction.md#L93-L104 — retain the arch and the junctions of the repeated openings.","glyphs-materials-tone.md#L62-L65 — compare joins and the paper between neighboring uprights."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}
