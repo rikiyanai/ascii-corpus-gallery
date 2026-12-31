@@ -1,0 +1,19 @@
+# Raised crests and compact facial fields
+
+The shared q00 eye prompt is empty at 234, despite the visible lower facial turns. At 236 its proposals cover several brow, eye-side and outer-edge patches. At 238 two small round marks are selected within the hooked eyes. At 240 the two rounds are selected below the arched brows. The separate corrections qualify broad and misplaced proposals.
+
+Full ink windows measure 152 × 229, 171 × 231, 135 × 224 and 159 × 214 px. The local upper windows measure 50 × 55, 53 × 51, 87 × 33 and 105 × 52 px. At 234 the window is the crest, while the others cover facial marks. Lower windows measure 75 × 73, 71 × 64, 93 × 58 and 110 × 66 px. The last retains a wide barred mouth. The windows include adjacent strokes where the fields meet.
+
+Large refers to the page-spanning form. Small describes the compact crest or short upper turn relative to its frame, and medium describes a broader multi-band field. These separate frontal drawings give no scene-depth ordering or evidence of a shared feature at successive sizes.
+
+Each line binds the source PNG, model JPEG, selected annotation, correction, size and evidence. The final pair binds q00 metadata and Boolean array, including the empty case. Other queries are bound in corrections. Operator NO events are whole-entry verdicts without region labels or rationale.
+
+234 batch390 queue-36468. Source 8dc5254e0b130ac61f87bff77513f117b43da4027675f1a8b448f91552de79fb; JPEG 5ebe43c6a4f4633ee036d39dfe4041f41c4a52472a62fb1678670933b35daaa9; canonical a66206cabbc168db865e4b56d8335e41097829e3f928ac2b60deb7d4a03692d6; corrections 75498a6d68ffa4dbc2f3cd64a9495919fc2e302a6620b7f426bbf74fe3f230c5; size 3c08e854418b9930b7bc34b47065d5cd34f4e71c1ec75171d0a9f32170688f2c; evidence-r02 b1c56e91cec1138893c39f848550be8c9f8461578f6617ac440e81da630afb22; q00 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 54c126f941c39e34ce671467f63c4a5e0c00b8c11685967f438650287870cd35.
+
+236 batch390 queue-36469. Source 6096282653f0ca6b415a0b23b404665d3fa1abce1c80193e79984aea2768ce0d; JPEG 41f99ebd1fd91140e9c11916a36ae44eb9b9d943e885268927d65aa4e5d18420; canonical 369f872f547fc166422bba7b9dc00c6ec4ef7c41ae671cdb87fa69455172e9ab; corrections 8eb1e8bcfa1db6c919711a801ce4876aa6a80bc423c75c49d60eb70dcff13df6; size 24e460febee0830aac8cd7dd93a3fca77ba51ed0fa6bc27c3993b3b7cec1d060; evidence 7708c24ddc1ee22ac3181d9bb186e21094622461c49fe33ff4c3a3af58a3573f; q00 84d9bb3708a0dc66e4d59a5928f587771a6680c91834e1494522d48044e8b8fb / 047bd20ab2602c3d02a6c625911b8503da8ecc542cafc1144dc1c8fb723b3466.
+
+238 batch390 queue-36470. Source 716add274c3696fcc5b39c3aca5ea33891840167dfb9fec1099843aa82ecd00a; JPEG c12e48b487ea86a65b164181346da968017bc9f275fd313ff2dce017a4273349; canonical 1bab77c366854257ac6c200655b98298910b65b0947eca59ba2b1ae23608099e; corrections fb514e9bfc089b4808d66315219339c06c45373c46c9f17015ed67c167630f13; size 36dfdc346167aae07506180b9c35ef27a86127003f250cae8cff9b6e7ef1395d; evidence-r02 892358dde6e67dd18b139b9619577e6c49e37efcd610c52cf2f2d35822cfcae2; q00 217e8fbd610b0f106c8529cef1e730510e3ac9bb025090f9df8bab687f1f58ba / 484a37fd69579a152181407eb9cd557b7d32f9fb79fe275cdf8e1a1b08345b59.
+
+240 batch390 queue-36471. Source a56ced7eb474cd528f98118fde4a56ed4c69f92950d7fadcc6d14d5f6ec10ec5; JPEG 2a8701797b8ae118adc4506e1494fedc106970be0914f22c66205075493ee61a; canonical 70c35f7130c0db5cde0d2a84623b60b441e3c431e99be71e3647995e2da05b06; corrections 5d82a399f512fe04ac4a420044926313d05c941b7959ca1b8d2df843ec2ea1b8; size 95adb0ddb69e7bee38f4c6d7b9cd8b0552ef25692c5d6988aab807abe56b6166; evidence-r02 18d74d5c84441d0e14b7f5f657c728360718f38fcc9f958da84d4fa5ac281c3c; q00 6e0f700f5ba731e6b11ca1ff21e0c87c1607d5b37b8564e278672ef90bf0121c / 91ffea6f00ab665acbba706b6a1cb454405c7eaaad50f3cea5d3d096ecafdb53.
+
+234 has a silent q00. The metadata and array are bound on its line above.
