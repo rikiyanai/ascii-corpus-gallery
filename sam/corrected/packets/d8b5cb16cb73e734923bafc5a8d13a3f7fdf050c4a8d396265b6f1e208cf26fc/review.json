@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:dcd1e5ea629209861c16c400953d0bae:136"],
+ "semantic_judgment":"PASS for the sampled upper-left textured roof and wall junction in the city scene. Fourteen saved queries contain no detected instances; the selected spans match the native rows.",
+ "remaining":"Most buildings, paths and vegetation are not individually annotated. Local depth is undetermined; the heuristic study is not operator approval and no same-object scale transition is established.",
+ "images":[{"piece_id":"aahub-mlt:dcd1e5ea629209861c16c400953d0bae:136","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-108/frames/00000.jpg","sha256":"bba6ec485f0152d8662fbb518ae257327d2ea53fdc86aad3b0fec0e750295e1f"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-136/canonical.json","sha256":"078eba67618be42fc78df221e8139466436d89c921c4e880311cb40cf5ced2cf"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-136/sam-corrections.json","sha256":"7af9e3409b60f6bda4cd787d0b49cd1dd2eebebf02038e9909cc1d9ef1648491"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-136/size-labels.json","sha256":"8a5a8049b44200069fa187ee62b3113f73b2c3e43f5a102b602addfe684d6f0b"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-136/source-evidence.json","sha256":"346d2b3ada9d2c414bfbdfa71a387818925f07eb90866ef9db2a09e403352630"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-136/canonical-boxed.png","sha256":"d88760319e68c5c232ea5167fc50d4a267a55e2ce29a26a2a8832b99cdeb1290"}
+ }
+}

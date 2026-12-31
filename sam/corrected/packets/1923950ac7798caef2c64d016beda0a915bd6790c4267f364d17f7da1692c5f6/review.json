@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:dcd1e5ea629209861c16c400953d0bae:14"],
+ "semantic_judgment":"PASS for the train, first wheel, and small face-like building mark. The actual q03 and q07 masks are useful coarse selections; sixteen q12 wheel instances and their nested versus single rounds were inspected individually. Other saved queries have no detections.",
+ "remaining":"Building mark identity is an interpretation. The heuristic study is not operator approval. City, sky, track and repeated train details are not exhaustively annotated; no same-object scale transition is established.",
+ "images":[{"piece_id":"aahub-mlt:dcd1e5ea629209861c16c400953d0bae:14","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-107/frames/00000.jpg","sha256":"78e22f6471924a98502f1a07a2f949eec88627164b65cdd25c2c971fd9fb0dbd"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-14/canonical.json","sha256":"722bbb0236fa73df223b26f4f4c676a47995a4234474c16676be2e62e9f82209"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-14/sam-corrections.json","sha256":"8c13af736f91a49c8f465615c16afdb77092b6b65c223b587dbac87ce58619ce"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-14/size-labels.json","sha256":"c7823a91869ba5eb0a695285424e01d56c31faf36bc9ae306c2eedaa27f5259c"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-14/source-evidence.json","sha256":"f28a8488846d83ff434852d3e410cb0f4b25dafb578961dc0bd7a8bb108958d6"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a32ff51f6f229f4d/dcd1e5ea-14/canonical-boxed.png","sha256":"6c6ec8e5f7fb6ec2fed3c5ddb8f03f4ad60675b323d765489ac96ca20b912dc9"}
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:dcd1e5ea629209861c16c400953d0bae:14",
+ "whole_picture":{"caption":"A distant city rises behind a long train at the bottom.","view":"The buildings occupy the upper middle field and the train runs across the lower field.","negative_space":"Clear strips separate the train, track and building fronts."},
+ "objects":[{"oid":"o1","label":"city and train scene","part_of":null,"bbox_px":[8,8,704,368],"spans":[]},{"oid":"o2","label":"train","part_of":"o1","bbox_px":[20,293,650,350],"spans":[]},{"oid":"o3","label":"small face-like sign","part_of":"o1","bbox_px":[136,188,182,224],"spans":[]},{"oid":"o4","label":"first wheel","part_of":"o2","bbox_px":[33,330,51,350],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":10,"col0":21,"col1":24,"text":"∧ ∧"},{"row":11,"col0":21,"col1":27,"text":"(*^ｰ^)"}],"description":"Two peaks sit over the bracketed face-like mark. The gap between them keeps the little sign separate from the wall edges.","skill_links":["structural-line-selection.md#L41-L50 — compare the peaks and interior marks as identity-bearing lines."]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":16,"col0":2,"col1":24,"text":"|日=　-Ｐ::￣Jｒ::::ii　田┌┐田"},{"row":17,"col0":2,"col1":29,"text":"|)＿l|＿ヽ＿;;;;;;;;;;;|______,"},{"row":18,"col0":3,"col1":8,"text":"○◎∪○○"}],"description":"The long body run and repeated window marks sit above the wheel rounds. The open ∪ separates neighboring closed rounds.","skill_links":["sparse-line-rules.md#L35-L40 — follow the body run and its separate lower units."]},
+  {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":18,"col0":3,"col1":4,"text":"○"}],"description":"The first wheel is a single open-centered round under the body.","skill_links":["structural-line-selection.md#L41-L50 — the clear center separates the round from its neighbors."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o2"}],"review":{"status":"pending_independent_review"}
+}

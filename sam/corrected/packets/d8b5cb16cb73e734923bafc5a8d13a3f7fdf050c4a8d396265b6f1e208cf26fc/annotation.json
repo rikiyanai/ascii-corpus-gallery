@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:dcd1e5ea629209861c16c400953d0bae:136",
+ "whole_picture":{"caption":"A city scene layers sloping roofs, building fronts and broad paths.","view":"The diagonals and overlapping roofs lead across the scene.","negative_space":"Pale paths separate the dense building groups."},
+ "objects":[{"oid":"o1","label":"city scene","part_of":null,"bbox_px":[8,8,911,440],"spans":[]},{"oid":"o2","label":"left roof and wall junction","part_of":"o1","bbox_px":[8,80,340,135],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":1,"col1":25,"text":" (. . . .(.ﾉrｆｺ叩卩巾ﾄvrｆｺ叩"},{"row":5,"col0":0,"col1":23,"text":"Xx{. . . . )rｆｺ叩卩_X彡⌒ヾ彡"},{"row":6,"col0":0,"col1":25,"text":"Xxﾊ. . . {＿＿＿_＼爻 ／￣￣＼￣￣|ﾉ"}],"description":"Short textured runs meet a long roof slant. The lower horizontal runs and upright make the junction readable.","skill_links":["sparse-line-rules.md#L35-L40 — follow the roof run through the slant and upright."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

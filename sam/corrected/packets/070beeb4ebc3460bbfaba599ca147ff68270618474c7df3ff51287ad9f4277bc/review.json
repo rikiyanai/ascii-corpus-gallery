@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:86","aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165","aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:215","aahub-mlt:c7c91868fa377910df6aa4f968c62403:80"],
+ "semantic_judgment":"PASS for the separate q03 face comparison and q12 circle comparison, with exact selected source, model, query and artifact bindings. Revision03 binds the previously omitted empty q03 metadata and NPZ.",
+ "remaining":"Abstract-field physical identities and the page diagram remain unclassified. Different sources establish no physical distance or same-feature size transition; the heuristic study is not approval.",
+ "images":[
+  {"piece_id":"aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:86","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-102/source.png","sha256":"b3c34a77005cc8d45118793294c35257e8067bfdb32a4d213f95bf624196cd0a"},
+  {"piece_id":"aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-103/source.png","sha256":"bb9a15b188f21616c29481a9efddf50e75273bc501faa6db5b41cba41c34e825"},
+  {"piece_id":"aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:215","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-104/source.png","sha256":"cbc52a0f4440320cf26b0685e74ea3c819e529e581c195b27420f6a90f32eff6"},
+  {"piece_id":"aahub-mlt:c7c91868fa377910df6aa4f968c62403:80","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-105/source.png","sha256":"976abda213c286f3721ce5f92c5ad092086a40dfb3946eb949f21adab45c35d0"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/COMPARISON-revision03.md","sha256":"accbff9bccd37b4faa9b7d3019b5c63196cce922b51f6fe7d81c5880640bcac3"}}
+}
