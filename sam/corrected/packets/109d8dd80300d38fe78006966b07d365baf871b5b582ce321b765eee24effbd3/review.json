@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:358","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:360","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:361","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:362"],
+ "semantic_judgment":"PASS for scoped group comparison. The flower lobes, radial runs, fibrous units and palm crown/trunk retain different local articulation. Selected file and query hashes and measured native windows match.",
+ "remaining":"Local screen footprints establish no physical depth order or shared-feature scale transition.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:358","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch409/queue-36940/frames/00000.jpg","sha256":"c15b49e27741c786d9b3b59b92d4c44d02815e92cdc1d62555ed9d4c1aa4c9ed"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:360","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch409/queue-36941/frames/00000.jpg","sha256":"1efbf5d15f8e932ae5e04c2f73e99955d3b7ff9eacf19c528bcb5da1e46f2004"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:361","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch409/queue-36942/frames/00000.jpg","sha256":"6fc0c8ac87a562e379438157ec6df1545094c66f75904dad567f45c7cfcb4fca"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:362","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch409/queue-36943/frames/00000.jpg","sha256":"0d7038e9e09a5c643ccd81f30a7b9478b4914762d0bf1c273118b9e35c2ea547"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-f05ea03c4e77279e/COMPARISON.md","sha256":"cb63d09e28b665ccd09b051c6d84bf00d98b67eafe64fd606db9aaf3696c155a"}}
+}
