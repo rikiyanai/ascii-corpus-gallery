@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:38",
+ "whole_picture":{"caption":"A building's upright front is interrupted by broad curling bursts.","view":"The curved masses overlap the rectilinear wall.","negative_space":"Pale gaps separate adjacent curls and expose pieces of the wall."},
+ "objects":[{"oid":"o1","label":"building and bursts","part_of":null,"bbox_px":[8,8,705,404],"spans":[]},{"oid":"o2","label":"left burst turns","part_of":"o1","bbox_px":[76,116,234,190],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":6,"col0":8,"col1":14,"text":"ノし　　 ノ"},{"row":7,"col0":7,"col1":13,"text":"⌒　 v'´"},{"row":8,"col0":11,"col1":17,"text":"}　'⌒>:"},{"row":9,"col0":15,"col1":26,"text":"(: : .,,ノ⌒ヽ"}],"description":"The hooked and capped marks turn in alternating directions. Short dots and colons lie inside the broken curves.","skill_links":["rounded-constructions.md#L34-L51 — compare the open caps and returns around the pale gaps."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:e8a150abd7ef4615bc44216a02a20b09:102",
+ "whole_picture":{"caption":"A broad dotted cartoon form has two slanted rows of small curved marks.","view":"The marks descend toward a short double turn.","negative_space":"Pale gaps interrupt the dotted field around the curved marks."},
+ "objects":[{"oid":"o1","label":"cartoon form","part_of":null,"bbox_px":[8,8,291,260],"spans":[]},{"oid":"o2","label":"face-like field","part_of":"o1","bbox_px":[43,25,281,242],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":6,"col0":15,"col1":17,"text":"し'"},{"row":7,"col0":21,"col1":23,"text":"し'"},{"row":9,"col0":32,"col1":34,"text":"しJ"}],"description":"Two separated hooked marks descend diagonally. The short double turn below them suggests a mouth within the dotted field.","skill_links":["structural-line-selection.md#L41-L50 — compare the small interior marks with the surrounding tone."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

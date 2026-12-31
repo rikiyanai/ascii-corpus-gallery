@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:23"],
+ "semantic_judgment":"PASS for the sampled junction of upright structure, curved cap and lower returns. Fourteen saved queries have no detected instances; the three spans match the native rows.",
+ "remaining":"Cloud-like bursts and local structure are agent readings; the heuristic inventory is not operator approval. Other regions are not exhaustively annotated and no separate local depth plane is established.",
+ "images":[{"piece_id":"aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:23","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-116/frames/00000.jpg","sha256":"4152bcefd39eec01d424c57b0e02b2b6444401d964c439e79a7e2b79a46f439c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-23/canonical.json","sha256":"d671f9551fb28f97dd6f8bf4b2d7440f3ed1dacb209eed6f9667d58961a320d6"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-23/sam-corrections.json","sha256":"d4027f0d17c686728fe6e2592a419fc1d7eab352635663a8076eca09f056e655"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-23/size-labels.json","sha256":"ffea788e65ec0cc03d33e13c072a881a5aad57351d25c696b3c558fe13d79daa"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-23/source-evidence.json","sha256":"21bd3e8e7a6d261e7f7fba64823d4614c52f2871b86a55b96768e757747d17e7"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-23/canonical-boxed.png","sha256":"85eb2abc5aadaeb651fea7fc9d6911732ad53090deb8f111ce8b1fc1ed243b96"}
+ }
+}

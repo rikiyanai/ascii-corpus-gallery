@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:e495f290616defaee37fe372b5c6b8c1:151"],
+ "semantic_judgment":"PASS for sampled dense central patch and staggered surrounding kana field. All saved queries in both runs contain no detections; native spans match the displayed repeated text.",
+ "remaining":"The central silhouette has no independently established anatomical parts. The heuristic study is not operator approval; no same-object scale transition is established.",
+ "images":[{"piece_id":"aahub-mlt:e495f290616defaee37fe372b5c6b8c1:151","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-114/source.png","sha256":"596de031d7050ca2e9ccce700bfc84b153064ce5528af460e9e6843f8b1b23ae"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e495f290-151/revision02/annotation.json","sha256":"e03d5b05113b7a5ea149c7deb38361a52b535c3e8200de05d316b3521cd9d785"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e495f290-151/revision02/sam-corrections.json","sha256":"52e98b4dc16cfe407b12d55a7ab82073b9951326b49997bdbe1fc27f71ba560f"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e495f290-151/revision02/source-evidence.json","sha256":"2027986d9fa098cd1ac2b58711b7f7a37966658aee0c06783a2aae4c95ea8d8f"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e495f290-151/revision02/boxed-full.png","sha256":"e1933ac6686041d5e73eb1344571d98240afcac9c93fa8bbc56268bf70169b30"}
+ }
+}
