@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:a93040c0e2f4eabd9ded91d0af4a1752:91",
+ "whole_picture":{"caption":"A stylized figure with a large open mouth raises a hand at left.","view":"The face is at right, with the arm extending across the lower field.","negative_space":"The face and hand are separated by a broad clear interval."},
+ "objects":[{"oid":"o1","label":"figure","part_of":null,"bbox_px":[90,8,1224,572],"spans":[]},{"oid":"o2","label":"face and hair","part_of":"o1","bbox_px":[675,8,1224,514],"spans":[]},{"oid":"o3","label":"raised hand","part_of":"o1","bbox_px":[90,90,305,425],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":6,"col0":9,"col1":24,"text":"　 　 　 |￣￣＼　　＼　　"},{"row":10,"col0":11,"col1":29,"text":"─ ┐ 　 　 　 　 　 　 　 "}],"description":"Short horizontal caps turn into slants at the raised fingers. The selected corner ends an upper finger run beside clear paper.","skill_links":["sparse-line-rules.md#L35-L40 — follow the upper cap and its finger turn."]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":10,"col0":87,"col1":91,"text":"三三三三"},{"row":15,"col0":83,"col1":93,"text":"|／ 　 　 　 |"},{"row":16,"col0":86,"col1":97,"text":"| \u3000 \u3000 \u3000 \u3000 |"},{"row":17,"col0":85,"col1":96,"text":"| \u3000 \u3000 \u3000 \u3000 |"},{"row":18,"col0":93,"col1":98,"text":"＿＿＿_ノ"}],"description":"Short parallel eye marks sit above the open mouth. The slanted corner and uprights bound its clear interior, and the low run turns at the right.","skill_links":["art-construction.md#L51-L57 — read the eye marks with their enclosing face.","glyphs-materials-tone.md#L62-L65 — compare the clear mouth interior with its edges."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

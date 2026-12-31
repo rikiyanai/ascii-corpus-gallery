@@ -1,0 +1,12 @@
+{"piece_id":"aahub-mlt:c7c91868fa377910df6aa4f968c62403:80","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-105","queries":[{"query":"q12","prompt":"circle","metadata_sha256":"dcb9aee630174fb49d6d7db7e7e0b79c463901fffc7f96afaee76391ced81a1c","npz_sha256":"2c99c5f9a0078a23bd1a1e5f23014808123f549b39ee3fd63a508997340d0cf2","instances":[
+ {"id":0,"disposition":"true_positive","context":["o1","p1"],"note":"The printed circled mark at x143–159 y99–114 is in the upper block."},
+ {"id":1,"disposition":"true_positive","context":["o1","p1"],"note":"The printed circled mark at x83–99 y81–95 is in the upper block."},
+ {"id":2,"disposition":"true_positive","context":["o1","p1"],"note":"The upper-block circled mark at x144–160 y63–77 has a closed outline."},
+ {"id":3,"disposition":"true_positive","context":["o1","p1"],"note":"The upper-block circled mark at x108–124 y63–77 has a closed outline."},
+ {"id":4,"disposition":"true_positive","context":["o1","p1"],"note":"The circled printed mark at x103–117 y98–113 is within the upper block."},
+ {"id":5,"disposition":"true_positive","context":["o2","p2"],"note":"The circled numeral at x8–22 y405–420 begins a text line."},
+ {"id":6,"disposition":"true_positive","context":["o2","p2"],"note":"The circled numeral at x8–22 y314–329 begins a text line."},
+ {"id":7,"disposition":"true_positive","context":["o2","p2"],"note":"The circled numeral at x8–23 y422–437 begins a text line."},
+ {"id":8,"disposition":"true_positive","context":["o2","p2"],"note":"The circled numeral at x8–23 y387–402 begins a text line."},
+ {"id":9,"disposition":"true_positive","context":["o2","p2"],"note":"The circled numeral at x8–23 y458–473 begins a text line."}
+ ]}],"empty_queries":["q00","q01","q02","q03","q04","q05","q06","q07","q08","q09","q10","q11","q13"],"review_status":"pending_independent_review"}

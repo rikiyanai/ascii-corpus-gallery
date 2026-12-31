@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:2",
+ "whole_picture":{"caption":"Two small cap-and-side glyph runs separated by paper.","view":"The runs sit side by side in one row.","negative_space":"Open centers remain below both shallow caps."},
+ "objects":[{"oid":"o1","label":"paired cap runs","part_of":null,"bbox_px":[8,8,86,26],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":0,"col1":7,"text":"Y⌒　　 ⌒Y"}],"description":"A shallow cap meets a descending turn at each end of the pair. The open space between the runs keeps the two forms separate.","skill_links":["rounded-constructions.md#L37-L40 — compare the shallow cap and side turn."]}
+ ],"relations":[],"review":{"status":"pending_independent_review"}
+}

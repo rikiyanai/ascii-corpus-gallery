@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:2"],
+ "semantic_judgment":"PASS for paired one-row caps and side turns. Fourteen saved queries contain no instances. Evidence records the exact catalog agent's closed-eye interpretation separately from the neutral glyph description.",
+ "remaining":"Catalog membership is not operator approval; no scene depth or same-object size transition is established.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:2","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-077/frames/00000.jpg","sha256":"da5ca180c64bca86f3e8553b8025351a82873da75719e97daf7561a429c18383"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-2/canonical.json","sha256":"f5120f8708e3ed9c146af55862e5d0b38607ab7bafcc2af2ddde2e9ab3a7dcf6"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-2/sam-corrections.json","sha256":"3ae2bcd4186fb392f0c5eccada1ca38c2f3e88c490ae8eacf93345b535903c2d"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-2/size-labels.json","sha256":"0714c5a3a9796da9c167396f79c4ef2eddec1dd35b30b65fcc2e18d92ac0ee63"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-2/evidence-revision02/source-evidence.json","sha256":"680e7928b9965e65ee299f6d4a1c86ad3afe3e26eb175e512008617eda4fd68c"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-2/canonical-boxed.png","sha256":"dcfc98c408a56b0d6e14aacdd8f34b99da18078b22784638ff6611bd95d07538"}
+ }
+}

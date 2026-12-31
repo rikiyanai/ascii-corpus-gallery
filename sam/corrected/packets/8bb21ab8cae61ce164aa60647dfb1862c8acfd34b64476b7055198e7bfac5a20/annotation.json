@@ -1,0 +1,13 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:17",
+ "whole_picture":{"caption":"Two small groups of bent and upright glyphs, each continued on a second row.","view":"The groups sit side by side with a clear gap.","negative_space":"Paper separates the upper bends from the lower returns and the two groups from each other."},
+ "objects":[
+  {"oid":"o1","label":"paired glyph groups","part_of":null,"bbox_px":[145,8,264,44],"spans":[]},
+  {"oid":"o2","label":"left glyph group","part_of":"o1","bbox_px":[145,8,195,44],"spans":[]},
+  {"oid":"o3","label":"right glyph group","part_of":"o1","bbox_px":[220,8,264,44],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":13,"col1":16,"text":"灯ぅミ"},{"row":1,"col0":18,"col1":20,"text":"Vリ"}],"description":"The upper group joins an upright to a small curved mark. A V and side turn below continue the short vertical arrangement.","skill_links":["art-construction.md#L51-L57 — read the neighboring marks together."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":20,"col1":23,"text":".ｨぅ"},{"row":1,"col0":26,"col1":28,"text":"Vリ"}],"description":"A smaller upper turn sits above a V and side return. The gap separates this pair from the left group.","skill_links":["sparse-line-rules.md#L29-L43 — follow the turn through the neighboring row."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

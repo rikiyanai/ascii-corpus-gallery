@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:c7c91868fa377910df6aa4f968c62403:80"],
+ "semantic_judgment":"PASS for the limited printed numeral and page-layout annotation. The ten q12 Boolean instances select circled printed marks in the upper block or numbered lines; thirteen other saved queries have no detections.",
+ "remaining":"The diagram subject is unclassified in this review. The heuristic study is not operator approval; no body-part or whole-scene acceptance is inferred.",
+ "images":[{"piece_id":"aahub-mlt:c7c91868fa377910df6aa4f968c62403:80","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-105/source.png","sha256":"976abda213c286f3721ce5f92c5ad092086a40dfb3946eb949f21adab45c35d0"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c7c91868-80/annotation.json","sha256":"fac2e210b9f7e2c4b1c2c4e88340a8ea5d399ff33a2a76ad7f7c9a632357b957"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c7c91868-80/sam-corrections.json","sha256":"2f1fe6c6e0177cd39fe59909d09bdec965a83a70b0a513ac8d09f9708835560f"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c7c91868-80/source-evidence.json","sha256":"809bcbf85e0a0523687cabaffac601a86b1c3464588e6ba1c68c270b4467d989"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c7c91868-80/boxed.png","sha256":"f4fd54e1d794a3f694a0aa74270a7152db0e323060243e6c15e9bd8c6e59bf01"}
+ }
+}

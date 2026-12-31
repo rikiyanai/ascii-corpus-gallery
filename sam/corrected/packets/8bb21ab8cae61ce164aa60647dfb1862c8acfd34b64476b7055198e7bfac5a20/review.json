@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:17"],
+ "semantic_judgment":"PASS for representative paired two-row glyph groups. Fourteen saved queries contain no instances. Evidence records the exact catalog agent's eye and lid interpretation separately from the neutral glyph description.",
+ "remaining":"Catalog membership is not operator approval; no scene depth or same-object size transition is established.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:17","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-078/frames/00000.jpg","sha256":"e666cfd3ae232789ee2de90769db9f86f4be56c9d239a2f3ff4a41be5602c17c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-17/canonical.json","sha256":"bfffce1026736831d6a02c515362bfbda4e250c9657686ddd7c9485b19b8e50f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-17/sam-corrections.json","sha256":"97d22fa4c95ab2b07a3bc5168819707bced62ccf193be8c943857ecd275877ea"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-17/size-labels.json","sha256":"ff5cb5f14691cbcc5755bd343f065c489344c6c9731df6a5933af8925406cbef"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-17/evidence-revision02/source-evidence.json","sha256":"83426ce43d803da95c6bff985d23f514d487feeb6946736bf8d9939f5f24b5de"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-cb8d5ed45cf6e709/aa4a08aa-17/canonical-boxed.png","sha256":"ff96c400990c975c2798ddb264c6d6e1ed0c382c131ffb3423b2986f57397e20"}
+ }
+}

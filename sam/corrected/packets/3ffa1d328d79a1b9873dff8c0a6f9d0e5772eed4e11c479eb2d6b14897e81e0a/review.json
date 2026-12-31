@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:215"],
+ "semantic_judgment":"PASS for representative broken turns and lower band. All sixteen circle-query Boolean instances were checked individually: each is a small mark or fragment, with uncertain circle disposition appropriate. Thirteen other saved queries have no detections.",
+ "remaining":"The effect's physical identity is unresolved. The heuristic study is not operator approval; representative spans do not establish a whole-scene semantic reading.",
+ "images":[{"piece_id":"aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:215","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-104/source.png","sha256":"cbc52a0f4440320cf26b0685e74ea3c819e529e581c195b27420f6a90f32eff6"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-215/annotation.json","sha256":"e3bb5d6eba54f32fe738ebe139276e007e3fcc4032bd41fef22ac252ea646bcf"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-215/revision02/sam-corrections.json","sha256":"2048e889430160efbd7d0f7c3f87f37a7b8bfb5be573758fd1e5c7d259f8bc24"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-215/source-evidence.json","sha256":"a56cea030aefcaf8cf6d511b4bacc64fe57e68281fd295a9f00d1622e40ab75c"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-215/boxed.png","sha256":"41b3239bdd3999fbf514bb52575a9f40dd9a7ea86b660e5ef473024e5d815b54"}
+ }
+}
