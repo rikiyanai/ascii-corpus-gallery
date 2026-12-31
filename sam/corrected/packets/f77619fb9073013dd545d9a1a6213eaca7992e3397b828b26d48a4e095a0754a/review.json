@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:29","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46"],
+ "images":[
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:29","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-079/frames/00000.jpg","sha256":"9213aca74c5f71680c47af2682b606e699a6c5b8817bfa6da470ae83ea48c109"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-080/frames/00000.jpg","sha256":"d01296673ffe45279be4ecd62ac5c7e3416f89376cb72d4be76fa7e1216035db"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-081/frames/00000.jpg","sha256":"061cb85c13983111885024784d28c106e1a78dcbd5de252f928c3c0a643a441a"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:46","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-082/frames/00000.jpg","sha256":"320506b269b6ba7e927df344a8ade90cec345b492d0841f46bab5698790e9c05"}],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/COMPARISON-revision02.md","sha256":"0fe636b0f5b6099975669e7107f84b75b73b490c8d89df1f08eab5f0fa840c50"}},
+ "semantic_judgment":"PASS for the revised group comparison. The paired marks have distinct upper strokes and lower returns. Their two-row footprints and clear gaps support the bounded comparison. The isolated runs provide no scene ordering.",
+ "remaining":"Source-level masks, measurements and evidence require separate approval. No physical distance or same-feature scale transition is established."
+}

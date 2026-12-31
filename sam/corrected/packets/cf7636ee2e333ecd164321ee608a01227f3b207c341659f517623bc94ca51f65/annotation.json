@@ -1,0 +1,12 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:239","native_sha256":"c2612c0b06d25c85672cafa458b609182a8f037e23031496b073c33105f8ab01",
+  "whole_picture":{"caption":"A broad broken field surrounds two lines of Japanese text. Jagged turns form a top and bottom border around the clear central opening.","view":"Flat effect with a central text panel.","tone":"Short marks cluster along the outer edges.","negative_space":"The large central interval remains clear around the text.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"broken effect border","uncertain":true,"bbox_px":[8,16,716,422],"spans":[{"row":8,"col0":24,"col1":53},{"row":13,"col0":21,"col1":46}],"description":"Repeated 人 and ⌒ turns make uneven edges around the opening."},
+    {"oid":"o2","label":"central text","uncertain":false,"bbox_px":[162,170,498,242],"spans":[{"row":10,"col0":19,"col1":49},{"row":11,"col0":20,"col1":44}],"description":"Two lines sit between the opposed ＜ and ＞ marks."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":8,"col0":24,"col1":53},{"row":13,"col0":21,"col1":46}],"description":"The upper 人_从 turns and lower Y⌒Y run break the border into small peaks. Paper separates these runs from the text.","skill_links":["sparse-line-rules.md#L35-L40 — retain the border turns around the opening.","glyphs-materials-tone.md#L59-L65 — compare the repeated peak and cap marks."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":10,"col0":19,"col1":49},{"row":11,"col0":20,"col1":44}],"description":"The two text lines sit inside the opposed angle marks, with wide clear margins.","skill_links":["art-construction.md#L66-L76 — keep the text interval separate from the surrounding marks."]}
+  ],"uncertain":["The effect's physical source is unclear."],"review":{"status":"pending_independent_review"}
+}

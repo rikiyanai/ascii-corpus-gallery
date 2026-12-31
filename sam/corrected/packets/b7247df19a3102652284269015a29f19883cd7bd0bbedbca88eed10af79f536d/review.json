@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:69","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:318","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:319","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:322"],
+ "images":[
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:69","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-084/frames/00000.jpg","sha256":"b441b13f64d07c640f3ed373214d0fedf0952ad6d8cc608e88dca6ed9d4cb742"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:318","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-085/frames/00000.jpg","sha256":"cb4817645ba632b9c31dadf22a87a8fc5dc72f67454aea3e692b72cd6b8314d2"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:319","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-086/frames/00000.jpg","sha256":"f587a15b1d6e3d35ab74dc8270f2c74a6f09ebe8b6bc9a299aa13732f3c5800f"},
+ {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:322","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-089/frames/00000.jpg","sha256":"eda9f5439e1e9f8b0ade213b54e5f6b73eea8ad2d67240f20f95725c06d5c7ee"}],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/COMPARISON.md","sha256":"d91004be9b0e281a79567a6424fa46555de0f088088e035272954c531a46d81a"}},
+ "semantic_judgment":"PASS for the group comparison. The paired three-row marks and the shorter two-row runs differ in visible articulation. The last face mask covers sparse strokes and accents. None supplies a scene-depth or same-feature size sequence.",
+ "remaining":"Source-level masks, measurements and evidence require separate approval. The comparisons describe local footprints only."
+}

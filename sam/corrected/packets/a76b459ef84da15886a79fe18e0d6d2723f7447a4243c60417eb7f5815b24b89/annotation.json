@@ -1,0 +1,12 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:924e989c8b76bdd799482f2df2cba191:186","native_sha256":"47c2b85df92fcd2b86eb3739bc4006d470e751f4fe1af1ae868ca0577d56cb3a",
+  "whole_picture":{"caption":"A small pointed-eared figure stands beside a tall rectangular field of black circles. Repeated curled forms run beneath the field.","view":"The figure faces forward at the left edge.","tone":"Solid ● marks make a regular grid.","negative_space":"The figure's face and the gaps between the circles remain clear.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"pointed-eared figure","uncertain":true,"bbox_px":[28,99,99,189],"spans":[{"row":5,"col0":3,"col1":7},{"row":6,"col0":3,"col1":10},{"row":7,"col0":3,"col1":9},{"row":8,"col0":2,"col1":10}],"description":"The ∧__∧ cap and (;´･ω･) face sit above the /ヽ○==○ and upright body marks."},
+    {"oid":"o2","label":"solid circle field","uncertain":false,"bbox_px":[101,27,326,168],"spans":[{"row":1,"col0":9,"col1":23},{"row":4,"col0":9,"col1":23},{"row":7,"col0":9,"col1":23},{"row":8,"col0":11,"col1":25}],"description":"The ● marks repeat in rows to the right of the figure."},
+    {"oid":"o3","label":"lower curled repeats","uncertain":true,"bbox_px":[28,171,320,189],"spans":[{"row":9,"col0":2,"col1":42}],"description":"The (_)） turns repeat along a horizontal baseline."}
+  ],"passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":5,"col0":3,"col1":7},{"row":6,"col0":3,"col1":10},{"row":7,"col0":3,"col1":9}],"description":"The ear peaks rise over the parenthesized face. Opposed ○ marks and the short = run sit below it.","skill_links":["portrait-reference-approvals.md#L51-L57 — read the facial marks with the surrounding cap and body.","glyphs-materials-tone.md#L59-L65 — compare the distinct turns and short run."]},
+    {"pid":"p2","depicts":["o2","o3"],"spans":[{"row":1,"col0":9,"col1":23},{"row":8,"col0":11,"col1":25},{"row":9,"col0":2,"col1":42}],"description":"The solid circle grid ends above the repeated lower curls. The open curls have a different interior from ●.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare the bounded solid field.","rounded-constructions.md#L37-L42 — compare the open lower returns."]}
+  ],"uncertain":["The figure's exact identity and the function of the lower curls are unclear."],"review":{"status":"pending_independent_review"}
+}

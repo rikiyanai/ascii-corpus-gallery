@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:210"],
+ "semantic_judgment":"PASS for representative upper and lower turns and inner tone edge around the abstract clear field, with bounded footprint judgments. Fourteen saved queries contain no detections; the source turns remain visible.",
+ "remaining":"The abstract effect's physical cause and scene depth are undetermined. A cloud-scan study candidate is not a human approval; these passages do not label the entire field or establish a scale sequence.",
+ "images":[{"piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:210","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-070/frames/00000.jpg","sha256":"b7c2dfae0be98c7c2158fdaad6a9a2302620bdd7bf40d2ce8a0ef28c934cd641"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/85cb726d-210/canonical.json","sha256":"ca92aa1f1072cf99095f997b2eef61ba8d9b4504d6c3a2be458a9582889f530f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/85cb726d-210/sam-corrections.json","sha256":"6fdd917bd393e24fc177a1dd4fdd88214f7b83c3450c2c99c268e38765c83c3d"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/85cb726d-210/size-labels.json","sha256":"0fa81c881219c49e49a7df2da72493efbf035cd2233953cf5a84656415675db1"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/85cb726d-210/source-evidence.json","sha256":"23fe6c50577157e1d23cc272e6f6e61ab22ec40ba6ffe9abe9f14eff74dae78b"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/85cb726d-210/canonical-boxed.png","sha256":"aa5c7aea03123a6805fb5112959d7e59e710fec24774038ad0839d4fa1a0a832"}
+ }
+}

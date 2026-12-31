@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:239"],
+ "semantic_judgment":"PASS for the selected upper and lower broken border and central text. The two saved query sets have 14 and 8 empty results; the native display provides the actual visual evidence.",
+ "remaining":"The effect's physical source is unclear. A cloud-scan heuristic candidate is not operator approval; selected passages do not exhaust the dense surrounding field.",
+ "images":[{"piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:239","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-071/source.png","sha256":"7be2654843713adcaa768bd07ad04e4b05106ac200d87d75ee2b6bb805fec2ca"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/85cb726d-239/annotation.json","sha256":"726c1f265fba09efb55ec712e54b4cee61513705d2667382b195ff9cec257323"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/85cb726d-239/sam-corrections.json","sha256":"17b88c43192fb18aff19401cb0287e4f05112fa83822e22bc18ff9d3012c6e3d"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/85cb726d-239/source-evidence.json","sha256":"deff71dd10d1f4253238b501173c7d333db695eb99766a410628f644cb95b464"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/85cb726d-239/boxed.png","sha256":"74add9d08bf763552c589b2796f298c811f0c20ba5ed9a9016edc5a76aa9efdd"}
+ }
+}

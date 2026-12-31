@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:217"],
+ "semantic_judgment":"PASS for representative tilted wall-feature turns and the central opening's selected cap, plus perspective-based size and depth observations. Fourteen saved queries have no detections; the selected forms remain visible.",
+ "remaining":"The passage now limits its claim to the selected cap. Physical identity of the left feature and same-object scale correspondence remain unestablished. Profile membership is not a rationale or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:217","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-067/frames/00000.jpg","sha256":"993dfa8bbc07546b485d94db36f8d95ba7db6d9427365d6484589c13dbc4d309"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-217/revision02/canonical.json","sha256":"389f57006ccd6aacdc0829795a5f975f74ce7e91453c9f85034036e8648189b6"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-217/sam-corrections.json","sha256":"c9b0f1dce6b9266f061aa46c74965cd1ae94afe3d4d400ae031420e048d92243"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-217/size-labels.json","sha256":"07213a44dd5f9ae2d2fa46e3d4ba0c2194b1e61ef5638bcdf19f920f336c4f7c"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-217/revision02/source-evidence.json","sha256":"810af0f1447077cd8fdac25b3297307a0fb0b0930f68d842c4fbc0f1302915ea"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-217/revision02/canonical-boxed.png","sha256":"37456c1aa2b5e4c08d269e81004cd972d6650e17e76713982d530d8cdcfb7fd6"}
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "piece_id":"aahub-mlt:924e989c8b76bdd799482f2df2cba191:186","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-072",
+  "queries":[
+    {"query":"q03","prompt":"face","metadata_sha256":"4173ac5027e72ec63e5b7de0c8a94e60563aad480301883c9f37867206f52fbd","npz_sha256":"489083e87f521259986537fafff6328c5542276b72a2362b51a45c23b090323b","instances":[{"id":0,"disposition":"true_positive","context":["o1","p1"],"note":"The mask covers the pointed cap and parenthesized figure face at the left of the grid."}]},
+    {"query":"q12","prompt":"circle","metadata_sha256":"2e8c88b0ef5bb07fed03d2453ad3ed06ce3fe233ff812fdf927e995e1a302acb","npz_sha256":"873e18fb8dde053fbfb79b469da40ca12ec210df42d5b586802889e5a767708b","instances":[
+      {"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"The first ● on row 8 at image x104–117 is a solid circle."},
+      {"id":1,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x101–114 begins the upper grid."},
+      {"id":2,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x229–242 lies farther across the upper grid."},
+      {"id":3,"disposition":"true_positive","context":["o2","p2"],"note":"The row 7 ● at x103–116 lies just beyond the figure's open circles."},
+      {"id":4,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x133–146 is one upper grid unit."},
+      {"id":5,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x165–178 is one upper grid unit."},
+      {"id":6,"disposition":"true_positive","context":["o2","p2"],"note":"The row 6 ● at x102–115 begins the grid beside the figure."},
+      {"id":7,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x245–258 is one upper grid unit."},
+      {"id":8,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x293–306 is toward the right edge."},
+      {"id":9,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x197–210 is one upper grid unit."},
+      {"id":10,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x277–290 lies toward the right edge."},
+      {"id":11,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x261–274 lies toward the right edge."},
+      {"id":12,"disposition":"true_positive","context":["o2","p2"],"note":"The row 8 ● at x280–293 is a lower grid unit."},
+      {"id":13,"disposition":"true_positive","context":["o2","p2"],"note":"The row 1 ● at x181–194 is one upper grid unit."},
+      {"id":14,"disposition":"true_positive","context":["o2","p2"],"note":"The row 7 ● at x119–133 is beside the first grid unit."},
+      {"id":15,"disposition":"true_positive","context":["o2","p2"],"note":"The row 8 ● at x120–133 is the second lower grid unit."}
+    ]}
+  ],"empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q13"],
+  "saved_runs":[{"directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch363/queue-35780","empty_queries":["q00","q01","q02","q03","q04","q05","q06","q07"]}],"review_status":"pending_independent_review"
+}

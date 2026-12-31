@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:924e989c8b76bdd799482f2df2cba191:186"],
+ "semantic_judgment":"PASS for the small pointed figure, solid-circle grid and lower open curls. The face mask covers the figure's face; all sixteen decoded q12 masks cover individual solid grid circles at the stated positions.",
+ "remaining":"The figure's exact identity and lower curls' function remain uncertain. A dense-filled study class is an unvalidated candidate rather than operator approval; the separate eight-query run is silent.",
+ "images":[{"piece_id":"aahub-mlt:924e989c8b76bdd799482f2df2cba191:186","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-072/source.png","sha256":"2658ac706062779acb39d9bdf51d98b6d99e2adf726a6c48c7d5203b64267bfb"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/924e989c-186/annotation.json","sha256":"697f55057d131c5636e832c2951ad38bd4ec9aa7e9136b406d796231dc6e3162"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/924e989c-186/sam-corrections.json","sha256":"9f96c217925e1199e0a253810e8fae098b2302b61fd11eb7caf3e61ea9a5ef52"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/924e989c-186/source-evidence.json","sha256":"877ed39ab721e0c7102b4b70ca78ab1fe28cb3f027ea7746df13e14a9c7791fe"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7555894ffe706c49/924e989c-186/boxed.png","sha256":"002ef6286457bc572571aab0db8aa36610679eca67fd56bc76f6553b8d0b0c29"}
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:210",
+ "whole_picture":{"caption":"An abstract field of overlapping curved and angular marks surrounding a broad clear center.","view":"The marks cluster along both sides of an open vertical field.","negative_space":"The center stays largely unmarked between the irregular edges."},
+ "objects":[
+  {"oid":"o1","label":"abstract effect field","part_of":null,"bbox_px":[8,8,752,692],"spans":[]},
+  {"oid":"o2","label":"upper left turns","part_of":"o1","bbox_px":[30,44,185,175],"spans":[]},
+  {"oid":"o3","label":"inner edge turns","part_of":"o1","bbox_px":[140,178,210,220],"spans":[]},
+  {"oid":"o4","label":"lower left turns","part_of":"o1","bbox_px":[30,440,170,490],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":3,"col0":3,"col1":15,"text":"＿: : :,. -=ヽ"},{"row":8,"col0":6,"col1":18,"text":"￣::／⌒Y⌒l|/´ "}],"description":"A short horizontal run turns down into a slant. The lower cap joins two curved shoulders beside a narrow upright.","skill_links":["sparse-line-rules.md#L29-L43 — follow the connected cap and turn."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":10,"col0":24,"col1":36,"text":"' /: : : : :"}],"description":"A slash opens onto a repeated colon run beside the clear center. The tone stops before the open field.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the edge of tone with protected paper."]},
+  {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":25,"col0":2,"col1":16,"text":"_　　　 ,．'⌒￢＼: :"}],"description":"A shallow cap bends into a descending slant and short tonal marks. The neighboring rows continue the broken turns.","skill_links":["rounded-constructions.md#L34-L51 — compare the cap and descending side."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

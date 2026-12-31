@@ -1,0 +1,14 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:217",
+ "whole_picture":{"caption":"An interior with a tilted rounded wall feature at left and a rectangular opening ahead.","view":"Diagonal ceiling and floor lines recede toward the opening.","negative_space":"The right wall has broad clear areas between its short horizontal marks."},
+ "objects":[
+  {"oid":"o1","label":"interior","part_of":null,"bbox_px":[8,8,554,389],"spans":[]},
+  {"oid":"o2","label":"tilted left wall feature","part_of":"o1","bbox_px":[40,48,197,211],"spans":[]},
+  {"oid":"o3","label":"central opening","part_of":"o1","bbox_px":[190,130,380,263],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":5,"col1":14,"text":"　 ,':::::"},{"row":5,"col0":5,"col1":12,"text":"　 |::::"},{"row":8,"col0":5,"col1":14,"text":"　　 ﾏ:::::"}],"description":"The left edge changes from a shallow turn to a near upright and a lower slant. Colons sit inside the broken outer boundary.","skill_links":["structural-line-selection.md#L29-L43 — follow the strongest edge through the turn."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":7,"col0":35,"col1":48,"text":"　　 !／￣￣￣￣￣￣￣＼"}],"description":"Opposed slants cap the straight upper run of the central opening. The open space below separates the two end turns.","skill_links":["sparse-line-rules.md#L29-L43 — follow the connected run and its end turns."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
