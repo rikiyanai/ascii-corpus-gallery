@@ -1,0 +1,20 @@
+# Standing, seated and bent profiles
+
+The shared q00 eye prompt finds two patches on 448, two on 450 and no pixels on 452 or 454. On 448 the second patch is a small abdominal round. On 450 both patches lie near the top of the head. Their sizes and surrounding marks limit the eye reading. Empty masks have no location.
+
+448 spans 216 by 397 px over 23 bands. The 79 by 91 px head window holds short turns. Bent arms spread across the 216 by 110 px middle window. The lower window retains a bent leg beside a straight side. The q15 patches sit at the curled hands.
+
+450 spans 563 by 657 px over 37 bands. Its 195 by 242 px head window retains nested lower edges and a grille of short levels. The 500 by 274 px middle window carries bent diagonal and horizontal contacts. The q06 and q11 masks cover nearly the whole figure and isolate neither teeth nor wrist.
+
+452 spans 292 by 405 px over 23 bands. Seven bands in the clipped head window retain a cap and stepped face. Horizontal units spread through the bent middle and leg. The q08 mask covers the figure above the base, with the foot only one part of the selection.
+
+454 spans 195 by 358 px over 20 bands. Its 48 by 69 px head window retains an open cap. The raised arm encloses paper beside the torso. The q18 patches sit on the shoulders, while q30 selects the raised hand, left hand and two foot ends.
+
+The labels compare local native footprints and visible articulation. These separate drawings establish no shared-feature size transition. Vertical placement and bent limbs alone give no physical scene distance. Whole-entry swipe verdicts provide no region labels.
+
+Each line binds the model JPEG and selected semantic files. Corrections bind positive queries and q00 including empty arrays.
+
+- 448 batch395/queue-36588 model 3268474fbd46f617d1e25da4ce081fea59d6e359659aed02006f197d0de2c24f, canonical-r02.json f39849a30e6b088699a7d737fcabff9c5b85dd03e4539ce18458f00d22e84130, sam-corrections.json ab1ff2535a92b0aac3c500ce436d7e2685b65f8f1ef6b2eba83f9d2c8fa4ff00, size-labels.json 3d0be9f625ce77ec647d337c2bf4710f3607d9d39a8082e7976d9803a5b33376, source-evidence.json 408394c7847c39effdf27ee2f4bb1c5e27b368a9b3bbdff3fa05738a02dc99de. q00 metadata d6f9f1c205062737e11cf33ce5f8eef6c3cbeaae0f9f991b3c44fd3385033205, NPZ 37dfa1dec890849dde24050e57f6c133f4bf5584285b07622be111c96afb9241.
+- 450 batch395/queue-36589 model f2d8ae391a4603ac9bc42244f6491400846294dec20d78b9a50ce974dff208bf, canonical.json d031509170b7dd714357968d0dbce2104ab06f2f660aba35ce90e260aa376308, sam-corrections.json d022978b9792b6d035335d61e7ae1dd5aa08eccc34320337f676840179a0720e, size-labels.json c445a9466df8a476d602c14323834416ec84681dfcdf402c4d13c0250e34a542, source-evidence.json b36eb9b50b4c4871fb3519245942c81d4b90be2f23568579bb2102513fd9259a. q00 metadata abe09fb37955e198860b0bf8b3dbccba69303ff5418b73c57c19361b3cd3a241, NPZ 443044145ccc8988c64e9eff687ef2745a56813d62e4657c5a490518654891db.
+- 452 batch395/queue-36590 model 62bb8b47924d1f3f23436ce1bf47b47bac64dfb719a608c80f70d345b3c14c97, canonical.json dea3dd966bf3f14c8f3ff65ec7112ae8bd66b5f61275a4d3dfd24627536e5967, sam-corrections.json f4c96c9f95dadad735bae0ebd0dde8559bde435f59ecadd312ab7a62158da74f, size-labels.json 86d41632063a7cc27b67d42065c9e85c38aacddfec3110b3636a7f4db77fad4f, source-evidence.json b226ee4b39eb57a075b8969c0e8b89f05e01545b4d0b21eac35e33e824407c52. q00 metadata 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0, NPZ 71baaa229ef16bd2b6bdb9bf515a37ca72c6cf7f189f933d2f36b8c1be05a061.
+- 454 batch395/queue-36591 model cec260f5d1723d840ad80d788cb3b908d7b261071353432a919febffff99840a, canonical-r02.json 4ee4730830a6551da4c4473eecac64bdd012a795023e52851ad8c3629c89cb63, sam-corrections.json 760d4981ca634eb8116498f6c382f6b7f227d81299955ceaee6b4af046888739, size-labels.json e8c237833631c64e69148b2cfadf2f3a47ddfd7244db9f8dc4f69014954414b6, source-evidence.json 77f491b1e491395553808f05ceeefa021f84dfe1548bff637a0d023f1b1a269a. q00 metadata 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0, NPZ 03ec5b1f8350f56f34c9d9b74c5940b3c19b283749e88ec691712c1aca042ab8.

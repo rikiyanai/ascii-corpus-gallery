@@ -1,0 +1,8 @@
+{
+ "piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:97","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch07/queue-256",
+ "queries":[{"query":"q03","prompt":"face","metadata_sha256":"d922d5e0f1868027666b658d80830834fecc7c97c0132546ed440595e68e077f","npz_sha256":"155424d95d5b6c8ed9061cc88ffa6140921b67d9e6df1ae0c6a06c095db99fc8","instances":[
+ {"id":0,"disposition":"uncertain","context":["o2","p2"],"note":"The x123–159 y136–169 mask follows the pointed small figure beneath the canopy."},
+ {"id":1,"disposition":"uncertain","context":["o3","p3"],"note":"The x230–274 y83–132 mask covers the right-hand face-like marks and their lower return."}
+ ]}],"empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q14","q15","q16","q17"],
+ "empty_query_bindings":[{"query":"q12","metadata_sha256":"09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0","npz_sha256":"a4d06a72f903444056f977bb7bf8864a3f4d5c70743331fe6c385c3f621d64f5"}],"review_status":"pending_independent_review"
+}
