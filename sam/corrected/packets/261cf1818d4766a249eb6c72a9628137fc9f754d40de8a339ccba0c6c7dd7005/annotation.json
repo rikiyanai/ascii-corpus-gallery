@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:11",
+ "whole_picture":{"caption":"A tall inscription-like arrangement sits below a line of Japanese text.","view":"A dense upper group leads to three repeated bracket bands and a long lower group.","negative_space":"Wide side margins separate the stacked marks from the page edges."},
+ "objects":[{"oid":"o1","label":"stacked inscription-like design","part_of":null,"bbox_px":[30,35,230,556],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":4,"col0":6,"col1":17,"text":"{L__i|i__ﾉ}"},{"row":12,"col0":6,"col1":13,"text":"⊂二＞＜∠二⊃"},{"row":13,"col0":6,"col1":13,"text":"⊂二＞＜∠二⊃"},{"row":14,"col0":6,"col1":13,"text":"⊂二＞＜∠二⊃"},{"row":15,"col0":7,"col1":15,"text":"＿__／＼＿__"},{"row":23,"col0":10,"col1":18,"text":"￣,ｨ .回 ."},{"row":27,"col0":10,"col1":20,"text":"_／ ﾛ |「］＼_"}],"description":"The repeated bracket units meet at a narrow center. A peaked cap below them opens into vertical and angled strokes around a square mark.","skill_links":["sparse-line-rules.md#L44-L45 — compare the bracket turns and the peaked join below them."]}],
+ "relations":[],"review":{"status":"pending_independent_review"}
+}

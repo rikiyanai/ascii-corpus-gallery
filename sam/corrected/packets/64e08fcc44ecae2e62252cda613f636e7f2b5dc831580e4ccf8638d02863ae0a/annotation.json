@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:8",
+ "whole_picture":{"caption":"A narrow upright inscription-like arrangement is enclosed by short side strokes.","view":"A top mark and a lower bar bracket stacked glyphs.","negative_space":"Small gaps separate the central marks from the sides."},
+ "objects":[{"oid":"o1","label":"upright inscription","part_of":null,"bbox_px":[0,0,66,142],"spans":[]},{"oid":"o2","label":"central stacked marks","part_of":"o1","bbox_px":[20,8,60,118],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":2,"col1":7,"text":"「l勅T!"},{"row":1,"col0":1,"col1":7,"text":"|l ∞l|"},{"row":3,"col0":1,"col1":7,"text":"||.身||"},{"row":5,"col0":1,"col1":7,"text":"||.命」!"}],"description":"The infinity mark and the denser characters stack between close vertical strokes. A short lower mark ends the group.","skill_links":["structural-line-selection.md#L41-L50 — the central marks and surrounding gaps contribute to the inscription read."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
