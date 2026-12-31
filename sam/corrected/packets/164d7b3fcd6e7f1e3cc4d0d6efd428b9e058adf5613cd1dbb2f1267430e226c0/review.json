@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:61c3c2f5b2de9783de0981411fba022c:24"],
+ "semantic_judgment":"PASS for representative bow, ribbon tails and framed empty field, and for the individually qualified model proposals: the face, body-part and wing queries follow ribbon or knot, not established anatomy. The knot circle is uncertain.",
+ "remaining":"The central picture field contains no drawn face. The original YES applies to the whole entry, without a written rationale or individual mask approval. Passages sample the frame and ribbon rather than label every repeated mark.",
+ "images":[{"piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:24","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch384/queue-36330/source.png","sha256":"cf1163c6ec023fb230769fecefaf5d0962587f91b5c3e3d5c6796b148aae41f5"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/24/revision02/annotation.json","sha256":"ba7458cf54fa161e622587f344eac1d29bd10a03fa0023a8dcf94dd8b7c6fd27"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/24/revision02/sam-corrections.json","sha256":"f22483d95f003be15321c9dd38ee9f8ce5331e709acdf92c3ce7aee645683772"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/24/revision02/boxed.png","sha256":"5c38be73640bfc54ed697a6ea48b53535699db4bb845fd5e61420bf908912fc0"}
+ }
+}

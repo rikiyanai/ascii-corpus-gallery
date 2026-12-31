@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:61c3c2f5b2de9783de0981411fba022c:28"],
+ "semantic_judgment":"PASS for representative blank tablet, pointed collar, bowl and stepped base, and false mouth and tooth dispositions. The q14 id2 Boolean mask is empty while id0 contains one pixel; they are distinguished correctly.",
+ "remaining":"No human face is drawn. The original YES applies to the whole entry and includes no rationale or individual mask approval. A still image does not establish a scale sequence.",
+ "images":[{"piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:28","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch384/queue-36333/source.png","sha256":"1b9ba157a35239747180f0a9ed20f98c41a2723b392a7f46028f322918e2068c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/28/revision02/annotation.json","sha256":"772e1b92d00a433905a49ebe2a9abcb7d774bbfb9f52d2b6f6dd28f3c94111c0"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/28/revision02/sam-corrections.json","sha256":"19a6df207f5904ab46f72291ac011f683247b92a8dcdad7dbe2d9b73e45d38f8"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/28/revision02/boxed.png","sha256":"ff2cfc0bfba385bb9cbe72801a8e0330908cf04d7fc723987b0ae259e4b5ed8c"}
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:126","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-041",
+  "queries":[{"query":"q15","prompt":"arch","metadata_sha256":"9f6b55d33576930c3615104f795ca05fa570b78bf40919dcbe29a5b931db891b","npz_sha256":"d40ea581c7d9649b2d51ebbc28f6e7d6b86e614132ba68804507cc51d54d11bb","overlay_sha256":"0eacd6b4b35930c1d6a76dc333e60fb7c2cf5f5dcd1860ebeb09d934d9cb363c","instances":[
+    {"id":0,"disposition":"true_positive","context":["o2","p1"],"note":"The image-right central opening has a rounded head."},
+    {"id":1,"disposition":"true_positive","context":["o2","p1"],"note":"Upper central left bay retains a cap and narrow sides."},
+    {"id":2,"disposition":"true_positive","context":["o2","p1"],"note":"The upper opening right of the left pier has a short curved cap."},
+    {"id":3,"disposition":"true_positive","context":["o2","p1"],"note":"The image-left side opening turns down from the rounded head."},
+    {"id":4,"disposition":"true_positive","context":["o2","p1"],"note":"The image-left central bay has its own curved top."},
+    {"id":5,"disposition":"true_positive","context":["o2","p1"],"note":"The tall lower central opening has a cap over long jambs."},
+    {"id":6,"disposition":"uncertain","context":["o2"],"note":"High right mark has a partial turn against a diagonal roof."},
+    {"id":7,"disposition":"uncertain","context":["o1"],"note":"The high left turn meets the roof slope. A full arch is unclear."},
+    {"id":8,"disposition":"true_positive","context":["o2","p1"],"note":"The lower left central opening retains a broad round cap."},
+    {"id":9,"disposition":"uncertain","context":["o2"],"note":"The upper right opening has a pointed, interrupted top."},
+    {"id":10,"disposition":"true_positive","context":["o2","p1"],"note":"The tall lower right opening turns into two long sides."},
+    {"id":11,"disposition":"true_positive","context":["o2","p1"],"note":"The mid-right bay has a curved head and broken lower edge."},
+    {"id":12,"disposition":"uncertain","context":["o2"],"note":"Left high aperture has sloping sides and interrupted cap marks."},
+    {"id":13,"disposition":"uncertain","context":["o2"],"note":"The short horizontal selection meets a cap, with little of the sides."},
+    {"id":14,"disposition":"true_positive","context":["o2","p1"],"note":"The upper right central bay has a curved top between uprights."},
+    {"id":15,"disposition":"true_positive","context":["o2","p1"],"note":"The left inner bay has a narrow cap and vertical sides."}
+  ]}],
+  "empty_queries":["q00","q01","q02","q03","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q14","q16","q17"],"review_status":"pending_independent_review"
+}

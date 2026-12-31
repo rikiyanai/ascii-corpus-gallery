@@ -1,0 +1,13 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:133","native_sha256":"75d6e0fba46094db719503ec86098a7673fc0a1c9765abfe95e29e18b9406217",
+  "whole_picture":{"caption":"Hagia Sophia rises behind a broad foreground roof. A central dome and narrow towers stand above overlapping walls. The rightmost roof continues to the image edge.","view":"Frontal with angled roof planes.","tone":"Colon bands and repeated slants shade the roofs.","negative_space":"The dome's open middle contrasts with the dense roof bands.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"Hagia Sophia complex","uncertain":false,"bbox_px":[8,27,704,455],"spans":[{"row":7,"col0":46,"col1":61},{"row":8,"col0":40,"col1":57},{"row":9,"col0":46,"col1":60}],"description":"A curved dome rises between thin towers. The lower roofs overlap its base."},
+    {"oid":"o2","label":"foreground roof and walls","uncertain":false,"bbox_px":[8,265,705,458],"spans":[{"row":15,"col0":24,"col1":48},{"row":18,"col0":48,"col1":80},{"row":20,"col0":40,"col1":72}],"description":"A long roof band crosses the front. Short jambs divide the lower walls, with the rightmost structure clipped by the edge."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":7,"col0":46,"col1":61},{"row":8,"col0":40,"col1":57},{"row":9,"col0":46,"col1":60}],"description":"The ／ shoulder rises toward ,ｨ沙'´￣｀`'マ心､. The lower 寸i and separated ∩ turns suggest the dome's edge and base. The neighboring tower bars remain distinct.","skill_links":["rounded-constructions.md#L37-L42 — compare the shoulder and cap with the lower return.","art-construction.md#L66-L76 — preserve the open dome between adjacent strokes."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":15,"col0":24,"col1":48},{"row":18,"col0":48,"col1":80},{"row":20,"col0":40,"col1":72}],"description":"Long bars mark the roof edge. Upright lines below form separated wall bays.","skill_links":["sparse-line-rules.md#L67-L68 — straight wall edges continue as upright runs.","glyphs-materials-tone.md#L74-L81 — compare short angled turns."]}
+  ],
+  "source_evidence":"Reconciliation line 4582 records operator_like for profile-circle-18 and index L128. The like does not specify a rationale or approve masks.","uncertain":["Some overlapping lower strokes do not identify a separate building."],"review":{"status":"pending_independent_review"}
+}

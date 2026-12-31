@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:133"],
+ "semantic_judgment":"PASS for representative dome and foreground roof passages. The revised rows 7–9 select the described dome shoulder, cap and lower marks; all 18 saved query metadata files report no detections.",
+ "remaining":"The right structure is clipped by the image edge and other lower strokes do not establish separate buildings. Passages are representative; zero detections do not establish absence. The profile like provides no written rationale or individual mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:133","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-043/source.png","sha256":"d464a3a6c99292a00546c04c77dd1bf467e33d9dc8eeae21595df660931f34e0"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-133/revision03/annotation.json","sha256":"0cb9a1e7a703ecaaae079fab48de60a93131b5c342c73a4e9f44a0f557686aa2"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-133/sam-corrections.json","sha256":"876558af6480e77cbafd60402c8f2c733f1f97af7747b04404f0ff604bc9b7f8"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-133/revision03/boxed.png","sha256":"e89146705577183afb9b7f02ec02343325ba131e0bcaea723f7ac89151504322"}
+ }
+}

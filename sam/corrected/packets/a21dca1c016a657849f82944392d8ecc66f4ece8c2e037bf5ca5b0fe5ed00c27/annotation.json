@@ -1,0 +1,13 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:126","native_sha256":"eb928ed632f74a4bdc414d13aca76337a74f644a1fe06f53e43b9578b6834c17",
+  "whole_picture":{"caption":"A ruined church façade rises above scattered blocks. Tall openings interrupt dotted and slanted masonry.","view":"Frontal façade with overlapping sloping sides.","tone":"Colon fields follow the walls and stop at open bays.","negative_space":"The tall central openings and gaps in the ruined walls remain clear.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"ruined church","uncertain":false,"bbox_px":[8,26,435,655],"spans":[{"row":4,"col0":16,"col1":28},{"row":6,"col0":24,"col1":40},{"row":8,"col0":16,"col1":32}],"description":"Sloping roof remnants frame the upright courses. Broken blocks lie below the wall."},
+    {"oid":"o2","label":"arched openings","uncertain":false,"bbox_px":[17,26,363,439],"spans":[{"row":6,"col0":24,"col1":40},{"row":8,"col0":24,"col1":48},{"row":16,"col0":23,"col1":26},{"row":16,"col0":35,"col1":38},{"row":18,"col0":24,"col1":56}],"description":"Short curved caps descend into paired sides. Taller lower openings retain open interiors."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":6,"col0":24,"col1":40},{"row":8,"col0":24,"col1":48},{"row":16,"col0":23,"col1":26},{"row":16,"col0":35,"col1":38},{"row":18,"col0":24,"col1":56}],"description":"The lower ／⌒ヽ and /⌒ヽ in row 16 turn toward the paired sides below. The upper Y and V marks are partial turns. Open paper separates the tall gaps.","skill_links":["rounded-constructions.md#L37-L42 — compare the lower caps and returns.","art-construction.md#L66-L76 — keep the open bays distinct."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":4,"col0":16,"col1":28},{"row":6,"col0":24,"col1":40},{"row":8,"col0":16,"col1":32}],"description":"Diagonal roof lines cross dotted wall strips. The pattern stops at the unfilled openings.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare bounded fields.","structural-line-selection.md#L151-L159 — distinguish roof edges from cap-to-jamb joins."]}
+  ],
+  "source_evidence":"Reconciliation line 4580 records operator_like for profile-circle-16 and index L128. This like supplies no written rationale or approval of individual masks.","uncertain":["Several high marks are interrupted by the sloping roof. Their complete boundaries are unclear."],"review":{"status":"pending_independent_review"}
+}

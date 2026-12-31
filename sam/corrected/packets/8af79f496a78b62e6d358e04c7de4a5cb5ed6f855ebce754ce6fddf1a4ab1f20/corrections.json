@@ -1,0 +1,8 @@
+{
+  "piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:28","directory":"batch384/queue-36333",
+  "queries":[
+    {"query":"q02","prompt":"mouth","npz_sha256":"e28dca18a858e421c6b9fdb0534e7bdd1d2f498cc50637e9dd96e6d27192d1c0","instances":[{"id":0,"disposition":"false_positive","context":["o2","p2"],"note":"The sloping bowl sits under the pointed collar. No face surrounds it."}]},
+    {"query":"q14","prompt":"teeth","npz_sha256":"75f5154f1788d9228ec6d990c4de64c9e6375d5231b94e33af84eb0b492e5277","instances":[{"id":0,"disposition":"false_positive","context":["o2","p2"],"note":"A tiny mark at the right band edge has no tooth row."},{"id":1,"disposition":"false_positive","context":["o2","p2"],"note":"The long paired rules are the collar above the pointed ornaments."},{"id":2,"disposition":"empty_mask","context":[],"note":"The saved instance has no ink mask."},{"id":3,"disposition":"false_positive","context":["o2","p2"],"note":"The repeated pointed turns decorate the collar, with the bowl below."}]}
+  ],
+  "remaining_queries":"Other saved queries returned no masks. Silence does not establish absence.","review_status":"pending_independent_review"
+}

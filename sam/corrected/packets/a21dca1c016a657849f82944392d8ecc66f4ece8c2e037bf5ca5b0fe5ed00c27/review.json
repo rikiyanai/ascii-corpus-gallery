@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:126"],
+ "semantic_judgment":"PASS for representative ruined church walls and opening passages, with actual row 16 lower cap spans and corrected q15 instance positions. The high interrupted proposals remain uncertain.",
+ "remaining":"The scene is sampled rather than exhaustively annotated. Some upper openings are interrupted by diagonals; a profile like supplies no written rationale or approval of masks.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:126","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-041/source.png","sha256":"b6b34dbadc4ba6fd8e72b5a2d50dc092309d39848ceca26c71379a2ebc37d23d"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-126/revision04/annotation.json","sha256":"6a44cb16d1b603f932a746382b885249c3b0246d02b8b2f543fb5fb7a7041615"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-126/revision03/sam-corrections.json","sha256":"8ed6ab38b5fd840048597a71180937f31f7adeb13e8ec2404994905bcfc2343d"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-6774fe8c5a44e573/2f0353dc-126/revision04/boxed.png","sha256":"b455f46518a6cc47e6977466d19def8388da5b8efefd98de9bd762d849bc326b"}
+ }
+}
