@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+ "whole_picture":{"caption":"A tall veiled statue stands beside a church.","view":"The mantle descends in long folds to the projecting foot.","negative_space":"Open strips separate the long slants and upright folds."},
+ "objects":[{"oid":"o1","label":"church and statue","part_of":null,"bbox_px":[8,8,660,782],"spans":[]},{"oid":"o2","label":"veiled statue and mantle","part_of":"o1","bbox_px":[165,26,515,770],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":2,"col0":22,"col1":25,"text":"γ/⌒"},{"row":4,"col0":22,"col1":25,"text":",ﾊﾍ"},{"row":9,"col0":23,"col1":27,"text":"乂___"}],"description":"The upper cap and short inward turns shape the downcast head and folded arms. Open spaces separate these small turns.","skill_links":["rounded-constructions.md#L46-L49 — short turning marks carry the head within a larger envelope.","structural-line-selection.md#L41-L50 — the head and arm contacts carry identity."]},
+ {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":25,"col0":19,"col1":26,"text":"|　/ /　｜"},{"row":35,"col0":26,"col1":29,"text":"￣ ／"}],"description":"Long separated slants descend through the mantle. A short level turn meets a lower diagonal.","skill_links":["sparse-line-rules.md#L35-L40 — repeated shifts carry the long folds.","sparse-line-rules.md#L41-L45 — the turn joins the level run to a slant."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -17094,6 +17094,176 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected statue head and mantle passages and the four saved mask decisions; checked raw Boolean instances, native rows, source selection, exact spans and boxed view.",
+      "remaining": "The original selection covers stated statue aspects only, not model masks or runtime. This is representative passage coverage, not a complete annotation of the surrounding church and landscape.",
+      "links": {
+        "review": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/review.json",
+        "annotation": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/annotation.json",
+        "corrections": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/corrections.json",
+        "size_labels": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/size_labels.json",
+        "evidence": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/evidence.json",
+        "view": "packets/533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670/view.png"
+      },
+      "source_commit": "ec8e314337b8864e502bdf4cad5e36ed54f9bbaf",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "deb2e362e68037f4e5bd05ee9bf185b85ec62054b4d74823020f2ba16079da8a",
+        "corrections": "1ffe5f535b6ea1686e81696896e5dbf53375ddbd61466ec9a8a5d9a777e11b1c",
+        "size_labels": "0d9b4227e268bae928c9b43094b30de9afac8be400664009ba29f9a18c8c52f9",
+        "evidence": "9e84738b3e869706053dc0c321175346162a618d292f135dd1883447fe242ed1",
+        "view": "d03dc77841557ad4018a3d36f10adca0a8f91b824b60408818fa2930ca4503bd"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+          "label": "宗教施設（教会・その他） #119",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/2c880f6c3b6fff360830988d97b9abbb.png",
+          "results": [
+            {
+              "prompt": "person",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.22604791820049286,
+                    0.04430379718542099,
+                    0.5284431576728821,
+                    0.9227848052978516
+                  ],
+                  "score": 0.2829131484031677,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q02-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q02-t0.15.json"
+            },
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.386227548122406,
+                    0.0569620244204998,
+                    0.07335329800844193,
+                    0.08734177052974701
+                  ],
+                  "score": 0.7264957427978516,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q03-t0.15.json"
+            },
+            {
+              "prompt": "statue",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.19910180568695068,
+                    0.04430379718542099,
+                    0.5568862557411194,
+                    0.9265822768211365
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q17-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q17-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.423652708530426,
+                    0.08734177052974701,
+                    0.008982036262750626,
+                    0.0025316455867141485
+                  ],
+                  "score": 0.1647634506225586,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q00-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q00-t0.15.json"
+            },
+            {
+              "prompt": "hair",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.36826348304748535,
+                    0.03670886158943176,
+                    0.18263474106788635,
+                    0.149367094039917
+                  ],
+                  "score": 0.20743033289909363,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q13-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q13-t0.15.json"
+            },
+            {
+              "prompt": "wing",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7754491567611694,
+                    0.149367094039917,
+                    0.208083838224411,
+                    0.2240506410598755
+                  ],
+                  "score": 0.22541603446006775,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q28-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q28-t0.15.json"
+            },
+            {
+              "prompt": "draped cloth",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.26047906279563904,
+                    0.04683544486761093,
+                    0.4940119981765747,
+                    0.9151898622512817
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q53-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q53-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "source",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_ids": ["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119"],
+  "semantic_judgment": "PASS for selected statue head and mantle passages and the four saved mask decisions; checked raw Boolean instances, native rows, source selection, exact spans and boxed view.",
+  "remaining": "The original selection covers stated statue aspects only, not model masks or runtime. This is representative passage coverage, not a complete annotation of the surrounding church and landscape.",
+  "images": [{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch376/queue-36136/frames/00000.jpg","sha256":"2b428563e97ba1b5ba47d3319263199cdb44a5243aebe3d6e6708f614c43d7b1"}],
+  "files": {
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/2f0353dc-119/canonical.json","sha256":"deb2e362e68037f4e5bd05ee9bf185b85ec62054b4d74823020f2ba16079da8a"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/2f0353dc-119/sam-corrections.json","sha256":"1ffe5f535b6ea1686e81696896e5dbf53375ddbd61466ec9a8a5d9a777e11b1c"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/2f0353dc-119/size-labels.json","sha256":"0d9b4227e268bae928c9b43094b30de9afac8be400664009ba29f9a18c8c52f9"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/2f0353dc-119/source-evidence.json","sha256":"9e84738b3e869706053dc0c321175346162a618d292f135dd1883447fe242ed1"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/2f0353dc-119/canonical-boxed.png","sha256":"d03dc77841557ad4018a3d36f10adca0a8f91b824b60408818fa2930ca4503bd"}
+  }
+}
