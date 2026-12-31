@@ -21402,7 +21402,8 @@
           "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/710c63eb8a60e212edfd703b76019242.png",
           "results": []
         }
-      ]
+      ],
+      "superseded_by": "309f5f118f0d2f198904621663dc8597777f1c155d6e8901fb452ab0206af350"
     },
     {
       "id": "cb69fc8af7718f8930fcada5127dee5e3a5856efce471dfdbfeb072da730672e",
@@ -21989,6 +21990,157 @@
               "metadata": "batch08/queue-355/q12-t0.15.json"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "6c73a83d12a1d7da64002da92fc78751c8afaccf04bb20e7a9406c31d42fabe3",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:238",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:239",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:240",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:241"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for scoped group comparison. The labeled profiles and trench in 238 and 239 differ from the structural windows in 240 and 241. The local measurements and selected hashes agree with these images. The empty circle predictions establish no physical depth or continuous scale series.",
+      "remaining": "Source-level annotations and individual mask decisions require separate review. Empty prompts do not establish absence.",
+      "links": {
+        "review": "packets/6c73a83d12a1d7da64002da92fc78751c8afaccf04bb20e7a9406c31d42fabe3/review.json",
+        "group_report": "packets/6c73a83d12a1d7da64002da92fc78751c8afaccf04bb20e7a9406c31d42fabe3/group_report.md"
+      },
+      "source_commit": "4521b6b7b11c7d3dbcab6fa46e12a011600693c3",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "e7511bef5290fef32ee8320603facabe29cbcc561c40b0e9976b9a08d1d3c853"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:238",
+          "label": "R #238",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/568312ee0a969d1e0b219d7cd28abc5c.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:239",
+          "label": "R #239",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/566085e187eb76afb956207e84a85462.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:240",
+          "label": "R #240",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/93bb2d500d4e9ab33fa813e7bea41fde.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:241",
+          "label": "R #241",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0b0b104f3d56d3194ee2a3ed0159d1b9.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.25673940777778625,
+                    0.4441860318183899,
+                    0.012836970388889313,
+                    0.025581395253539085
+                  ],
+                  "score": 0.5508772134780884,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.49422338604927063,
+                    0.14651162922382355,
+                    0.00256739417091012,
+                    0.006976744160056114
+                  ],
+                  "score": 0.3136729300022125,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch08/queue-367/source.png",
+              "overlay": "batch08/queue-367/q12-t0.15-overlay.png",
+              "metadata": "batch08/queue-367/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "309f5f118f0d2f198904621663dc8597777f1c155d6e8901fb452ab0206af350",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:179",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:180",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:185",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:186"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for scoped group comparison. The angular courses, mountain and descending flat forms, low band and broad central mass have distinct local footprints. The saved circle prompts are empty. The revised report binds the corrected source evidence and leaves depth and same-feature scale correspondence undetermined.",
+      "remaining": "Source-level annotations and individual mask decisions require separate review. Empty prompts do not establish absence.",
+      "links": {
+        "review": "packets/309f5f118f0d2f198904621663dc8597777f1c155d6e8901fb452ab0206af350/review.json",
+        "group_report": "packets/309f5f118f0d2f198904621663dc8597777f1c155d6e8901fb452ab0206af350/group_report.md"
+      },
+      "source_commit": "b68b3263fe92f94d34106cb66d714ae1c65417cf",
+      "supersedes": [
+        "2bcaf093822098e4ead19190570ff6448482a3b372de9ee61b8bedd20173a86b"
+      ],
+      "hashes": {
+        "group_report": "0e7c1fb79788ef571e9b2d79de2f0569d8cbd8d23f31821de9b72e104281ab4c"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:179",
+          "label": "R #179",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0ea490933c9b445f75e3a121633639cb.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.4946380853652954,
+                    0.3525179922580719,
+                    0.010723860934376717,
+                    0.010791366919875145
+                  ],
+                  "score": 0.15927749872207642,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch07/queue-320/source.png",
+              "overlay": "batch07/queue-320/q12-t0.15-overlay.png",
+              "metadata": "batch07/queue-320/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:180",
+          "label": "R #180",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/f077031eae0e92dbcc08bbc6938820cc.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:185",
+          "label": "R #185",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/e5513fdaf9cfe96e266fcfd9234c3e92.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:186",
+          "label": "R #186",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/710c63eb8a60e212edfd703b76019242.png",
+          "results": []
         }
       ]
     }
