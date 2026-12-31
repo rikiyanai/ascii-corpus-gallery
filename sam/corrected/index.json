@@ -21403,6 +21403,280 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "cb69fc8af7718f8930fcada5127dee5e3a5856efce471dfdbfeb072da730672e",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:106",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:107",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:108",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:110"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the bounded same-prompt comparison: fifteen tiny sky-mark masks on 106, no q12 masks on 107/108/110, and one mixed q06 mask on 110.",
+      "remaining": "Different sources do not establish a size or depth transition; mixed mask is not a clean cloud boundary. Whole-entry operator decisions have no regional rationale.",
+      "links": {
+        "review": "packets/cb69fc8af7718f8930fcada5127dee5e3a5856efce471dfdbfeb072da730672e/review.json",
+        "group_report": "packets/cb69fc8af7718f8930fcada5127dee5e3a5856efce471dfdbfeb072da730672e/group_report.md"
+      },
+      "source_commit": "6e6782600a0d84a93b4cae2ccc0eab06513de000",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "ee99ed205b1da7fba517ff62f6ee6915b71ed11c92b75d437994badc150422be"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:106",
+          "label": "R #106",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/37291ad23fb51c15f89e083adc0fb6a5.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7693474888801575,
+                    0.10000000149011612,
+                    0.012139605358242989,
+                    0.01764705963432789
+                  ],
+                  "score": 0.7229437232017517,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7086494565010071,
+                    0.038235295563936234,
+                    0.012139605358242989,
+                    0.020588235929608345
+                  ],
+                  "score": 0.20620155334472656,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.13050076365470886,
+                    0.026470588520169258,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6097560524940491,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3687404990196228,
+                    0.2911764681339264,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.9256449341773987,
+                    0.3235294222831726,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6132930517196655,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.08042488247156143,
+                    0.2911764681339264,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.26707130670547485,
+                    0.11176470667123795,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6640419960021973,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4673748016357422,
+                    0.23823529481887817,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6132930517196655,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7617602348327637,
+                    0.2705882489681244,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6604774594306946,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.861911952495575,
+                    0.25,
+                    0.010622154921293259,
+                    0.020588235929608345
+                  ],
+                  "score": 0.21230769157409668,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4643399119377136,
+                    0.07941176742315292,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6246334314346313,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5614567399024963,
+                    0.2911764681339264,
+                    0.003034901339560747,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6213017702102661,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6661608219146729,
+                    0.2911764681339264,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6132930517196655,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6525037884712219,
+                    0.13235294818878174,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6246334314346313,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.013657055795192719,
+                    0.11176470667123795,
+                    0.004552352242171764,
+                    0.008823529817163944
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 14,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch07/queue-264/source.png",
+              "overlay": "batch07/queue-264/q12-t0.15-overlay.png",
+              "metadata": "batch07/queue-264/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:107",
+          "label": "R #107",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/f92f0fb352a4923ddc55bfc48c5daf48.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:108",
+          "label": "R #108",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/e9a1a010b0c290926c62174794c8419c.png",
+          "results": [
+            {
+              "prompt": "ear",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.6712141633033752,
+                    0.25435540080070496,
+                    0.09413369745016098,
+                    0.09930313378572464
+                  ],
+                  "score": 0.19874803721904755,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5579808950424194,
+                    0.32752612233161926,
+                    0.053206004202365875,
+                    0.06271777302026749
+                  ],
+                  "score": 0.15650740265846252,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch379/queue-36213/source.png",
+              "overlay": "batch379/queue-36213/q03-t0.15-overlay.png",
+              "metadata": "batch379/queue-36213/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:110",
+          "label": "R #110",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/74002f3018f8e2323215b711642dee7e.png",
+          "results": [
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.6983173489570618,
+                    0.3461538553237915,
+                    0.2475961595773697,
+                    0.4055944085121155
+                  ],
+                  "score": 0.15650740265846252,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch07/queue-267/source.png",
+              "overlay": "batch07/queue-267/q06-t0.15-overlay.png",
+              "metadata": "batch07/queue-267/q06-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

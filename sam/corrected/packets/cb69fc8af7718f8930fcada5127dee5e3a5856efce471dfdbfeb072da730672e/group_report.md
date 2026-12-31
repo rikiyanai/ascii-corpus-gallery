@@ -1,0 +1,37 @@
+# Small sky rings and broad cloud proposals
+
+The batch07 q12 circle prompt selects fifteen small sky marks in 106. These include cross-like marks and open punctuation, so the masks do not establish separate circular objects. The same prompt is empty in 107, 108 and 110. The q06 cloud prompt selects a broad right-hand lobe and some dense marks below in 110. It is empty in the other three drawings, including the open caps in 107. The angular coast in 108 has no established body or face.
+
+The small sky marks in 106 and broad lobe in 110 have different local extents and roles. They establish no physical distance or same-feature size transition. Operator no and skip decisions carry no regional rationale.
+
+Model facebook/sam3.1 commit a922b94a49a24e442a452361d1cc661bd969d2f4, threshold 0.15. Each block gives source PNG, selected annotation, correction and evidence SHA256. Query lines give metadata and NPZ SHA256. Empty metadata SHA256 is 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0.
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:106
+556f8ec458fe26f7544d441c0e0d1d2536c8dc9455b05c0f1ce9fd5a74f14289
+5d71282a9954aa8bb6ae0d7aecb78e20d3964de5e8d426adca75aa2a46cd9ca0
+fdbc06548e562120a11699c0607ce16ceddf98d8c6c7d40871332320af56fcf9
+3fb35b8593f33fbdf9cfc32f70bb28f7b0fd5dd0546f84fc6cc59d7ac15c174d
+Batch07 queue-264 q12 dbc997ba595ba38d6700b821fb6310a9ca3f9ed2299f62408ed7abca0bcbe7c1 / e80e7dba02442bf80715e0626302f3071d5b6bd1ba9330b79b6fa09531da1bc8
+q06 empty NPZ de9bfee403320d0239bd9fbf614905806c3d3c5ef205cc2a80ad24abfbde3660
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:107
+65dccf78d956cde5c7e65307c1295307a0508a253e99e2eb66d11f700cb2f3a1
+a8122300e75eea2d0b581295e96a63d3fbc8647f74b593cefe64c9a0f0358e97
+2a2536ecb7f164a46e48e9d6f558fea4ef3d1be1ebc8b6ddac82f2d335bed729
+9456fff51daf9270472ff67cc3163bd3256eb127090d66b5b09356c3056f1265
+Batch07 queue-265 q06 and q12 empty NPZ e12d528c265ec978187246d52b724b7ac0eebb39a54fa7d987814a228377d3e1
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:108
+17a78169acb6d5f1df11a8bba1727ff684510e7db35eb4db5e5e4e23321927c4
+5c82f6393822bf2e25fe05ecdb33ca452f57ae013e6c69f889753850ce720ca1
+7d113a53f46c4673b64e3d4e022a1acff6dbaec7cb4752ce3860d8c7fd56013f
+f44362ca3977610413954272ed5ccf795589d2a5efa66b2609c5d1b8d899dcff
+Batch07 queue-266 q06 and q12 empty NPZ 7f2f91ca139316f7a064da927aa923e5017d3f50c427319537859473ab5cbd0b
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:110
+abb05af0264a56377fb0e5631667036dcb474a8ad75a359aa13a18a097a7827b
+ea3f8d02fc227765b8de4ccc4cd60247887c4031ed529fb65de4ff9963186f73
+ab5cc957a94efbd3958b28117fa108d139d7488955245897b8e55f39cf37ce55
+e3829d3dd7b9d2ea39f90234e47a9980a9ee70600ae9e52d320e3df99ae45f2c
+Batch07 queue-267 q06 cfed309895382cbecc3339a66674062966bf80ca49081d739fabdf3d2586fd7d / cc5e42f90ad1bbeaa689005d40111227b73d2e0ed25118c02c058ea845d84378
+q12 empty NPZ fd83224deec580f0dcf723c4e64aa059ac96d7b5f10cae3cf2eeb4cc9eccae40
