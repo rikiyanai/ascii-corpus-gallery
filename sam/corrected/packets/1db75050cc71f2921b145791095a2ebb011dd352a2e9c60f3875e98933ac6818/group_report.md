@@ -1,0 +1,27 @@
+# Cluster, character stack and two rose outlines
+
+The eye mask in 215 is a tiny mark at the distant fork. The ear mask is empty. In 217 both shared prompts are empty, and the drawing uses written 花, 木 and 水 in four rows. In 219 the eye and ear masks select separate upper and lateral lobes or the lower return. The teeth masks pick parts of the curved lobes and short lower marks. These do not establish facial features. The eye and ear masks in 220 are empty.
+
+215 spreads over fifteen bands, from the dense cluster to the long diverging slants. The upper crop retains the punctuation and cap, while the right crop keeps the open fork. 217 uses four bands, with a broad repeated water row and a narrow three-row stack. The central crop excludes the water row. 219 and 220 each have a large blank left margin. Six bands of round open lobes in 219 contrast with five bands of angular nested turns in 220. Cropping the margins leaves the same local marks.
+
+Large, medium and small refer to the specified native windows relative to their canvases. The crops compare articulation within each source. The neighboring rose captions suggest a related series, but the sources do not establish a same-feature scale transition or a scene-depth ordering.
+
+Batch404 plan SHA256 ef103ecf43cb672b46ba86b665fcf7afce97bb70dbcf3c9ebaaf59c4ab4db1cf and input manifest 54ba20d5c007b7be36c64e8258bf810fd7295e5b434d134402535218edcab9f1. Source paths are relative to batch404. File sequences give canonical.json, sam-corrections.json, size-labels.json and source-evidence.json. Query pairs give metadata then NPZ.
+
+215 queue-36820 aa[215].value 6ba8d9d47abbec45f1d947f45a7d296b5a04f321aba25330dbe6851532389b14. PNG 055c0e40d0215565e47a959de5224d4f7de937e121b906bfb80f7e75c64ff41e. JPEG fde4170e8a2994156b8d45ca20226eb642bcac6901111d1d5f7bf3abec20716b.
+7a9ec108-215 files 3133bf3e91781a68bc023fb8933f4d3337cebaee25020986da5d78c309224854, cb8c3cb75dbf7163f1e3efe9c15312eeb7b58bdc07ecab62c0cc76a88a4ed524, 25b0873a38b5742c91405fcf1efe6f2399d2f5d004ccfecad0b3acffb60148af, f324c7818362e5c11021c817c81aeca413774e0e074138d683fca549efc14e7a.
+q00 7a188c816a0f028976e4eb6b1b75a3c521cdd088fb0c17564f814145dfceabfc / 02fbb9863fe4524a38e0000ff98a4410c8df323b6a04d39657fd8ba2b9c9d5d6; q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 0e9b2951f8db8e8fe676dc67aaa00f4d7a3c2f364e6be25adbe366183dbf405d.
+
+217 queue-36821 aa[217].value 14775735876ca24aa65062a8c57912c74857ef0bea9231e91f818b9748775547. PNG 2976670aa1a02c64d82da146c989b7130f06d4d07ec621ee8e600ba42b6aaf60. JPEG 3b463ef784515a0dff391503de05f371828e05426d441b2919de71819d0947d7.
+7a9ec108-217 files baad81c6ff7eb939a083c0f9b6d739f85db3880eb23c2f0a82b2cf309da197a1, f6996891331c8f9b47d65379af7438a87c2ade13667b45ada89db5898a3dd1eb, 95872921682d270940872bbca8c361df8f1136110cbdb3f4845ea2ba0aa31275, 7af21e77f5308aed76211eccd327defb97e7862d2eba070752f6aa17c7ed415b.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / 9150782844be1b4a58f9d8d6801270864a834d31e95f43194777af632af9eab5.
+
+219 queue-36822 aa[219].value 8267727f32559e0e4a85c4975f5e2d4c4b29c3e5f459f9b9673b5275a8bc9ad0. PNG 27eb90f2b0c410b3daa1d5f55e2c3e2266053e602049331da824b99c5d2deeea. JPEG fe5d25319565f6efab13ba605eefa41b094b571fafc12cfa9977f2c55bbb2c22.
+7a9ec108-219 files be7f83317b7530063df524ced4af6be1dca86be1bd1cdacbf34221a6d2170121, d3e8c74bafae067d5e2a06dc67d0293dab121cdcdd1a0909d210e567e81b5556, ce711567b4c265fb25c1ef4a66baca9a489c8b45305b2de4867fb4049b67c846, 75d8cd82a144184292494a63d79834eb359d943ddaf5702f861d74870c778bfb.
+q00 6b2d662bae3025b26abee478d4c4fe35cf807594208ae808cfb5b37d1cc13ff8 / 5537860ab911ab970b8f3458501ed07194ce2292ee2632ac0a687ec23abd1d1f; q03 f3f81ed601f7c7bb53e8b0cb81b0d41645ac40f3c974e7da216929efe304f812 / e6b9e2dc928a4230d743ef19daef3c9f109f01f712f0a2bb087a15155d58e190; q12 0449eeb6396d287cbd935a05a180184b6a713567ac75a038d407650119ce2709 / 668ca6cdbc80148d446ceaee6c18fd2bf3771b074cce5fe7fcd01ea35d22da47.
+
+220 queue-36823 aa[220].value 86f5b2dae623b43ad52b3b5c26627ce93204edbbc4ce4b7648591bf541a27594. PNG ef51bf57c052de9ab31234b1af0c88a030b7c42aeb3f3cb31780cee62961904e. JPEG 13f28e354fb16702470a8702e679840fb62a972560a29bee5c0e60834ba091e2.
+7a9ec108-220 files c3df3a97bf82420cf3fca6ad206c6ff4094175bd6c72401124277a65a5cd5d73, e7f8e7ac989ed213730ab010cf122f15719b425772a0e3c97d7c52e9c46c7e91, 1e79252f439a2b50c498c3efc225b559bff5cbd35fb804b88ffdbf63955e3240, 2404e14a47137d522520c061acf14164a7699f619f9643ea295ba121f59677e6.
+q00 and q03 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0 / ea66bbbc333399d956dd28d05be2093de3b629d3b511b483a0f0cb816e613d2b.
+
+The operator's no decisions cover whole entries without written rationales or region labels. The mask and size readings are independent interpretations.

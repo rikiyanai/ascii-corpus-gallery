@@ -1,0 +1,5 @@
+# Upright fields, pointed petals and a closed bud
+
+This revision retains the comparison and all unchanged bindings in COMPARISON.md SHA256 36b918c830f8d3a0777c46ab1231e8ac64052104da4857df9b029498a5eaae41. For 209 replace canonical.json with canonical-r02.json SHA256 c175ee98bb02576d8345ef2b7f7e529e9a6dc0578c28affe7858eac17805fe37 and source-evidence.json with source-evidence-r02.json SHA256 89ac52d6b757e2bee7eb849ae6f3acb40303ac0ae8b715e91ffa76f8735668f3. The selected view is boxed-c175ee98bb02.png. The other selections remain as listed in the bound report.
+
+The selected lower-band passage in 209 contains alternating short w-like marks and colons. It does not sample the upright side of a transition. The full and clipped footprints still describe distinct windows of this drawing. The shared eye and ear arrays remain empty in 209, without inferred locations. The pointed petal masks in 212 and enclosing bud masks in 213 remain separate source readings. No scene-depth plane or same-feature scale transition is established.

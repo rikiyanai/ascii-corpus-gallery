@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "supersedes":["75f516d0f27e1384c664da0e66806f53ce2c44ef750d480f050674aac964552c"],
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:209","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:211","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:212","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:213"],
+ "semantic_judgment":"PASS for scoped comparison after the source209 lower-band description is corrected to the selected alternating marks. The bound report and revision distinguish the four native drawings.",
+ "remaining":"Crops do not establish physical depth or a shared-feature scale transition.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:209","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch404/queue-36816/frames/00000.jpg","sha256":"e1769375752a9df20265af3ac200122013b8806a1d8b3b795fc590eb1bf92a39"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:211","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch404/queue-36817/frames/00000.jpg","sha256":"09353a3aa194d0189a19603e1800fbcb9fc0ccdb42d374cea5f955acecd3acd5"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:212","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch404/queue-36818/frames/00000.jpg","sha256":"5a6973c37bcb4bfd75bcda1aa10e72d1a77cd7f9cea763c2a25c9ddadba24485"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:213","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch404/queue-36819/frames/00000.jpg","sha256":"3c04009f9b70b6f990c51fe64611779149f6b7572f26324735c383c8b3472beb"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-0e3f7dc34d7635be/COMPARISON-r02.md","sha256":"e8d6e963e935493cfe377a1e09680f785a747694ceeab8a7521d8b37b5fb2f44"}}
+}
