@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:f2c6919c2b6efd385116f35e107987b9:26",
+ "whole_picture":{"caption":"A ruined laboratory scene has a large round recess at right.","view":"Straight wall and floor runs lead toward the broken opening.","negative_space":"The dotted field stays visible inside the round rim."},
+ "objects":[{"oid":"o1","label":"laboratory ruins","part_of":null,"bbox_px":[8,8,816,368],"spans":[]},{"oid":"o2","label":"large round recess","part_of":"o1","bbox_px":[630,134,805,320],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":8,"col0":159,"col1":162,"text":"｀ヽ、"},{"row":15,"col0":168,"col1":169,"text":"＼"},{"row":16,"col0":180,"col1":190,"text":"¨ﾆ=-　_──=彡"}],"description":"A short cap turns into the broken round edge. The lower return changes to a flatter run while colons continue inside.","skill_links":["rounded-constructions.md#L46-L50 — the interrupted round retains its interior field.","sparse-line-rules.md#L35-L40 — the changing shift makes the curved edge."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

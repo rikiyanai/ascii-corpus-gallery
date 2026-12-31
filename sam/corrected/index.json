@@ -17044,7 +17044,8 @@
             }
           ]
         }
-      ]
+      ],
+      "superseded_by": "bca152090e30aa68d924d33001bb69f6d64a0b30fe3cd8c1767917bfc7dec0bb"
     },
     {
       "id": "b33256b874c7f720eb2b67e9d9c006fbf55f43edc0e99d60a404041c2c4f034d",
@@ -17093,7 +17094,8 @@
           "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/213c1f70873b221e892f4e60e13747d7.png",
           "results": []
         }
-      ]
+      ],
+      "superseded_by": "e779d0969acce5ed8dc0a89c11132aaf8a7d5cab4906bba2282267ec4c258f6f"
     },
     {
       "id": "533cea1a87400fef85411a97dc3b94bfb13cd267297a7e0c65ecec1ca341f670",
@@ -17877,6 +17879,574 @@
           "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6",
           "label": "R #6",
           "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/e2bb4577b612cfde28863aa91a3a5a3e.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "bca152090e30aa68d924d33001bb69f6d64a0b30fe3cd8c1767917bfc7dec0bb",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The statue interrupts the wall and the palm interrupts the sea. The sun and crown have distinct local footprints without measured distance or a shared scale transition. The q00 statue fragment remains uncertain.",
+      "remaining": "Source-level decisions remain separate. The selected query hashes bind the compared masks.",
+      "links": {
+        "review": "packets/bca152090e30aa68d924d33001bb69f6d64a0b30fe3cd8c1767917bfc7dec0bb/review.json",
+        "group_report": "packets/bca152090e30aa68d924d33001bb69f6d64a0b30fe3cd8c1767917bfc7dec0bb/group_report.md"
+      },
+      "source_commit": "7e7b03874d6d0563e2fe4c47db21098e918f6100",
+      "supersedes": [
+        "49896c0a92727e6a09d97b0465064fb8f70c18cb60899a33788ae19cd4b6e36a"
+      ],
+      "hashes": {
+        "group_report": "033a9c01bcf7b210bff754add3f3ba7331b2b5d7ef389ce9b29e2372ba90d912"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:119",
+          "label": "宗教施設（教会・その他） #119",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/2c880f6c3b6fff360830988d97b9abbb.png",
+          "results": [
+            {
+              "prompt": "person",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.22604791820049286,
+                    0.04430379718542099,
+                    0.5284431576728821,
+                    0.9227848052978516
+                  ],
+                  "score": 0.2829131484031677,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q02-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q02-t0.15.json"
+            },
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.386227548122406,
+                    0.0569620244204998,
+                    0.07335329800844193,
+                    0.08734177052974701
+                  ],
+                  "score": 0.7264957427978516,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q03-t0.15.json"
+            },
+            {
+              "prompt": "statue",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.19910180568695068,
+                    0.04430379718542099,
+                    0.5568862557411194,
+                    0.9265822768211365
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-190/source.png",
+              "overlay": "batch06/queue-190/q17-t0.15-overlay.png",
+              "metadata": "batch06/queue-190/q17-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.423652708530426,
+                    0.08734177052974701,
+                    0.008982036262750626,
+                    0.0025316455867141485
+                  ],
+                  "score": 0.1647634506225586,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q00-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q00-t0.15.json"
+            },
+            {
+              "prompt": "hair",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.36826348304748535,
+                    0.03670886158943176,
+                    0.18263474106788635,
+                    0.149367094039917
+                  ],
+                  "score": 0.20743033289909363,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q13-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q13-t0.15.json"
+            },
+            {
+              "prompt": "wing",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7754491567611694,
+                    0.149367094039917,
+                    0.208083838224411,
+                    0.2240506410598755
+                  ],
+                  "score": 0.22541603446006775,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q28-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q28-t0.15.json"
+            },
+            {
+              "prompt": "draped cloth",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.26047906279563904,
+                    0.04683544486761093,
+                    0.4940119981765747,
+                    0.9151898622512817
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36136/source.png",
+              "overlay": "batch376/queue-36136/q53-t0.15-overlay.png",
+              "metadata": "batch376/queue-36136/q53-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+          "label": "R #2",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/79b0df43b30b110edfb943319a45c100.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.3815789520740509,
+                    0.030000001192092896,
+                    0.05263157933950424
+                  ],
+                  "score": 0.21712538599967957,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.32236841320991516,
+                    0.028333334252238274,
+                    0.05263157933950424
+                  ],
+                  "score": 0.23582090437412262,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q03-t0.15.json"
+            },
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.03333333507180214,
+                    0.02631578966975212,
+                    0.17000000178813934,
+                    0.21710526943206787
+                  ],
+                  "score": 0.1640816330909729,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q06-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5483333468437195,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5416666865348816,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.40166667103767395,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.445000022649765,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8366667032241821,
+                    0.5986841917037964,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6183333396911621,
+                    0.4802631735801697,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8250000476837158,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6116666793823242,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7266666889190674,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.84333336353302,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3866666853427887,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6483333706855774,
+                    0.6546052694320679,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7333333492279053,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.9183333516120911,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6213017702102661,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6800000071525574,
+                    0.7105263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 14,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7516666650772095,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 15,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3",
+          "label": "R #3",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7fc72dd12205e3bb25f7254bd8a7f6a6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7159090638160706,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.15231788158416748,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7795454263687134,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.16747967898845673,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7363635897636414,
+                    0.13235294818878174,
+                    0.029545454308390617,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8012422323226929,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-194/source.png",
+              "overlay": "batch06/queue-194/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-194/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4",
+          "label": "R #4",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/ac7481bd6e82b1f994c00cab616c88e6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.554858922958374,
+                    0.7213114500045776,
+                    0.05329153314232826,
+                    0.055737704038619995
+                  ],
+                  "score": 0.15441784262657166,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-195/source.png",
+              "overlay": "batch06/queue-195/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-195/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:f2c6919c2b6efd385116f35e107987b9:26"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected interrupted round recess passage; original rows and spans, native and boxed views, profile entry binding and all 68 empty arrays checked.",
+      "remaining": "Profile membership has no regional label or written rationale; recess is an agent interpretation, not mask approval. Viewer distance and cross-source correspondence remain unresolved; no full-scene or runtime acceptance.",
+      "links": {
+        "review": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/review.json",
+        "annotation": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/annotation.json",
+        "corrections": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/corrections.json",
+        "size_labels": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/size_labels.json",
+        "evidence": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/evidence.json",
+        "view": "packets/5e0d092f213aefa9190ed8a851c87a5706d5c6bf5abaa3cc3fe7b5f7c0e4c3fc/view.png"
+      },
+      "source_commit": "fefb839a4483529dc7f5844f41cb618116b634ab",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "23a2e552f38aa4dd7b4152766c4b92232885c4b5e38a28f87bf49b888b6f04b4",
+        "corrections": "01758849b0458e5268e83be77b373dcf4bd60f2e66b5c7b0ceab2fea73ed8150",
+        "size_labels": "f98f05b66345dd38dd9f67829625cd365c1b5f9709ec633ac08b2ad9b3851220",
+        "evidence": "0c55fd27480e540e84fbe653746e436bba116558615d8ab725a859ca4b4375a7",
+        "view": "11b15233bae16ffd6cfac15576cc77010b105fcf7a6a2d0c33a9fc78afe56ad7"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:f2c6919c2b6efd385116f35e107987b9:26",
+          "label": "profile position 40",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/9748fef7148b57fae735b19858ef8078.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "e779d0969acce5ed8dc0a89c11132aaf8a7d5cab4906bba2282267ec4c258f6f",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:32"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The compact turn, plant field, cliff and left bank occupy different local windows. The plant interrupts the water, and the banks border pale space. No shared feature or physical distance is established.",
+      "remaining": "Source-level mask and annotation decisions require separate review. Silent prompts do not establish absence.",
+      "links": {
+        "review": "packets/e779d0969acce5ed8dc0a89c11132aaf8a7d5cab4906bba2282267ec4c258f6f/review.json",
+        "group_report": "packets/e779d0969acce5ed8dc0a89c11132aaf8a7d5cab4906bba2282267ec4c258f6f/group_report.md"
+      },
+      "source_commit": "7e863f759b7e73408a2d73ba948c54e967c8619c",
+      "supersedes": [
+        "b33256b874c7f720eb2b67e9d9c006fbf55f43edc0e99d60a404041c2c4f034d"
+      ],
+      "hashes": {
+        "group_report": "37ee7de83ddc1f47bd73ca70fbf793fd71a74e6048539fc0db00f4b3c4590afd"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+          "label": "R #26",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d3a3e04ea62521fc3dba29adecea9523.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27",
+          "label": "R #27",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/8cbca260c4d0f58ecabde82baf4490ea.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30",
+          "label": "R #30",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/1c646907d053cbbce2bb2e569ed26f7f.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:32",
+          "label": "R #32",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/213c1f70873b221e892f4e60e13747d7.png",
           "results": []
         }
       ]
