@@ -17590,6 +17590,120 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the selected rounded central form, with exact original rows, spans, current view and 66 empty saved arrays checked; precise object identity remains open.",
+      "remaining": "Operator event SKIP, without note or rectangles, is not approval. Other coast and bank regions remain outside this selection; no cross-source correspondence or runtime result established.",
+      "links": {
+        "review": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/review.json",
+        "annotation": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/annotation.json",
+        "corrections": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/corrections.json",
+        "size_labels": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/size_labels.json",
+        "evidence": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/evidence.json",
+        "view": "packets/5859d30ed03a278dc089af1117937f0e297c865c10a1d41b57173bdf7e420480/view.png"
+      },
+      "source_commit": "dd1e5d7957a96972544471aa2f902d3189532fdf",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "403068e318c24ea8da380868cc3b8fc089a63a26fc705515bc13188f5a773480",
+        "corrections": "54e78923a4056985e594233fef93d946563d6688856d556a77983d31144290e1",
+        "size_labels": "f36a3d2e504fdf5fd27ff7bfff36aa249ea2e35ba71d556682112744eb654f03",
+        "evidence": "89571c7ba6ac2160b74195916167977fd4eb171e6c5ce099a19c75118b71fa8f",
+        "view": "6cee8cf81b68a1ff419e5c25a11151e7042ded6fcc1d35c9710b3ba457536541"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+          "label": "R #26",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d3a3e04ea62521fc3dba29adecea9523.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected sun and rays; exact original rows, spans, current view, corrected full ray measurement and 66 empty saved arrays checked.",
+      "remaining": "Original operator whole-entry verdict NO without note or rectangles; caption is agent interpretation. Shoreline and vegetation remain outside selected passage; no cross-source correspondence or runtime acceptance.",
+      "links": {
+        "review": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/review.json",
+        "annotation": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/annotation.json",
+        "corrections": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/corrections.json",
+        "size_labels": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/size_labels.json",
+        "evidence": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/evidence.json",
+        "view": "packets/06f7537a3c7016288aca202e79fb4bf44bba475f2a271ca2825280af13e68215/view.png"
+      },
+      "source_commit": "717327852087701b4b648a5d03dc89251c77c5d8",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "51e92a175b61bb16c64135c8382789f7128dd58b77821e2268b0ef9ce175ca98",
+        "corrections": "5b3a91748eebbcae23bb075b469f24dead7b28abaf68edea21a271f8f933f214",
+        "size_labels": "90317fcb8e7cb37296488f065560f8fd0e66504927a9d84b6fbfb7fde2ab3884",
+        "evidence": "c575c736d489f49c0880994571dd03860a8620443a8ea01c882d01f8a2e41eb8",
+        "view": "2f57a8aca190065f07d8a8616c6a352ddf24d96141447727b500736b79c5a530"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:3",
+          "label": "R #3",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7fc72dd12205e3bb25f7254bd8a7f6a6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7159090638160706,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.15231788158416748,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7795454263687134,
+                    0.6617647409439087,
+                    0.00909090880304575,
+                    0.0058823530562222
+                  ],
+                  "score": 0.16747967898845673,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7363635897636414,
+                    0.13235294818878174,
+                    0.029545454308390617,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8012422323226929,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-194/source.png",
+              "overlay": "batch06/queue-194/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-194/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

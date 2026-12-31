@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:26",
+ "whole_picture":{"caption":"A coast has a rounded central form and a dark vegetated right bank.","view":"The bank slopes toward the open sea.","negative_space":"Pale breaks separate the shore marks from the dotted water."},
+ "objects":[{"oid":"o1","label":"coast scene","part_of":null,"bbox_px":[8,8,813,494],"spans":[]},{"oid":"o2","label":"rounded central form","part_of":"o1","bbox_px":[295,215,435,300],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":13,"col0":107,"col1":110,"text":"／￣;"},{"row":14,"col0":105,"col1":107,"text":"ﾉ＼"},{"row":15,"col0":106,"col1":113,"text":"二二二､､､､"}],"description":"The short cap changes into a side turn and a flatter lower run. Punctuation remains inside the rounded field.","skill_links":["rounded-constructions.md#L39-L39 — the cap and flatter base distinguish a domed form.","sparse-line-rules.md#L35-L40 — the side changes shift before the low run."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
