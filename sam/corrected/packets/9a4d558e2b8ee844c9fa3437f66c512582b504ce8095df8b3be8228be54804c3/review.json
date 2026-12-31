@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:39"],
+ "semantic_judgment":"PASS for selected turning bank edge; original rows/spans, boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Original whole-entry SKIP has no note or rectangles and supplies no region approval. Only the local turn is measured; no cross-source correspondence or runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:39","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36160/frames/00000.jpg","sha256":"115a681487b5d911856afd40a1c6707e0ffc1d6f6263c616723d97c37d2f0952"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-39/canonical.json","sha256":"c9409c888c3ef09853a4c38d8d0849d63dbf2e76dc1f1a94a92d5d76efd0bda7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-39/sam-corrections.json","sha256":"9d481a9f5749eae94e08bd806e2535116972ff01cf2bb127105969d836c72540"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-39/size-labels.json","sha256":"c8efdfce51d40ab76563517cfef948eec69e7ac4fd68e5c288fe761e7ef5a86e"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-39/source-evidence.json","sha256":"a07fe69a197e81de75dd841e533a2fe5b39fab6c93b7243975b289f3b37437a5"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-39/canonical-boxed.png","sha256":"d09a33c7cd7d8a3a0fad49cf78453d2a1fce2e45de3347d2ef5b9665d70a06de"}
+ }
+}

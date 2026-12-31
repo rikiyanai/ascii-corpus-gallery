@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:42"],
+ "semantic_judgment":"PASS for selected upper-left angular form; original rows/spans, boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Original whole-entry NO has no note or rectangles. Physical identity and depth remain unresolved; no runtime or cross-source correspondence established.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:42","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36162/frames/00000.jpg","sha256":"e59dfb34c2ae318c04d39cc65222c78c7dd9ce67b75602a1e2c826a5ca3d3d05"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-42/canonical.json","sha256":"eb8b15e95c53c7371123f2c93f2a7b386c29e9123b78af786655e3aa41e807bc"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-42/sam-corrections.json","sha256":"932f93517773f167d35309544fa0602be0293fb37c99d8f4d07663bab2f8e0f0"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-42/size-labels.json","sha256":"20292bd5728d68295b20ddce88c8f5ceac15c57237f44a521d291b239de85f57"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-42/source-evidence.json","sha256":"c94373409ef175c41fabda26d27a3b82c7b10d1652981b5353fed1ffa073870c"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-42/canonical-boxed.png","sha256":"f12e72acab14c5ffd6a2ce966a04e1a9c9d2f664896946bd795b00fc7044b5f8"}
+ }
+}

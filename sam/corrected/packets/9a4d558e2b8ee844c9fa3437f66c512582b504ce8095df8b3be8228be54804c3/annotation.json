@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:39",
+ "whole_picture":{"caption":"A bay curves around an open water field beneath a straight horizon.","view":"Angular banks occupy the right side and recede toward the horizon.","negative_space":"A broad pale strip follows the bay between water and the broken bank."},
+ "objects":[{"oid":"o1","label":"bay scene","part_of":null,"bbox_px":[8,8,683,512],"spans":[]},{"oid":"o2","label":"turning bank edge","part_of":"o1","bbox_px":[430,220,535,315],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":12,"col0":141,"col1":142,"text":"／"},{"row":13,"col0":138,"col1":140,"text":"＼/"},{"row":14,"col0":149,"col1":153,"text":"｀ｰ廴{"},{"row":15,"col0":152,"col1":153,"text":"}"}],"description":"Slanted pieces and the bent return turn the bank toward the bay. The adjacent pale strip remains open beside the patterned bank.","skill_links":["sparse-line-rules.md#L36-L40 — shifted slants and bridges carry the turn.","structural-line-selection.md#L41-L46 — preserve purposeful gaps beside identity-bearing lines."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:42",
+ "whole_picture":{"caption":"Paired angular forms flank a central crossing above two small figures.","view":"The upper forms angle inward toward the crossing.","negative_space":"Their interiors and the central opening remain mostly pale."},
+ "objects":[{"oid":"o1","label":"paired forms and figures","part_of":null,"bbox_px":[8,8,473,566],"spans":[]},{"oid":"o2","label":"upper left angular form","part_of":"o1","bbox_px":[35,8,115,116],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":3,"col1":5,"text":"＿＿"},{"row":1,"col0":7,"col1":8,"text":"＼"},{"row":2,"col0":9,"col1":10,"text":"＼"},{"row":3,"col0":3,"col1":4,"text":"＼"},{"row":4,"col0":5,"col1":9,"text":"＼＿＿|"}],"description":"The top run meets a diagonal outer side. A separate lower diagonal meets the flat base and short upright, leaving the interior open.","skill_links":["sparse-line-rules.md#L36-L40 — slants shift into adjoining straight runs.","structural-line-selection.md#L41-L46 — the visible joins and gaps carry the form."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

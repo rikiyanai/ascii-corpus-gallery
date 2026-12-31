@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:40",
+ "whole_picture":{"caption":"A tall curling form rises over a horizontally marked sea beside a broad pale opening.","view":"A low angular base meets the water below the upright crest.","negative_space":"The opening on the right stays clear against the dotted sky."},
+ "objects":[{"oid":"o1","label":"sea and rising form","part_of":null,"bbox_px":[8,8,906,458],"spans":[]},{"oid":"o2","label":"upper curling crest","part_of":"o1","bbox_px":[270,65,425,210],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":71,"col1":72,"text":"!"},{"row":5,"col0":86,"col1":88,"text":"､＿"},{"row":6,"col0":82,"col1":84,"text":"｀ヽ"},{"row":7,"col0":85,"col1":86,"text":"＼"},{"row":8,"col0":79,"col1":81,"text":"｀ヽ"}],"description":"An upright short mark, cap and descending turns shape the rising field. Dots occupy the left interior while the open right side carries separated slants.","skill_links":["sparse-line-rules.md#L36-L40 — a shift and bridge carry a changing side.","rounded-constructions.md#L38-L39 — a cap can flatten without closing a circle."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

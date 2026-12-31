@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:40"],
+ "semantic_judgment":"PASS for selected upper curling form; original rows/spans, boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Original whole-entry SKIP has no note or rectangles. Measurement concerns the selected upper feature; distance and cross-source correspondence unresolved, with no runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:40","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36161/frames/00000.jpg","sha256":"2c35748adeada4f7380eb8e826673b62a9c2c9f55b1c4d19776d39cf574fb6c7"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-40/canonical.json","sha256":"dd798a2abc4308c64499f157b904037dac78d391a834ebfca337e6ec36ccc708"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-40/sam-corrections.json","sha256":"dce35818c42264c5b9e2f8eacd63833df290ba66610dd36e4a5b9bf8cf1fc0c9"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-40/size-labels.json","sha256":"c3a0946037763c10faad91c5a6110bac882eddf3da064a9e8a1aa0b62cf94e6f"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-40/source-evidence.json","sha256":"77b29ae58262e21b8b2e42dc14f6e3eac34ed26d50500121d3b7a26f6d45dfea"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d1170f6bfa53b593/3c33aa91-40/canonical-boxed.png","sha256":"fc5aa68d8f244e3f90411545f21fd433300b0feb3730e56ed2523534bcf6a974"}
+ }
+}
