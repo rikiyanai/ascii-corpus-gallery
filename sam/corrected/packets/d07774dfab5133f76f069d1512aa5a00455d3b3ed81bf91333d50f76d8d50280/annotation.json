@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:69",
+ "whole_picture":{"caption":"A steep bank rises across the far side of an open bay.","view":"The bank slopes down toward a broad pale water field.","negative_space":"Pale channels separate the hatched slopes from the water."},
+ "objects":[{"oid":"o1","label":"bay and bank","part_of":null,"bbox_px":[8,8,679,440],"spans":[]},{"oid":"o2","label":"selected upper bank","part_of":"o1","bbox_px":[270,32,675,250],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":35,"col1":38,"text":" ／ "},{"row":6,"col0":59,"col1":60,"text":"/"},{"row":8,"col0":68,"col1":70,"text":"/|"},{"row":10,"col0":77,"col1":80,"text":"/ ;"}],"description":"A diagonal side descends into a short upright bridge. The interior changes from slashes to shallow punctuation runs.","skill_links":["sparse-line-rules.md#L35-L40 — slants and bridges carry the changing side.","glyphs-materials-tone.md#L74-L79 — punctuation runs form shallow changes in weight."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

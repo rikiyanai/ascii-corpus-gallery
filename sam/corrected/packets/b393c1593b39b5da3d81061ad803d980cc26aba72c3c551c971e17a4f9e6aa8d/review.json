@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:46"],
+ "semantic_judgment":"PASS for selected upper upright cluster; original rows/spans, boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Original whole-entry NO has no note or rectangles. Measurement covers only the upper cluster; depth and cross-source correspondence remain unresolved, with no runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:46","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36166/frames/00000.jpg","sha256":"841353c973e5ec2be3819f9cb66799dfe39b5a0aed23e3caf6a1e8e5f4785732"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-46/canonical.json","sha256":"926d09c4932b0fc3e54d8752f9b006d73bceb6a088acea082f916f6a8cf37f0b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-46/sam-corrections.json","sha256":"68af4aeffee39c20d8f12f717cba2ef76e95343fed9e20bb17532f39521494e0"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-46/size-labels.json","sha256":"1c9989de1e278afd8660162a43bb17fb649fb44e1084c7219e3545498bc8a34b"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-46/source-evidence.json","sha256":"74172c45f786a7ad7aa5e5259bfd07ef9eb99da6f84cca96937748b17d3e5c7a"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-46/canonical-boxed.png","sha256":"591da8a9e281fe7c439c0ff401530dd8ad0259ea65193eb95a0cf5076ae88565"}
+ }
+}
