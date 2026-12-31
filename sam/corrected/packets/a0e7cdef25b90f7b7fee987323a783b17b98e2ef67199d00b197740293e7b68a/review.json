@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:568af59e4284a17e7ede771d09062ec1:213"],
+ "semantic_judgment":"PASS for representative crown and face passages, relative footprint and qualified person, face and clothing mask dispositions. The false face proposal follows a crown tip; the other face proposal covers the face.",
+ "remaining":"The character's identity and distinct garment are uncertain. The image is one still, not a proven scale transition; study-candidate evidence is not an operator approval.",
+ "images":[{"piece_id":"aahub-mlt:568af59e4284a17e7ede771d09062ec1:213","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-054/frames/00000.jpg","sha256":"560fcca190a2c888fd5cd202a098e980abf1fe9abed8341e36c5a0b3044f77b3"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/568af59e-213/canonical.json","sha256":"7c7dcc678c53f701cea77c8e00dfe5af777b589b8fb273dc6b151398859f6e61"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/568af59e-213/sam-corrections.json","sha256":"5a4dfec639700380fc8df05dcee2309a4c16f2a50f098c32ac69339393f497d9"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/568af59e-213/size-labels.json","sha256":"4bf6c35a0fd4d59c8cda7e9874c8e62d47f217fb32f5b61b77e1067706e2ba39"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/568af59e-213/source-evidence.json","sha256":"4b05d63e6715e0c710df45a9cbdc281b4e8f8373421a31575f34740cb9562c9c"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/568af59e-213/canonical-boxed.png","sha256":"811b380aaba421e254bff0623d297316971fc134780772fb140608559de40db0"}
+ }
+}

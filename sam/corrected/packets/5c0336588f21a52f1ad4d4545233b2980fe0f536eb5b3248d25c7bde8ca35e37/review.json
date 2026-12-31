@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:61c3c2f5b2de9783de0981411fba022c:15"],
+ "semantic_judgment":"PASS for representative two-cat, inscription and border passages, and the individually qualified mask dispositions. Revised inscription spans select the actual marks; the hand proposal is correctly placed at the large paw and ear id5 at the large head edge.",
+ "remaining":"Exact contact and individual facial marks remain uncertain; the two different depicted animals do not establish a scale sequence. The original whole-entry YES has no rationale or mask-specific approval.",
+ "images":[{"piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:15","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch384/queue-36325/source.png","sha256":"90cb8838b1aff7a38033eea902fed0324c1f945c72a6dbf59edc18de509f6c10"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/15/revision04/annotation.json","sha256":"c79a11ab81f72bf086f113c0a694058f2716341717d52a55d195c953112c0ac5"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/15/revision03/sam-corrections.json","sha256":"29ef364de0ab2b2fb0b0106aae7e0a81c98da902d58a476ef96c0f055afedb55"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/15/revision04/boxed.png","sha256":"c2d5bebd64f0f995a0f9f3ce05d8798c1302fd33cb9539ecbe78bb41074e18a4"}
+ }
+}

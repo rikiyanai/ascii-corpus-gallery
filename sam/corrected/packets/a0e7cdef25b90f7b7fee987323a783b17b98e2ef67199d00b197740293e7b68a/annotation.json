@@ -1,0 +1,13 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:568af59e4284a17e7ede771d09062ec1:213",
+ "whole_picture":{"caption":"A crowned, broad-brimmed character with a rounded face and large lower form.","view":"Frontal, with a broad hat above the face.","negative_space":"Clear areas inside the brim and face separate their outlines."},
+ "objects":[
+   {"oid":"o1","label":"crowned character","part_of":null,"bbox_px":[18,15,431,570],"spans":[]},
+   {"oid":"o2","label":"crown","part_of":"o1","bbox_px":[120,8,314,120],"spans":[]},
+   {"oid":"o3","label":"broad hat","part_of":"o1","bbox_px":[18,108,431,350],"spans":[]},
+   {"oid":"o4","label":"face","part_of":"o1","bbox_px":[152,258,305,402],"spans":[]}
+ ],"passages":[
+   {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":19,"col1":23,"text":", ‐､"},{"row":1,"col0":11,"col1":32,"text":", ‐､　　　　　 ＞＜　　　　 , ‐､"},{"row":2,"col0":11,"col1":38,"text":"｀┬--...,,,__／ 　　＼__,,,.--┬´"}],"description":"Three small tips sit above the slanted crown points. The lower joined course keeps the points attached to the band.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the tip joins and open paper.","art-construction.md#L93-L104 — retain the crown junctions."]},
+   {"pid":"p2","depicts":["o4"],"roles":[],"spans":[{"row":16,"col0":15,"col1":32,"text":"ｌ　　,-､　　　 　,-､　 ヽ"},{"row":17,"col0":15,"col1":31,"text":"ｌ 　 ヽ/　　　　ヽ/　　 ｌ"},{"row":19,"col0":18,"col1":28,"text":"／　￣　＼　　　 ｌ"},{"row":20,"col0":18,"col1":29,"text":"‐‐'''　''‐‐'"}],"description":"The paired short turns return below as separate eyes. Two low slants and a broken horizontal stroke describe the mouth.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the separated turns and protected centers."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

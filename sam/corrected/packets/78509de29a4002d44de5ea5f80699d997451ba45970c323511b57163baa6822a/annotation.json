@@ -1,0 +1,14 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:39813187550a6a2c814e7b4caa7fb874:488",
+  "whole_picture":{"caption":"A frontal portrait with large eyes, a broad mouth and dotted background.","view":"The face turns slightly to the right above the shoulders.","negative_space":"The unfilled face contrasts with the dotted field behind the head."},
+  "objects":[
+    {"oid":"o1","label":"portrait","part_of":null,"bbox_px":[8,16,399,370],"spans":[]},
+    {"oid":"o2","label":"face","part_of":"o1","bbox_px":[110,108,315,350],"spans":[]},
+    {"oid":"o3","label":"paired eyes and brows","part_of":"o2","bbox_px":[155,170,314,207],"spans":[]},
+    {"oid":"o4","label":"mouth","part_of":"o2","bbox_px":[188,270,280,315],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":9,"col0":43,"col1":58,"text":"ィ二二ﾆヽ　　　　,r'ﾆ三〈"},{"row":10,"col0":44,"col1":63,"text":",r=r●ゝ:::; 　　 ( ＜●}"}],"description":"Short horizontal brow runs sit over two dark ● marks. Slanted side strokes and the open intervals frame each eye.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the protected space and endpoints around the eye marks.","art-construction.md#L51-L57 — distinguish a mark's role from its enclosing form."]},
+    {"pid":"p2","depicts":["o4"],"roles":[],"spans":[{"row":15,"col0":32,"col1":40,"text":"トェｪｪｪｪｪｲ"},{"row":16,"col0":22,"col1":30,"text":"｀`ー--‐ '"}],"description":"The short upright tooth marks form a row. A lower curved stroke returns beneath the row, leaving the mouth interior distinct.","skill_links":["glyphs-materials-tone.md#L56-L65 — read adjacent rows and their protected paper."]}
+  ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o2"},{"a":"o4","rel":"part_of","b":"o2"}],"review":{"status":"pending_independent_review"}
+}

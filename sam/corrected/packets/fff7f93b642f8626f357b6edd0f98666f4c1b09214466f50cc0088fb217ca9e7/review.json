@@ -1,0 +1,13 @@
+{
+  "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+  "piece_ids":["aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:43","aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:107","aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:327","aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:328"],
+  "images":[
+    {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:43","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-057/frames/00000.jpg","sha256":"7fa4c8dd6a213f587fe0f0c2d47f49feec229d2b74928846034f0c3243a85269"},
+    {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:107","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-058/frames/00000.jpg","sha256":"3272012d86c4fcf2d8231c09111410526db3c86daaf8740c1e923af1edd87885"},
+    {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:327","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-060/frames/00000.jpg","sha256":"703975b875eb0296b8945a265954ccb9f2081b2e24357d3a711f97dd77d5f035"},
+    {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:328","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-061/frames/00000.jpg","sha256":"16f66f4ffbea12b02e2d3185e1e626591db429df8d2f60441b2cf343bc5c0a6c"}
+  ],
+  "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-df0a42383e1dbb42/COMPARISON.md","sha256":"d1103c72a5c1d0eb9fbaed7c87c67085e563c64f534e34c0ea9b0167c6721e8a"}},
+  "semantic_judgment":"PASS for the group comparison. The frontal paired turns and mouth differ from the side-view eye and snout. The broad flank mask and scattered marks limit the circle reading, while the last tonal field remains visible without nonempty masks. The measured windows describe local articulation.",
+  "remaining":"Source-level mask, size and evidence approval remains separate. No physical distance or same-feature scale transition is established."
+}

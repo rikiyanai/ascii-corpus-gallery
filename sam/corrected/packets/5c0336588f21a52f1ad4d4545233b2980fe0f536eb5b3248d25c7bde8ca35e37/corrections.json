@@ -1,0 +1,52 @@
+{
+  "piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:15",
+  "queries":[
+    {"directory":"batch08/queue-378","query":"q00","prompt":"hand","npz_sha256":"4d613b17d5d133df3e1b7a705030777fcabcd8bfa750423dbe4e786c75755a60","instances":[{"id":0,"disposition":"false_positive","context":["o1","p3"],"note":"The low front paw ends the large cat's leg. It lacks a human hand arrangement."}]},
+    {"directory":"batch08/queue-378","query":"q03","prompt":"face","npz_sha256":"9959218ad0d95b4bf3130f619b8fc15418cc11f4336c351a98d677c9d96bd9f2","instances":[{"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"The small head includes a pointed ear and facial marks."},{"id":1,"disposition":"true_positive","context":["o1","p1"],"note":"The larger head bends toward the smaller cat."}]},
+    {"directory":"batch384/queue-36325","query":"q00","prompt":"eye","npz_sha256":"54f5e5614ddf188d087595df6edcc731737f449a4a1b78e19cda0ebc8b4fc0b9","instances":[
+      {"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"Short mark at the large head's right muzzle edge."},
+      {"id":1,"disposition":"false_positive","context":["o2","p2"],"note":"The right upper tip turns back as an ear."},
+      {"id":2,"disposition":"uncertain","context":["o2","p2"],"note":"Small interior mark below the ear."},
+      {"id":3,"disposition":"uncertain","context":["o1","p1"],"note":"The left lower head edge meets short whisker marks."},
+      {"id":4,"disposition":"uncertain","context":["o1","p1"],"note":"An interior dash may be a lowered eye."},
+      {"id":5,"disposition":"false_positive","context":["o2","p2"],"note":"The lower right marks continue the muzzle edge."},
+      {"id":6,"disposition":"false_positive","context":["o1","p1"],"note":"The short stroke lies near the upper head boundary."},
+      {"id":7,"disposition":"uncertain","context":["o2","p2"],"note":"The leftward turn lacks a separate lid."},
+      {"id":8,"disposition":"false_positive","context":["o2","p2"],"note":"The mark sits on the lower cheek course."},
+      {"id":9,"disposition":"uncertain","context":["o2","p2"],"note":"The inner dash could be an eye or another facial mark."}]},
+    {"directory":"batch384/queue-36325","query":"q01","prompt":"nose","npz_sha256":"50051736bb6d98498ae227af90e3aa6290492e22fdd029d6b27edda100d089eb","instances":[{"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"A short mark inside the large head lacks a distinct nose contour."}]},
+    {"directory":"batch384/queue-36325","query":"q02","prompt":"mouth","npz_sha256":"ff8cc3864c2fdbed84d2d9a67af8fc20def369c7209fad511780b0806e1b7054","instances":[
+      {"id":0,"disposition":"uncertain","context":["o2","p2"],"note":"The lower right turn may be the muzzle."},
+      {"id":1,"disposition":"uncertain","context":["o1","p1"],"note":"The inner mark lacks a distinct mouth line."},
+      {"id":2,"disposition":"false_positive","context":["o1","p1"],"note":"The mask spans the left edge and whiskers."},
+      {"id":3,"disposition":"uncertain","context":["o1","p1"],"note":"The lower head turn includes whisker strokes."}]},
+    {"directory":"batch384/queue-36325","query":"q03","prompt":"ear","npz_sha256":"7d2c13d1e5d91e9af797ef16b9ca49f33cb0c9f9ce888da0ef4bcaa1d18f847f","instances":[
+      {"id":0,"disposition":"false_positive","context":["o2","p2"],"note":"The mark is on the small cat's low limb."},
+      {"id":1,"disposition":"uncertain","context":["o1","p1"],"note":"The upper left head arc turns near the ear area."},
+      {"id":2,"disposition":"false_positive","context":["o1","p1"],"note":"The descending left head edge lacks a separate ear."},
+      {"id":3,"disposition":"true_positive","context":["o2","p2"],"note":"The right upper point turns back like an ear."},
+      {"id":4,"disposition":"uncertain","context":["o1","p1"],"note":"The short upper right head mark lies near the ear turn."},
+      {"id":5,"disposition":"false_positive","context":["o1","p1"],"note":"The image-left edge of the large head descends without a separate ear."},
+      {"id":6,"disposition":"true_positive","context":["o2","p2"],"note":"The left upper point belongs to the small head's ear."},
+      {"id":7,"disposition":"uncertain","context":["o2","p2"],"note":"The small upper head turn has no separate ear boundary."},
+      {"id":8,"disposition":"false_positive","context":["o1","p1"],"note":"The mask covers the lower head's whisker and muzzle area."},
+      {"id":9,"disposition":"false_positive","context":["o2","p2"],"note":"The low right curl lies below the head."},
+      {"id":10,"disposition":"true_positive","context":["o1","p1"],"note":"The フ turn on the upper right head edge suggests an ear."},
+      {"id":11,"disposition":"false_positive","context":["o2","p2"],"note":"The mark is low on the right face, below the pointed top."}]},
+    {"directory":"batch384/queue-36325","query":"q04","prompt":"leg","npz_sha256":"09b2e01cdeb8edf5a0b36f937a257994859adc3e6227e4541ee6612469234000","instances":[{"id":0,"disposition":"false_positive","context":["o1","p3"],"note":"The broad lower left curl is the tail."}]},
+    {"directory":"batch384/queue-36325","query":"q05","prompt":"foot","npz_sha256":"59ad69717d5d7f34a4b6597c386b4b984904a9a153ea2b096f3fb3e56e0d05e2","instances":[{"id":0,"disposition":"false_positive","context":["o1","p3"],"note":"The mask repeats the curled tail, apart from the paw."}]},
+    {"directory":"batch384/queue-36325","query":"q08","prompt":"cat","npz_sha256":"73c523d025efa609b6abc7245e5b04d068d787b36dfc5fce733e69827829d932","instances":[{"id":0,"disposition":"true_positive","context":["o1","o2","p1","p2","p3"],"note":"Both cats and the intervening paper are covered."}]},
+    {"directory":"batch384/queue-36325","query":"q13","prompt":"hair","npz_sha256":"9058e7f971a89680d8ac057c7344cbdb445fde9987eb8c5e697d5d0536ae18e0","instances":[{"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"Short side ticks suggest fur without individual hair contours."}]},
+    {"directory":"batch384/queue-36325","query":"q18","prompt":"shoulder","npz_sha256":"4927aad20629c917762acf706c14e02bbef4b9ee0801c2fe2bfdc01f750bc04e","instances":[{"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"The mask includes the head and upper foreleg junction; a shoulder is unclear."}]},
+    {"directory":"batch384/queue-36325","query":"q27","prompt":"insect","npz_sha256":"4c66e0e69684514036fd0d61ceeca03213093ae2a260706a56d3004452ae6386","instances":[{"id":0,"disposition":"false_positive","context":["o1","o2"],"note":"The mask spans both cats and the space between them."}]},
+    {"directory":"batch384/queue-36325","query":"q30","prompt":"paw","npz_sha256":"b39870e13ce51391751cd237028636843667d5189fc0afc626c2d26642ff5955","instances":[
+      {"id":0,"disposition":"true_positive","context":["o1","p1"],"note":"The extended foreleg curls into a paw."},
+      {"id":1,"disposition":"uncertain","context":["o2","p2"],"note":"The lower right horizontal turn may be a paw."},
+      {"id":2,"disposition":"uncertain","context":["o2","p2"],"note":"The right curl sits below the muzzle."},
+      {"id":3,"disposition":"uncertain","context":["o2","p2"],"note":"The bottom turn continues the trailing course."},
+      {"id":4,"disposition":"true_positive","context":["o1","p3"],"note":"Paired rounded marks end the large cat's low front leg."},
+      {"id":5,"disposition":"false_positive","context":["o1","p3"],"note":"The long low left curl belongs to the tail."}]},
+    {"directory":"batch384/queue-36325","query":"q31","prompt":"tail","npz_sha256":"22f9464864b9e0cdc2268c4a65437646e296079271e3fded70a003ad39eb4617","instances":[{"id":0,"disposition":"uncertain","context":["o2","p2"],"note":"The small cat's trailing curl has an unclear attachment."},{"id":1,"disposition":"true_positive","context":["o1","p3"],"note":"The large left curl turns back beside the seated body."}]}
+  ],
+  "remaining_queries":"Other saved queries returned no masks. Silence does not establish absence.","review_status":"pending_independent_review"
+}
