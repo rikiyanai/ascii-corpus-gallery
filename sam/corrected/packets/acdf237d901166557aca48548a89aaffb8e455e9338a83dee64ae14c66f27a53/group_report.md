@@ -1,0 +1,20 @@
+# Crown, face and gesture at different footprints
+
+The shared q00 eye prompt is empty on 363, 365 and 366. On 367 nine masks select tiny repeated scalp curls and the tenth a long facial level, which could be the eye or brow. The q12 eyebrow masks on 367 distinguish an upper facial line from the hair boundary, crown top and lower jaw. The latter lines do not become brows through proximity to the head.
+
+363 spans 333 by 430 px across 24 bands. Its five-band raised crown window has a level cap and short broken turns, while the eight-band face window has interrupted horizontal units. The q03 ear masks select a lower bent field and the far-left raised upright, neither an ear. The dome and hood masks select the crown, whose identity as a covering remains uncertain.
+
+365 has a 318 by 358 px full footprint over 20 bands. Separate circles widen across successive crown rows, including one double circle. The nose cup and stacked mouth are separated by paper, and the six-to-seven-band shoulder region opens wide below the neck. The q01 shoulder patch and q02 nose patch do not support their respective face prompts.
+
+366 has a 204 by 231 px local head window with hooked hair and a level eye above a cupped mouth. The hand window is 108 by 102 px, six bands, with two rising fingers separated by paper. The q20 patch includes both fingers and the palm, whereas q22 selects a smaller folded region with an uncertain thumb. The Japanese text is separate from the hand.
+
+367 spans 424 by 477 px across 27 bands. Its 12-band head window uses small separated curls, a long eye line and short stacked mouth marks. The three-band base is broad and shallow. The slanted shoulder and broken folds retain a different rhythm from the tiny scalp marks.
+
+These are relative local size descriptions of measured native windows, including the clipping stated in the size files. Different drawings do not establish an authored size transition or correspondence. No physical distance or scene depth follows from the isolated frontal and gestural placements. Whole-entry swipe decisions provide no region labels.
+
+The following SHA-256 bindings give the selected annotation, corrections, size and evidence files. The corrections bind the q00 metadata and NPZ pairs and other positive queries.
+
+- 363, batch393/queue-36536, model 7b0e11ee7c6e9f9e4f39174273c1511a8148049dae41c85838eb7cc70630d708, canonical.json 03fdad4613ce955cca6e29ce0dca58b1955004d0e9b9758bc3b89608f425ff79, sam-corrections.json e713b2bfa6070f318135728b956e48cfd43f574af0bf432b7564a30886ea5000, size-labels.json a80433b7744553ee15715391e49558d4243c28aee92fa4cdba0c14831c46f27b, source-evidence.json df306e07627f8260f84ac8410ed4e2bd512a5366f6be01e948acd2fb4fea7ebf.
+- 365, batch393/queue-36537, model 85e6637c331cf7983f15a521ef420ab78e4083013429c03b3be482e5bc6ef5a5, canonical-r02.json 3c0df8e4e24dad9bb444c12bd85f8bd2d56f332327642a662bdec3816609f2a1, sam-corrections.json 28d41d63ce5307b32307fe0487bd9ea3a1c57e6037c62e325ed2bc37cb57b320, size-labels-r02.json 4eae669c88f760ccc7cf6f71ea2eb248463ce931287986543ae780c30e8e5d2a, source-evidence-r02.json 060d4d4c4e9a4b18b82ae0dc6b4d8afe99cf7f5434a9a464180a88e88abcc3da.
+- 366, batch393/queue-36538, model 48ca5b30c71cd55a562f2fc0ad967e4da766918e6f3012b530c4becdd0edd212, canonical-r02.json 82dafe05149724847f8c9368674cea1cc7dd13584877a27eace4294ceb4fbc0d, sam-corrections.json a99499b70197a3e2a2fe31eee196f31f16f2ed9d1c2a2acdc75d77ab0165eb5d, size-labels.json f6989cf12dac680ddcc581e36b193196a2d80f9aaa7ea2a43370162e6f7717ff, source-evidence-r02.json 319d09a4b4a7f185866af5856d87f4c64d41c875ca5b7782174ece9905adc037.
+- 367, batch393/queue-36539, model 9d7694aa5323235f4020e7a81014a38e57cb7fd570707dacb555dcd354c9497c, canonical.json e75684a72dca66a1565cd932235f82b9ff8d62c9b5e00b41c85da6c4b26d69ac, sam-corrections.json f24d855f104f46886a0cfb1d9562b24582a11178f3b81c597bcc70c8b9952cee, size-labels.json 0073971330edfdbaf656f4929349f4780431fdf16aae0a30ae00160a89d39dce, source-evidence.json 4673bd7674bf3031037d2d06a61fbce3f92dd4864e68e01398534dd6996570f8.
