@@ -13947,6 +13947,76 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative spans of both crossing stepped runs. Revision02 expands the contexts and samples both ends, resolving the previous coverage return. Fourteen saved queries contain no detected instances.",
+      "remaining": "The physical subject is not established. Heuristic study membership is not operator approval; repetition is illustrated by representative rather than exhaustive spans.",
+      "links": {
+        "review": "packets/2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d/review.json",
+        "annotation": "packets/2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d/annotation.json",
+        "corrections": "packets/2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d/corrections.json",
+        "evidence": "packets/2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d/evidence.json",
+        "view": "packets/2709622a44b21cf9aed0e75795962b4674b613aa1e61c77a505b204114dd959d/view.png"
+      },
+      "source_commit": "6b5be89d12b284b0ea969e1a1460944227089dfd",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "312d09181f60b7b066ec88a26391ddb4fd3942dabadb4963a075493473b7c783",
+        "corrections": "097e9266762c1f4d1889b066f364dbeeb18124af748bddaa8abb840f1fa9580f",
+        "evidence": "1ddc159c9e64e36622c5a399ed3649ebd10a501b99af62733ca132c59819f846",
+        "view": "77d9a4fadf8be5def0a37305bef84e65aacc711031684bdc695b13711bf0e4c2"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/エフェクト/攻撃エフェクト/技",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d884cdb31a52af6e7d95ef787705190b.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for sampled arch-band texture and the nominated rose-head cap, nested sides and return. Fourteen saved queries contain no detections. The foreground arch framing vegetation is a supported local depth read.",
+      "remaining": "The skill records a limited operator nomination of the rose construction; the original operator wording was not recovered and this does not approve the Garden asset, the rest of the scene, or model masks. No same-object scale transition is established.",
+      "links": {
+        "review": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/review.json",
+        "annotation": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/annotation.json",
+        "corrections": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/corrections.json",
+        "size_labels": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/size_labels.json",
+        "evidence": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/evidence.json",
+        "view": "packets/cf400881f1077148dcde550ae3e442dd835409d740b5dad6196da6fd948d184d/view.png"
+      },
+      "source_commit": "c1285cb3c2fced1df9380b01217be1eb84dfa3ba",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "7d6cdd574e26ae5c69344291e6f828d6b1087bc518fe5cf5eaf0b1e2f4e390d2",
+        "corrections": "97462b7933a118663b92e639330f13706c73fcf62f490c8d5f9031b396b8207a",
+        "size_labels": "e80e72a923393786043bd051be57971a64737f0fe829f4540f75ff18cc55c8b7",
+        "evidence": "5df05408643dea8f6cd0099a769970a397c27a295a33623a64dd3f786163feb2",
+        "view": "06afe7a0195ad59e4847050a32cf3882ad6b414619367006e583430a376534b8"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150",
+          "label": "薔薇の花園",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/45d9568e78fc8e84e040fd879b596644.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

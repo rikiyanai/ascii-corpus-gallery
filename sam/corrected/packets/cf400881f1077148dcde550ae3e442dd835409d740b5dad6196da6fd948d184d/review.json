@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150"],
+ "semantic_judgment":"PASS for sampled arch-band texture and the nominated rose-head cap, nested sides and return. Fourteen saved queries contain no detections. The foreground arch framing vegetation is a supported local depth read.",
+ "remaining":"The skill records a limited operator nomination of the rose construction; the original operator wording was not recovered and this does not approve the Garden asset, the rest of the scene, or model masks. No same-object scale transition is established.",
+ "images":[{"piece_id":"aahub-mlt:bb01050c8ae6efe0faa3d6a9ae9e6319:150","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-099/frames/00000.jpg","sha256":"c60903183aa003267e2c05d9ee3fa70a103ce02a9fe817a3d51f6446cde4a5d3"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bb01050c-150/canonical.json","sha256":"7d6cdd574e26ae5c69344291e6f828d6b1087bc518fe5cf5eaf0b1e2f4e390d2"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bb01050c-150/sam-corrections.json","sha256":"97462b7933a118663b92e639330f13706c73fcf62f490c8d5f9031b396b8207a"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bb01050c-150/size-labels.json","sha256":"e80e72a923393786043bd051be57971a64737f0fe829f4540f75ff18cc55c8b7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bb01050c-150/source-evidence.json","sha256":"5df05408643dea8f6cd0099a769970a397c27a295a33623a64dd3f786163feb2"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bb01050c-150/canonical-boxed.png","sha256":"06afe7a0195ad59e4847050a32cf3882ad6b414619367006e583430a376534b8"}
+ }
+}

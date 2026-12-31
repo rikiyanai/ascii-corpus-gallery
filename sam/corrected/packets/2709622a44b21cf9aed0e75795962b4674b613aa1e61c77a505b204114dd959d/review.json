@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165"],
+ "semantic_judgment":"PASS for representative spans of both crossing stepped runs. Revision02 expands the contexts and samples both ends, resolving the previous coverage return. Fourteen saved queries contain no detected instances.",
+ "remaining":"The physical subject is not established. Heuristic study membership is not operator approval; repetition is illustrated by representative rather than exhaustive spans.",
+ "images":[{"piece_id":"aahub-mlt:c3b8fbf7b30d912ce6336b379f96d745:165","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-103/source.png","sha256":"bb9a15b188f21616c29481a9efddf50e75273bc501faa6db5b41cba41c34e825"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-165/revision02/annotation.json","sha256":"312d09181f60b7b066ec88a26391ddb4fd3942dabadb4963a075493473b7c783"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-165/sam-corrections.json","sha256":"097e9266762c1f4d1889b066f364dbeeb18124af748bddaa8abb840f1fa9580f"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-165/revision02/source-evidence.json","sha256":"1ddc159c9e64e36622c5a399ed3649ebd10a501b99af62733ca132c59819f846"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-353d3d172717312b/c3b8fbf7-165/revision02/boxed-full.png","sha256":"77d9a4fadf8be5def0a37305bef84e65aacc711031684bdc695b13711bf0e4c2"}
+ }
+}
