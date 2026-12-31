@@ -1,0 +1,4 @@
+{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:32","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36701","queries":[
+{"query":"q03","prompt":"ear","metadata_sha256":"8d0f06f83f021153b85137ec96e88e8d0c4a77555dab53e6ecfe3fb9d2ac2377","npz_sha256":"8299ceb19ccb850946b0240db5f43f92b2fc30bf3890909dc0ee984e65b37a90","instances":[{"id":0,"disposition":"false_positive","context":["o1"],"note":"The fill selects the pointed upper-right projection beside the two curved lobes."}]},
+{"query":"q59","prompt":"arch","metadata_sha256":"30143777fe0274c94db21e1a26df7f04489cad5c051ed58e952b74e0fa6444f6","npz_sha256":"fb10a528a09f22ac64851e23dedc4ef58fc7870c4324bb00c0ab455eadb7fa49","instances":[{"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"The selected central cap has an arch-shaped turn, one of two adjacent curved lobes."}]}
+],"other_queries":"The other 64 saved queries have empty arrays."}

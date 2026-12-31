@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:36"],
+ "semantic_judgment":"PASS for the bounded elongated outline, interior dots and right slant; the four positive mask instances are false positives for their prompts.",
+ "remaining":"The object's identity remains uncertain. Bare whole-entry operator no gives no region rejection or rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:36","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36703/source.png","sha256":"eff75813f2212fdc2d5db1da7b5dadd9dad673ac385afa417dcff3a815dd0026"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-36/annotation.json","sha256":"9e3982132a0413b0640d72679f75a70cd2cb7bc0f1d016d19e672fe763aa5c41"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-36/sam-corrections.json","sha256":"84c3b6879e335528c9c3cfe0965e56998fc7f998e1dca86ee9ce9d6673f3d08d"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-36/source-evidence.json","sha256":"467d767cffe180c18b467b11516d6efac04557720b48a17f11240ccec01a08b2"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-36/boxed.png","sha256":"2713c1f571b1e465b636a4c7dd908efd140299049352ab9e88135031a5fff818"}
+ }
+}

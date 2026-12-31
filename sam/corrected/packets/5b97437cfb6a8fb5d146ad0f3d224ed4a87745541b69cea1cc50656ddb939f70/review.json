@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:37"],
+ "semantic_judgment":"PASS for bounded visible rounded forms and tall marked shapes; the face-like masks remain uncertain and other q00 masks are false positives.",
+ "remaining":"Physical identity and meaning of the comparison are unresolved. Bare whole-entry no provides no region rejection or rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:37","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch400/queue-36704/source.png","sha256":"dbe7263c695a5a1b30c76a2bac32cb1d245213dc8a2db82b8502529344cf8b8a"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-37/annotation.json","sha256":"166ad18f5552fd6292891734f10c0d5564ac687c0677aef56e0671db2ba84def"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-37/sam-corrections.json","sha256":"cac553a06e575211dbd733ca81f8f9d38e0b6214bd56a219aaec8d9b0cc7d6da"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-37/source-evidence.json","sha256":"5d936e39033fd627911d3630c712b45e2e16a26b3cf14f72bbdeb7cfad6218b7"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-37/boxed.png","sha256":"535d5db780a4009b516bdddc83f41ac629ab5653414e7dfbe21f2ff083a506d7"}
+ }
+}

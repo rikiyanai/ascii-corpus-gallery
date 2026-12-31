@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:30"],
+ "semantic_judgment":"PASS for the uncertain open form and its selected upper turns and interior marks; all 66 saved arrays are empty.",
+ "remaining":"The object's identity is unresolved. Bare whole-entry operator yes does not approve regions or provide a rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:30","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36700/source.png","sha256":"144e73f1ab0e8c69f5c37e824e786c1d3a87072bcefece59a4b3ecd2b45f3d03"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-30/annotation.json","sha256":"67f00896ca43d3fed846a626ad70d83da909c53106984d9e9b958d17ec41db3c"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-30/sam-corrections.json","sha256":"73b70a214ca7e4f35d0ff41df7e1ed18d42d5274fe573e7ed4b9155b13214c35"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-30/source-evidence.json","sha256":"9b67420aa121735123fa616c3463ebf87f7a2aa11cd3536d10c87526fe8d3e54"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-056420dc57299c3d/7a9ec108-30/boxed.png","sha256":"9c52c3224bee66f087840dd76f4ba3f5c27c9c315210984c7f9878b981cdf6e5"}
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:39"],
+ "semantic_judgment":"PASS for the bounded hooked mark cluster; q00 dots and the broad q25 selection retain uncertain identities.",
+ "remaining":"The depicted subject remains uncertain. Bare whole-entry yes provides no region approval or rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:39","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch400/queue-36705/source.png","sha256":"e4b2972104efb31f94b5b95dbee5b35c8ac95814a9e9c6ac5724fdd4c707c508"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-39/annotation.json","sha256":"cb901c141b6a23232d720b32d03616bf80d5bfddb631ef345cb519fafdde1fc9"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-39/sam-corrections.json","sha256":"aa81cb8cf279461a116349861e009c4dbf9d94f96addec0d30fa5313b8231385"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-39/source-evidence.json","sha256":"3330f0fbc836cf8d44302fd5516324654db0f462da50b6ba411ddfd52f83e084"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-39/boxed.png","sha256":"1474fe8a71070b8d69b1ddb562fef3ca94dc3925c42ee1e29da04a0214334198"}
+ }
+}
