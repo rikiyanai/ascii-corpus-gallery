@@ -1,0 +1,17 @@
+# Framed masks with bent lower borders
+
+The paired eye turns at 202 are unequal, while 204 and 206 show short bars beneath sloping caps. At 208 the lower run is wider. The corrections distinguish individual patches from adjacent marks.
+
+Full windows measure 137 × 181, 151 × 171, 146 × 206 and 156 × 199 px respectively. Crowns and narrowing lower borders carry much of the identity. Lower windows measure 80 × 75, 58 × 65, 52 × 50 and 103 × 61 px. The 202 window includes neighboring ink at the edges. At 206 the compact crossbar and broken lower run remain distinct.
+
+Large describes the page-spanning frame. Medium describes the paired eye field and wider lower run at 208. Small describes the compact lower turns relative to the frame. The isolated frontal views establish no scene depth or shared feature at successive sizes.
+
+Each line binds source PNG, model JPEG, selected annotation, correction, size and evidence, then q00 metadata / Boolean array. Remaining positive queries are bound in corrections. Whole-entry no events contain no region labels or rationale.
+
+202 batch389 queue-36452. Source 29d9a673c3566622d3729296b2bc5856399b0b2b18b8d4a5f85ef9a9cdaf2da1; JPEG 7451c13c003c60f3cd6e656e18a45136357dfa57d9ed157b4c1d494e424284a1; canonical-r02 bbcdeeb85b0f4759b4008bf5f558bcee97229f77da3a615d82a29f4b0fc801f4; corrections-r02 923071be5db32e1b4d7e61b9cbc638b1b8fb09545a04474ac81f4c9ddfeae8c8; size-r02 2d0a95a7d86537521e1b9a8dc72ec95eab622c9d4949f23604df77dc97487045; evidence-r02 35dca743919769a0d8f9cb89f020cdd72a1826c99a62d0d899b7f61e89b2c447; q00 575f6fb1000ab65e5f40467a2ef42190773cf69a4c19228763bbdfe364566053 / 39f77427c43a19a38acca242673c9df834329e023aafabd37b59475d9f41cbae.
+
+204 batch389 queue-36453. Source 81abecf3e024aa917624704b95878cafb6f774eaa7bccaf1c3eaaa73c60ad56b; JPEG ede59e35bc6c084e9b1d314aefdfb5ac1c56f84a2579b549628aa7c0681995b5; canonical 9db7e47f029cb1b76a0735cc1de44f4ace5d457c5729790db0a97a1c1f3dfb42; corrections-r02 148eab9f320f077cda85b5b68591de4650a5d2ceaf7bd8e779e993f0536ac1ee; size b439364886a3c6952df5a5b4649dfad4aba96c416aec7c4fe225d7d6d999ff01; evidence 9cea6b4fc825e87ab2d4984ad9cd228009867df60e28d1bb7cc7303f435bd2b1; q00 cf0fd0a865f531699f9117ba560b652a15b2f62047341a65ca2f2bccdb603702 / 0214c99ef4e9c457bf9303f12550e7e6797e7eea8b7d4fdf2acc8ea78566ce20.
+
+206 batch389 queue-36454. Source 47dd5fb30c328269cd52d68c32cf0f2d54289f87445c00e2e6fdfff894012a3c; JPEG f86cfb10ed7d9eb4d2eaf0a0ba58356a9174b42a42ef18b42bcf6aa84af6f3bc; canonical-r02 e69bdaf5f3fd1ada905a29a2e0888f8baa16c44c7ccc8cee3c25ab914d69a271; corrections-r02 7480b32631a500abfe1cb942dce5a6d3d77e173fe9d51bc6f1b6f53b8dfc3ce7; size c6ed475da5eda9d1366d79d97b02b6f2fb03121e2dec4ee22fe19d49dcc2bb67; evidence-r02 422ab34167db02c2b04085340d65a473668180c3453ad5fa1b3499f948bf9dfd; q00 d0e533069e71d07fc2ddb1c80f7ac431bcf29d860eb4b67e5e5fa363090847c3 / 7919593b8e9c724aa1c08c2b415ecf6f930e80c589d32f919a16b5cc4cebf183.
+
+208 batch389 queue-36455. Source 2bbba103a305efddbe9bceb9d5891e006631c5fe60c1d4df74aec5b4cac13ea6; JPEG 7e1ab13ea907481626bf7acd222ac52c0373539099c2fe55e5ae1bcd0d5604c6; canonical-r02 a09a7164923513d9082ed34cc11958ab7350e1a685daaa7023777559ccee27c5; corrections 59f649d3974497d954fce75941e05a3eefe9659cd6e2e0727242a13b1874dca9; size 2da48e3b38fe1dd5d175f161ef09a7214f5d55eb69910a236599d0a52a83ec9a; evidence-r03 99aab7bf2128e5a463bab560b08c892d00f4ee29de5f4d937aa41a66d2751639; q00 4f64dc829a19bb287b2f65b6995d25ae60b28aff953c4b9eea68a53e7832bebc / f22771fdcdbeb2fcba16ebdd0f50ad5fe599cab3a71132b5e4cfb8901701558a.
