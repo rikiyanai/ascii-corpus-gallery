@@ -1,0 +1,39 @@
+{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:10","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36688","queries":[
+{"query":"q00","prompt":"eye","metadata_sha256":"5ea2d0c1ea2fce36b7a58d6b07dde760fe48fd185bea95038ff166f48c0259a4","npz_sha256":"a70c5ca55c80fc0dbc2c9baa1a3e52b45e952e270276c6e02756bd9eaeb3b4ea","instances":[
+{"id":0,"disposition":"false_positive","context":["o2"],"note":"The fill occupies the lower bloom's right petal."},
+{"id":1,"disposition":"false_positive","context":["o1"],"note":"The fill covers the upper bloom's left petal."},
+{"id":2,"disposition":"false_positive","context":["o3"],"note":"The patch falls on the curled junction between the blooms and left leaves."},
+{"id":3,"disposition":"false_positive","context":["o2"],"note":"The small patch is on the lower bloom's barred center."},
+{"id":4,"disposition":"false_positive","context":["o1"],"note":"The broad patch sits inside the upper bloom's right petal."}]},
+{"query":"q01","prompt":"nose","metadata_sha256":"6757d541ccc5b0293a81e720df65de71945be2221aeb3bff2e248829b31bf002","npz_sha256":"f5029b2d88a737b7d3db86dd161c39a00bc0161f162ab9dc408cad3ab240887e","instances":[
+{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The patch selects the upper flower-like center's short bars."},
+{"id":1,"disposition":"false_positive","context":["o2","p2"],"note":"The small fill selects the lower center's bars, without a nose contour."}]},
+{"query":"q03","prompt":"ear","metadata_sha256":"6bd838167f24780e37269a5264f6e7ea435b3029c17c28cbe80dbf04ad3b0e8b","npz_sha256":"b4bd98b2e8cd62c9c563513d7605cec5f5559a9a6ece2b04d8f9021cca98fb6b","instances":[
+{"id":0,"disposition":"false_positive","context":["o3"],"note":"The long curved outer strip runs down the image-right side of the upper bloom."},
+{"id":1,"disposition":"false_positive","context":["o3"],"note":"The patch covers the broad rightward leaf between the blooms."},
+{"id":2,"disposition":"false_positive","context":["o1"],"note":"The patch fills the upper bloom's right petal and open interior."},
+{"id":3,"disposition":"false_positive","context":["o2"],"note":"The narrow fill selects the lower bloom's right edge."},
+{"id":4,"disposition":"false_positive","context":["o2","o3"],"note":"The small patch lies at the lower left tip beside the lower bloom."},
+{"id":5,"disposition":"false_positive","context":["o3"],"note":"The fill selects the pointed bud-like form at upper left."},
+{"id":6,"disposition":"false_positive","context":["o3"],"note":"The thin patch falls across the leftward projecting leaf edge."},
+{"id":7,"disposition":"false_positive","context":["o2"],"note":"The fill covers the upper-left lobe and open interior of the lower bloom."},
+{"id":8,"disposition":"false_positive","context":["o1"],"note":"The patch covers the upper bloom's left upper lobe."},
+{"id":9,"disposition":"false_positive","context":["o3"],"note":"The broad fill covers the bottom-left leaf and its open interior."}]},
+{"query":"q18","prompt":"palm","metadata_sha256":"80054f31c91218e23a442dd414ca8095a326a51b65266429aa273d8bebba446a","npz_sha256":"46584e7eb240aee1e1457c21092b12227bb274afdb4f1a076d47399a198e98f4","instances":[
+{"id":0,"disposition":"false_positive","context":["o1","o2","o3"],"note":"The broad fill joins both blooms and leaves, including paper; it isolates no palm."}]},
+{"query":"q20","prompt":"thumb","metadata_sha256":"c453773afdfd4800cb00d3d1655cdcb600650a45ba37c7f84755caedbd7ee5fd","npz_sha256":"5dc154c43428146cbd190f4cfa8b8c52814fd098173d4ee3e091a7cdc1ff602a","instances":[
+{"id":0,"disposition":"false_positive","context":["o3"],"note":"The patch selects the upper-left pointed bud, without a hand or thumb."}]},
+{"query":"q25","prompt":"insect","metadata_sha256":"0b4afa87ba8ba2b0a076a55070f8816be19c7edebe6c9d508af7ff8405ecbee5","npz_sha256":"a68895dcad58b8fd5bb8dd40394316081749aace3129a515b3ce1d8ef2246c14","instances":[
+{"id":0,"disposition":"false_positive","context":["o1","o2","o3"],"note":"The fill follows most of the plant, including open petal fields; no insect is isolated."}]},
+{"query":"q26","prompt":"wing","metadata_sha256":"e39b81c9662854995503d068c8e611fddc9a6b1114e803fe581f224d1b18bf7b","npz_sha256":"9b8cbb5cd170835e607f8701f794c291020a4d52e513844871f884c669f1ca07","instances":[
+{"id":0,"disposition":"false_positive","context":["o3"],"note":"The broad fill covers the lower-left leaf."},
+{"id":1,"disposition":"false_positive","context":["o3"],"note":"The broad fill covers the left-facing middle leaf, including its open interior."}]},
+{"query":"q30","prompt":"horn","metadata_sha256":"9325ffd47b84eb55381bfd64fffc76658a89c5c836380a03843af598af089e2b","npz_sha256":"0beab7d49bad4513d60683b18a4cfcafce2ad8cad0adff27104c7a8a8368a993","instances":[
+{"id":0,"disposition":"false_positive","context":["o3"],"note":"The fill traces the long right outer arc and upper narrow projection."},
+{"id":1,"disposition":"uncertain","context":["o3"],"note":"The upper-left tapered bud is horn-like in outline, without a separate horn attachment."}]},
+{"query":"q48","prompt":"sleeve","metadata_sha256":"276ceb2e95aadf37be0a10fdd40b72a499390fea6085732b19d3b9dfc56b5d71","npz_sha256":"74b1bf2e794ccf760c94e38f0f1be199bd1c59ca07705bf586f9fb97a9e26994","instances":[
+{"id":0,"disposition":"false_positive","context":["o3"],"note":"The fill covers the broad right leaf between the blooms."},
+{"id":1,"disposition":"false_positive","context":["o3"],"note":"The small fill crosses the left middle leaf."},
+{"id":2,"disposition":"false_positive","context":["o3"],"note":"The fill covers the bottom-left leaf and its paper interior."},
+{"id":3,"disposition":"false_positive","context":["o3"],"note":"The upper-left bud is selected without a sleeve or cuff."}]}
+],"other_queries":"The other 57 saved queries have empty arrays."}

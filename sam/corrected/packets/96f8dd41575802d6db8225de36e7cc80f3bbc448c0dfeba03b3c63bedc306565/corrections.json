@@ -1,0 +1,27 @@
+{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:42","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch400/queue-36707","queries":[
+{"query":"q00","prompt":"eye","metadata_sha256":"dcfbdf7a5e1373c260a66d0ed4863256801c1cf75cb1535486de3c6fe047c10a","npz_sha256":"c9d2d745e3b4fedfe4f31db8c5a88952ca2ea728defc0d429ef801265b69c66f","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The patch covers the central written character between the pointed marks."}]},
+{"query":"q01","prompt":"nose","metadata_sha256":"a0541a759541140b1bccfed32496504c604454a27a39f9020035ccbbcd009307","npz_sha256":"4c22a1914695634bf554435bff8bb3ed51ecfff4e220a24b1f4d9e1a08a6a35c","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The same central written character is selected, without a separate nose contour."}]},
+{"query":"q03","prompt":"ear","metadata_sha256":"c1511ff2faa8b2ccc5824f023ceda181e0012ea60dec41ec187979d929c5f10a","npz_sha256":"cf8bb0e780ae849c93299dba776f4c9c25562d1c27cf194b338a99a0734b3219","instances":[
+{"id":0,"disposition":"false_positive","context":["o1"],"note":"The upper-right slanted projection fills the patch."},
+{"id":1,"disposition":"false_positive","context":["o1"],"note":"The patch selects the left horizontal pointed projection."},
+{"id":2,"disposition":"false_positive","context":["o1"],"note":"The fill spans several angular turns at the top center."},
+{"id":3,"disposition":"false_positive","context":["o1"],"note":"The patch selects the right horizontal projection."}]},
+{"query":"q12","prompt":"teeth","metadata_sha256":"3732155946527d551ca97ab25a46d6a3fba0f6ab29f84d75e5b5695efa92f05a","npz_sha256":"a79632d15586a14ba4fca6b62e9d09af0b1b54525367e6b7dcd42d513ea22596","instances":[
+{"id":0,"disposition":"false_positive","context":["o1"],"note":"The patch covers a short right-of-center character."},
+{"id":1,"disposition":"false_positive","context":["o1"],"note":"The left horizontal point is an outline turn."},
+{"id":2,"disposition":"false_positive","context":["o1"],"note":"The narrow right mark lies at the end of the central band."},
+{"id":3,"disposition":"false_positive","context":["o2"],"note":"The low image-left slant ends in a short turn."},
+{"id":4,"disposition":"false_positive","context":["o1"],"note":"The patch selects a central band character."},
+{"id":5,"disposition":"false_positive","context":["o1"],"note":"The short right projection is above the lower slants."},
+{"id":6,"disposition":"false_positive","context":["o1"],"note":"The central strokes form part of the written band."},
+{"id":7,"disposition":"false_positive","context":["o1"],"note":"The narrow mark is immediately right of the central character."},
+{"id":8,"disposition":"false_positive","context":["o1"],"note":"The upper short slant lies above the central band."},
+{"id":9,"disposition":"false_positive","context":["o1"],"note":"The small central-right stroke belongs to the character band."},
+{"id":10,"disposition":"false_positive","context":["o2"],"note":"The triangular lower turn sits beneath the character band."},
+{"id":11,"disposition":"false_positive","context":["o1"],"note":"The upper-right short hook is separate from the central band."},
+{"id":12,"disposition":"false_positive","context":["o2"],"note":"The patch covers the lower-left slanted edge."},
+{"id":13,"disposition":"false_positive","context":["o1"],"note":"The left pointed bracket belongs to the central writing."},
+{"id":14,"disposition":"false_positive","context":["o2"],"note":"The small lower angle sits beside the paired upright."},
+{"id":15,"disposition":"false_positive","context":["o2"],"note":"The left lower turn begins the descending projection."}]},
+{"query":"q25","prompt":"insect","metadata_sha256":"d9e0e4a09e25cea39898866c35563719a55ca373f8432c9605e70536bce37ce0","npz_sha256":"c706c0b255fbfdb0ca873e988f4689554bca63ddfe45b3176d6d820dc8843c9e","instances":[{"id":0,"disposition":"uncertain","context":["o1","o2"],"note":"The fill follows most of the spreading form and dotted lower projection, including paper. No separate insect is isolated."}]}
+],"other_queries":"The other 61 saved queries have empty arrays."}

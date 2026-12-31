@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:42"],
+ "semantic_judgment":"PASS for the bounded angular upper cluster and lower projections, with individual false body-part masks and an uncertain broad insect selection.",
+ "remaining":"The depicted subject is unresolved. Bare whole-entry no gives no region rejection or rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:42","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch400/queue-36707/source.png","sha256":"c8c08198a7a013d16813a5331e8dcfba65550f07dc4ba8f091dc391c292e5340"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-42/annotation.json","sha256":"35a6233b731cf7e45ad90e3721a9ae6e9264cb8b62d76969803ce555bd43d782"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-42/sam-corrections.json","sha256":"c15f42c89a88e39bc2466f3615e8ae5cca030014a8e8aa9af1dd3ed493febad0"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-42/source-evidence.json","sha256":"c4811dccc58128594b474e892b2d29fc6e728bb41c9e85df3b75fce4447cd2b7"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-98017d6b27e49f7c/7a9ec108-42/boxed.png","sha256":"a0fd551df73cbd6c7aa29f79fdde1df9f92eba91553b5b9a841f983e85a5f75c"}
+ }
+}

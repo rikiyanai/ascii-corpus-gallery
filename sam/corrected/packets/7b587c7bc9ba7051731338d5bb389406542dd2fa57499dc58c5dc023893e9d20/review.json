@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:81","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:83","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:85","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:87"],
+ "semantic_judgment":"PASS for the scoped eye and ear comparison, with corrected individual q26 and q03 mask locations bound to selected sidecars.",
+ "remaining":"These different drawings establish no physical depth order or same-feature scale transition; no region approval or corpus-wide acceptance is asserted.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:81","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36732/source.png","sha256":"3692da9ff7228dbf63355a6f08bf902592f47d357825144759af36fa105c683d"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:83","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36733/source.png","sha256":"b25ce49fcb465124b9e79732d91ee88c9486096f199e824920f9d3e48ab981df"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:85","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36734/source.png","sha256":"02aac647cf543b4bb3cbb2d9a2f282cdc544d4c9dc40e5bb5d7028aba0a2e1d4"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:87","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36735/source.png","sha256":"a85451712e59566228455cc6b8d911852a64406d3d6e9ad85575bcb999c08606"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/COMPARISON-r02.md","sha256":"940adcc1ce4ba734e6fd21108dc2f1aa3f82f9cdacffbe878473ed9b5e272ccc"}}
+}

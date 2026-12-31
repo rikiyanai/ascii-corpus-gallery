@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:85"],
+ "semantic_judgment":"PASS for bounded hanging bell-like head and lower leaf forms with independently inspected individual masks.",
+ "remaining":"Physical identity is a visual interpretation; bare whole-entry no supplies no region rejection or rationale. No corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:85","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36734/source.png","sha256":"02aac647cf543b4bb3cbb2d9a2f282cdc544d4c9dc40e5bb5d7028aba0a2e1d4"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-85/annotation.json","sha256":"e5edec55ceb5d77d6b233bd54fef9d7cb4460ed0c08f876e44dbd7e96982300b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-85/sam-corrections.json","sha256":"48c136c18fe5abfa708ebdaff11712340bd45048c2d0790fefcbc86fe587c0ee"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-85/source-evidence.json","sha256":"94c21ff034b30e02686d3c931170f2b8b020b3f8a0609bb063af1d176a4af318"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-85/boxed.png","sha256":"45c8d29cbd40c2d72a3dee74c98ce9f54046edb8be6529ed287ec27e5a486544"}
+ }
+}

@@ -1,0 +1,5 @@
+# Eye and ear prompts across four plant and frame drawings
+
+This revision supersedes COMPARISON-r02.md SHA256 ea4abd733e7740dabc7d37b70fcec4db65f63940d3d2c67c71335546bff1993c. The predecessor binds COMPARISON.md SHA256 dadd896b70993779d67fa6d4303b23a6f391d1b30c61e093337a096663fe27a9 and the four corrected evidence files. Its source, model, raw text, plan and query bindings remain in scope.
+
+For 7a9ec108-10 select sam-corrections-r02.json SHA256 349c65e002bb265e0d03e4aa0bd217f637bf2eabe540cd74d5deea15a257f212. The q26 ID 1 mask fills the broad left-facing middle leaf including its interior. The q03 ID 7 mask fills the upper-left lobe of the lower bloom. Both remain false positives for the respective anatomical prompts. These are individual mask readings. The other selected files and the distinctions between source 10's filled petals and leaf edges and the saved empty arrays remain as recorded in the predecessor. Source 12's q59 masks select individual border turns. No common physical depth order follows from these different subjects.

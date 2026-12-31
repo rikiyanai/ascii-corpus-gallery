@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:87"],
+ "semantic_judgment":"PASS for the bounded dense rounded head and narrow stalk; all 66 saved query arrays are empty.",
+ "remaining":"The clover reading is supported by the visible heading and drawing. Bare whole-entry no supplies no region rejection or rationale; no corpus-wide acceptance is asserted.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:87","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch401/queue-36735/source.png","sha256":"a85451712e59566228455cc6b8d911852a64406d3d6e9ad85575bcb999c08606"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-87/annotation.json","sha256":"2006ecf081edb5682da271fd6706e480200ea12bc0f895a00444228709acb905"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-87/sam-corrections.json","sha256":"835c3c97f2b6947edb54feaefc3c94449e32bbd67474ae5115bf4966d9b96707"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-87/source-evidence.json","sha256":"9722f1658466143ea6b24e0caf82bc8235b2fa9aca9e87ad2bf13f9141767987"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-7c8f3ed428920342/7a9ec108-87/boxed.png","sha256":"a7437dd15d468a0b1112cc890607a07a55e6d5c18d6e9859a192a02d5ee46f71"}
+ }
+}
