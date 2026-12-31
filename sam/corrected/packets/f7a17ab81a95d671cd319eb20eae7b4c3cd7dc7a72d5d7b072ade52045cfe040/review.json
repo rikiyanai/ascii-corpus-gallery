@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:396"],
+ "semantic_judgment":"PASS for the scoped upright cluster and lateral blades, selected turns on both sides, saved mask disposition and bounded footprint windows. Revised p3 correctly describes the lower dash edge.",
+ "remaining":"Upper and lower windows are portions of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:396","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36968/frames/00000.jpg","sha256":"8f560796e4d25918162d57f704868e2e228c9e4a69f2f185757678f1d9816718"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/7a9ec108-396/canonical-r03.json","sha256":"d920788f1f8a544653762c2ff798a93b068b9059a977dba1ef54dcb06c5daec9"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/7a9ec108-396/sam-corrections.json","sha256":"35d0962bdda33cf953de6755399f559fbfcba3f43dae5981670dd7fc29e33abf"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/7a9ec108-396/size-labels.json","sha256":"cfee2c5c15e6fe6ad605459824aaf09b0a1b893ffbb1f3e484d0517f7a30814b"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/7a9ec108-396/source-evidence-r03.json","sha256":"665349c4fc96dc9d8781927d4d83b0b849fcf3df4a89550e81efdb8c99098d6f"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/7a9ec108-396/boxed-d920788f1f8a.png","sha256":"049ca2b4330cb2e47f949fc785d75039a4c5bd3bd4901565cc5f42767051a5c3"}
+ }
+}

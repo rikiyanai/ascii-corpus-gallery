@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:427", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:428", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:429", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:430"],
+  "semantic_judgment": "PASS for scoped group comparison. The compact brackets, open petal contours and folded clusters have distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local footprints establish no physical depth order or shared-feature scale transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:427", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36992/frames/00000.jpg", "sha256": "e1fb0f8aaa9f397b0aaccd505d15b6ab676c1a0e0ce11d62acc0f0ec9fae1a23"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:428", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36993/frames/00000.jpg", "sha256": "a0717926b0042f090515a7c53e266c02b746e67a2cddf8fc1459fd1dae81024f"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:429", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36994/frames/00000.jpg", "sha256": "0fdd39a59ddace50392063f39df1bb55cfcfd786f8e5a3f98a7f5da4d991813c"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:430", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36995/frames/00000.jpg", "sha256": "0ba81f7c96b15af57ee35aa940d86cfbb4da0faec043d72f09571d88a5c61c80"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-0b343d65cf80821c/COMPARISON.md", "sha256": "bf2242939c58df4e0d8b419021bd90fe5685782f784fba27d822a0726595669d"}}
+}

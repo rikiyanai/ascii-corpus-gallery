@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:409", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:410", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:411", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:413"],
+  "semantic_judgment": "PASS for scoped group comparison. The slash fields, dotted turns and tree crown, trunk and pot retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local screen footprints establish no physical depth order or shared-feature scale transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:409", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36976/frames/00000.jpg", "sha256": "360036f290ad0a444ab56bfd6bfec4d8c11e10470f8f5b9f7210e695fd8cd96b"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:410", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36977/frames/00000.jpg", "sha256": "8e606ee8b67e63511164fd338a91912a5978c3b26da21ccae7e0956cad6a843a"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:411", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36978/frames/00000.jpg", "sha256": "1ee754fccc035230e21a6e3c4a36214fc612cb5ea648c3607eb589c2d9be90f1"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:413", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36979/frames/00000.jpg", "sha256": "f8b69cc5d3533840573c07207c525a3559897713d038219b722713851023e991"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a876b23e6f11cddf/COMPARISON.md", "sha256": "d5e35a7c2c4ca194d9d509b3af39964e1d41eeb04a17032091fe01e2fe13cc92"}}
+}

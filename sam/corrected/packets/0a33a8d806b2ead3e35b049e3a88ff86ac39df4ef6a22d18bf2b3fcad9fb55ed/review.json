@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:423"],
+ "semantic_judgment":"PASS for the scoped two-row flower stamp, its head and lower strokes, individual saved mask dispositions and bounded footprint windows.",
+ "remaining":"The head and lower-row windows are portions of one drawing, not distinct objects or depth transitions. The operator's bare whole-entry yes supplies no rationale or region verdict. This marker corrects the evidence hash in the earlier unaccepted marker.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:423","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36988/frames/00000.jpg","sha256":"71dfa3cf2d0a399cab45a2a93784f69975f63307778c30ab96ed86d8ab56c7a8"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/7a9ec108-423/canonical.json","sha256":"1a449efa4b0d42801e6fa48cc79d3c1b91b1b547e49936c26d62131f7f745698"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/7a9ec108-423/sam-corrections.json","sha256":"e78b7a2ac1fe4660f99d79730ead449da518a4bc3baca66ac49919bcff6bb812"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/7a9ec108-423/size-labels.json","sha256":"3d6b7d4c3309a7ab3e8bc581ad0632c7c292a0a52c33554414e13ac908e5a442"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/7a9ec108-423/source-evidence.json","sha256":"83837be206f60f0daf260fec0b68c82428b3cc980450ba6a9a43b2f4b32ca951"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/7a9ec108-423/boxed-1a449efa4b0d.png","sha256":"58db409a15d077ecb38b9178e7e07d3e6b5cd21bc91411354697edad2179e3d7"}
+ }
+}

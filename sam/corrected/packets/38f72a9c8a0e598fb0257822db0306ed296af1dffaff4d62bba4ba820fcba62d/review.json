@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:386","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:387","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:388","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:389"],
+ "semantic_judgment":"PASS for scoped group comparison. Open lobes, radial bands, a domed cluster and branching buds retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+ "remaining":"Local screen footprints establish no physical depth order or shared-feature scale transition.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:386","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch410/queue-36960/frames/00000.jpg","sha256":"b84a97449c673095821dbb9eebb4c1b316aa1f2cba983d5b87ec2e25b8e06b2d"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:387","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch410/queue-36961/frames/00000.jpg","sha256":"1a546d7b54d4193616aa920917385453602be3390f9076fbf32431e7370bcd9d"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:388","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch410/queue-36962/frames/00000.jpg","sha256":"b4f209c859f7d62377d769dab133dc6cd913661ef9ba45da2cbe6632b17732c6"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:389","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch410/queue-36963/frames/00000.jpg","sha256":"4abe7d7dabbe77211b9477e1db50e3efd46247054c8e8a443c9b6ca67811d56b"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-f2f1c5ddfa32a60c/COMPARISON.md","sha256":"41165466da2f8d02d23f97e9412f928bad86250258cd8e86c05be03f21f1220b"}}
+}

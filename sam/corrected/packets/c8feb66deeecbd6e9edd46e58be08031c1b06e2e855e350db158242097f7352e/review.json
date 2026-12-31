@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:396","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:397","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:398","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:400"],
+ "semantic_judgment":"PASS for scoped group comparison. The lateral blades, compact crown and open tubes retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+ "remaining":"Local screen footprints establish no physical depth order or shared-feature scale transition.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:396","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36968/frames/00000.jpg","sha256":"8f560796e4d25918162d57f704868e2e228c9e4a69f2f185757678f1d9816718"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:397","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36969/frames/00000.jpg","sha256":"93c9816cb5467409697fbf0aac975864cd34b145fe60c536f94fe13353aed2d9"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:398","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36970/frames/00000.jpg","sha256":"fbf3580e8f82c345bca7bf5fc23e3e80a436847ee83d8eb1418f08ab3e4eedee"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:400","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36971/frames/00000.jpg","sha256":"8ec4b9a6aa0ea5bc1dd8648784f1757b31cf0cfb9d7991ef64f5f4426357e549"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-8fde4eab4870353e/COMPARISON.md","sha256":"4ab5767ec51348f42b4734b76311e8cc9e0e4f86314fc88b19cce00099174c54"}}
+}

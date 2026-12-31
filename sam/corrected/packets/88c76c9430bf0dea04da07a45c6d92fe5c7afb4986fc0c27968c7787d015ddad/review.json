@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:423", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:424", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:425", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:426"],
+  "semantic_judgment": "PASS for scoped group comparison. The three two-row forms preserve different central marks at similar footprints. The longer word-play retains separate character turns and ground bands. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local footprints establish no physical depth order or animated size transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:423", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36988/frames/00000.jpg", "sha256": "71dfa3cf2d0a399cab45a2a93784f69975f63307778c30ab96ed86d8ab56c7a8"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:424", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36989/frames/00000.jpg", "sha256": "5c7ab90a6dfe1a7d3d2b4c7965ea967df96d97e06d62ab54019da7679b85aeec"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:425", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36990/frames/00000.jpg", "sha256": "ff2d915bf0849f7830ecd81794836c68e8001e8a9c1bcff99377f65af2ffab14"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:426", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch411/queue-36991/frames/00000.jpg", "sha256": "0de2241a17950404af13649bcc7d51e48f134faa993d9199a3dd9b9bc77dfe83"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ae0f8064844b5d06/COMPARISON.md", "sha256": "cc836ca70b84567cafa1e5da61e3ea84c80f19f1f2065950f9e2e4cc8834b12f"}}
+}
