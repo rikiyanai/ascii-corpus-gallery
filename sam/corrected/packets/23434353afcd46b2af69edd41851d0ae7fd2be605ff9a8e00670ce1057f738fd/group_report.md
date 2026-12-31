@@ -1,0 +1,43 @@
+# Coastal edges and an isolated round
+
+Compare batch379 q00 eye. Only 116 has an instance, covering the open sun-like curve on the horizon beside the rigged vessel. The whole scene supports the sunset reading. The eye proposal is false in this context. The other three q00 arrays are empty, which does not establish absence of face-like marks.
+
+115 has a broad stepped left edge and narrow diagonal right edge around open water. 118 has a steep left edge, long level horizon and a small striped water form whose identity remains uncertain. 120 has paired rounded groups on a compact left form and a broad dotted mound at right. These different compositions do not establish physical distance or a continuous scale transition. Whole-entry operator no, no, skip and skip supply no regional labels.
+
+The model is facebook/sam3.1 commit a922b94a49a24e442a452361d1cc661bd969d2f4 at threshold 0.15. Each queue block gives model JPEG, q00 metadata and q00 NPZ SHA-256. Each source block gives revision02 annotation, original correction and revision02 evidence SHA-256.
+
+## batch379/queue-36219
+256698c28b9d1caa3fb524168c093ed20734ddee11d2b2c0ddba689a8829769c
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+e17b7a7daab0934b7caa8b3759715495e3c455b261ef55bd861d8ce4050b6317
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:115
+6f34bce89854677781bd37d3ab8ace3e816847031ed6d992e93178ed58a9b68c
+56f4ccf2d1c7fba894838e65895f61637e874fea30af1e3bc5d2b65eeb79571d
+2bef6ed4cf1347ac81c42a1d189ccc0b6a41b0833fa250c6c8f6b60f4a781e2e
+
+## batch379/queue-36220
+d3c4e05b53df060fb8eeabf9f9edc2f9bc07c1d1988199e02f076411806114dc
+52f72c085eceecfce7676bfc09473304159387b3d464a769d7d7c51e5012a64d
+856b85c3a94443fb6dd8c7b5c8eaaea869c54008fca1cc10a1d919c777e9984c
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:116
+f3bf0bdb101e4a335ff26acc28026fb71da1481cb4903f895d786c8367aa54e9
+44232d7b54eb5fdbdadff9a26b603c6725163bc592234a80b125648fe60c356f
+7b7ad7ba5fc9b5ef080a8e52a11cf49c7e348c82e3446b8be118371e7161e886
+
+## batch379/queue-36221
+59c4a4e9aced41f6a3c163844610446b30ae38672b2a4734bea95a650bffebf9
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+ad9ed31d7891c6ff31b8a79f04014ec8cd7f9296307011c3799e125cdcdb567b
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:118
+b8c92cbe4238f662f13e772d86715af277092f3997be63563503918e3ee4d98b
+98f3a2accffafbbf069e1017c3bd945dac82e34fa09f6ecab78d380973483c1e
+5bb92b5e649150ebb493e3cbcbc19aae420d9686bd566eb10981ad7e93068f0b
+
+## batch379/queue-36222
+41b7ccf3947912c8248aa13a9fdacf270450f2caf35fc080f0b332f2e3d94401
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+d06bf5d6f3880e04cf9129750f56c2a3490ae17c0c9d5a5ed56cdd864ef695ff
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:120
+e68d4c90d43d064c5adda8313fd68d2f2e6f2331be49b91f42facf43573d1948
+0e84511827d59483f81c8f6487b28adfc1e3fafdddcba1e374c1f47730ca89c1
+418306f310a95d6f3d683a364682b937cfdaa326b071563b1cc1157ca50499b0
