@@ -1,0 +1,50 @@
+{
+  "records": [
+    {
+      "id": "2385f2817dc8dfe73cfeb2b9b279ef6821edeab172aca9d17990508102c0a20a",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:320"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the two-row broken corner and both false face detections; masks and exact source spans were independently inspected.",
+      "remaining": "The mark does not establish facial anatomy or a scale transition; the skill-agent citation is not operator approval.",
+      "links": {
+        "review": "packets/2385f2817dc8dfe73cfeb2b9b279ef6821edeab172aca9d17990508102c0a20a/review.json",
+        "annotation": "packets/2385f2817dc8dfe73cfeb2b9b279ef6821edeab172aca9d17990508102c0a20a/annotation.json",
+        "corrections": "packets/2385f2817dc8dfe73cfeb2b9b279ef6821edeab172aca9d17990508102c0a20a/corrections.json",
+        "view": "packets/2385f2817dc8dfe73cfeb2b9b279ef6821edeab172aca9d17990508102c0a20a/view.png"
+      },
+      "source_commit": "593e5d00d8dc07a4a98f277e4d5772365c59579a",
+      "hashes": {
+        "annotation": "9f7c9b1e7bf579472604e6a965a0088022bdfe86554d4252d3ab21655e59b56c",
+        "corrections": "c067243f682d1cd3ea2b245403511b919319b02dea073b212c5c0fe1a70950c7",
+        "view": "8b3cb44f5a20d9cad98d300ee8463d90914c99acb4f1bbe6ec4361d73f2d3399"
+      }
+    },
+    {
+      "id": "439293828bb32a04f97c60aef796142b1707b09b5194473e2c7d3a5e03a85f19",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:321"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the one-row staggered marks and rejection of the face proposal; source spans and Boolean mask were independently inspected.",
+      "remaining": "The marks do not establish facial anatomy or a scale sequence; the skill-agent citation is not operator approval.",
+      "links": {
+        "review": "packets/439293828bb32a04f97c60aef796142b1707b09b5194473e2c7d3a5e03a85f19/review.json",
+        "annotation": "packets/439293828bb32a04f97c60aef796142b1707b09b5194473e2c7d3a5e03a85f19/annotation.json",
+        "corrections": "packets/439293828bb32a04f97c60aef796142b1707b09b5194473e2c7d3a5e03a85f19/corrections.json",
+        "view": "packets/439293828bb32a04f97c60aef796142b1707b09b5194473e2c7d3a5e03a85f19/view.png"
+      },
+      "source_commit": "b4c282463c27876317db17cc4b7360eb15f2b93d",
+      "hashes": {
+        "annotation": "fa871d3ab131933f486fdfef1492fdb477a9cc9ef4aa1fdd93f4859f149b5d91",
+        "corrections": "e9050b99138ec85af4db86de18c9414e838229bc8cfe4ea84f1f47e63e589473",
+        "view": "9e4e1188921cd1dfa4339baa6095d7d61d27c7395284423d7ef130c8cad95b58"
+      }
+    }
+  ]
+}

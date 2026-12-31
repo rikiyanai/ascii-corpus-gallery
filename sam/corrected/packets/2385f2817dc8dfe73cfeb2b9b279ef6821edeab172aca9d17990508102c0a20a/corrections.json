@@ -1,0 +1,7 @@
+{
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:320",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-087",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"4a4991fbb2a810746141bdf88ab7bf05a5b5ccb437b88200b4c6cdbf44cec72d","npz_sha256":"787f4c80d0b1a901e92b56185827bfe49bbc0d0d8a93bf9e2e573914769c258e","overlay_sha256":"5f9f1f6fd7c3bbddab72c6e1767d366fa486c4ccfc2793b6ef7fa039ae91abcb","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The broad mask covers the entire small image, including paper around the corner marks. There is no face outline."},{"id":1,"disposition":"false_positive","context":["o1","p1"],"note":"The smaller mask covers the low turn and raised apostrophe. This is a broken corner, without facial context."}]}],
+  "remaining_queries":"Zero detections do not establish absence.",
+  "review_status":"pending_independent_review"
+}

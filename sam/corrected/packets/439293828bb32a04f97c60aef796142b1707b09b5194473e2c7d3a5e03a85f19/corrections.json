@@ -1,0 +1,7 @@
+{
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:321",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-088",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"037763ececf27c9fbb9bc168274f7f0685bad6a89a6cdf6a71c4f1d8bb56a202","npz_sha256":"3291b921cc5e2ac1033ada612232289f962ba5ceac1190ee02e107a7b3cc83be","overlay_sha256":"62508f8bc8277d11aa221d7c83351510355fe412d4a98a6a12b8847f138b2671","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The mask covers the staggered bars and separated final tick. There is no face outline or paired facial arrangement."}]}],
+  "remaining_queries":"Zero detections do not establish absence.",
+  "review_status":"pending_independent_review"
+}

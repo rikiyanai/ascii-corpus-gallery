@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:321"],
+  "semantic_judgment":"PASS for the one-row staggered marks and rejection of the face proposal; source spans and Boolean mask were independently inspected.",
+  "remaining":"The marks do not establish facial anatomy or a scale sequence; the skill-agent citation is not operator approval.",
+  "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:321","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-088/frames/00000.jpg","sha256":"2e23e68c42703ea56f42c2ce08031defdb1090e6b88db21b10f8b9e01f2fbcdf"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/321/revision02/annotation.json","sha256":"fa871d3ab131933f486fdfef1492fdb477a9cc9ef4aa1fdd93f4859f149b5d91"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/321/revision02/sam-corrections.json","sha256":"e9050b99138ec85af4db86de18c9414e838229bc8cfe4ea84f1f47e63e589473"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/321/revision02/boxed-full.png","sha256":"9e4e1188921cd1dfa4339baa6095d7d61d27c7395284423d7ef130c8cad95b58"}
+  }
+}

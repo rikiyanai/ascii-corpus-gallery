@@ -1,0 +1,15 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "source",
+  "author": "/root/luna_bodypart_groups",
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_ids": ["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:320"],
+  "semantic_judgment": "PASS for the two-row broken corner and both false face detections; masks and exact source spans were independently inspected.",
+  "remaining": "The mark does not establish facial anatomy or a scale transition; the skill-agent citation is not operator approval.",
+  "images": [{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:320","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-087/frames/00000.jpg","sha256":"962f78d28027ab919c135e40c9bd381c8ebb461b7920867b8fe162bc2a3ea289"}],
+  "files": {
+    "annotation": {"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/320/revision02/annotation.json","sha256":"9f7c9b1e7bf579472604e6a965a0088022bdfe86554d4252d3ab21655e59b56c"},
+    "corrections": {"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/320/revision02/sam-corrections.json","sha256":"c067243f682d1cd3ea2b245403511b919319b02dea073b212c5c0fe1a70950c7"},
+    "view": {"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/320/revision02/boxed-full.png","sha256":"8b3cb44f5a20d9cad98d300ee8463d90914c99acb4f1bbe6ec4361d73f2d3399"}
+  }
+}

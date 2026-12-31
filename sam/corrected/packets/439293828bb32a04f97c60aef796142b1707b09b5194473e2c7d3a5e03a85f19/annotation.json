@@ -1,0 +1,10 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:321",
+  "native_sha256":"588cacd377682ad2164119cc936001957d469c3113b55058db7e17faa3036ff8",
+  "whole_picture":{"caption":"A short run of staggered horizontal marks ends in a raised tick. No complete face is visible.","view":"One flat row","tone":"No shaded field","negative_space":"A gap separates ﾆ from the final -'.","lod":"One small still, without a scale series."},
+  "objects":[{"oid":"o1","label":"staggered horizontal marks","uncertain":true,"bbox_px":[8,12,49,21],"size":{"width_px":41,"height_px":9,"image_fraction":0.1871,"interpretation":"Ink bounds within the 58 by 34 source image."},"spans":[{"row":0,"col0":0,"col1":6}],"description":"The first group steps in height, and a separated dash and apostrophe finish the run."}],
+  "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":3},{"row":0,"col0":4,"col1":6}],"description":"The - and = lead to the stacked bars of ﾆ. Paper interrupts the line before the low - and higher apostrophe. The marks can suggest a crease, but no enclosing face fixes that reading.","skill_links":["glyphs-materials-tone.md#L74-L79 — low and high marks articulate the shallow step.","art-construction.md#L93-L103 — the break preserves the distinctive turn."]}],
+  "uncertain":["The marks alone do not establish an eye or mouth."],
+  "review":{"status":"pending_independent_review"}
+}

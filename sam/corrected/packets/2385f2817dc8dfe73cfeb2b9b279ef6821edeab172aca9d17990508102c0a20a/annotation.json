@@ -1,0 +1,10 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:320",
+  "native_sha256":"d7fab961af0813798c15b0e8dd69b03be8964f8575662836c5558a3f3785895e",
+  "whole_picture":{"caption":"A small broken corner rises from a low horizontal stroke. No complete face is visible.","view":"Flat marks on two rows","tone":"No tone field","negative_space":"Paper separates the upper underscore from the lower turn.","lod":"One small still, without a scale sequence."},
+  "objects":[{"oid":"o1","label":"broken corner marks","uncertain":true,"bbox_px":[24,24,39,35],"size":{"width_px":15,"height_px":11,"image_fraction":0.0661,"interpretation":"Small ink bounds on a 48 by 52 source image."},"spans":[{"row":0,"col0":3,"col1":4},{"row":1,"col0":2,"col1":4}],"description":"The marks could suggest a mouth corner or another small angle. The surrounding face is absent."}],
+  "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":3,"col1":4},{"row":1,"col0":2,"col1":4}],"description":"The upper underscore lies over the right end of the lower ｰ'. The apostrophe lifts from the low run, leaving a small step and open paper around it.","skill_links":["glyphs-materials-tone.md#L74-L79 — the two heights make a shallow step.","art-construction.md#L93-L103 — retain the turn as the distinctive part of this small mark."]}],
+  "uncertain":["No enclosing contour or paired feature establishes facial anatomy."],
+  "review":{"status":"pending_independent_review"}
+}
