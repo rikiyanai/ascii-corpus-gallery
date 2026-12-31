@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:319"],
+ "semantic_judgment":"PASS for the selected two-row run and separated accents. All fourteen saved queries have no detected instances; original rows and boxed view support the scoped description.",
+ "remaining":"The marks do not establish anatomy, depicted depth, or a same-object scale sequence. Agent reference membership is not operator approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:319","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-086/frames/00000.jpg","sha256":"f587a15b1d6e3d35ab74dc8270f2c74a6f09ebe8b6bc9a299aa13732f3c5800f"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-319/canonical.json","sha256":"e028722a129705d13d5c42028f8c4b03f0bfcd58b5c75502742ac916d6c559c4"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-319/sam-corrections.json","sha256":"ab49b8eef7e63b4d2f95fddb4a7e80079d3dbf361a6c19c98573023003cffc52"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-319/size-labels.json","sha256":"dc8fec61fe2d97842763411c960855a1042659d3ca9416d16604f888e2448fb7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-319/evidence-revision02/source-evidence.json","sha256":"ff85ffcf3cfe6da18c16130cba0a4242ba26317f8e79e34ec41ebcbacae551f5"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-319/canonical-boxed.png","sha256":"a2c03d5621b3d09c330dd8639949b62554dbb0ec9a59e2cb20f8c8f2f76cf6f8"}
+ }
+}

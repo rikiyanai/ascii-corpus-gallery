@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:319",
+ "whole_picture":{"caption":"Two rows of short slants and a horizontal stroke.","view":"The upper stroke extends rightward.","negative_space":"Gaps separate the small accents."},
+ "objects":[{"oid":"o1","label":"short staggered marks","part_of":null,"bbox_px":[8,8,48,44],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":1,"col1":6,"text":",. -一"},{"row":1,"col0":0,"col1":7,"text":"'´,.　''"}],"description":"A short dash joins a longer horizontal mark. Broken accents below leave the middle gap open.","skill_links":["sparse-line-rules.md#L29-L43 — distinguish the run from separate accents."]}],
+ "relations":[],"review":{"status":"pending_independent_review"}
+}

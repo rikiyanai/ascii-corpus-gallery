@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:322"],
+ "semantic_judgment":"PASS for the selected horizontal run and separated accents. Face query q03 selects 2432 of 2496 field pixels, largely background; its face identification is unsupported. The other thirteen saved queries contain no detected instances.",
+ "remaining":"The marks do not establish anatomy, depicted depth, or a same-object scale sequence. Agent reference membership is not operator approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:322","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-089/frames/00000.jpg","sha256":"eda9f5439e1e9f8b0ade213b54e5f6b73eea8ad2d67240f20f95725c06d5c7ee"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-322/canonical.json","sha256":"df7ffe09c776780bacf0af2966609c112de905b8f966da7ab385c6cf3c9b740e"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-322/sam-corrections.json","sha256":"b9cca9608fcee13e727fd29d9628d2b685776f2064f008598cef908a203f493d"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-322/size-labels.json","sha256":"022eb83568fe4b079ac19816fb228ed454a1c8746dda13b989762504595969d7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-322/evidence-revision02/source-evidence.json","sha256":"871a906da6acc77016e78663e7b028da9a84814a7b6e718fc23588518856c0d3"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-322/canonical-boxed.png","sha256":"4a3f7ba41c339d68a02d961a4e9f0926e051c78cb900170ef8a17644baab3228"}
+ }
+}

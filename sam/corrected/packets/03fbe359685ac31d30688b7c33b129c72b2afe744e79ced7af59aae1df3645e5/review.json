@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:318"],
+ "semantic_judgment":"PASS for the bounded two-row glyph group and its construction references. The fourteen saved queries contain no detected instances; the selected glyphs appear in the original rows.",
+ "remaining":"The motif has no established anatomical identity, depicted depth, or same-object scale sequence. This is a scoped review, not whole-corpus or bank approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:318","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-085/frames/00000.jpg","sha256":"cb4817645ba632b9c31dadf22a87a8fc5dc72f67454aea3e692b72cd6b8314d2"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-318/canonical.json","sha256":"487d68622990f36a0e494223d9423194ef516dc84a32c889065fbdc62bd5d89e"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-318/sam-corrections.json","sha256":"a827d9dacab9568cf3b291f045ad48eb78f4e3ace0dd0c9b1df9388e0cc2cd2c"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-318/size-labels.json","sha256":"842ff30dcd3959558dcd32a87c69ddf1efd10cb55da275801bb709576031942d"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-318/evidence-revision02/source-evidence.json","sha256":"c86d40ed3f8bf3702d325f4f10f967a85626dc9ae2dbec3287697165d8fba1a6"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b1da3f637f28f1af/aa4a08aa-318/canonical-boxed.png","sha256":"a50fcf381224ff9861b64b502e5366bbf0c62d9e0f8d69c28af466748bd0b156"}
+ }
+}

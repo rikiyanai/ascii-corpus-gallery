@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:318",
+ "whole_picture":{"caption":"A short horizontal glyph construction on two rows.","view":"The upper run is offset to the right.","negative_space":"Paper surrounds the small staggered strokes."},
+ "objects":[{"oid":"o1","label":"staggered runs","part_of":null,"bbox_px":[130,8,175,44],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":13,"col1":15,"text":"＿_"},{"row":1,"col0":12,"col1":15,"text":"￣ニ´"}],"description":"The upper horizontal run shifts left on the next row. A small accent ends the lower run.","skill_links":["sparse-line-rules.md#L29-L43 — compare the shifted horizontal runs."]}],
+ "relations":[],"review":{"status":"pending_independent_review"}
+}

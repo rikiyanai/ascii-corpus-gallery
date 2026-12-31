@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:322",
+ "whole_picture":{"caption":"A short upper run with two separated lower accents.","view":"The marks are staggered across two rows.","negative_space":"Most of the small field remains clear."},
+ "objects":[{"oid":"o1","label":"staggered marks","part_of":null,"bbox_px":[8,8,43,44],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":1,"col1":3,"text":"＿_"},{"row":1,"col0":0,"col1":3,"text":"´　‐"}],"description":"A broad horizontal stroke narrows to an underscore. The lower accent and dash remain separate.","skill_links":["sparse-line-rules.md#L29-L43 — read the run and adjacent accents."]}],
+ "relations":[],"review":{"status":"pending_independent_review"}
+}
