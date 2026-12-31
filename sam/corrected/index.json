@@ -20143,6 +20143,775 @@
           ]
         }
       ]
+    },
+    {
+      "id": "9cabcaf113b93f8956eef78ee1aee036abb1960bffe5db2f653ea7a206ad06b9",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:25"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for bounded q03 face, q06 cloud and q12 circle comparison of four independently reviewed sources. Selected packets and stated same-prompt arrays are bound; source25 alternate queue is corrected.",
+      "remaining": "Operator NO/SKIP events have no regional rationale. Source21 left rounded identity remains uncertain. Empty results do not establish absence; no physical distance, same-feature scale transition or runtime acceptance follows.",
+      "links": {
+        "review": "packets/9cabcaf113b93f8956eef78ee1aee036abb1960bffe5db2f653ea7a206ad06b9/review.json",
+        "group_report": "packets/9cabcaf113b93f8956eef78ee1aee036abb1960bffe5db2f653ea7a206ad06b9/group_report.md"
+      },
+      "source_commit": "4f652fe0997c4f4bcea563381ef2d10ddea943f1",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "9dcdcea3d3d284bcee6710d3aefc96e87879dae1d865b898ec5da0f5717647b8"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16",
+          "label": "R #16",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7b61743fc37bd8d1be1091454df9b428.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20",
+          "label": "R #20",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/f7c63d070702a3e8e933a61fb137b3ff.png",
+          "results": [
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.260794460773468,
+                    0.2720930278301239,
+                    0.2227979302406311,
+                    0.28604650497436523
+                  ],
+                  "score": 0.43362829089164734,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.12435232847929001,
+                    0.5116279125213623,
+                    0.18134714663028717,
+                    0.05116279050707817
+                  ],
+                  "score": 0.19115324318408966,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.013816925697028637,
+                    0.39534884691238403,
+                    0.11917098611593246,
+                    0.12093023210763931
+                  ],
+                  "score": 0.38902148604393005,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.0069084628485143185,
+                    0.14651162922382355,
+                    0.11917098611593246,
+                    0.13255813717842102
+                  ],
+                  "score": 0.5276752710342407,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.00863557867705822,
+                    0.4790697693824768,
+                    0.12435232847929001,
+                    0.08372092992067337
+                  ],
+                  "score": 0.20987655222415924,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6649395227432251,
+                    0.4790697693824768,
+                    0.11744386702775955,
+                    0.08372092992067337
+                  ],
+                  "score": 0.20000000298023224,
+                  "model_id": 5,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-201/source.png",
+              "overlay": "batch06/queue-201/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-201/q06-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21",
+          "label": "R #21",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/ccd5768d1f71216a4bb49e9550af4beb.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.16572503745555878,
+                    0.7335025072097778,
+                    0.0018832391360774636,
+                    0.005076142027974129
+                  ],
+                  "score": 0.24035608768463135,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2919020652770996,
+                    0.779187798500061,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.4285714328289032,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.12994350492954254,
+                    0.7335025072097778,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.418181836605072,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7664783000946045,
+                    0.8908629417419434,
+                    0.0037664782721549273,
+                    0.007614213041961193
+                  ],
+                  "score": 0.35999998450279236,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5028248429298401,
+                    0.5076141953468323,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.3109017610549927,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.07156308740377426,
+                    0.8274111747741699,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.4285714328289032,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.19962334632873535,
+                    0.5076141953468323,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.3062330484390259,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3465160131454468,
+                    0.0939086303114891,
+                    0.005649717524647713,
+                    0.007614213041961193
+                  ],
+                  "score": 0.3367875814437866,
+                  "model_id": 7,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-202/source.png",
+              "overlay": "batch06/queue-202/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-202/q12-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7664783000946045,
+                    0.8908629417419434,
+                    0.0037664782721549273,
+                    0.007614213041961193
+                  ],
+                  "score": 0.38609111309051514,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.06967984884977341,
+                    0.8274111747741699,
+                    0.0075329565443098545,
+                    0.007614213041961193
+                  ],
+                  "score": 0.2675250470638275,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36149/source.png",
+              "overlay": "batch376/queue-36149/q00-t0.15-overlay.png",
+              "metadata": "batch376/queue-36149/q00-t0.15.json"
+            },
+            {
+              "prompt": "ear",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.6685498952865601,
+                    0.7563451528549194,
+                    0.018832391127943993,
+                    0.030456852167844772
+                  ],
+                  "score": 0.2300751954317093,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6082862615585327,
+                    0.7563451528549194,
+                    0.018832391127943993,
+                    0.030456852167844772
+                  ],
+                  "score": 0.23582090437412262,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch376/queue-36149/source.png",
+              "overlay": "batch376/queue-36149/q03-t0.15-overlay.png",
+              "metadata": "batch376/queue-36149/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:25",
+          "label": "R #25",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0bf552344b47b671d46a4a7c92fba21b.png",
+          "results": [
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.8902438879013062,
+                    0.1374502032995224,
+                    0.09390243887901306,
+                    0.13944223523139954
+                  ],
+                  "score": 0.19370077550411224,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.27317073941230774,
+                    0.09163346886634827,
+                    0.3048780560493469,
+                    0.2709163427352905
+                  ],
+                  "score": 0.16065572202205658,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-203/source.png",
+              "overlay": "batch06/queue-203/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-203/q06-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:43"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected upper-left angular form; original rows/spans, revised boxed view and all 66 empty arrays checked. Incorrect neighboring-source figures claim removed.",
+      "remaining": "Original whole-entry NO has no note or rectangles; physical identity and depth remain unresolved. No whole-scene, cross-source correspondence or runtime acceptance.",
+      "links": {
+        "review": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/review.json",
+        "annotation": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/annotation.json",
+        "corrections": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/corrections.json",
+        "size_labels": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/size_labels.json",
+        "evidence": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/evidence.json",
+        "view": "packets/6fcf27606d125292d749755e4a2a934abde4b878c653734f7fe989ebb87e2470/view.png"
+      },
+      "source_commit": "efd9c63009a7a548633e22178201071dc7de9dca",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "a9059550580f709db380e5ff03c1a923a383821ced1fb6738dd7905237d8e21b",
+        "corrections": "acb87da074aae67b0c2d278d37c0c230303f08480cee0553cdc570d391052b2e",
+        "size_labels": "8e9e126b15088871118e8100957cb25389158bebca9eb0f1a06fde223b9566c4",
+        "evidence": "4bbb801343cebb4dfd647dd28ec5fb5ab55f3ff1aa8095ed7a31143dc3040daa",
+        "view": "fb93b91889c8ed703a385852ffce98e8440e117b0cd44d69666a29b63d063546"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:43",
+          "label": "R #43",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/bdc746e19f998a79fc6bdd3e2eb2edff.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7396226525306702,
+                    0.18989546597003937,
+                    0.0056603774428367615,
+                    0.006968641187995672
+                  ],
+                  "score": 0.5775577425956726,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5056604146957397,
+                    0.19163763523101807,
+                    0.0056603774428367615,
+                    0.005226480774581432
+                  ],
+                  "score": 0.5631399154663086,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4716981053352356,
+                    0.0662020891904831,
+                    0.0056603774428367615,
+                    0.005226480774581432
+                  ],
+                  "score": 0.5460992455482483,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.43018868565559387,
+                    0.12891985476016998,
+                    0.0056603774428367615,
+                    0.005226480774581432
+                  ],
+                  "score": 0.5460992455482483,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5641509294509888,
+                    0.0662020891904831,
+                    0.0056603774428367615,
+                    0.005226480774581432
+                  ],
+                  "score": 0.5345454812049866,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.801886796951294,
+                    0.1411149799823761,
+                    0.0037735849618911743,
+                    0.005226480774581432
+                  ],
+                  "score": 0.5114504098892212,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.035849057137966156,
+                    0.17247386276721954,
+                    0.0037735849618911743,
+                    0.005226480774581432
+                  ],
+                  "score": 0.507692277431488,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.22641509771347046,
+                    0.1411149799823761,
+                    0.0037735849618911743,
+                    0.005226480774581432
+                  ],
+                  "score": 0.4838709831237793,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2339622676372528,
+                    0.047038327902555466,
+                    0.0037735849618911743,
+                    0.003484320593997836
+                  ],
+                  "score": 0.3298429250717163,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4698113203048706,
+                    0.10975609719753265,
+                    0.0037735849618911743,
+                    0.003484320593997836
+                  ],
+                  "score": 0.3191489279270172,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5150943398475647,
+                    0.07839721441268921,
+                    0.0037735849618911743,
+                    0.003484320593997836
+                  ],
+                  "score": 0.2957358956336975,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.29811322689056396,
+                    0.0662020891904831,
+                    0.0018867924809455872,
+                    0.001742160296998918
+                  ],
+                  "score": 0.27988746762275696,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6396226286888123,
+                    0.047038327902555466,
+                    0.0037735849618911743,
+                    0.003484320593997836
+                  ],
+                  "score": 0.2768361568450928,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3981132209300995,
+                    0.054006967693567276,
+                    0.0037735849618911743,
+                    0.005226480774581432
+                  ],
+                  "score": 0.25146201252937317,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2641509473323822,
+                    0.19337978959083557,
+                    0.0037735849618911743,
+                    0.005226480774581432
+                  ],
+                  "score": 0.20496894419193268,
+                  "model_id": 14,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4000000059604645,
+                    0.1324041783809662,
+                    0.0037735849618911743,
+                    0.001742160296998918
+                  ],
+                  "score": 0.20373249053955078,
+                  "model_id": 15,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-216/source.png",
+              "overlay": "batch06/queue-216/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-216/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3bfd8638a1e101c60f75d4d2401002a4cd4ceaed19d4ef0f554358bfe147df02",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:69",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:70",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:71",
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:77"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for the group comparison. The broad banks, vessel and small face window occupy different local extents. The vessel's depth ordering remains undetermined. The eye and mouth proposals in 77 select small fragments without establishing facial functions. No continuous size transition is established.",
+      "remaining": "Source-level annotations and individual mask decisions require separate review. Empty prompts do not establish absence.",
+      "links": {
+        "review": "packets/3bfd8638a1e101c60f75d4d2401002a4cd4ceaed19d4ef0f554358bfe147df02/review.json",
+        "group_report": "packets/3bfd8638a1e101c60f75d4d2401002a4cd4ceaed19d4ef0f554358bfe147df02/group_report.md"
+      },
+      "source_commit": "ace6451260ec150e0aee3d4fa6fbf03597c071e5",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "160a75faa1d4a56ec8c1f23510e0455aa50f06c92ab721f005f46e90b18d9aea"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:69",
+          "label": "R #69",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/df71b5864758359fa782dad916d215fa.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:70",
+          "label": "R #70",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/51d66a266c9c7c5bbacc804aaffebcbe.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:71",
+          "label": "R #71",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5eba8e85dd02ec594b976f6f54f20be6.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:77",
+          "label": "R #77",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0a451e3a68445bd590becb32d649e656.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.1565040647983551,
+                    0.8798882365226746,
+                    0.0934959352016449,
+                    0.09217876940965652
+                  ],
+                  "score": 0.23238380253314972,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.060975607484579086,
+                    0.832402229309082,
+                    0.08130080997943878,
+                    0.08379887789487839
+                  ],
+                  "score": 0.28789985179901123,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7337397933006287,
+                    0.6089385151863098,
+                    0.09552845358848572,
+                    0.061452511698007584
+                  ],
+                  "score": 0.17817014455795288,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5020325183868408,
+                    0.7374301552772522,
+                    0.060975607484579086,
+                    0.07821229100227356
+                  ],
+                  "score": 0.2380952537059784,
+                  "model_id": 3,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-239/source.png",
+              "overlay": "batch06/queue-239/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-239/q03-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7418698668479919,
+                    0.6480446457862854,
+                    0.014227641746401787,
+                    0.016759775578975677
+                  ],
+                  "score": 0.18600952625274658,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3211382031440735,
+                    0.4972066879272461,
+                    0.018292682245373726,
+                    0.016759775578975677
+                  ],
+                  "score": 0.18080000579357147,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-239/source.png",
+              "overlay": "batch06/queue-239/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-239/q12-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7581300735473633,
+                    0.6284915804862976,
+                    0.014227641746401787,
+                    0.011173184029757977
+                  ],
+                  "score": 0.1572016477584839,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5101625919342041,
+                    0.7793295979499817,
+                    0.006097560748457909,
+                    0.008379887789487839
+                  ],
+                  "score": 0.40740740299224854,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7418698668479919,
+                    0.6480446457862854,
+                    0.016260161995887756,
+                    0.016759775578975677
+                  ],
+                  "score": 0.16883118450641632,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.12804877758026123,
+                    0.8798882365226746,
+                    0.006097560748457909,
+                    0.008379887789487839
+                  ],
+                  "score": 0.20987655222415924,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.08739837259054184,
+                    0.8798882365226746,
+                    0.004065040498971939,
+                    0.008379887789487839
+                  ],
+                  "score": 0.2808988690376282,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5406503677368164,
+                    0.7793295979499817,
+                    0.004065040498971939,
+                    0.008379887789487839
+                  ],
+                  "score": 0.46777546405792236,
+                  "model_id": 5,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch378/queue-36186/source.png",
+              "overlay": "batch378/queue-36186/q00-t0.15-overlay.png",
+              "metadata": "batch378/queue-36186/q00-t0.15.json"
+            },
+            {
+              "prompt": "mouth",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.09959349036216736,
+                    0.8826815485954285,
+                    0.020325202494859695,
+                    0.033519551157951355
+                  ],
+                  "score": 0.1814548224210739,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5203251838684082,
+                    0.7960893511772156,
+                    0.016260161995887756,
+                    0.002793296007439494
+                  ],
+                  "score": 0.21230769157409668,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch378/queue-36186/source.png",
+              "overlay": "batch378/queue-36186/q02-t0.15-overlay.png",
+              "metadata": "batch378/queue-36186/q02-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:25"],
+ "semantic_judgment":"PASS for bounded q03 face, q06 cloud and q12 circle comparison of four independently reviewed sources. Selected packets and stated same-prompt arrays are bound; source25 alternate queue is corrected.",
+ "remaining":"Operator NO/SKIP events have no regional rationale. Source21 left rounded identity remains uncertain. Empty results do not establish absence; no physical distance, same-feature scale transition or runtime acceptance follows.",
+ "images":[
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-200/source.png","sha256":"2feb7f8b4c18275876f3c71e89fef6bf7194976747c2c142e475b893ced52a8b"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-201/source.png","sha256":"6a729a779abee8a86c0c8f5ac56a4ff2cd0afe61568c7cb0928d2830101b9b4f"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:21","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-202/source.png","sha256":"b35097a997e6a1bdb51cda72a1ea5f0116c588e1a65a510d9ca2942f5c7d1a30"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:25","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-203/source.png","sha256":"12c8c22dbe31734070b4be1c840821055e918da5ff096057c0d737038b6ac4db"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/COMPARISON-revision05.md","sha256":"9dcdcea3d3d284bcee6710d3aefc96e87879dae1d865b898ec5da0f5717647b8"}}
+}

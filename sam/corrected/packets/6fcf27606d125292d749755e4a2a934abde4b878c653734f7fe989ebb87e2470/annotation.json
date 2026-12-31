@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:43",
+ "whole_picture":{"caption":"Paired angular forms flank a central crossing above a patterned shore.","view":"A speech balloon sits beside the upper forms.","negative_space":"Pale paper separates the diagonal sides and the patterned field."},
+ "objects":[{"oid":"o1","label":"paired forms and shore","part_of":null,"bbox_px":[8,8,522,566],"spans":[]},{"oid":"o2","label":"upper left angular form","part_of":"o1","bbox_px":[35,8,115,116],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":3,"col1":5,"text":"＿＿"},{"row":1,"col0":7,"col1":8,"text":"＼"},{"row":2,"col0":9,"col1":10,"text":"＼"},{"row":3,"col0":3,"col1":4,"text":"＼"},{"row":4,"col0":5,"col1":9,"text":"＼＿＿|"}],"description":"A top run turns down the outer diagonal. The lower diagonal meets a flat base and short upright around clear paper.","skill_links":["sparse-line-rules.md#L35-L40 — the slants bridge to flatter runs.","structural-line-selection.md#L41-L46 — the joins and open interior carry the enclosure."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
