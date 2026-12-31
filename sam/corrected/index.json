@@ -17264,6 +17264,332 @@
           ]
         }
       ]
+    },
+    {
+      "id": "64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected upper crown passages; original rows, spans, current boxed view and all 66 empty saved mask arrays inspected.",
+      "remaining": "Original operator whole-entry verdict NO without note or rectangles; caption is agent interpretation, not regional approval. Trunk, boat, sea and shore remain outside representative passages; no runtime acceptance.",
+      "links": {
+        "review": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/review.json",
+        "annotation": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/annotation.json",
+        "corrections": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/corrections.json",
+        "size_labels": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/size_labels.json",
+        "evidence": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/evidence.json",
+        "view": "packets/64cfa4846831cfe9223f8f5eff8c0b7652730e3d1cb8a6b7c3b81bc356bfd0b5/view.png"
+      },
+      "source_commit": "846644587bc849d42234f0770e24b0e9ee0bab04",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "7c08ffb4b146c615283dbf095c32cf768220bad6cd8c53178b5a4baf207cc6e7",
+        "corrections": "f33af9d2be164f064a5e4544c7ac98b30f51194f41fd980cf0fb0751ede784d3",
+        "size_labels": "4d5763369f40090fc227e4f3784bea12a9704738e7d4974dae864dd9bad79220",
+        "evidence": "390ff569f92efab2e76d68a47da975aa7c4f9c9f2124874980da6394d2afbc0a",
+        "view": "cc29498ed7f8eb091b42dff6558be7024cffbdd0c8ab1d1a3745a77df0c2afe3"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4",
+          "label": "R #4",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/ac7481bd6e82b1f994c00cab616c88e6.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.554858922958374,
+                    0.7213114500045776,
+                    0.05329153314232826,
+                    0.055737704038619995
+                  ],
+                  "score": 0.15441784262657166,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-195/source.png",
+              "overlay": "batch06/queue-195/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-195/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected water-field and shore passages; original rows, exact spans, current view, and all 66 empty saved mask arrays were checked.",
+      "remaining": "Original operator whole-entry verdict NO, without note or rectangles; agent caption is not regional approval. Palm and sky remain outside selected passages; no runtime or absence claim.",
+      "links": {
+        "review": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/review.json",
+        "annotation": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/annotation.json",
+        "corrections": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/corrections.json",
+        "size_labels": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/size_labels.json",
+        "evidence": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/evidence.json",
+        "view": "packets/3caa4b95bfde4d697426a1233f6edf416cc43ea483ee4c5d98198bc5d78366bd/view.png"
+      },
+      "source_commit": "de9dbb1d70fcbd229d33839a0b12f002a870bc4b",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "536764b2a2119a3d787c05c3378fdb61812adddd86fac2a7500ef2eb56b1a6f7",
+        "corrections": "d5f1769f1db355a77d29b89b554b503525e468f291618cbb8b2db4ff6d708070",
+        "size_labels": "95ed0332b86005bc42fb98d91861934229f17355bcc89206933fc99ee1532c16",
+        "evidence": "70910fb855548182afc972d725fde7c1f8a32a74277e591fca506f0690c54025",
+        "view": "94672eb82124a089f5d285f35106001e3b4bbe2bc2422e608e1861cbc0e3342f"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+          "label": "R #2",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/79b0df43b30b110edfb943319a45c100.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.3815789520740509,
+                    0.030000001192092896,
+                    0.05263157933950424
+                  ],
+                  "score": 0.21712538599967957,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.16333334147930145,
+                    0.32236841320991516,
+                    0.028333334252238274,
+                    0.05263157933950424
+                  ],
+                  "score": 0.23582090437412262,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q03-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q03-t0.15.json"
+            },
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.03333333507180214,
+                    0.02631578966975212,
+                    0.17000000178813934,
+                    0.21710526943206787
+                  ],
+                  "score": 0.1640816330909729,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q06-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5483333468437195,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5416666865348816,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6483516097068787,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.40166667103767395,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.445000022649765,
+                    0.5394737124443054,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8366667032241821,
+                    0.5986841917037964,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6404494643211365,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6183333396911621,
+                    0.4802631735801697,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.8250000476837158,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6116666793823242,
+                    0.6578947305679321,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6363636255264282,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7266666889190674,
+                    0.7171052694320679,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.84333336353302,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3866666853427887,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6332378387451172,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6483333706855774,
+                    0.6546052694320679,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7333333492279053,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6289855241775513,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.9183333516120911,
+                    0.7763158082962036,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6213017702102661,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6800000071525574,
+                    0.7105263471603394,
+                    0.004999999888241291,
+                    0.01315789483487606
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 14,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.7516666650772095,
+                    0.35855263471603394,
+                    0.004999999888241291,
+                    0.009868420660495758
+                  ],
+                  "score": 0.6167664527893066,
+                  "model_id": 15,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-193/source.png",
+              "overlay": "batch06/queue-193/q12-t0.15-overlay.png",
+              "metadata": "batch06/queue-193/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

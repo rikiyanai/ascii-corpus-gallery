@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:4",
+ "whole_picture":{"caption":"A large palm overlaps a beach and sea field.","view":"The crown spreads above the trunk at right.","negative_space":"Open water remains between the broken shore and the leaf edges."},
+ "objects":[{"oid":"o1","label":"palm and shoreline","part_of":null,"bbox_px":[8,8,630,602],"spans":[]},{"oid":"o2","label":"upper palm crown","part_of":"o1","bbox_px":[270,8,632,340],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":35,"col1":45,"text":"￣￣＼|＼─〈　/∨"},{"row":1,"col0":34,"col1":42,"text":"_＼|＼￣＼〉."},{"row":5,"col0":42,"col1":51,"text":"／／￣＼〈／.:〉"},{"row":15,"col0":40,"col1":48,"text":"＾７.:__/／"}],"description":"Angular leaf edges turn around small dotted areas. The shorter diagonal turns repeat down the crown.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the diagonal joins and protected spaces across rows.","sparse-line-rules.md#L35-L40 — the changing slants bridge the flatter runs."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2",
+ "whole_picture":{"caption":"A palm borders a wide sea and a wavy shore.","view":"The trunk and fronds occupy the left of the open horizon.","negative_space":"Pale intervals separate the water texture from the shore."},
+ "objects":[{"oid":"o1","label":"beach and palm","part_of":null,"bbox_px":[8,8,592,296],"spans":[]},{"oid":"o2","label":"selected water field","part_of":"o1","bbox_px":[245,98,590,224],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":9,"col0":45,"col1":55,"text":".......:::"},{"row":10,"col0":45,"col1":55,"text":"......。・.."},{"row":11,"col0":45,"col1":55,"text":"。～・\"　ﾟ''～｡"}],"description":"The regular dots and colons maintain a light field. The wavy punctuation below changes direction at the shore, leaving pale intervals between runs.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare adjacent rows and protected negative shape in place.","structural-line-selection.md#L41-L46 — retain the interruption that distinguishes the shore from the field."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

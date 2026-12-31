@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2"],
+ "semantic_judgment":"PASS for selected water-field and shore passages; original rows, exact spans, current view, and all 66 empty saved mask arrays were checked.",
+ "remaining":"Original operator whole-entry verdict NO, without note or rectangles; agent caption is not regional approval. Palm and sky remain outside selected passages; no runtime or absence claim.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:2","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch376/queue-36139/frames/00000.jpg","sha256":"abc330a2d78e6057ff8b6f416d29b7b0fcac5c3f12f0c7e3d2471de08b2f339c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/3c33aa91-2/canonical-revision02.json","sha256":"536764b2a2119a3d787c05c3378fdb61812adddd86fac2a7500ef2eb56b1a6f7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/3c33aa91-2/sam-corrections.json","sha256":"d5f1769f1db355a77d29b89b554b503525e468f291618cbb8b2db4ff6d708070"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/3c33aa91-2/size-labels.json","sha256":"95ed0332b86005bc42fb98d91861934229f17355bcc89206933fc99ee1532c16"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/3c33aa91-2/source-evidence-revision02.json","sha256":"70910fb855548182afc972d725fde7c1f8a32a74277e591fca506f0690c54025"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-447c1c5a623604d7/3c33aa91-2/canonical-revision02-boxed.png","sha256":"94672eb82124a089f5d285f35106001e3b4bbe2bc2422e608e1861cbc0e3342f"}
+ }
+}
