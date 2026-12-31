@@ -1,0 +1,19 @@
+{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:12","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch399/queue-36690","queries":[
+{"query":"q59","prompt":"arch","metadata_sha256":"40eb3817541f164c3c0cbab16ffbfb71c8f92a8bb61d7447cad57e58e23e74c1","npz_sha256":"ff4b317ea24bf833f87cb574479f1ce424cf1b6326e4604a6e83aff42743720a","instances":[
+{"id":0,"disposition":"uncertain","context":["o1","p1"],"note":"An upward curve in the image-left part of the top border."},
+{"id":1,"disposition":"uncertain","context":["o1"],"note":"An upward curve on the image-right half of the top border."},
+{"id":2,"disposition":"uncertain","context":["o1"],"note":"The next upper-border curve farther to image-right."},
+{"id":3,"disposition":"uncertain","context":["o1"],"note":"An upper-border curve just right of center."},
+{"id":4,"disposition":"uncertain","context":["o1"],"note":"An upper-border curve near center-right."},
+{"id":5,"disposition":"uncertain","context":["o1"],"note":"An upper-border curve on the image-left half."},
+{"id":6,"disposition":"uncertain","context":["o1"],"note":"A repeated top-border curve left of center."},
+{"id":7,"disposition":"uncertain","context":["o1"],"note":"The top-border curve immediately left of center."},
+{"id":8,"disposition":"uncertain","context":["o1"],"note":"The first small upper curve near the left corner."},
+{"id":9,"disposition":"uncertain","context":["o1"],"note":"A small upper-border curve toward the right."},
+{"id":10,"disposition":"uncertain","context":["o1"],"note":"A curve in the rightmost upper-border group."},
+{"id":11,"disposition":"uncertain","context":["o1"],"note":"The curve beside the upper-right corner."},
+{"id":12,"disposition":"false_positive","context":["o1"],"note":"The low cup-shaped border mark is open upward."},
+{"id":13,"disposition":"false_positive","context":["o1"],"note":"A low upward-open mark in the left top border."},
+{"id":14,"disposition":"false_positive","context":["o1"],"note":"A low upward-open mark in the right top border."},
+{"id":15,"disposition":"false_positive","context":["o1"],"note":"A low upward-open mark left of the border's center."}
+]}],"other_queries":"The other 65 saved queries have empty arrays."}
