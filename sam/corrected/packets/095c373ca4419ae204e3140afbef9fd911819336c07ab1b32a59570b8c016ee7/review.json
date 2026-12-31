@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:bcd3fef536aad52e8c5eba90b03206fb:235"],
+ "semantic_judgment":"PASS for the sampled upper silhouette and broad lower dense fields. Revision03 extends the context and adds representative lower spans, resolving the prior return. Fourteen saved queries contain no detected instances.",
+ "remaining":"The portrait's identity is not established by this review. The heuristic inventory is not operator approval, depth is undetermined, and the dense texture is not exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:bcd3fef536aad52e8c5eba90b03206fb:235","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-100/frames/00000.jpg","sha256":"75a80b5e0368ca4a02607eba1cacffed75ad889899ec1ead17b452fe11ff16a3"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bcd3fef5-235/revision03/canonical.json","sha256":"07fc55426655ec1f3cf51975611b1e3ed96ed48928fb24ca646ef4299e347dd8"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bcd3fef5-235/sam-corrections.json","sha256":"c412fdddfd9fb3ae3a93a9797572ef2403e9c8df648ed6e4fa70776b1cdfd129"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bcd3fef5-235/size-labels.json","sha256":"418bf95461948ecc2216bb0d05f78c46e1ad00048dfe8b7296365ee94163aa58"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bcd3fef5-235/revision03/source-evidence.json","sha256":"b854a99b2fc0f158d0a10677c05d233e9037f8530eae429c4db355b80de443bb"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/bcd3fef5-235/revision03/canonical-boxed.png","sha256":"5c39957eccded545cb3c081f9e6e162a299f26e20e5d8ef4b57c449574cae13e"}
+ }
+}

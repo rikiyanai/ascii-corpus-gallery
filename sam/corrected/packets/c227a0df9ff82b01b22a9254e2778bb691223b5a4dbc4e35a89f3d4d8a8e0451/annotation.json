@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:ddd5a07a469de526bc78d56073e70b03:117",
+ "whole_picture":{"caption":"A cropped eye-like form has a broad toned upper field and a smaller ring below.","view":"The left boundary slopes into a near upright.","negative_space":"The ring encloses clear paper around the dark central dot."},
+ "objects":[{"oid":"o1","label":"cropped eye-like form","part_of":null,"bbox_px":[90,16,330,350],"spans":[]},{"oid":"o2","label":"inner ring","part_of":"o1","bbox_px":[135,173,253,300],"spans":[]},{"oid":"o3","label":"central dot","part_of":"o2","bbox_px":[185,240,206,262],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":11,"col0":19,"col1":24,"text":"__￣｀ヽ"},{"row":12,"col0":19,"col1":25,"text":",´　　 ヾ"},{"row":14,"col0":15,"col1":24,"text":"、　ゞ__ 　.ﾉ"}],"description":"The upper low runs turn through ｀ヽ. The lower ゞ__ and .ﾉ marks break the return around the center.","skill_links":["sparse-line-rules.md#L35-L40 — follow the upper turn and broken lower return."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":13,"col0":20,"col1":21,"text":"●"}],"description":"A solid round dot sits in clear paper between the braces.","skill_links":["structural-line-selection.md#L41-L50 — compare the central mark and its surrounding negative shape."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o2"}],"review":{"status":"pending_independent_review"}
+}

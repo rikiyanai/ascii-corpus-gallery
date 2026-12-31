@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:ddd5a07a469de526bc78d56073e70b03:220"],
+ "semantic_judgment":"PASS for the sampled large envelope, inner turn and repeated left field. Revision03 appropriately marks the 12-pixel q12 selection on the separate tiny mark uncertain. Other saved queries in both runs have no detected instances.",
+ "remaining":"An eye reading is plausible but the tiny mark does not independently establish a pupil or highlight. Private profile membership supplies no written region label or mask approval; the picture is not exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:ddd5a07a469de526bc78d56073e70b03:220","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-112/source.png","sha256":"e3573e1076570f44de0d07d6299023025422a6f0585c7f52285c2a3de4096c04"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/ddd5a07a-220/revision02/annotation.json","sha256":"c54a06661893e5d63ea3ee06658768bbcc0fbdd958c83ce2c190de3da2a04e63"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/ddd5a07a-220/revision03/sam-corrections.json","sha256":"8d8bf30728840aeec58d160c1937583ef2b0e32a242099239f47c0fd59657ae8"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/ddd5a07a-220/revision02/source-evidence.json","sha256":"26aa33331ce42da811fc9994f9ca8c9360d83e744e632c3eb4cbbcd2f06b3b11"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/ddd5a07a-220/revision02/boxed-full.png","sha256":"e897ed45b388fcfb0f144602e69f3c6f46a9514385876898afb3cb35dd26bb73"}
+ }
+}
