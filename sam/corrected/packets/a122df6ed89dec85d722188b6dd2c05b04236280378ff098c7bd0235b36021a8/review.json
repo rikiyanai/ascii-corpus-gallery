@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:48"],
+  "semantic_judgment":"PASS for the sampled upper round and entrance constructions, per-instance circle and arch dispositions, and bounded size and depth observations.",
+  "remaining":"Representative passages do not annotate every façade feature. Physical depth and any same-object scale correspondence remain undetermined; profile membership is not mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:48","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-029/frames/00000.jpg","sha256":"c69119d06407c67175c22be8388d5f29e883bb36d147fe0f67196b3846444d99"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/48/revision04/canonical.json","sha256":"d12b2c20b39e289ebbb48f004f7ef1b7a857f14f226bfb37380b586112a392a9"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/48/revision04/sam-corrections.json","sha256":"a6e8e1c46379ab43c1e950231cda9d88d36b1429922c0d6fe628bbd57252f7b8"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/48/revision04/size-labels.json","sha256":"bf12ffe3495f66a47835ac61bcbbc444f9e0ce73b2d532a3b50356094b1bc8fe"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/48/revision04/source-evidence.json","sha256":"471b83d5e02c800b61f5f7f3bf39a24f838ce16027da891d652fcbeece42fb91"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/48/revision04/canonical-boxed.png","sha256":"6fa6b51cef3fd1ba56f8a79831d669078fdfea1f57f121ad5f24182872e576fd"}
+  }
+}

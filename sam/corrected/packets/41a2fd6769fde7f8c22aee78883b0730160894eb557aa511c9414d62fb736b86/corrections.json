@@ -1,0 +1,23 @@
+{
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54",
+  "queue": "batch04/queue-031",
+  "status": "pending_independent_review",
+  "queries": [
+    {"q": "q03", "prompt": "face", "npz_sha256": "17734692a5899bb69a90e8f9cee856c0c51f53d2788457cd60f3078103d57d19", "metadata_sha256": "09ade2f3e46126ec1a25690c9b60468fcc728988a443833cab42fb6c5bf7fe9b",
+     "instances": [
+       {"ids": [0,2], "status": "false_positive", "read": "The paired circular tower ornaments have no eyes or mouth. Their matching frames establish architectural placement."},
+       {"ids": [1], "status": "uncertain", "read": "Small head-like mark above a tapered form in the lower center. Facial features cannot be distinguished."}
+     ]},
+    {"q": "q12", "prompt": "circle", "npz_sha256": "798a889beabac497fe10afdf158373f4ee6c83bb622ab25b93dc3fd127e3a790", "metadata_sha256": "cbadc5af8b404c169e1ec22d063f0a0d8bd12bda0a9e4677dc997d871b9665e2",
+     "instances": [
+       {"ids": [0,2], "status": "valid", "read": "The paired round ornaments sit within matching tower panels, with upper caps and lower returns."},
+       {"ids": [1], "status": "uncertain", "read": "Small rounded mark atop a lower central form. The mask alone does not establish a circle."}
+     ]},
+    {"q": "q14", "prompt": "building", "npz_sha256": "278486b2ef8529f530048ca944cfdeda0cdc1bc13e0bc52dab5799928a19a527", "metadata_sha256": "a826a475649cb4388aac9374bde3632713a1b14d25215a820e0148a6e93d5c3a",
+     "instances": [{"ids": [0], "status": "valid", "read": "Broad cathedral mass includes both towers and façade, with incomplete mask coverage near the base and tree."}]},
+    {"q": "q15", "prompt": "arch", "npz_sha256": "7846e0e7e12c8017ded78e05bfaf318d6d635bc2c6174179ad89110178d2bbc7", "metadata_sha256": "f8619983312c3ee459cc7e6b93686ae52219c24fa39e87b2731ecec7719aa185",
+     "instances": [{"ids": [0,1,2], "status": "valid", "read": "Three separate lower window openings with rounded tops and vertical sides."}]}
+  ],
+  "mask_limit": "The two face proposals coincide with the tower ornaments. The central lower proposal is much smaller and lacks identifiable facial features.",
+  "other_queries": "All other saved queries returned no masks. This does not establish absence."
+}

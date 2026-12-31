@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54",
+  "whole_picture":{"caption":"St Paul's Cathedral, with paired towers and a central dome. A tree-like patch overlaps the left base.","view":"Frontal façade with the dome rising behind the lower pediment.","negative_space":"The two round tower ornaments remain within rectangular panels. The small lower mark has no distinct facial features."},
+  "objects":[
+    {"oid":"o1","label":"cathedral façade","part_of":null,"bbox_px":[67,27,670,580],"spans":[]},
+    {"oid":"o2","label":"paired tower ornaments and frames","part_of":"o1","bbox_px":[130,224,600,278],"spans":[]},
+    {"oid":"o3","label":"central dome","part_of":"o1","bbox_px":[230,80,490,300],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":12,"col0":14,"col1":17,"text":"Ｙ⌒Ｙ"},{"row":13,"col0":14,"col1":17,"text":"乂_ン"},{"row":14,"col0":14,"col1":17,"text":"≧=≦"}],"description":"The cap between Ｙ forms turns down into the crossing return. The low ≧=≦ course closes the ornament against the square tower panel.","skill_links":["rounded-constructions.md#L39-L40 — distinguish a framed medallion from a complete circle.","glyphs-materials-tone.md#L56-L65 — compare the cap and lower return with the protected middle."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":13,"col0":32,"col1":39,"text":"､-=＝＝＝_"},{"row":14,"col0":33,"col1":37,"text":" -=ﾆ"}],"description":"Short horizontal bands turn into sloping courses around the dome. Open intervals separate them from the square tower fronts.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare the shallow slope and horizontal bulge.","art-construction.md#L51-L57 — the bands describe the dome's form."]},
+    {"pid":"p3","depicts":["o1"],"roles":[],"spans":[{"row":26,"col0":15,"col1":22,"text":"| :| |　"},{"row":27,"col0":15,"col1":22,"text":"| | :| "},{"row":29,"col0":15,"col1":22,"text":"| | :| "}],"description":"Repeated verticals and short crosspieces divide the lower bays. Their open centers separate neighboring piers.","skill_links":["art-construction.md#L93-L104 — retain the structural divisions at smaller sizes.","glyphs-materials-tone.md#L62-L65 — compare connected and separated strokes."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

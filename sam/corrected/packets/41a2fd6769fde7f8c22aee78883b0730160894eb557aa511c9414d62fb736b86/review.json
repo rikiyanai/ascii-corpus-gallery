@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54"],
+  "semantic_judgment":"PASS for the sampled tower ornament, dome bands and lower bays, individual mask dispositions, and bounded size and depth observations.",
+  "remaining":"Representative passages do not label all façade or tree marks. Physical depth and same-object scale correspondence remain undetermined; profile membership is not mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-031/frames/00000.jpg","sha256":"96d424202f8de406343b040f2d9fcf26feb9a0bcdbb4889d316b89f21f79e96e"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/54/revision04/canonical.json","sha256":"91dd193599e144c5e7d58791ed3aa978f43b8eedb85ab3158404b1566aa7c6ce"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/54/revision04/sam-corrections.json","sha256":"a41ec9bea21c413c9bef3be172b9a0fad0605b821df2670437436e4458318301"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/54/revision04/size-labels.json","sha256":"34208398a538a2abd725d65735e2633532e854dc7ad32aa0f77afd8c28d30720"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/54/revision04/source-evidence.json","sha256":"f7c3f4cedac9a1141edd1929eb02d7e8cba8894803a0da8b798a48884b5b7ff1"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/54/revision04/canonical-boxed.png","sha256":"2c934a05e1079056b54832ed62d70562cdcd953a99d0bece04a4f77c94030e35"}
+  }
+}
