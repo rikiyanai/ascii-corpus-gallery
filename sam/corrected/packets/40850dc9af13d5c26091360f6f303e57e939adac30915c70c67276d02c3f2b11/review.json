@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:136"],
+ "semantic_judgment":"PASS for sampled sky punctuation, foreground building edges and water punctuation. All 66 saved arrays are empty.",
+ "remaining":"Representative passages only; operator no is a whole-entry verdict without reason or regions. No full-picture acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:136","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36236/source.png","sha256":"51ff362977b69810245258934ce8e3648711699a81a0f09371a3a249f3a67b20"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-136/revision04/annotation.json","sha256":"9e20f43225c32930d8a2d2444968ddb7b553f4a1fedc54284cb085815ff5937e"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-136/sam-corrections.json","sha256":"c81e55ff53211272da8b6a21403f262a6b1888b044681ca5b11f29b576958caa"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-136/revision04/source-evidence.json","sha256":"8e85ebbd69daf560dd52c9eabd7cbd76ef61a7a5a995bd7281cd19831b976c77"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-136/revision04/boxed.png","sha256":"e3dc96a624c35b62cdb9e8b0bf72b2f1409f7a06eb326caf70aa69662b63e590"}
+ }
+}

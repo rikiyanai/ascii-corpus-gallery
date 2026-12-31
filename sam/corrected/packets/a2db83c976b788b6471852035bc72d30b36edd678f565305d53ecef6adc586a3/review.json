@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:138"],
+ "semantic_judgment":"PASS for sampled rock contours and water strokes; the small boat-like outline remains uncertain. All 66 saved arrays are empty.",
+ "remaining":"Representative passages only; operator no is a whole-entry verdict without reason or regions. No full-picture acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:138","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36238/source.png","sha256":"b585c584a438f6d9e08e10a45fa63ddd285b8e6f5e717344560a3eba3514669c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-138/revision02/annotation.json","sha256":"c96c1718dddd218d582c3de9d13e2c299890bb16689890316947defd86104011"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-138/sam-corrections.json","sha256":"48116af89cfaaa24c9866fa9cd30fee605b1754fe4378dbe50274d69d148beea"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-138/revision02/source-evidence.json","sha256":"1da81302faf85337d7e882d72b7cd40bbb3bff59b5dc9199238e3569b72b58b5"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-3063a950b8f0e81e/3c33aa91-138/revision02/boxed.png","sha256":"dfaf75ac777abfb1ae81dccc63a196d0becf85c09dc2f959598531c55b0b8769"}
+ }
+}
