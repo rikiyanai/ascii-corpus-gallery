@@ -17812,6 +17812,74 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9",
+      "kind": "source",
+      "piece_ids": [
+        "authored:operator-markup/review-untitled-24"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for bounded page-level descriptions of green tree, red sample and blue side-plane markup; source image, original operator image, current view, corrected evidence and 14 empty arrays inspected.",
+      "remaining": "The later operator qualification withdraws the red world-line guess and treats each inset as one example among many. No whole-picture, model or runtime approval and no continuous world-distance transition are established.",
+      "links": {
+        "review": "packets/e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9/review.json",
+        "annotation": "packets/e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9/annotation.json",
+        "corrections": "packets/e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9/corrections.json",
+        "evidence": "packets/e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9/evidence.json",
+        "view": "packets/e70b2ce4d5b6c9ec5f755b881e3b77644ce7ebc001670ac90f34b2f737ac12a9/view.png"
+      },
+      "source_commit": "a83a9db8391bcf19c67f56c63ddc86cc081fab01",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "392baf8b904f5a3bc0b9d8ecd3ccc58a076f0bb49da5f326627ce0bc81caf340",
+        "corrections": "3a8ed3ae2ba410059e03107d50b67eacda31514c1e4cc01e3bb1675ac2a2d720",
+        "evidence": "13007b7683722dd2ad87a85939a608c8b0523af3096a5608015b1ddf5231aa92",
+        "view": "566744c60ecb9eab0a2ebf63247275dc555d650bdfa82ccaae2adbfd88d20206"
+      },
+      "sources": [
+        {
+          "id": "authored:operator-markup/review-untitled-24",
+          "label": "authored:operator-markup/review-untitled-24",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/97bd45b078460e1ee69e42bf59e59afe.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected shoreline cluster and lower punctuation passages; source rows, spans, view and both saved empty query runs inspected. Exact cluster identities remain uncertain.",
+      "remaining": "Original operator event SKIP without note or rectangles is not approval. Selected passages are representative, not full-scene or runtime acceptance; no absence follows from empty masks.",
+      "links": {
+        "review": "packets/8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17/review.json",
+        "annotation": "packets/8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17/annotation.json",
+        "corrections": "packets/8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17/corrections.json",
+        "evidence": "packets/8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17/evidence.json",
+        "view": "packets/8d7c7e4e12aaf55a146132650f5bcd12388975e4ddad352279e696a64911ea17/view.png"
+      },
+      "source_commit": "462b43b979ab5188a37ede522cc62e98f377845d",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "85e79a255fba6a2f775462d10602eaf2b06d0a6c24b9f1b10297057051e11939",
+        "corrections": "5543061c2d76edddaed71b9d6a703b5d234b41b18fab0db4fc7f6debd18115bc",
+        "evidence": "a7d13e075b1ce1d29c42de1eee9d495d2fc526af3dbd4205e3fae58da80e5865",
+        "view": "c8fc460cadf7dde24468b305784f763113259da83eb402f7e5d2ff7bd6781c25"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6",
+          "label": "R #6",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/e2bb4577b612cfde28863aa91a3a5a3e.png",
+          "results": []
+        }
+      ]
     }
   ]
 }
