@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:269","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:270","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:271","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:272"],
+ "semantic_judgment":"PASS for scoped local comparison. Revised 271 binds empty eye and ear arrays and 15 teeth turns. The broad fist and insect masks belong to 272, whose wave mask takes lower folds. Local windows retain the stated band differences.",
+ "remaining":"The native drawings do not establish a shared-feature scale transition or physical depth order.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:269","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36872/frames/00000.jpg","sha256":"e59197764af38443fb9ff2a84f6c37a6029d966b1e12ee4c8d4c5254a54fa5c6"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:270","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36873/frames/00000.jpg","sha256":"59dbaf739212f0304a73f5ec9c13ebc6b9b215fbbbbd75f94de0f7a6120c1df9"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:271","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36874/frames/00000.jpg","sha256":"18849cd5adde1fb0bc8d9d0ceedce519eeaa77eb327f166df1c3baca7e1cf566"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:272","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36875/frames/00000.jpg","sha256":"d37a9435238babcca0ca084c1b671caeb82b4a0066ea85a2a1e260955524fa7c"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-f68befd5e3b46612/COMPARISON-r02.md","sha256":"5e7449fee3c56609af8df663c9a47466738b2af5d6da3023e16046b19242d06b"}}
+}

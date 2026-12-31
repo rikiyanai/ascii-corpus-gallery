@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "supersedes":["ff85d8aadf22f4f7b086c7dd5bb9fa6269abac1d1887e361d7636a7b507006d4"],
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:249","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:250","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:251","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:252"],
+ "semantic_judgment":"PASS for scoped comparison. The revised 249 third eye mask is one four-pixel dot without an independent eye contour. The earlier report binds the remaining local comparisons.",
+ "remaining":"No shared-feature scale transition or physical depth ordering is established.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:249","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36852/frames/00000.jpg","sha256":"457d5ca4e9b3cbea98b5649c200558de2a53196621ab5ea37154e281f9fc94ee"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:250","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36853/frames/00000.jpg","sha256":"31753ef9817190ed4c4b28c7eec55eb426008ad016a4f51bff98024388314945"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:251","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36854/frames/00000.jpg","sha256":"6e6d88f9b65a7f174eb5c84c663c71a02eebe573cfdb676a796e7812c474f8d3"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:252","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36855/frames/00000.jpg","sha256":"2fe6fa5c4a02613110f388cdb39b4b37112a31d3897822b6b1d681da25cfd75f"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/COMPARISON-r03.md","sha256":"d7a8b46ba6b54daa7e291336fcdeac03a642c20d53984fa3758d20e0284b2704"}}
+}

@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:261","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:262","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:263","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:264"],
+ "semantic_judgment":"PASS for scoped comparison of paired upper caps and the lower row difference. Corrected query hashes bind the selected masks; matching upper rows do not establish motion.",
+ "remaining":"Scene depth and shared-feature scale remain undetermined.",
+ "images":[
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:261","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36864/frames/00000.jpg","sha256":"a81d6d8f2cc83eda4d5930775d7adb10d7eb41eaf20d965c5880f0b74f6cd3f7"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:262","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36865/frames/00000.jpg","sha256":"784e40f5458428f16ea6f0b9fd9512b83e8aebca508c7e6316885db4188a5f08"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:263","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36866/frames/00000.jpg","sha256":"4f7a814f2e4500cf128f1de4623653aac59c816ec3be1ece4daaacd09281abcf"},
+  {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:264","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36867/frames/00000.jpg","sha256":"c68664a0b9a9149472dd528989a34404adb8b67ed2ecb13c08702e79ad23dacb"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bff24c477f14924e/COMPARISON-r02.md","sha256":"92033fee208b580a7e097f8bf87638717a7b83a4148e32e2d2b7585649104642"}}
+}
