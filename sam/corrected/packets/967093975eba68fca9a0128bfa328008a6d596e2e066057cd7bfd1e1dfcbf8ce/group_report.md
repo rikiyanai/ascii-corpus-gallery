@@ -1,0 +1,35 @@
+# Cloud proposals over open and dense water marks
+
+In 7 the cloud proposals follow open caps over the small sun and boat. The circle proposals cover the sun and a small boat fragment. In 6, 14 and 15 the same prompts are empty. The slanted structure, dense glyph field and level bars are separate manual readings. Silence does not establish absence. The operator skip and no entries carry no regional rationale.
+
+Model facebook/sam3.1 commit a922b94a49a24e442a452361d1cc661bd969d2f4, threshold 0.15. Compare q06 cloud and q12 circle on batch06 and the same prompts on batch376. All batch376 results are empty. Empty metadata SHA256 is 09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0. Each block gives source PNG, annotation, correction and evidence SHA256.
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6
+8d56a691b74f016145abd5b1c327c98cff0a451a16035d51f1e35ae3f09059f4
+85e79a255fba6a2f775462d10602eaf2b06d0a6c24b9f1b10297057051e11939
+5543061c2d76edddaed71b9d6a703b5d234b41b18fab0db4fc7f6debd18115bc
+a7d13e075b1ce1d29c42de1eee9d495d2fc526af3dbd4205e3fae58da80e5865
+Batch06 queue-196 q06 and q12 empty NPZ 670286742c878b9a204a9a1b142aeffcff451d7a97a82c30d2b501a16674db8a. Batch376 queue-36142 q06 and q12 same empty NPZ.
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:7
+98abbbde83610f39f6f0efe3dee83e75e4da37ec7c511a529ae09d88bb7592c5
+9d331d6eeddec56c82257d67001ada9c2f5b447316eedfde213c21e7a6eb2795
+6afe57480bfd6d9d7029b4b312638c0990add4c0606a7c27fec17f872c20ba36
+0c402390de59bec11de3c9ccd5e8e29f893ab133b52addebb7d1e8f97d897dc4
+Batch06 queue-197 q06 metadata fa2c12761e07e3e0ba762297995f03c2558d9b840e73e346cde89909b4b7e517 NPZ a6f775a24aafea2cf296a82c5e77b3c54c4e5a706c0ef757195be852c31d8e14
+q12 metadata bba715f5f62eb42e4b44a9e6753899e276e7528447c9f34e85265e620d661a9b NPZ 40f0da73a97c35dc906c0852ab56ccfe4b540b255ab7fcd25ff0bb86ac506ea4
+Batch376 queue-36143 q06 and q12 empty NPZ 826bee409b006b4293f65105315212df1818ba401c3dec7f5b5d185cfea5fa7f.
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:14
+2b1809ce7242b8c4b61d40dbb328c46c4fd0278b03d010573fb1cfb3accf6fe2
+49d82896c09f895d5035821d4d59513cc7a90acb29f35ed585ba16c1a36e7a38
+3628e679990fbe967b39325a62cb49c4d5813f254238521a05de11a6d5efb91e
+fe7a7d0b20316fabedb22cd112449a13cb384080d7f409a41e06a68267120867
+Batch06 queue-198 q06 and q12 empty NPZ 50d9e9099ae925645019ec30c94644edf77abccbd709ae29cb9c418841b42f01. Batch376 queue-36145 q06 and q12 same empty NPZ.
+
+## aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:15
+37ca023eda3c55148106535921c0004640c35f396d2d1e0b20407e62527d9059
+3c7dc100cdfd1891cdc27dae044109741fdf2d944a4330dd6d673d13e7a78414
+c71d4e0779c832f90264b76bf0f348417119e42a0f9009bebd69eabddacfbe6d
+38ed63109d6cd2a013f01502473f77d2caf748bcc04ce3c4a5ede1b343e5e7e1
+Batch06 queue-199 q06 and q12 empty NPZ 6feceaf0c0d793ca49f30b5ad1030c87807a3d5dbcc898183949b13a36483e88. Batch376 queue-36146 q06 and q12 same empty NPZ.

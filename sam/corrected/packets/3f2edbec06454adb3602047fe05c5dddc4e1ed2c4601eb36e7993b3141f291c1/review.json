@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:44"],
+ "semantic_judgment":"PASS for selected left headland and q03 ear rejection; native rows/spans, boxed view and actual mask inspected.",
+ "remaining":"Operator whole-entry NO has no note or rectangles. Distance relative to the right cluster is unclear; no cross-source correspondence or runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:44","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36164/frames/00000.jpg","sha256":"58de3cf93acec64236255330add47913e68ad3457706687dba6930e64a30fc16"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-44/canonical.json","sha256":"3f3d0938843bc6eab930ded9623178d166b20dc526997cdd8445fd72a608cbe6"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-44/sam-corrections.json","sha256":"f7120093ee7f579fd8a6af041a4d6cacfa3fb183388404de1442625fc37cc4c3"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-44/size-labels.json","sha256":"a7aaca83fe3f150f28a491902a27c7c87011628707d06b9f6c171e7402d67db7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-44/source-evidence.json","sha256":"dafd2c59267f67d5f915a5efc3100fd63419fce46f9eca4a6fc60e82a9e145b9"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-13b4038f594071dc/3c33aa91-44/canonical-boxed.png","sha256":"1c4beb4c491a6110588d14b207f090a04ae5ef37529e3766ac6f4402cc6f8066"}
+ }
+}

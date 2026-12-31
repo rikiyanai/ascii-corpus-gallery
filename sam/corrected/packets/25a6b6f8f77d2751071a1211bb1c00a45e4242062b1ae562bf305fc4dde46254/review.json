@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:hand-authored-targets-20261029/review","authored:hand-authored-targets-20261029/tonemapping","authored:hand-authored-targets-20261029/y8","authored:operator-markup/review-untitled-24"],
+ "semantic_judgment":"PASS for bounded q03 face and q12 circle comparison of the four exact saved source images, with each query and selected packet bound. Only the target still has circle proposals and one selects a box.",
+ "remaining":"The report and recovery placeholder are outside the drawing comparison. No excluded Y8 drawing is represented or approved; no distance, same-feature LOD transition, animation or runtime acceptance is established.",
+ "images":[
+  {"piece_id":"authored:hand-authored-targets-20261029/review","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-135/source.png","sha256":"c86a8bf50fbafaba7caf27b7e4c237a9fa6d2e3ca02fbb5ca17554295c470e6b"},
+  {"piece_id":"authored:hand-authored-targets-20261029/tonemapping","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-136/source.png","sha256":"3c9f586e1d11eac3b8773ee68f42975fa8ff00a95ed3a31f142a70152908a7e7"},
+  {"piece_id":"authored:hand-authored-targets-20261029/y8","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-137/source.png","sha256":"176e996020c626f42d67243d33c61c329dcb2db043f806cdb1acb072b3039fbe"},
+  {"piece_id":"authored:operator-markup/review-untitled-24","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-138/source.png","sha256":"715753b92b38e301754516a082855d2d4877d2ffd895f6b451148eb6ea5c752d"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/COMPARISON-revision04.md","sha256":"866bdf8d2eae337da3a834e3df603094425db96ccab560174870666b31408db9"}}
+}

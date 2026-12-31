@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:44",
+ "whole_picture":{"caption":"A pointed headland rises behind a horizontal waterline.","view":"A rounded cluster stands at the right of the coast.","negative_space":"Pale bands separate the land from the water marks."},
+ "objects":[{"oid":"o1","label":"coastal scene","part_of":null,"bbox_px":[8,8,604,314],"spans":[]},{"oid":"o2","label":"left headland","part_of":"o1","bbox_px":[60,78,262,195],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":35,"col1":38,"text":"ノ´ヽ"},{"row":5,"col0":39,"col1":40,"text":")"},{"row":6,"col0":15,"col1":17,"text":"(ヽ"},{"row":8,"col0":47,"col1":50,"text":"｀ヽ、"}],"description":"The high turn slopes into short curved returns. Dots inside the headland stop at the pale flank above the waterline.","skill_links":["rounded-constructions.md#L38-L39 — the cap and flatter base can read without a complete circle.","glyphs-materials-tone.md#L60-L65 — compare neighboring turns and the clear flank in place."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:7","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:14","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:15"],
+ "semantic_judgment":"PASS for bounded q06 cloud and q12 circle comparison across four independently reviewed sources and two saved runs; all selected packets and same-prompt results are explicitly bound.",
+ "remaining":"Original SKIP and NO events have no regional rationale. Empty results do not establish absence; unrelated sources do not establish continuous scale transition, physical distance or runtime acceptance.",
+ "images":[
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:6","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-196/source.png","sha256":"8d56a691b74f016145abd5b1c327c98cff0a451a16035d51f1e35ae3f09059f4"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:7","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-197/source.png","sha256":"98abbbde83610f39f6f0efe3dee83e75e4da37ec7c511a529ae09d88bb7592c5"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:14","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-198/source.png","sha256":"2b1809ce7242b8c4b61d40dbb328c46c4fd0278b03d010573fb1cfb3accf6fe2"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:15","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-199/source.png","sha256":"37ca023eda3c55148106535921c0004640c35f396d2d1e0b20407e62527d9059"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/COMPARISON-revision03.md","sha256":"5b4e9c7f470f7addaa4d857c97915cdc0bff46b839225bcd3eee774c959bb470"}}
+}
