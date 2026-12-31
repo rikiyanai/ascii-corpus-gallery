@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:38",
+ "whole_picture":{"caption":"Two raised, irregular headlands stand above a broad patterned water field.","view":"A slanting near shoreline cuts across the water.","negative_space":"Open paper separates the headlands and breaks their upper contours."},
+ "objects":[{"oid":"o1","label":"coastal scene","part_of":null,"bbox_px":[8,8,788,440],"spans":[]},{"oid":"o2","label":"right headland contour","part_of":"o1","bbox_px":[460,38,775,190],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":2,"col0":149,"col1":152,"text":"｀ヽ＿"},{"row":3,"col0":154,"col1":157,"text":"｀ヽ＿"},{"row":4,"col0":128,"col1":131,"text":"｀Y⌒"},{"row":5,"col0":130,"col1":132,"text":"＿ノ"}],"description":"The cap steps down to the rounded tip and turns back toward the base. Dots inside the outline stop short of the pale outer margin.","skill_links":["rounded-constructions.md#L39-L39 — distinguish a domed cap from a closed circle.","sparse-line-rules.md#L36-L40 — shifts and gaps articulate the contour."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

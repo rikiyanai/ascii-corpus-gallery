@@ -19215,6 +19215,235 @@
           ]
         }
       ]
+    },
+    {
+      "id": "02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected upper punctuation and ruled lower band; original rows/spans, fresh boxed view and both empty saved runs checked.",
+      "remaining": "Original whole-entry NO without note or rectangles; foam is an agent interpretation, not regional rationale. No runtime acceptance.",
+      "links": {
+        "review": "packets/02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23/review.json",
+        "annotation": "packets/02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23/annotation.json",
+        "corrections": "packets/02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23/corrections.json",
+        "evidence": "packets/02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23/evidence.json",
+        "view": "packets/02b68324352ff1dca2f04eecd5c5b3ff24ea5f114310ddb8c01dd961f1a46b23/view.png"
+      },
+      "source_commit": "20d702f1e041da3b9fc9bf4a564ef39e82dfd945",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "5eb6cf64b1cd1b1b5320361c553b1cb4e4092ea4067116a607da2a95db0719d1",
+        "corrections": "6ae62048e2bff276a2dba5172b3c9cd2d04f9a8d05999bd4156d5afebcae56cf",
+        "evidence": "cce73f5732eeb8b663ee6c645ddfd9fb93228bf2d109a44aa1865eda42b5c7b6",
+        "view": "9898bcccb3a06f3c5123cddbf9727296591062172198087be4b51a80a6c7070c"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16",
+          "label": "R #16",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7b61743fc37bd8d1be1091454df9b428.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected cloud and lower punctuation passages and six q06 decisions; native rows, spans, revised view and every nonempty mask inspected.",
+      "remaining": "Original operator SKIP has no note or rectangles. Cloud boundaries and distinct lobe count are uncertain; no runtime acceptance.",
+      "links": {
+        "review": "packets/4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71/review.json",
+        "annotation": "packets/4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71/annotation.json",
+        "corrections": "packets/4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71/corrections.json",
+        "evidence": "packets/4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71/evidence.json",
+        "view": "packets/4ad2ebe1614fe68a218ac784831feb618c4e181c7c68bb31eca3e13736c1ac71/view.png"
+      },
+      "source_commit": "4fd138d4244003d4d7ea79cbd655296f0dc21cfc",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "c1ec4a7a4bc0bddae855a1b1cc97a810b393ceda947b71e0bc06252e87f72bc1",
+        "corrections": "f13480a46d9c58c4493515668b035cdd789bf8d8b71d2f8d0d5321f45a08270b",
+        "evidence": "fa50ad73f69b487e5a3f0d8ce9084f35f8c1cfe248fed2f6c275c6c081db6b4d",
+        "view": "93ceccc5fb41bd021f42612bee01939425658c72073a43638d2336acadd2f6e3"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:20",
+          "label": "R #20",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/f7c63d070702a3e8e933a61fb137b3ff.png",
+          "results": [
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.260794460773468,
+                    0.2720930278301239,
+                    0.2227979302406311,
+                    0.28604650497436523
+                  ],
+                  "score": 0.43362829089164734,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.12435232847929001,
+                    0.5116279125213623,
+                    0.18134714663028717,
+                    0.05116279050707817
+                  ],
+                  "score": 0.19115324318408966,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.013816925697028637,
+                    0.39534884691238403,
+                    0.11917098611593246,
+                    0.12093023210763931
+                  ],
+                  "score": 0.38902148604393005,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.0069084628485143185,
+                    0.14651162922382355,
+                    0.11917098611593246,
+                    0.13255813717842102
+                  ],
+                  "score": 0.5276752710342407,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.00863557867705822,
+                    0.4790697693824768,
+                    0.12435232847929001,
+                    0.08372092992067337
+                  ],
+                  "score": 0.20987655222415924,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6649395227432251,
+                    0.4790697693824768,
+                    0.11744386702775955,
+                    0.08372092992067337
+                  ],
+                  "score": 0.20000000298023224,
+                  "model_id": 5,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-201/source.png",
+              "overlay": "batch06/queue-201/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-201/q06-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:38"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for selected right headland contour and q03 axle rejection; original rows/spans, boxed view and actual Boolean mask inspected.",
+      "remaining": "Original whole-entry NO has no note or rectangles; no regional label follows. Relative headland depth and cross-source correspondence unresolved; no runtime acceptance.",
+      "links": {
+        "review": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/review.json",
+        "annotation": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/annotation.json",
+        "corrections": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/corrections.json",
+        "size_labels": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/size_labels.json",
+        "evidence": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/evidence.json",
+        "view": "packets/f64e36faf865e663ade89300768c87aef305c69f87bf3aab5d7bb7d62716d20b/view.png"
+      },
+      "source_commit": "566ce423e394561a68efa3eff4a281c0a48c70c5",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "3368d915b551cab7f57af4dd22d7260547b93c621dbfd40e646fc780f9d93004",
+        "corrections": "2296a93aef127cfa62bf6ff064ebfda71daa4cd4f4e14188275ad94d4e0a0316",
+        "size_labels": "b2fedd1469ebbe52cbdf864ad91b864d96ddc77ff26fe82a919552131b55636a",
+        "evidence": "00ca8449862e9fd5e105acb61bfc184fe5ef13634be5d62564be99ae8a971919",
+        "view": "b4a95a06dcbf3fd303a69096852a5b2c3206f6efc6a14629c6dafd21561593e7"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:38",
+          "label": "R #38",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/53e994d1620a383b43462b02615f65b6.png",
+          "results": [
+            {
+              "prompt": "cloud",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.0075376881286501884,
+                    0.1004464328289032,
+                    0.4560301601886749,
+                    0.3080357313156128
+                  ],
+                  "score": 0.38902148604393005,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5816583037376404,
+                    0.0959821492433548,
+                    0.38693466782569885,
+                    0.283482164144516
+                  ],
+                  "score": 0.4373626112937927,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch06/queue-212/source.png",
+              "overlay": "batch06/queue-212/q06-t0.15-overlay.png",
+              "metadata": "batch06/queue-212/q06-t0.15.json"
+            },
+            {
+              "prompt": "ear",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.9309045076370239,
+                    0.180803582072258,
+                    0.03894472494721413,
+                    0.0736607164144516
+                  ],
+                  "score": 0.39479905366897583,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch377/queue-36159/source.png",
+              "overlay": "batch377/queue-36159/q03-t0.15-overlay.png",
+              "metadata": "batch377/queue-36159/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

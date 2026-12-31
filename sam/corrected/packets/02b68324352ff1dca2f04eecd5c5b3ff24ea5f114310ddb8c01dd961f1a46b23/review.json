@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16"],
+ "semantic_judgment":"PASS for selected upper punctuation and ruled lower band; original rows/spans, fresh boxed view and both empty saved runs checked.",
+ "remaining":"Original whole-entry NO without note or rectangles; foam is an agent interpretation, not regional rationale. No runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:16","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-200/source.png","sha256":"2feb7f8b4c18275876f3c71e89fef6bf7194976747c2c142e475b893ced52a8b"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-16/revision02/annotation.json","sha256":"5eb6cf64b1cd1b1b5320361c553b1cb4e4092ea4067116a607da2a95db0719d1"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-16/sam-corrections.json","sha256":"6ae62048e2bff276a2dba5172b3c9cd2d04f9a8d05999bd4156d5afebcae56cf"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-16/revision02/source-evidence.json","sha256":"cce73f5732eeb8b663ee6c645ddfd9fb93228bf2d109a44aa1865eda42b5c7b6"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-423ff0a6f05ecd21/3c33aa91-16/revision02/boxed.png","sha256":"9898bcccb3a06f3c5123cddbf9727296591062172198087be4b51a80a6c7070c"}
+ }
+}
