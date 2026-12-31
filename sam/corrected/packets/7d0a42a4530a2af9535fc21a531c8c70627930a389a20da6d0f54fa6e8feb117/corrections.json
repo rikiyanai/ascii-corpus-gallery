@@ -1,0 +1,4 @@
+{"piece_id":"aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65","queue":"batch04/queue-053","status":"pending_independent_review","queries":[
+ {"q":"q03","prompt":"face","npz_sha256":"cfb3913ab17bbe07e732a1b527f690acd8c2b3065d19204d06bcf556b9b11868","metadata_sha256":"0761da64c1c14849fe9341b823b67a13ae8460e76b583022c7d7968f888c52a4","instances":[{"ids":[0],"status":"valid","read":"The exposed face has paired eyes and a nose beside the panel. The mask also covers the upper head and lower body."}]},
+ {"q":"q12","prompt":"circle","npz_sha256":"73e8d67ef8e08e59fc64735e3d6a03d29504439d8bfe89d8907ef1d3ba3b3a66","metadata_sha256":"97f374a0c8a542c936a0d59bcd93f293316cdba875213fd87f09e68798fef61a","instances":[{"ids":[0],"status":"valid","read":"A small ○ mark below the face strokes beside the panel. The circle is clear, while its function in the lower figure is uncertain."}]}
+ ],"other_queries":"All other saved queries returned no masks. This does not establish absence."}

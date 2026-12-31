@@ -1,0 +1,14 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:162",
+  "native_sha256":"ae01d9097364bc83a0ad5fc4f28cfd2a04f94d21fdf4b1c957efc5203b07",
+  "whole_picture":{"caption":"A symmetrical altar stands between tall dotted walls. A round ornament rises above the central platform and stairs descend toward the viewer.","view":"Frontal with receding side walls.","tone":"Dotted fields fill the wall planes.","negative_space":"The central gap separates the two walls and the stair edges.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"altar between walls","uncertain":false,"bbox_px":[8,27,420,408],"spans":[{"row":6,"col0":20,"col1":30},{"row":14,"col0":30,"col1":46},{"row":16,"col0":30,"col1":50},{"row":20,"col0":20,"col1":45}],"description":"The wall slopes turn into upright sides. The central platform and stepped base remain separate."},
+    {"oid":"o2","label":"round mark above platform","uncertain":true,"bbox_px":[176,261,209,294],"spans":[{"row":14,"col0":37,"col1":40},{"row":15,"col0":22,"col1":30}],"description":"The γ⌒ヽ cap and lower ゝ._ ノ turn sit above the horizontal platform; the center remains open."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":14,"col0":37,"col1":40},{"row":15,"col0":22,"col1":30}],"description":"The γ⌒ヽ cap and ゝ._ ノ lower turn enclose paper above the horizontal platform.","skill_links":["rounded-constructions.md#L37-L42 — compare the cap and return.","glyphs-materials-tone.md#L59-L65 — compare the neighboring turns."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":6,"col0":20,"col1":30},{"row":14,"col0":30,"col1":46},{"row":20,"col0":20,"col1":45}],"description":"The sloped wall edge meets the upright course. Lower bars step inward toward the platform.","skill_links":["art-construction.md#L66-L76 — preserve the open interval between walls.","glyphs-materials-tone.md#L189-L207 — compare bounded dotted fields."]}
+  ],"uncertain":["The round mark's function is unclear."],"review":{"status":"pending_independent_review"}
+}

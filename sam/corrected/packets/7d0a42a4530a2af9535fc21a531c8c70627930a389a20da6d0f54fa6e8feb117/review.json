@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65"],
+ "semantic_judgment":"PASS for representative exposed face, lower figure mark and shoulder passages, and qualified face/circle masks. The revised ○ location is below the face strokes and its function remains uncertain; the panel occludes the figure rather than being behind it.",
+ "remaining":"The wider scene depth and the mark's anatomy are undetermined. The study classification is a candidate, not a human approval or acceptance rule; the source is sampled rather than exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-053/frames/00000.jpg","sha256":"552123b273c60f3d6f6f38cb769490ace0ba95b3f1eda19bafcb176e2ee91fd4"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/47457516-65/revision03/canonical.json","sha256":"ea26efb24a07f082cf7db67658fd4b614021ab51e48b5c6da78943c98bb0af41"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/47457516-65/mask-revision04/sam-corrections.json","sha256":"e5ff894449f0f4d3d5bd95b0733b7ec8358139afdea053dc7b9c623cd51a901c"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/47457516-65/revision03/size-labels.json","sha256":"802564bfe42b4db5927562d48c95adefcb8fffd42d4224973d2a9e575c940512"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/47457516-65/revision03/source-evidence.json","sha256":"187fe84164d8e52a56320a694025d358ffba4926a3e9ce94dfd1b7f58fec8c97"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/47457516-65/revision03/canonical-boxed.png","sha256":"6a18b349987397adc11f9caf96630a461149474ad25150f56ccee979fbc6e160"}
+ }
+}

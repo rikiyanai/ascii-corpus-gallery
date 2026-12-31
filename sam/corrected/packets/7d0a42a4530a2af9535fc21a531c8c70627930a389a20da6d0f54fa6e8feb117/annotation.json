@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:47457516322dcf7756e3fa2dc3511cad:65",
+  "whole_picture":{"caption":"A figure peeks around the right edge of a large rectangular panel.","view":"The panel obscures the left side of the figure.","negative_space":"The blank panel separates the figure from the left field."},
+  "objects":[
+    {"oid":"o1","label":"figure and panel","part_of":null,"bbox_px":[28,8,445,316],"spans":[]},
+    {"oid":"o2","label":"partly hidden figure","part_of":"o1","bbox_px":[190,24,402,310],"spans":[]},
+    {"oid":"o3","label":"visible face","part_of":"o2","bbox_px":[258,92,370,210],"spans":[]},
+    {"oid":"o4","label":"lower collar or shoulder","part_of":"o2","bbox_px":[269,242,395,263],"spans":[]},
+    {"oid":"o5","label":"lower figure mark","part_of":"o2","bbox_px":[270,220,290,242],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":6,"col0":27,"col1":36,"text":"＼　　　 ／} /"},{"row":7,"col0":26,"col1":38,"text":"tｯ､}　 ､ rｯ7/"},{"row":8,"col0":30,"col1":39,"text":"ｰ〉　/l‐- _"}],"description":"The two short eye turns sit under angled strokes. A long diagonal below them returns toward the nose and lower face.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare endpoints and protected space around the eyes.","art-construction.md#L51-L57 — read the mark in its enclosing form."]},
+    {"pid":"p2","depicts":["o5"],"roles":[],"spans":[{"row":12,"col0":29,"col1":30,"text":"○"}],"description":"A single ○ sits below the face strokes beside the panel. Its function in the lower figure is uncertain.","skill_links":["rounded-constructions.md#L37-L40 — distinguish a complete round from a cap and return."]},
+    {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":13,"col0":23,"col1":34,"text":"── ≦ 　 /／　／"}],"description":"The low horizontal and angled returns lead toward the shoulder. The isolated slants do not settle the clothing detail.","skill_links":["sparse-line-rules.md#L29-L43 — follow the connected turns through adjacent rows."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o2"},{"a":"o4","rel":"part_of","b":"o2"},{"a":"o5","rel":"part_of","b":"o2"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,7 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:166",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-050",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"584b28fd39145f48d364e813f6cab7689d4f6859921a0cec4e3d67add2bfeaf3","npz_sha256":"6d10acc5a3618e12f4cf6b0a2368214f4fa4b4b36fa54f6452a378ecc31e8416","overlay_sha256":"c78dc740daef9d5f784361742715e9fa77042e8355e732bac7f8c1885c9a956d","instances":[{"id":0,"disposition":"false_positive","context":["o2","p1"],"note":"The left round cap terminates the rail. Its dotted center has no facial arrangement."},{"id":1,"disposition":"false_positive","context":["o2","p1"],"note":"The right cap repeats the rail end, without eyes or mouth."}]}],
+  "empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q14","q15","q16","q17"],
+  "review_status":"pending_independent_review"
+}

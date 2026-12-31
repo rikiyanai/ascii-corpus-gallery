@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:39813187550a6a2c814e7b4caa7fb874:316"],
+ "semantic_judgment":"PASS for repeated numeric block entities as displayed black bands and intervening white intervals. The corrected query audit distinguishes 17 saved empty queries from missing q17.",
+ "remaining":"No face or depicted body is established. The dense-filled study class is an unvalidated candidate rather than a human decision; the missing query is not a negative result.",
+ "images":[{"piece_id":"aahub-mlt:39813187550a6a2c814e7b4caa7fb874:316","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-051/frames/00000.jpg","sha256":"8e84d2f12d9b4934797c460080c893a4ea067d285eb07ec4facf751cdf8b48f5"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/39813187-316/annotation.json","sha256":"0360be33cf503c3f0be616d6738d77b3b531aaa593b0ce092d53cc19d101ff02"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/39813187-316/revision02/sam-corrections.json","sha256":"d0661250c347b2f1ab0188c254b6332710e8fb0835f79806cf85883412f284b4"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/39813187-316/source-evidence.json","sha256":"dc21561edfa9e3859e6366f97a3ba17cdaf2595d112afb2fb5b70283b9f73de2"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/39813187-316/boxed.png","sha256":"7c7c2449639f6adcbd7500c7b36ed1e1e655ad00ae5b5b60d65285c75fa84f43"}
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:39813187550a6a2c814e7b4caa7fb874:316",
+  "native_sha256":"94897ac00cd7c1d661590ef4e257802b4087688c17d5429f3944c90aff80819e",
+  "whole_picture":{"caption":"A rectangle of solid black horizontal bands repeats evenly down the image.","view":"Flat and frontal.","tone":"The bands are solid black, separated by narrow white gaps.","negative_space":"The white intervals remain open across the full width.","lod":"One still without a scale series."},
+  "objects":[{"oid":"o1","label":"repeated horizontal bands","uncertain":false,"bbox_px":[8,9,283,295],"spans":[{"row":0,"col0":0,"col1":70},{"row":1,"col0":0,"col1":70},{"row":2,"col0":0,"col1":70}],"description":"The same encoded block character repeats in each row. No face or body is depicted."}],
+  "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":70},{"row":1,"col0":0,"col1":70},{"row":2,"col0":0,"col1":70}],"description":"The repeated &#9608; entities render as adjacent solid blocks. The line spacing leaves a narrow uninterrupted white interval.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare bounded repeated tone.","art-construction.md#L66-L76 — preserve the paper intervals."]}],
+  "uncertain":["The native source contains literal HTML entities. The displayed blocks do not establish a depicted object."],
+  "review":{"status":"pending_independent_review"}
+}

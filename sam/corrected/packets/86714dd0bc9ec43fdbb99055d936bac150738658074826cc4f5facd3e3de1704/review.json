@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:162"],
+ "semantic_judgment":"PASS for representative altar and isolated round passages. Revised spans select the complete γ⌒ヽ cap and its lower return; the q12 raw mask covers that round.",
+ "remaining":"The round's physical function is unclear and the scene is sampled rather than exhaustively annotated. Profile membership and morphology records provide no written rationale or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:162","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-049/frames/00000.jpg","sha256":"2d315ecea8a545990df0ec279748f0b69c285be2479ceda8a03f259949d6cab2"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-162/revision02/annotation.json","sha256":"0a8c804b49c82968aaab8dda0c4b9e493c71a06ecf3cbd6f4026fa53c3b88c65"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-162/sam-corrections.json","sha256":"6733acf034011c2dc1e579e038cf8db5cac610f2d837722c5a75a5313d7a5054"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-162/revision02/source-evidence.json","sha256":"ab3f4c9b5b2ac901f8ef46594a2ad7987bc7ecd9449b0171f70e1d059d521243"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-162/revision02/boxed.png","sha256":"902ff2de640a20c24741cf0ca7a35f98ce951e79f45a9d024a883b289dc58ccd"}
+ }
+}
