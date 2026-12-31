@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24"],
+ "semantic_judgment":"PASS for representative left and right stepped cells and their central crossing. All saved queries in both runs have no instances; exact q03 and q12 empty artifact bindings match.",
+ "remaining":"The flat pattern does not establish a physical barrier or body part. The heuristic study is not operator approval, and repeated cells are sampled rather than exhaustively tagged.",
+ "images":[{"piece_id":"aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-127/source.png","sha256":"faf2f0dab9b79e289e97850c53464bcab69047781e6b174eee66fdd3b859dd52"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/f6b96b44-24/annotation.json","sha256":"d472502ced5157743211f4a4948bc942c722105c1ca02320722b32acec2fee86"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/f6b96b44-24/sam-corrections.json","sha256":"1ce9de696b2aa5ab5b31ae9d1b739d83f9560390e8f8d4f742742a102d9ebe0c"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/f6b96b44-24/source-evidence.json","sha256":"5b9ecaea889fc59041f000347bfaef876b00368b6563179781be7336a1cc1ee9"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/f6b96b44-24/boxed-full.png","sha256":"9dcc6ec4a9d1ac57e30b51f2882c9159b9d2d2dd51897dbd949ebdc300acb93f"}
+ }
+}

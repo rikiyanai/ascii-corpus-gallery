@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:church-glyph-expansion-20261023/church-interior-rich-red-box"],
+ "semantic_judgment":"PASS for the first-frame boxed sanctuary windows and lower altar front. The source PNG equals the original rich GIF first frame; both saved query runs contain no instances.",
+ "remaining":"The skill records the rich interior GIF as a scale and motion witness. This single-frame review does not establish a motion sequence, runtime acceptance, or approval of new model masks.",
+ "images":[{"piece_id":"authored:church-glyph-expansion-20261023/church-interior-rich-red-box","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-129/source.png","sha256":"aa73445c58c725217bc6a41d5310bfb7254ddfab31e6f92f3c6e8abddff082fd"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-interior-rich-red-box/annotation.json","sha256":"7536fcd32919e7f730b6def2613753e262889e6a4eb85519d3dee577638b80cb"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-interior-rich-red-box/sam-corrections.json","sha256":"6bc5623b2a1318df4bed16d3866756f4740263776fb75331103461af19f80d4c"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-interior-rich-red-box/source-evidence.json","sha256":"af7ca5137c8d6433aeb25049674922b9c821e3754dbb7f07648a1c3a9488d1f0"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-interior-rich-red-box/boxed-full.png","sha256":"465edf2685b07e7041e8f29fafda321bfb6f5f8626dde1d51907ae13b733d1db"}
+ }
+}

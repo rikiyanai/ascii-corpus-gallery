@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:church-glyph-expansion-20261023/church-approach-red-box"],
+ "semantic_judgment":"PASS for the visible first-frame boxed tower front and sampled foreground. The source PNG equals the original GIF's first frame; all saved queries in both runs are empty.",
+ "remaining":"The operator correction specifies interior walkthroughs, not this exterior, as the witness. This review does not approve the exterior as a scale or motion witness or assess later GIF frames.",
+ "images":[{"piece_id":"authored:church-glyph-expansion-20261023/church-approach-red-box","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-128/source.png","sha256":"439db8bf00cbcf146ef13ecc6aa2531d0174e05974d8aec4a3ff2a7e13d5e292"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-approach-red-box/annotation.json","sha256":"92eb8a14f6f636fdfbe016a90a43f04e7c960cc1669217fd48aff850ae30e1c8"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-approach-red-box/sam-corrections.json","sha256":"7ce5721e89d06f08c2048046190d7369516de9fc63cf1b2168319d32118616e5"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-approach-red-box/source-evidence.json","sha256":"88ee1f48f62b5c3dc868934e00732fd2f9f90a1558f73809e50a510e8a01a466"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/church-approach-red-box/boxed-full.png","sha256":"e42c2b4015effe21436c3e1b37103f05c902846a03f2b5e4957183877cce3afa"}
+ }
+}

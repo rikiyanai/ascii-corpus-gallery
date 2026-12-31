@@ -16196,6 +16196,191 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative left and right stepped cells and their central crossing. All saved queries in both runs have no instances; exact q03 and q12 empty artifact bindings match.",
+      "remaining": "The flat pattern does not establish a physical barrier or body part. The heuristic study is not operator approval, and repeated cells are sampled rather than exhaustively tagged.",
+      "links": {
+        "review": "packets/a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3/review.json",
+        "annotation": "packets/a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3/annotation.json",
+        "corrections": "packets/a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3/corrections.json",
+        "evidence": "packets/a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3/evidence.json",
+        "view": "packets/a66dab8ede54c37ce7c4274833417d382eeb687b56b2df374018e3387a3c41f3/view.png"
+      },
+      "source_commit": "e4ec23df00b529b8f9b5d94e04c7fc508afebfbc",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "d472502ced5157743211f4a4948bc942c722105c1ca02320722b32acec2fee86",
+        "corrections": "1ce9de696b2aa5ab5b31ae9d1b739d83f9560390e8f8d4f742742a102d9ebe0c",
+        "evidence": "5b9ecaea889fc59041f000347bfaef876b00368b6563179781be7336a1cc1ee9",
+        "view": "9dcc6ec4a9d1ac57e30b51f2882c9159b9d2d2dd51897dbd949ebdc300acb93f"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24",
+          "label": "AA004 by_class line_minimal generic 汎用AA/エフェクト/バリア・六角形エフェクト",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d54550d05a19c097074b730b2df388bc.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-approach-red-box"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the visible first-frame boxed tower front and sampled foreground. The source PNG equals the original GIF's first frame; all saved queries in both runs are empty.",
+      "remaining": "The operator correction specifies interior walkthroughs, not this exterior, as the witness. This review does not approve the exterior as a scale or motion witness or assess later GIF frames.",
+      "links": {
+        "review": "packets/7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c/review.json",
+        "annotation": "packets/7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c/annotation.json",
+        "corrections": "packets/7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c/corrections.json",
+        "evidence": "packets/7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c/evidence.json",
+        "view": "packets/7d231764e3ccb7c821f2cc9972b14d77ba587dbe870f3c936673269fcfd3703c/view.png"
+      },
+      "source_commit": "bfda7b33a50f3982d79beea9658ff7f4682e5579",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "92eb8a14f6f636fdfbe016a90a43f04e7c960cc1669217fd48aff850ae30e1c8",
+        "corrections": "7ce5721e89d06f08c2048046190d7369516de9fc63cf1b2168319d32118616e5",
+        "evidence": "88ee1f48f62b5c3dc868934e00732fd2f9f90a1558f73809e50a510e8a01a466",
+        "view": "e42c2b4015effe21436c3e1b37103f05c902846a03f2b5e4957183877cce3afa"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-approach-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-approach-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4aab71042cb477c9267a375e13e6aee5.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-rich-red-box"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the first-frame boxed sanctuary windows and lower altar front. The source PNG equals the original rich GIF first frame; both saved query runs contain no instances.",
+      "remaining": "The skill records the rich interior GIF as a scale and motion witness. This single-frame review does not establish a motion sequence, runtime acceptance, or approval of new model masks.",
+      "links": {
+        "review": "packets/62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b/review.json",
+        "annotation": "packets/62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b/annotation.json",
+        "corrections": "packets/62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b/corrections.json",
+        "evidence": "packets/62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b/evidence.json",
+        "view": "packets/62e4ea7a996d539217bc499eb4d441dbaec4e73c7cc271d9a94d611462df1e7b/view.png"
+      },
+      "source_commit": "5efe9b40953e5682cd1069951a3a643b12572a4f",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "7536fcd32919e7f730b6def2613753e262889e6a4eb85519d3dee577638b80cb",
+        "corrections": "6bc5623b2a1318df4bed16d3866756f4740263776fb75331103461af19f80d4c",
+        "evidence": "af7ca5137c8d6433aeb25049674922b9c821e3754dbb7f07648a1c3a9488d1f0",
+        "view": "465edf2685b07e7041e8f29fafda321bfb6f5f8626dde1d51907ae13b733d1db"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-rich-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-rich-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/b7f492ab70c0612871b3dd8c709b52fe.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1",
+      "kind": "source",
+      "piece_ids": [
+        "authored:church-glyph-expansion-20261023/church-interior-richer"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the selected first-frame sanctuary windows and lower altar front. The saved image is pixel-identical to the rich red-box GIF's first frame and to the separately identified rich-red-box source; both saved query runs are empty.",
+      "remaining": "Operator confirmation covers the two annotated interior walkthroughs and their desired scale relationship, not strict nesting, renderer implementation, runtime motion or FPS. This review independently assesses only the displayed first frame.",
+      "links": {
+        "review": "packets/3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1/review.json",
+        "annotation": "packets/3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1/annotation.json",
+        "corrections": "packets/3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1/corrections.json",
+        "evidence": "packets/3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1/evidence.json",
+        "view": "packets/3dbd316d321219ee6abe24ac7a3f3a24d6254c45e4dc01cce4d1ea79e7ae46a1/view.png"
+      },
+      "source_commit": "23300a1807bf85a7555af126df4b721a04d4860d",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "4a0474183d6b3012a74a211216c1dfb2fc5ddc64385b9ecf342d802ecd4ad3ec",
+        "corrections": "ccad61ace1bc913ce12329d3625c0662d0ba4f7fdeba3f977d856672c1e089b1",
+        "evidence": "6a0dd894effef1c9f57a0bd44e0b1f43886edfc8f9ec60bdcdc1d484369f9d87",
+        "view": "28750b427fd7f27af07792aedbad7506aaebdbbc7a2fe67d8b1856000b873f47"
+      },
+      "sources": [
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-richer",
+          "label": "church-interior-rich-red-box.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0b5595f63ca8c8f98fac4727d60a811f.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "eec5ff9a71f767969e74c0f6b08147d9a4b400e8eb853807e92410ef79742541",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24",
+        "authored:church-glyph-expansion-20261023/church-approach-red-box",
+        "authored:church-glyph-expansion-20261023/church-interior-rich-red-box",
+        "authored:church-glyph-expansion-20261023/church-interior-richer"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the bounded same-prompt empty face and circle comparisons, with exact source, query, model and selected artifact bindings. The two interior source identities share an identical first-frame PNG.",
+      "remaining": "The exterior is not the operator's witness; the interior walkthrough is the scale witness. These stills do not independently establish motion, runtime acceptance or a same-feature size transition.",
+      "links": {
+        "review": "packets/eec5ff9a71f767969e74c0f6b08147d9a4b400e8eb853807e92410ef79742541/review.json",
+        "group_report": "packets/eec5ff9a71f767969e74c0f6b08147d9a4b400e8eb853807e92410ef79742541/group_report.md"
+      },
+      "source_commit": "411dee94f7a3e6e2612dce480860b1cffef4f73f",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "14f0d9c5eda775c9798ceaacb4ce5d37212f1983c17cc7d7c23d154bae4c0c7a"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24",
+          "label": "AA004 by_class line_minimal generic 汎用AA/エフェクト/バリア・六角形エフェクト",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/d54550d05a19c097074b730b2df388bc.png",
+          "results": []
+        },
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-approach-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-approach-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/4aab71042cb477c9267a375e13e6aee5.png",
+          "results": []
+        },
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-rich-red-box",
+          "label": "authored:church-glyph-expansion-20261023/church-interior-rich-red-box",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/b7f492ab70c0612871b3dd8c709b52fe.png",
+          "results": []
+        },
+        {
+          "id": "authored:church-glyph-expansion-20261023/church-interior-richer",
+          "label": "church-interior-rich-red-box.gif",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0b5595f63ca8c8f98fac4727d60a811f.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

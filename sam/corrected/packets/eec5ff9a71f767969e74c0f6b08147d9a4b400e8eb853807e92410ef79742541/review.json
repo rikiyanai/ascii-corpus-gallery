@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24","authored:church-glyph-expansion-20261023/church-approach-red-box","authored:church-glyph-expansion-20261023/church-interior-rich-red-box","authored:church-glyph-expansion-20261023/church-interior-richer"],
+ "semantic_judgment":"PASS for the bounded same-prompt empty face and circle comparisons, with exact source, query, model and selected artifact bindings. The two interior source identities share an identical first-frame PNG.",
+ "remaining":"The exterior is not the operator's witness; the interior walkthrough is the scale witness. These stills do not independently establish motion, runtime acceptance or a same-feature size transition.",
+ "images":[
+  {"piece_id":"aahub-mlt:f6b96b44b226f1fea62f91acb719c22d:24","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-127/source.png","sha256":"faf2f0dab9b79e289e97850c53464bcab69047781e6b174eee66fdd3b859dd52"},
+  {"piece_id":"authored:church-glyph-expansion-20261023/church-approach-red-box","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-128/source.png","sha256":"439db8bf00cbcf146ef13ecc6aa2531d0174e05974d8aec4a3ff2a7e13d5e292"},
+  {"piece_id":"authored:church-glyph-expansion-20261023/church-interior-rich-red-box","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-129/source.png","sha256":"aa73445c58c725217bc6a41d5310bfb7254ddfab31e6f92f3c6e8abddff082fd"},
+  {"piece_id":"authored:church-glyph-expansion-20261023/church-interior-richer","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-130/source.png","sha256":"aa73445c58c725217bc6a41d5310bfb7254ddfab31e6f92f3c6e8abddff082fd"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9c31d1f858b9badc/COMPARISON.md","sha256":"14f0d9c5eda775c9798ceaacb4ce5d37212f1983c17cc7d7c23d154bae4c0c7a"}}
+}
