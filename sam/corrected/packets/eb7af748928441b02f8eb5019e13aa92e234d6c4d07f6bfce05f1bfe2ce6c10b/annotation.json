@@ -1,0 +1,11 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:494",
+ "native_sha256":"a998e036856a2cc5b49e123c9bf8c4f222d415858dffa73552e39fa57b5fc57e",
+ "whole_picture":{"caption":"A frontal armored figure with a helmet and patterned breastplate.","view":"The helmet frames two short eyes, a curved nose and a level mouth. Slanted bands cross the neck.","negative_space":"The open face contrasts with the repeated rectangular plate divisions."},
+ "objects":[{"oid":"o1","label":"armored figure","part_of":null,"bbox_px":[138,9,382,457],"spans":[]},{"oid":"o2","label":"helmet and face","part_of":"o1","bbox_px":[193,9,326,205],"spans":[]},{"oid":"o3","label":"face marks","part_of":"o2","bbox_px":[236,99,299,144],"spans":[]},{"oid":"o4","label":"armor and arms","part_of":"o1","bbox_px":[138,193,382,457],"spans":[]}],
+ "passages":[
+ {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":5,"col0":27,"col1":34,"text":"━　ｌ ｌ ━"},{"row":6,"col0":24,"col1":28,"text":"く__)"}],"description":"Level eye strokes flank uprights above the bent nose mark.","skill_links":["structural-line-selection.md#L54-L55 — compare paired strokes and the distinct lower turn."]},
+ {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":28,"col1":36,"text":"ｒ=＝ﾆ二ﾆ＝、"},{"row":7,"col0":18,"col1":22,"text":"ヽヽヽヽ"}],"description":"The level brow band contrasts with descending slants at the neck.","skill_links":["structural-line-selection.md#L51-L53 — level and slanted marks carry different edge character."]},
+ {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":12,"col0":23,"col1":33,"text":"||__|__|＿|"}],"description":"Short uprights join level plate bottoms in a repeated run.","skill_links":["structural-line-selection.md#L54-L55 — the plate intervals establish a recurring rhythm."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o2"},{"a":"o4","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

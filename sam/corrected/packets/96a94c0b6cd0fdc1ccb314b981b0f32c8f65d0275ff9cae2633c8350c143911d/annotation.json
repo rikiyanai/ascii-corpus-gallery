@@ -1,0 +1,10 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:495","native_sha256":"edbde731ad89479cf24fad2e7c823c7a75471100f8db25df0a8fe1c53cc5c068",
+ "whole_picture":{"caption":"A densely patterned frontal warrior figure with a tall cap and broad shoulders.","view":"The upper outline curves into a cap. Repeated punctuation and bent runs fill the face and armor.","negative_space":"Short gaps between the bands separate the head, shoulders and lower angled forms."},
+ "objects":[{"oid":"o1","label":"warrior figure","part_of":null,"bbox_px":[41,8,240,367],"spans":[]},{"oid":"o2","label":"cap and face region","part_of":"o1","bbox_px":[85,8,199,153],"spans":[]},{"oid":"o3","label":"shoulders and armor","part_of":"o1","bbox_px":[41,153,240,367],"spans":[]}],
+ "passages":[
+ {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":10,"col1":20,"text":",..-‐'´｀ヽ､"},{"row":2,"col0":16,"col1":25,"text":".::.:::.:"}],"description":"The cap turns through a short slant; the dotted interior sits beneath it.","skill_links":["structural-line-selection.md#L51-L53 — compare the slanted cap edge with the broken interior."]},
+ {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":10,"col0":17,"col1":24,"text":"}__,.-‐"}],"description":"The armor band changes direction at a bent joint.","skill_links":["structural-line-selection.md#L48-L50 — the bend describes a boundary turn."]},
+ {"pid":"p3","depicts":["o3"],"roles":[],"spans":[{"row":15,"col0":14,"col1":21,"text":"＿j＿:.,｣"}],"description":"Low horizontal marks and a short return interrupt the slanted armor runs.","skill_links":["structural-line-selection.md#L54-L55 — compare changes within the repeated bands."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

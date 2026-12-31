@@ -1,0 +1,13 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1",
+ "piece_id":"aahub-mlt:61c3c2f5b2de9783de0981411fba022c:492",
+ "native_sha256":"4a2687d3ab3d74b139286cd76b1519110cd9b5e6960eeeca3f16178146007eed",
+ "whole_picture":{"caption":"A left-facing bird-like form stands on a striped pedestal.","view":"A small projecting head meets the broad body. The right end rises above the back.","negative_space":"Open intervals between dotted bands separate the upper body from the narrower base."},
+ "objects":[{"oid":"o1","label":"bird-like form and pedestal","part_of":null,"bbox_px":[27,31,182,249],"spans":[]},{"oid":"o2","label":"head and projecting beak region","part_of":"o1","bbox_px":[28,40,78,80],"spans":[]},{"oid":"o3","label":"striped pedestal","part_of":"o1","bbox_px":[53,132,149,249],"spans":[]}],
+ "passages":[
+ {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":2,"col0":2,"col1":11,"text":"/　・.....l"}],"description":"The slash leads into the dot and short upright at the head.","skill_links":["structural-line-selection.md#L51-L53 — the slash and upright differ in edge character."]},
+ {"pid":"p2","depicts":["o1"],"roles":[],"spans":[{"row":4,"col0":18,"col1":24,"text":"_..../"},{"row":6,"col0":26,"col1":43,"text":"................丿"}],"description":"The rising back turn contrasts with a long dotted lower run ending in a slant.","skill_links":["structural-line-selection.md#L51-L53 — compare continuous edge character with the dotted run."]},
+ {"pid":"p3","depicts":["o3"],"roles":[],"spans":[{"row":9,"col0":7,"col1":18,"text":"lﾞ\"''''''\"\""},{"row":11,"col0":11,"col1":17,"text":"......"}],"description":"A dense upper strip and sparse punctuation below distinguish the base bands.","skill_links":["structural-line-selection.md#L54-L55 — compare recurrence and variation in the two bands."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
