@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:219",
+  "native_sha256":"abf2b9b88130e2d5d6caf18ebd2de094a2e022d17f547939041eb09fa090a2ca",
+  "whole_picture":{"caption":"Two unequal stylized eye groups sit apart. The left turns around 心 and has a low ヒﾘ return. The right has a tall upper group and dotted lower return.","view":"The paired groups are asymmetric. No head establishes their depth.","tone":"Sparse line marks without a filled field.","negative_space":"A wide interval divides the eyes, and small openings remain within each.","lod":"One still without a scale comparison."},
+  "objects":[
+    {"oid":"o1","label":"left stylized eye","uncertain":false,"bbox_px":[35,28,71,78],"size":{"width_px":36,"height_px":50,"image_fraction":0.1373,"interpretation":"Left ink bounds on the 149 by 88 source."},"spans":[{"row":1,"col0":4,"col1":7},{"row":2,"col0":3,"col1":8},{"row":3,"col0":3,"col1":7}],"description":"The outer 《 turn and low ヒﾘ course frame the inner mark."},
+    {"oid":"o2","label":"right stylized eye","uncertain":false,"bbox_px":[109,24,140,67],"size":{"width_px":31,"height_px":43,"image_fraction":0.1017,"interpretation":"Right ink bounds on the 149 by 88 source."},"spans":[{"row":0,"col0":10,"col1":12},{"row":1,"col0":13,"col1":16},{"row":2,"col0":12,"col1":16},{"row":3,"col0":11,"col1":14}],"description":"The upper bars, slant and lower ticks form a narrower eye."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":1,"col0":4,"col1":7},{"row":2,"col0":3,"col1":8},{"row":3,"col0":3,"col1":7}],"description":"The ,zミ upper marks step toward 《! at the left. i心 sits inside the open middle, with ヒﾘ below. The nested outer turn supplies the lash-like edge.","skill_links":["glyphs-materials-tone.md#L59-L65 — read the turns and in-box ink together.","portrait-reference-approvals.md#L51-L57 — compare the coverage and paper around the eye."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":0,"col0":10,"col1":12},{"row":1,"col0":13,"col1":16},{"row":2,"col0":12,"col1":16},{"row":3,"col0":11,"col1":14}],"description":"The short __ lies above /示ﾐ; ﾄィf} continues down toward the separated accents. The low ticks complete the broken return. The upper crease is clear of the inner marks.","skill_links":["glyphs-materials-tone.md#L74-L79 — the lower accents articulate a shallow broken course.","portrait-reference-approvals.md#L51-L57 — the paired eyes differ in coverage and opening."]}
+  ],
+  "source_evidence":"collections/aahub-analyses/corpus-labelling/reconciliation.jsonl, aa4a08aa:219. The role_lookup.v1.json catalog entry fc-eye-pair-4r-asym describes a three-quarter eye pair and separate lid crease. This is an agent interpretation, with no operator note or approval.",
+  "uncertain":["The catalog suggests a three-quarter view, but no head establishes depth. Exact anatomical assignment of every inner tick remains unclear."],
+  "review":{"status":"pending_independent_review"}
+}

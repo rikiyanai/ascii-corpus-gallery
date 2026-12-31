@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34"],
+  "semantic_judgment":"PASS for the sampled tower openings, tower round, detached ornament and central bays, per-instance mask decisions, and bounded size and depth observations.",
+  "remaining":"Representative passages do not annotate every façade feature. Different marks are not a demonstrated same-object scale transition; profile membership is not region or mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-027/frames/00000.jpg","sha256":"98a5c23d12e7785032c3a43160f2e7479df112c82232118a67a02e44d50795d6"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/34/revision05/canonical.json","sha256":"d894ab5e1415581e4cb70e03da2126e82a6447398c509e127b9f537e46c5766c"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/34/revision05/sam-corrections.json","sha256":"25389747d21acbbb9fe48e5e72065592860d935d29b5bf5a8c2c0b863862ae6d"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/34/revision05/size-labels.json","sha256":"4728b4097907a724dcb8120830e86229d5fa422b27b4af694b83e3fa90b7b341"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/34/revision05/source-evidence.json","sha256":"4e2259cce8227a23e1eefb379bf4283d1ce45f9a3ffc7cdafa0a4878d832f173"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/34/revision05/canonical-boxed.png","sha256":"1a1fb008adbbf1cbd937f0977667ec9a09d397211c190c46b0959a6cbf1f5e74"}
+  }
+}

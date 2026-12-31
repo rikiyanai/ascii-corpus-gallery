@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:165"],
+  "semantic_judgment":"PASS for the bounded sampled column and recess passages and the 14 saved no-detection results; source rows and selected operator evidence were independently inspected.",
+  "remaining":"This is partial scene coverage; unsampled columns, background and marks remain. The operator crop is a selection and profile membership is a like, without written region rationale or mask approval. Detector silence does not establish absence.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:165","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch03/queue-022/frames/00000.jpg","sha256":"881920fce7ad438dbfaacf2a207b6130b094a17fad33a976397449a8c8bf8ff8"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-165/revision02/annotation.json","sha256":"53941f1b0770160adb731ba0a222a7a534eb95ca5cb87b25d45f0405ee29f717"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-165/sam-corrections.json","sha256":"618e3d7a2e4ffbcc3856e719b5e92cef2196e0911e07b70cfcfc71ec676743e3"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-165/revision02/boxed-full.png","sha256":"a0f83fd94ee90069d58db3838765dbe4368724207c03e3876bde810de55a2f0b"}
+  }
+}

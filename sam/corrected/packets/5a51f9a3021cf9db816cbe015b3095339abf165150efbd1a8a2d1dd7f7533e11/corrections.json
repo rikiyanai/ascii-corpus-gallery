@@ -1,0 +1,12 @@
+{
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:337",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch457/queue-38088",
+  "queries":[
+    {"query":"q00","prompt":"eye","metadata_sha256":"b5afec36305be3b071700653c8aedb4a6a754f4e1f0ee703ee2c033d531a1427","npz_sha256":"6e3479e57b1d82b41583ce18ba3a75d9815642820725347e66b67a0b6a07657b","overlay_sha256":"acf018736f224b12f4032ae110da8f0a3ddffde36359e88f61a2761915a9be0d","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The left tick rises toward the peak, without a lid or eye interior."},{"id":1,"disposition":"false_positive","context":["o1","p1"],"note":"The right tick descends from the peak. Together the ticks suggest a mouth."}]},
+    {"query":"q12","prompt":"eyebrow","metadata_sha256":"2bdadac1fcde19332c5262582afdf81de8491a5274e8ef5b5d3da852b7a02356","npz_sha256":"676b01569f9cf2995811cac1e21b891656a45c360040e4bccd0ca1c5179049a6","overlay_sha256":"ea20638adc403001fbd1c2126718a0259117ebf9705324303dc514f2ec6a97aa","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The left slant rises toward the peak, with no eye below it."},{"id":1,"disposition":"false_positive","context":["o1","p1"],"note":"The right slant descends from the mouth-like peak."}]},
+    {"query":"q14","prompt":"teeth","metadata_sha256":"d4e3a46ecce44289e24cdb8d398057feebccc7db01460f1b109ef4bdde2fc","npz_sha256":"a8d632180c6fa933a982ff11b47c4a3cacfc486a3472c8630ff11a72881e7f1e","overlay_sha256":"02b818e9113d36ca5e8073ed896ca161df52bf3a45c02dec17bd114255278ff5","instances":[{"id":0,"disposition":"false_positive","context":["o1"],"note":"The tick has no tooth row or mouth interior around it."}]},
+    {"query":"q27","prompt":"insect","metadata_sha256":"80426857b6e05f56b7735be8912d4f664e0b059b04c51862a6c9380c0fd61899","npz_sha256":"f290e907ebff94008a84486b5dc411da03cf8feab6e436c97c99f98285f46ff2","overlay_sha256":"aa19a6499083441a3ad3f5b4731aed477ff60e93643887be160dc22c7c0c49e","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The mask joins two ticks across paper. No insect body or limbs are visible."}]}
+  ],
+  "remaining_queries":"Zero detections do not establish absence.",
+  "review_status":"pending_independent_review"
+}

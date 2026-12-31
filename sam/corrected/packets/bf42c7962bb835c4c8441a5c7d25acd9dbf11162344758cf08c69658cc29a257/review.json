@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:99"],
+  "semantic_judgment":"PASS for the bounded sampled cross, masonry, altar and aisle passages and 18 saved no-detection results.",
+  "remaining":"Representative passages do not annotate every feature. The cited role catalog is agent evidence, not operator approval; detector silence does not establish absence.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:99","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-035/frames/00000.jpg","sha256":"4a8a528d655eddf1b83a36984d8b17b81ecd4ec6f0784f740517d603595ba0f1"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-99/revision02/annotation.json","sha256":"eabbfb29790d4679947a09db29890e3387c6122e19263fcb568ca5eeb80a3737"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-99/sam-corrections.json","sha256":"28499e468447261a2f7465de7837c5c43b67dcfd98b192995d2deefb66e908f6"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9756edea4516279e/2f0353dc-99/revision02/boxed-full.png","sha256":"5af6fd5e06859ef5d49cdde8f20f04562f8bb39346c1ca9f98f7d4ed8b8f3db5"}
+  }
+}

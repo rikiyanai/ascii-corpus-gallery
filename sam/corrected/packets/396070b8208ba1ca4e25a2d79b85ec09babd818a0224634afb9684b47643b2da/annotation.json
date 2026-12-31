@@ -1,0 +1,18 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34",
+  "whole_picture":{"caption":"Santa Maria Maggiore façade and square tower, Rome. Repeated bays flank the central entrance.","view":"Frontal elevation, with the tower rising behind the horizontal façade.","negative_space":"The tower round retains a clear middle. Dotted wall bands separate the rectangular openings above."},
+  "objects":[
+    {"oid":"o1","label":"church façade and tower","part_of":null,"bbox_px":[24,40,782,569],"spans":[]},
+    {"oid":"o2","label":"tower openings and round","part_of":"o1","bbox_px":[469,98,546,260],"spans":[]},
+    {"oid":"o3","label":"central bays and base","part_of":"o1","bbox_px":[96,300,688,569],"spans":[]},
+    {"oid":"o4","label":"small detached round above the center","part_of":"o1","bbox_px":[385,225,396,244],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":6,"col0":46,"col1":58,"text":"|: 冂: 冂.:.:|"},{"row":7,"col0":46,"col1":54,"text":"|¨凵¨凵¨ﾟ|"}],"description":"Paired 冂 caps and 凵 returns enclose the upper openings. The dotted strip beside them keeps the two bays within the tower wall.","skill_links":["rounded-constructions.md#L37-L40 — compare the cap and return with the framed round, retaining the square opening here.","glyphs-materials-tone.md#L56-L65 — compare adjacent rows and protected paper together."]},
+    {"pid":"p2","depicts":["o2","o4"],"roles":[],"spans":[{"row":12,"col0":36,"col1":37,"text":"o"},{"row":12,"col0":51,"col1":56,"text":"ｉＹ⌒Ｙｰ"},{"row":13,"col0":52,"col1":55,"text":"乂_ノ"}],"description":"The isolated o left of the tower and the larger tower cap and crossing return have different articulation. Paper remains inside the tower turn.","skill_links":["rounded-constructions.md#L39-L41 — compare the framed turn, especially Ｙ⌒Ｙ and 乂_ン.","lod-and-scale.md#L31-L33 — the different heights do not prove correspondence."]},
+    {"pid":"p3","depicts":["o3"],"roles":[],"spans":[{"row":18,"col0":48,"col1":64,"text":" ｉ'⌒'ｉ:|¨|:|///|"},{"row":19,"col0":48,"col1":64,"text":":|///| |: |:|///"},{"row":29,"col0":8,"col1":24,"text":"───＿─二二二二二二二二二二二"}],"description":"The cap and sides frame diagonal marks. The long lower line binds the repeated bays to the steps.","skill_links":["art-construction.md#L93-L104 — preserve the junctions and silhouettes when reducing detail.","glyphs-materials-tone.md#L56-L65 — read the cap with its side and neighboring row."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

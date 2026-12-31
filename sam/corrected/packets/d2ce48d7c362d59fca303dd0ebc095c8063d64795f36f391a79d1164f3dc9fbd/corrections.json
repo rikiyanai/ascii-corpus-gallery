@@ -1,0 +1,15 @@
+{
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98",
+  "queue": "batch04/queue-034",
+  "status": "pending_independent_review",
+  "queries": [
+    {"q": "q12", "prompt": "circle", "npz_sha256": "283cc1f8c7d28b9a06a5f4c9853b08d9700829c40dc588036846c438aa4c04cd", "metadata_sha256": "ada7d0ba51300c431a6c5312e0f5ab8e3582edb758c21959f651c5f644513297",
+     "instances": [
+       {"ids": [0,1,2,3,4], "status": "valid", "read": "Five separated round marks in the lower row of the central panel."},
+       {"ids": [5,6,7,8,9], "status": "valid", "read": "Five round marks in the upper row, offset against the middle row."},
+       {"ids": [10,11,12,13,14,15], "status": "valid", "read": "Six small round marks in the intervening staggered row."}
+     ]}
+  ],
+  "mask_limit": "Each mask encloses one round mark. The rectangular panel and the continuous loop-and-cross band are larger surrounding constructions.",
+  "other_queries": "All other saved queries returned no masks. This does not establish absence."
+}

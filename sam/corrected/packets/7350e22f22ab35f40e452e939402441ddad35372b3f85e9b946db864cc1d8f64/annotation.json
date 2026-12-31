@@ -1,0 +1,14 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:165",
+  "native_sha256":"0c88dfed18092262e381345c56b7b8b8bb151763526d567e6c73b7f8aabb36a2",
+  "whole_picture":{"caption":"A dense frontal temple scene with tall patterned pillars and an opening between them.","view":"Frontal with overlapping columns.","tone":"Colon and dot fields break at the vertical edges.","negative_space":"The central opening and rightward gap separate the pillars.","lod":"One still without a scale series."},
+  "objects":[{"oid":"o1","label":"Karnak temple columns and walls","uncertain":false,"bbox_px":[8,27,634,476],"spans":[{"row":5,"col0":29,"col1":40},{"row":6,"col0":20,"col1":42},{"row":8,"col0":34,"col1":53},{"row":9,"col0":33,"col1":57}],"description":"The left wall and central pier carry interleaved colon fields and curved breaks. The right edge frames open paper."}],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":5,"col0":29,"col1":40},{"row":6,"col0":20,"col1":42}],"description":"The upper sif and double bars sit above the slanted ７ and mountain turn. Their staggered edges interrupt the vertical column pattern.","skill_links":["sparse-line-rules.md#L35-L40 — the slant and mountain turn interrupt the straight column run.","glyphs-materials-tone.md#L74-L81 — compare the stepped slants across rows."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":8,"col0":34,"col1":53},{"row":9,"col0":33,"col1":57},{"row":18,"col0":38,"col1":57},{"row":19,"col0":31,"col1":49}],"description":"The ○ and Ｏ marks sit within the vertical courses. Lower paired curved runs turn into horizontal bars around the central recess.","skill_links":["glyphs-materials-tone.md#L59-L75 — compare neighboring marks and protected spaces.","art-construction.md#L66-L76 — separate the overlapping columns and recess."]}
+  ],
+  "source_evidence":"Reconciliation line 280 records operator_selection operator-curve-crop-02 and aahub-reference-index.md L212, plus operator_like index L130 and profile-circle-27. These are selection and like records, without a written rationale or region approval.",
+  "uncertain":["The round marks may be ornamental fittings. The strokes do not establish their material or function."],
+  "review":{"status":"pending_independent_review"}
+}

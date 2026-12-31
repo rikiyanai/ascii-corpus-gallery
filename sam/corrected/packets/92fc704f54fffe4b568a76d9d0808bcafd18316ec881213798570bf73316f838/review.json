@@ -1,0 +1,16 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"group",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/luna_bodypart_groups",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:147","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151"],
+  "images":[
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:134","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-044/frames/00000.jpg","sha256":"2dc60190d3569075b92726658385f936b8c3e997ab31da0205b3be6d7c5e851e"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:135","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-045/frames/00000.jpg","sha256":"4f245143ba2af7112d6a2efde2772779724bb5f6a01c1eb26ca822c3b65d8fa8"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:147","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-046/frames/00000.jpg","sha256":"360e955b9970c35dbe3e0bf54a702761908f05622ffd3b3c410226b5ec88186a"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:151","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-047/frames/00000.jpg","sha256":"d1485157f712f11660f0280e5e57212e0cba36f6d1939383f4e663e8a705c43e"}
+  ],
+  "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-7e4d1f393acf7ff8/COMPARISON.md","sha256":"3886b5abe7276b9671ed45c7b925be8b5cbdc47ed7ff76e6fcfd9c7f48f04af7"}},
+  "semantic_judgment":"PASS for the group comparison. The dome and front masks in 134 select architectural courses. The 147 mask includes the crescent's rim and clear field. The 135 and 151 source records distinguish silent queries from absent native forms. Local size descriptions match the selected turns and rows, while individual depth remains undetermined.",
+  "remaining":"Source-level candidate and size approvals remain separate. The drawings do not establish physical distance or a same-feature size sequence."
+}

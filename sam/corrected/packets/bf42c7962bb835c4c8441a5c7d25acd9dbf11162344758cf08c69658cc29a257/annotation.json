@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:99",
+  "native_sha256":"8223877e8388a0f95217792a7ac397c790483ad4afcad71f768ccc2d1ef9b047",
+  "whole_picture":{"caption":"A frontal church interior has two tall patterned piers, crosses and a small central altar. Long benches flank the central aisle.","view":"Frontal interior with a receding aisle.","tone":"Alternating colon fields form the pier courses and altar bands.","negative_space":"The blank upper panels and aisle separate the patterned piers.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"church interior","uncertain":false,"bbox_px":[8,9,722,925],"spans":[{"row":4,"col0":14,"col1":34},{"row":5,"col0":20,"col1":28},{"row":19,"col0":19,"col1":34},{"row":21,"col0":20,"col1":35}],"description":"The paired tall panels contain crosses. Their lower courses become staggered masonry beside the central altar."},
+    {"oid":"o2","label":"altar and aisle","uncertain":false,"bbox_px":[8,513,722,925],"spans":[{"row":32,"col0":45,"col1":76},{"row":33,"col0":45,"col1":76},{"row":34,"col0":45,"col1":76},{"row":46,"col0":10,"col1":47}],"description":"The altar has a row of small caps above the bounded bands. Bench ends step outward toward the foreground."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":4,"col0":14,"col1":34},{"row":5,"col0":20,"col1":28},{"row":19,"col0":19,"col1":34},{"row":21,"col0":20,"col1":35}],"description":"The ━╋━ cross sits within a long upright panel. The lower diagonal turn meets the staggered masonry courses.","skill_links":["sparse-line-rules.md#L67-L68 — the cross and straight panel edges retain their upright joins.","glyphs-materials-tone.md#L189-L207 — retain the bounded colon fields."]},
+    {"pid":"p2","depicts":["o2"],"spans":[{"row":32,"col0":45,"col1":76},{"row":33,"col0":45,"col1":76},{"row":34,"col0":45,"col1":76},{"row":46,"col0":10,"col1":47}],"description":"The repeated ⌒ caps join short upright strokes above the altar band. The long bench edge stops at the aisle boundary.","skill_links":["rounded-constructions.md#L37-L42 — compare the cap and return.","art-construction.md#L66-L76 — preserve the aisle between the benches."]}
+  ],
+  "source_evidence":"Reconciliation line 4570 cites role entries sk-church99-pew-right and sk-church99-pew-left. No operator decision is recorded there.",
+  "uncertain":["The cross-shaped marks are clear. The precise function of each small inset is unclear."],
+  "review":{"status":"pending_independent_review"}
+}

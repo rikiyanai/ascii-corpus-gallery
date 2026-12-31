@@ -1,0 +1,16 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"group",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/luna_bodypart_groups",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:101","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105","aahub-mlt:2f0353dc8e23bde120d1c050746f937c:106"],
+  "images":[
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:101","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-036/frames/00000.jpg","sha256":"9e2c9e77e594f7bab695f5e04499dca74901cd4bd44bb0c155ca17708de2ce2b"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:104","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-037/frames/00000.jpg","sha256":"f6561c94f26561c8dd44c124b020f3ce684a78a555f54518ad53fb393adba9c2"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:105","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-038/frames/00000.jpg","sha256":"6ffd1e207e37552be8bbced2b6dd1cabe59021f5d3cff60e5c1e7e4430e0f5cb"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:106","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-039/frames/00000.jpg","sha256":"c47837013fdeb38a79c509ade4223a408c3eb11ef4543c233ea06c4a86cfac47"}
+  ],
+  "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-46bd2aabb6e6ac3b/COMPARISON-revision02.md","sha256":"8368b44a67a945c23c7edf73a32d3e568cd1757caaa25e95670de39d011a614b"}},
+  "semantic_judgment":"PASS for the group comparison. The arch masks distinguish crowns and straight pier faces. The face masks select repeated paired lobes without a face arrangement. The circle marks have surrounding figure strokes. The revised 101 and 106 size windows support the bounded row and detail descriptions, with frontal depth undetermined.",
+  "remaining":"Source-level mask judgments and size files require separate exact-hash approval. Similar native rows in 105 and 106 do not establish a cross-size transition or physical distance."
+}

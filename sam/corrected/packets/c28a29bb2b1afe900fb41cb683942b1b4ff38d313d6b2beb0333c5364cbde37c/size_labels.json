@@ -1,0 +1,10 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36",
+  "source_sha256":"8581e73dfb6af09f10811d723bbb4719c730f1b7204b217e6863d513c07f2f72",
+  "measurement_method":"Native PNG grayscale below 180 in manually selected windows. Bounds exclude right and bottom. Fractions use 603 by 646 pixels. Rows use 8 px padding and 18 px bands.",
+  "measurements":[
+    {"context_oid":"o3","bbox_px":[359,117,393,151],"width_px":34,"height_px":34,"occupied_rows":[6,7],"imagefraction":[0.056,0.053],"size_label":"medium","criteria":"The gable round has opposed curved sides across two rows, with paper in its center.","depicted_depth":"midground","depth_evidence":"The gabled front overlaps the side tower and stands above the descending approach.","correspondence":"not_established"},
+    {"context_oid":"o3","bbox_px":[375,196,383,203],"width_px":8,"height_px":7,"occupied_rows":[10,10],"imagefraction":[0.013,0.011],"size_label":"small","criteria":"The radial hub is one short mark within the larger spoke pattern.","depicted_depth":"midground","depth_evidence":"The hub belongs to the gabled front above the approach.","correspondence":"not_established"},
+    {"context_oid":"o3","bbox_px":[336,261,416,367],"width_px":80,"height_px":106,"occupied_rows":[14,19],"imagefraction":[0.133,0.164],"size_label":"large","criteria":"The entrance group has a pointed outer cap, inner turns and vertical sides across several rows.","depicted_depth":"midground","depth_evidence":"The entrance opens on the front above the steps, which spread toward the viewer.","correspondence":"not_established"}
+  ]
+}

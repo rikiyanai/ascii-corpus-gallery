@@ -1,0 +1,11 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:337",
+  "native_sha256":"2f8eaac80abb96ed2d65b54fcfa52b06161f4357567195ab5d20f131572306c6",
+  "whole_picture":{"caption":"Two opposing ticks rise toward a central peak, suggesting a tiny pouting mouth.","view":"Flat, schematic mark.","tone":"No tone.","negative_space":"A narrow gap keeps the two ticks separate.","lod":"One small still; no scale sequence is available."},
+  "objects":[{"oid":"o1","label":"small mouth-like mark","uncertain":true,"bbox_px":[10,9,21,11],"size":{"width_px":11,"height_px":2,"image_fraction":0.0202,"interpretation":"Small ink bounds within the 32 by 34 source."},"spans":[{"row":0,"col0":0,"col1":2}],"description":"The two accents incline toward a central peak. A surrounding face is absent."}],
+  "passages":[{"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":0,"col1":2}],"description":"The rising ´ and falling ｀ meet perceptually at a peak across a narrow paper gap. The two low outer ends make the pouting read. A pair of eyes or brows would need additional facial context.","skill_links":["glyphs-materials-tone.md#L74-L79 — the two ticks articulate a shallow inclination.","portrait-reference-approvals.md#L51-L57 — the surrounding facial relationships are absent here."]}],
+  "source_evidence":"collections/aahub-analyses/corpus-labelling/reconciliation.jsonl, aa4a08aa:337. The role_lookup.v1.json entry fc-mouth-tiny-1r calls this a small pouting or frowning mouth. This is a catalog agent's reading, without operator approval.",
+  "uncertain":["The mouth reading is plausible from the opposed ticks and catalog context. No complete face is drawn."],
+  "review":{"status":"pending_independent_review"}
+}

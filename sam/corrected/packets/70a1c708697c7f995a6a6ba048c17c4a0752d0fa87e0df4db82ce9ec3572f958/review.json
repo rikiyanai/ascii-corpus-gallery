@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:58"],
+  "semantic_judgment":"PASS for sampled vault ribs, piers, upper small round marks, individual face and circle mask decisions, and corrected bounded size and depth observations.",
+  "remaining":"Passages are representative, not exhaustive. Relative depth of the upper course and same-object scale correspondence are undetermined; profile membership is not region or mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:58","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-032/frames/00000.jpg","sha256":"9890b4412efcebe3aaae9b223f57e9cefbb25bb930a6cd6fe06ce10ad58f3ce3"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/58/revision04/canonical.json","sha256":"bbd7fefc1127612129b83421b128e4e8a20d08bb8370659fb62f7da0ad13848d"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/58/revision04/sam-corrections.json","sha256":"21d1ba398b7472219ca79e4d81f1279d1d96aa7c38bd66df7ef6f4d4c9466e44"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/58/size-revision05/size-labels.json","sha256":"1ba0bbebeb374cc815a9a30f7d8e9358aa506bed04807adc2049cda8f35353d4"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/58/revision04/source-evidence.json","sha256":"28d92c38a1593f107df8f9af57a9c796fccbb30a1af2585cc4790df7658b2a8b"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/58/revision04/canonical-boxed.png","sha256":"3dc5e1f9cc74b095b71b55f346bc024cb37644ee40b941bb1ef9926b090e7aab"}
+  }
+}

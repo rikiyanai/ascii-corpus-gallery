@@ -1,0 +1,24 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36",
+  "queue":"batch04/queue-028","status":"pending_independent_review",
+  "queries":[
+    {"q":"q12","prompt":"circle","npz_sha256":"607cc27fbb8137fdd8c243efcaf03af3c41f5be0611d4ad2a1a4a48fb5bb3885","metadata_sha256":"db61aaf51db6deded57a640f4f1f2b2256ad8ed269aec76f6e89fd75fa410555","instances":[
+      {"ids":[0],"status":"valid","read":"Small round inside the lower arched entrance."},
+      {"ids":[1],"status":"valid","read":"Tiny central circle of the radial window; the mask does not encompass the window."},
+      {"ids":[2],"status":"valid","read":"Gable round beneath the apex, with a short interruption at its base. Its use as an opening is uncertain."}]},
+    {"q":"q14","prompt":"building","npz_sha256":"8f9a820428dbf0d5a5e6f9d805942c4cc530baf8c7a2b6827b7860ee58db02c3","metadata_sha256":"6e3224e2f0ca9f7110f52101e8fb07ac955df59e641018d7584d4fb54b0a1376","instances":[{"ids":[0],"status":"valid","read":"The tower, façade and adjoining wall belong to the building complex. The mask includes gaps between the strokes."}]},
+    {"q":"q15","prompt":"arch","npz_sha256":"6468829c2ef53250332da40a3188c1c9632e2d9ebbe06d42b181fc747d67f9c8","metadata_sha256":"a0aa9c93d98159262b6a93768f9e79db5e7dea4355b47e7a3da11dd45b42e5ae","instances":[
+      {"ids":[0],"status":"false_positive","read":"Round gable mark rather than an arch on upright sides."},
+      {"ids":[1],"status":"valid","read":"Lower portal arch and descending sides."},
+      {"ids":[2],"status":"false_positive","read":"Angular radial window inside a rectangular frame."},
+      {"ids":[3,5,9],"status":"valid","read":"Three narrow tower openings with rounded tops and short vertical jambs."},
+      {"ids":[4],"status":"valid","read":"Small arched opening in the adjoining lower tower."},
+      {"ids":[6],"status":"uncertain","read":"Curved cap on the low projecting structure; the mask does not show a full opening."},
+      {"ids":[7],"status":"valid","read":"Repeated small arches under the adjoining cornice."},
+      {"ids":[8],"status":"false_positive","read":"Small lower mark at the wall corner; no arch boundary."},
+      {"ids":[10],"status":"uncertain","read":"A rounded cap and vertical area sit beside the stair slope. The diagonal clips the selection, leaving the opening boundary unclear."}
+    ]}
+  ],
+  "mask_limit":"The radial hub mask covers the small central mark only. Its surrounding spokes and frame carry the window reading.",
+  "other_queries":"All other saved queries returned no masks. This does not establish absence."
+}

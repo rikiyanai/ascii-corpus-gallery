@@ -1,0 +1,10 @@
+{
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:219",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch457/queue-38087",
+  "queries":[
+    {"query":"q00","prompt":"eye","metadata_sha256":"9e80efd80c84cdb7a41a4b29ef48beab8ede966e9dfec560fa43565e680c0d21","npz_sha256":"ae6923ba7f57d8a540448f6cdaf4351664918508cdfebc65a3c6380c0fd61899","overlay_sha256":"b5a897f3bdc0ab5743974ae91ccbc75753dc53ce311d96362dd0250e63bbfa82","instances":[{"id":0,"disposition":"true_positive","context":["o2","p2"],"note":"The rightmost low tick is a partial return of the right eye. The mask omits its upper coverage."},{"id":1,"disposition":"true_positive","context":["o2","p2"],"note":"The adjacent low tick also belongs to the right eye's lower return, with the upper eye outside the mask."}]},
+    {"query":"q14","prompt":"teeth","metadata_sha256":"887c8c3bf2fd56e305a106b6a639e0467d6f5e132c1c418c78b6b9748aed7350","npz_sha256":"1276c3b70a517d1f975dc34dd685f3973776123361f63d5bf3aab42220eb9db4","overlay_sha256":"010de99c8436bdc20097bcfc5cfd575f564e9f84ae7503968f8a8d7264351620","instances":[{"id":0,"disposition":"false_positive","context":["o1","p1"],"note":"The mask follows the left eye's 《! lash turn. No mouth or teeth are established."},{"id":1,"disposition":"false_positive","context":["o2","p2"],"note":"A low tick belongs to the right eye's return, without a tooth row."},{"id":2,"disposition":"false_positive","context":["o2","p2"],"note":"The mask lies at the left end of the right eye's broken lower course."},{"id":3,"disposition":"false_positive","context":["o2","p2"],"note":"The neighboring low tick has no surrounding mouth boundary."}]}
+  ],
+  "remaining_queries":"Zero detections do not establish absence.",
+  "review_status":"pending_independent_review"
+}

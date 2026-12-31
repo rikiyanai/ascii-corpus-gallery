@@ -1,0 +1,19 @@
+{
+  "piece_id": "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34",
+  "queue": "batch04/queue-027",
+  "status": "pending_independent_review",
+  "queries": [
+    {"q": "q12", "prompt": "circle", "npz_sha256": "dd7a3e1a0916c7297082c18eec92bcfeab8da857b2cbb0b7302eb4b0ca72717c", "metadata_sha256": "ac9af1e770a66ef5e04978aece630a97849cc9a3a9206d833721a56f9e8798fa",
+     "instances": [
+       {"ids": [0], "status": "uncertain", "read": "Small central façade ornament near the pediment; the mask encloses only its short mark."},
+       {"ids": [1], "status": "valid", "read": "Tower round with opposed curved sides between the square courses. It may be an opening."},
+       {"ids": [2,5,11], "status": "uncertain", "read": "Small pediment junction marks, not enough ink to establish independent circles."},
+       {"ids": [3,4,6,7,8,9], "status": "uncertain", "read": "Small marks at the horizontal façade division and column ends. The mask selects a junction or ornament fragment, with little room for a circular boundary."},
+       {"ids": [10], "status": "valid", "read": "Small round ornament above the center, detached from the main roof line."}
+     ]},
+    {"q": "q14", "prompt": "building", "npz_sha256": "8ac5726535ec9610c6175e4668bc8fc24cf60c37bd1468de1f07158dd5a74915", "metadata_sha256": "0a7f93d3ac93b3fe6ce3bf06036e71d8a462295f3b3d0cfa0bda56db57053a45",
+     "instances": [{"ids": [0], "status": "valid", "read": "Façade and tower are one building; the mask also reaches onto the base steps. Its boundary does not precisely isolate the structure."}]}
+  ],
+  "mask_limit": "The tower round is bounded by two side curves. The small façade dots have no comparable enclosing contour.",
+  "other_queries": "All other saved queries returned no masks. This does not establish absence."
+}

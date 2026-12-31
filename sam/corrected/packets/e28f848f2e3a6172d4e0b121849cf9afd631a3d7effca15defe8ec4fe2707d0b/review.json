@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:219"],
+  "semantic_judgment":"PASS for the unequal left and right stylized eye groups and individual partial eye and false teeth mask dispositions; exact source spans and Boolean arrays were independently checked.",
+  "remaining":"The two eye masks cover only four pixels each of lower right-eye ticks. The catalog's three-quarter view is a hypothesis; depth and exact anatomy are not established and catalog evidence is not operator approval.",
+  "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:219","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch457/queue-38087/frames/00000.jpg","sha256":"678fd529b994faa7929af2a56c3abb014daef27f287401674c17bbc603bfbdbb"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/219/revision04/annotation.json","sha256":"29e77f943f1096ec1b9a823194f9f4ce19a91286a4d8cdd173644fc0a7a0cea5"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/219/revision04/sam-corrections.json","sha256":"64cd60c96a2f0aea286fe11e5009f515fe35ce2fdb453f9ce817fe983af768f8"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/219/revision04/boxed.png","sha256":"7cd74bfa5c9134867ac58ef061705cec14072a66d43a1e89672533eee44d0df3"}
+  }
+}

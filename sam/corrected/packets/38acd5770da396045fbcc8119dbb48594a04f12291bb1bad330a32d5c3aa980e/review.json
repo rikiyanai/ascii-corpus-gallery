@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:68"],
+  "semantic_judgment":"PASS for the paired stylized eye motifs, tentative central tick and the two per-instance false face detections; exact spans and mask sides were independently checked.",
+  "remaining":"The central tick is only a possible nose and no complete head or scale sequence is established. Catalog interpretation is agent evidence, not operator approval.",
+  "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:68","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-083/frames/00000.jpg","sha256":"05f75e4460bf6b2016fa2fb5c868a327060c9b671951e26975ef1cb42eb2dbf1"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/68/revision04/annotation.json","sha256":"e25816a91652260cf004c255271e5106983d264bf8156f3fae7ba4f47215c9ef"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/68/revision04/sam-corrections.json","sha256":"d53dd5c7a4b2cd7ea356bc31513141880b3af709202d3fcea5ac172828aa63d7"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/68/revision04/boxed.png","sha256":"0e4a900fb9c1af74d4721b57497cdfedc16048826d786c13abbaff493f3a99ba"}
+  }
+}

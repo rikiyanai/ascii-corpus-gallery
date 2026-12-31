@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:58",
+  "whole_picture":{"caption":"Vaulted interior captioned Canterbury Cathedral. Piers flank the central passage beneath receding ribs.","view":"Centered view into the interior, with repeated overhead courses narrowing toward the central opening.","negative_space":"Open intervals between the ribs and between the piers preserve the passage."},
+  "objects":[
+    {"oid":"o1","label":"vaulted interior","part_of":null,"bbox_px":[8,18,418,617],"spans":[]},
+    {"oid":"o2","label":"nested vault ribs","part_of":"o1","bbox_px":[10,26,405,310],"spans":[]},
+    {"oid":"o3","label":"piers and lower bays","part_of":"o1","bbox_px":[8,285,418,617],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":1,"col0":18,"col1":27,"text":"´｡o--o｡｀`"},{"row":2,"col0":21,"col1":26,"text":"＿__＿＿"}],"description":"Tiny o marks and curved punctuation interrupt the upper course. The longer low strokes below turn outward into the rib.","skill_links":["rounded-constructions.md#L14-L18 — the marks are contextual articulations, with no temporal correspondence established.","glyphs-materials-tone.md#L74-L79 — compare the shallow steps and low bulges."]},
+    {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":16,"col1":26,"text":"￣_二ﾆ=‐=ﾆ二_"},{"row":5,"col0":15,"col1":28,"text":"^⌒＞-‐……‐-＜⌒^ヽ"},{"row":7,"col0":22,"col1":35,"text":"､ヽ`￣二=二_￣｀`ヽ､"}],"description":"Horizontal 二 and ﾆ strokes span the crown. Their slanted returns step outward on adjacent rows. Open intervals distinguish the nested ribs.","skill_links":["glyphs-materials-tone.md#L74-L81 — compare the horizontal bulge and diagonal returns.","art-construction.md#L44-L57 — distinguish rib structure from subordinate marks."]},
+    {"pid":"p3","depicts":["o3"],"roles":[],"spans":[{"row":16,"col0":33,"col1":43,"text":"|||＾|::|─|"},{"row":17,"col0":45,"col1":55,"text":"i⌒ｉ⌒||i⌒i⌒"}],"description":"Vertical courses carry the piers downward. Paired i⌒ turns mark smaller bays, with gaps separating neighboring supports.","skill_links":["glyphs-materials-tone.md#L56-L65 — read adjacent rows and separated strokes together.","lod-and-scale.md#L10-L17 — preserve supports and junctions when comparing sizes."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

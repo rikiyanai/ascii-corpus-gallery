@@ -1,0 +1,7 @@
+{
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:68",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-083",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"f65e16225b2fb5e2ffa67c210f9cfd3a1ac96056c0f7abef40ca61f6c5b8fe1","npz_sha256":"9b99753988b4b11eaed05da79ed4bf15d381396925a8e0c1bca5875a2940aac3","overlay_sha256":"d52c610845cf3409fbc1d71270beb0b5781ed2a4dececdbfd15ae485854189fd","instances":[{"id":0,"disposition":"false_positive","context":["o2","p2"],"note":"The right mask isolates one stylized eye. The other eye and central tick lie outside it."},{"id":1,"disposition":"false_positive","context":["o1","p1"],"note":"The left mask isolates the other eye's upper and lower courses. A complete face is not contained in it."}]}],
+  "remaining_queries":"Zero detections do not establish absence.",
+  "review_status":"pending_independent_review"
+}

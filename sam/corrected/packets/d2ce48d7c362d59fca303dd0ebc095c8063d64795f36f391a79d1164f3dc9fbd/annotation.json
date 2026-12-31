@@ -1,0 +1,18 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98",
+  "whole_picture":{"caption":"Close architectural interior detail with a rectangular panel of staggered round marks, bounded by projecting ledges.","view":"Frontal detail; the wider setting is unclear.","negative_space":"Open centers and staggered spacing separate the rounds, while the loop-and-cross band above has a continuous course."},
+  "objects":[
+    {"oid":"o1","label":"architectural interior detail","part_of":null,"bbox_px":[8,8,709,476],"spans":[]},
+    {"oid":"o2","label":"loop-and-cross band","part_of":"o1","bbox_px":[195,206,476,262],"spans":[]},
+    {"oid":"o3","label":"panel of round marks","part_of":"o1","bbox_px":[232,260,465,338],"spans":[]},
+    {"oid":"o4","label":"lower ledge","part_of":"o1","bbox_px":[38,332,680,371],"spans":[]}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":11,"col0":33,"col1":48,"text":"∞∞∞∞∞∞∞∞∞∞∞∞∞∞Ⅵ"},{"row":12,"col0":38,"col1":62,"text":"ー=f⌒Y=-=Y⌒Y=-=Y⌒Y=-=f⌒Y="},{"row":13,"col0":41,"col1":62,"text":"ー=乂乂=-=乂乂=-=乂乂=-=乂乂=}"}],"description":"The upper loops lead into linked f⌒Y and Y⌒ turns. Crossing 乂 returns below make a different band, with paper inside its loops.","skill_links":["glyphs-materials-tone.md#L56-L65 — compare the connected turns and the paper they surround.","proportional-sjis.md#L304-L324 — compare vertical and horizontal combinations in context."]},
+    {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":14,"col0":42,"col1":56,"text":"ﾟ^ﾟ^ﾟ^ﾟ^ﾟ^ﾟ^ﾟ^"},{"row":15,"col0":41,"col1":42,"text":"０"},{"row":16,"col0":37,"col1":38,"text":"о"},{"row":17,"col0":34,"col1":35,"text":"O"},{"row":17,"col0":38,"col1":39,"text":"O"}],"description":"A short ﾟ^ course caps the panel. Open ０, о and O marks alternate positions across rows. Their spacing keeps the individual rounds distinct.","skill_links":["rounded-constructions.md#L14-L18 — compare the round marks with neighboring paper and attachment.","lod-and-scale.md#L31-L33 — row heights do not prove a size series."]},
+    {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":18,"col0":21,"col1":36,"text":"^^^^^^^^^^^^^^^"}],"description":"The continuous ^ course separates the panel from the lower ledge. The open horizontal interval below gives the ledge a broad face.","skill_links":["art-construction.md#L51-L57 — the continuous line separates the ledge from the panel."]}
+  ],
+  "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],
+  "review":{"status":"pending_independent_review"}
+}

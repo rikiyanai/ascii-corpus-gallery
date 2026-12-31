@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36"],
+  "semantic_judgment":"PASS for sampled tower openings, gable and entrance rounds, per-instance mask decisions including the corrected uncertain clipped arch, and bounded size/depth observations.",
+  "remaining":"Representative passages are not exhaustive. Different motifs are not a demonstrated same-object scale transition; profile membership is not region or mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-028/frames/00000.jpg","sha256":"b6a9c4a9ca3c12d67e915329e4ce94e62e02cd10d01b3da435bb140ee5847983"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/36/revision04/canonical.json","sha256":"01316a52813d0fc50cbd8cc53fb35a1a462eaaf040c91b7caf40f8281ea05115"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/36/revision05/sam-corrections.json","sha256":"fe067c1c1e1a709a65242200b3443cef01fb8ca2f5d11ff3b1ca2670f55e0849"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/36/revision04/size-labels.json","sha256":"4090371468e7bd69380d354206fac358bc5d52a5e7159a397000d28044862481"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/36/revision04/source-evidence.json","sha256":"8ea9ad17e26ac4b920376d3b9210216b4eaa865007a0ba0dac91e66f3b60d303"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/36/revision04/canonical-boxed.png","sha256":"61ac9884e2ed80bbd3b46d3f3a8aadb8134a4067bd6396ca5b51751b0463e923"}
+  }
+}

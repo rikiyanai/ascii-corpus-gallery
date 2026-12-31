@@ -1,0 +1,18 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34", "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36", "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:48", "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54", "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:58", "aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98"],
+  "images": [
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:34","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-027/frames/00000.jpg","sha256":"98a5c23d12e7785032c3a43160f2e7479df112c82232118a67a02e44d50795d6"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:36","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-028/frames/00000.jpg","sha256":"b6a9c4a9ca3c12d67e915329e4ce94e62e02cd10d01b3da435bb140ee5847983"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:48","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-029/frames/00000.jpg","sha256":"c69119d06407c67175c22be8388d5f29e883bb36d147fe0f67196b3846444d99"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:54","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-031/frames/00000.jpg","sha256":"96d424202f8de406343b040f2d9fcf26feb9a0bcdbb4889d316b89f21f79e96e"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:58","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-032/frames/00000.jpg","sha256":"9890b4412efcebe3aaae9b223f57e9cefbb25bb930a6cd6fe06ce10ad58f3ce3"},
+    {"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-034/frames/00000.jpg","sha256":"3583e861870ae76f9334850d1268304898f10e0b084329ce2991dbd5aa9d448c"}
+  ],
+  "files": {"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/comparison-revision03/COMPARISON.md","sha256":"25abc20016773f6ad5b847c5e10c8920e648c0f8a80f5f630a85897dbe7e5cad"}},
+  "semantic_judgment": "PASS for the group comparison. The six drawings support the distinct tower, gable, framed, interrupted and staggered round readings. Selected ink windows and retained detail support the bounded size descriptions. Approach and vault cues support scene depth in 36 and 58, while individual frontal details remain uncertain.",
+  "remaining": "Source-level candidate judgments and their exact mask bindings require separate independent approval. These stills do not establish a scale transition or artist process."
+}

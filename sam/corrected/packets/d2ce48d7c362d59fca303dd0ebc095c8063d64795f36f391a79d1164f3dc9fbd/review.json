@@ -1,0 +1,17 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_lod_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98"],
+  "semantic_judgment":"PASS for the sampled loop band, staggered panel rounds and lower ledge, individual circle masks, and bounded size and depth observations.",
+  "remaining":"Representative passages do not label the entire architectural detail. Physical depth and same-object scale correspondence remain undetermined; profile membership is not mask approval.",
+  "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:98","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-034/frames/00000.jpg","sha256":"3583e861870ae76f9334850d1268304898f10e0b084329ce2991dbd5aa9d448c"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/98/revision04/canonical.json","sha256":"9e770aca2c0826e7a5daef08e4d48860ccf41c30b354232e4a529e60334af81b"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/98/revision04/sam-corrections.json","sha256":"0d90d76b10c2319cdc47df324222b1b9ff1f59cc20cb3d2780545164b5e85635"},
+    "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/98/revision04/size-labels.json","sha256":"bcbead30a0645982ef8bfb142a1d1c82dbebca5f4000e1ab1c47fd15941f307d"},
+    "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/98/revision04/source-evidence.json","sha256":"2e726873fd12be75b443228137d743e15ff4440b5677ce481c08621fd8fb082e"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/98/revision04/canonical-boxed.png","sha256":"d499da30fb6f528c814ed8a3fdd75a49667f925d740a2abe69395b61cde08ed3"}
+  }
+}

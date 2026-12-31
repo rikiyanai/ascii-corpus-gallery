@@ -1,0 +1,18 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:68",
+  "native_sha256":"dcfe9a54d32bebea6bc33866d3da3538cdf955eff53abed466d51eee137bd5c3",
+  "whole_picture":{"caption":"Two stylized eye motifs sit apart across three rows. Their upper edges differ and both have a V-shaped inner mark and low dotted return. A single tick lies between them.","view":"Frontal paired eye construction.","tone":"No filled tone.","negative_space":"Paper separates the eyes and remains open around their inner marks.","lod":"One small still, without a demonstrated scale sequence."},
+  "objects":[
+    {"oid":"o1","label":"left stylized eye","uncertain":false,"bbox_px":[140,10,183,48],"size":{"width_px":43,"height_px":38,"image_fraction":0.0837,"interpretation":"Left ink bounds within the 279 by 70 source."},"spans":[{"row":0,"col0":16,"col1":20},{"row":1,"col0":12,"col1":16},{"row":2,"col0":14,"col1":17}],"description":"The upper corner, inner V and low accents form one eye motif."},
+    {"oid":"o2","label":"right stylized eye","uncertain":false,"bbox_px":[223,9,263,48],"size":{"width_px":40,"height_px":39,"image_fraction":0.0799,"interpretation":"Right eye ink bounds exclude the separate central tick."},"spans":[{"row":0,"col0":24,"col1":28},{"row":1,"col0":20,"col1":24},{"row":2,"col0":23,"col1":26}],"description":"The upper corner reverses, and the V and low accents repeat the eye construction."},
+    {"oid":"o3","label":"central tick","uncertain":true,"bbox_px":[207,48,209,51],"size":{"width_px":2,"height_px":3,"image_fraction":0.0003,"interpretation":"Isolated tick between the eyes."},"spans":[{"row":2,"col0":20,"col1":21}],"description":"The apostrophe can suggest a nose between the eyes, with no nose outline."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o1"],"spans":[{"row":0,"col0":16,"col1":20},{"row":1,"col0":12,"col1":16},{"row":2,"col0":14,"col1":17}],"description":"┌‐-ミ makes a high corner and short upper strokes. 八 and Vソ turn below it, while ｀¨´ closes the low course in separate ticks. Paper remains around the inner V.","skill_links":["portrait-reference-approvals.md#L51-L57 — compare the upper coverage, inner opening and unequal paired forms.","glyphs-materials-tone.md#L59-L65 — the neighboring turns and open interval articulate the eye."]},
+    {"pid":"p2","depicts":["o2","o3"],"spans":[{"row":0,"col0":24,"col1":28},{"row":1,"col0":20,"col1":24},{"row":2,"col0":20,"col1":26}],"description":"斗-‐┐ reverses the upper corner. Vソ and ﾉ descend toward ｀¨´, while the isolated apostrophe stays clear of both eye groups.","skill_links":["art-construction.md#L66-L68 — protect the paper between the motifs.","portrait-reference-approvals.md#L51-L57 — compare unequal paired coverage and the open interval."]}
+  ],
+  "source_evidence":"collections/aahub-analyses/corpus-labelling/reconciliation.jsonl, aa4a08aa:68. The role_lookup.v1.json catalog entry fc-eye-pair-3r-mirror describes the mirrored eye pair and central nose tick. This is an agent interpretation, with no operator note or approval.",
+  "uncertain":["The central tick's nose reading is tentative. No complete head is outlined."],
+  "review":{"status":"pending_independent_review"}
+}

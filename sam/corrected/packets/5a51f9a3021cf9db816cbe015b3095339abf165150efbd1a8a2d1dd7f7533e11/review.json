@@ -1,0 +1,15 @@
+{
+  "schema":"aa.sam.review_ready.v1",
+  "kind":"source",
+  "author":"/root/luna_bodypart_groups",
+  "reviewer":"/root/terra_independent_refinement_review",
+  "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:337"],
+  "semantic_judgment":"PASS for the two-tick mouth-like mark and individual eye, eyebrow, teeth and insect false-positive mask dispositions, including corrected left/right instance descriptions.",
+  "remaining":"The mouth read is plausible and catalog-supported but not operator-approved; no complete face or scale sequence is established.",
+  "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:337","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch457/queue-38088/frames/00000.jpg","sha256":"7a908650d2b3677f7f6387b8eb80876f259cca61dc29ba0717c83dd9827a2f3f"}],
+  "files":{
+    "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/337/revision04/annotation.json","sha256":"167cef3780045f8d12319dcfcbffa920293b9cd04cd618751030397a77bba1e0"},
+    "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/337/revision04/sam-corrections.json","sha256":"4038c2488e03135a689f9d333d00536af8926f9c8872b524bda903cade23a996"},
+    "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/337/revision04/boxed.png","sha256":"443c088d81ebce4e2660df38cc29e204f193e1027e86c936cd6aa4412d7d931a"}
+  }
+}
