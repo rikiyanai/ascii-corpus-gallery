@@ -1,0 +1,14 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:9",
+ "whole_picture":{"caption":"A fish in profile facing left, with a large eye and a tapering body.","view":"Side view with the head at the left.","negative_space":"The eye is separated from the surrounding broken texture by a clear ring."},
+ "objects":[
+  {"oid":"o1","label":"fish","part_of":null,"bbox_px":[8,26,580,372],"spans":[]},
+  {"oid":"o2","label":"head","part_of":"o1","bbox_px":[25,50,305,242],"spans":[]},
+  {"oid":"o3","label":"body texture","part_of":"o1","bbox_px":[210,70,580,370],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":3,"col1":24,"text":"ﾂ　　!:;!/iヽ　ヽ、 / .r‐‐､"},{"row":5,"col0":2,"col1":36,"text":"(´｀ヽ|;:!/i´ヽ、 ヽ;i　!;:;:;:;ﾉ　 !| i:"},{"row":6,"col0":3,"col1":33,"text":"ヽ:;:;｀!i: :i、:;Yヽﾉゝヽ.｀.´ _ノﾉ人ノ"}],"description":"The short mouth turns lead into a ring around the eye. The lower returns and broken marks turn the cheek toward the gill.","skill_links":["rounded-constructions.md#L34-L51 — compare the eye's turns and return.","sparse-line-rules.md#L29-L43 — keep the short mouth turns distinct from the cheek marks."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":12,"col0":25,"col1":75,"text":"_,..r'´ . : ; : ;.., ;' :!))ヾﾐ`ヽ、' .::::::　:::::::"},{"row":13,"col0":20,"col1":57,"text":"、.:.,　　　' :. :. : ;｀､ﾐﾐヾヽ｀ヽ、:　::;:;::"}],"description":"The diagonal returns below the head lead into short slanted strokes. Dots and colons continue across the flank within its outline.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the broken diagonal marks with the surrounding tone."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

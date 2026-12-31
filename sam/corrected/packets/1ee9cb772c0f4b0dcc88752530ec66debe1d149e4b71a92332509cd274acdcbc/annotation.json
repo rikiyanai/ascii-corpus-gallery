@@ -1,0 +1,17 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1",
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:160",
+  "native_sha256":"261ef8b63b9cb6bc0d9a28960910e930644488eb4e80814940cd4e10f7adc179",
+  "whole_picture":{"caption":"A Halloween church rises above large round pumpkin-like forms. Crosses and stepped roof lines stand behind the foreground faces.","view":"Frontal with overlapping foreground forms.","tone":"Colon fields follow the walls and rounded forms.","negative_space":"Triangular cuts and broken mouth turns interrupt the round fields.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"Halloween church and foreground","uncertain":false,"bbox_px":[8,27,555,728],"spans":[{"row":4,"col0":20,"col1":42},{"row":8,"col0":20,"col1":50},{"row":20,"col0":20,"col1":55},{"row":32,"col0":20,"col1":48}],"description":"The crosses and stepped lines rise behind the rounded foreground forms."},
+    {"oid":"o2","label":"large pumpkin-like face","uncertain":false,"bbox_px":[155,389,381,581],"spans":[{"row":22,"col0":10,"col1":30},{"row":26,"col0":20,"col1":40},{"row":28,"col0":20,"col1":50},{"row":30,"col0":20,"col1":50}],"description":"Triangular eyes and the broken lower mouth lie within a rounded dotted field."},
+    {"oid":"o3","label":"smaller face-like ornament","uncertain":true,"bbox_px":[218,293,335,416],"spans":[{"row":16,"col0":20,"col1":40},{"row":18,"col0":30,"col1":55}],"description":"A pointed pair and a short low turn suggest a face, though the surrounding structure is crowded."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":22,"col0":10,"col1":30},{"row":26,"col0":20,"col1":40},{"row":28,"col0":20,"col1":50},{"row":30,"col0":20,"col1":50}],"description":"The ∧ turns and slanted cuts sit within the dotted round. A broken lower run closes the expression.","skill_links":["portrait-reference-approvals.md#L51-L57 — compare inner marks with their surrounding coverage.","glyphs-materials-tone.md#L189-L207 — distinguish the bounded field from the cuts."]},
+    {"pid":"p2","depicts":["o1","o3"],"spans":[{"row":4,"col0":20,"col1":42},{"row":8,"col0":20,"col1":50},{"row":16,"col0":20,"col1":40},{"row":18,"col0":30,"col1":55}],"description":"The roof diagonals and crosses stand above the small central turns. The narrow marks overlap the surrounding façade.","skill_links":["art-construction.md#L66-L76 — separate overlapping courses with paper.","glyphs-materials-tone.md#L74-L81 — compare short diagonal turns."]}
+  ],
+  "uncertain":["The small bottom-left selection has too little context to establish a separate face."],
+  "review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,13 @@
+{
+  "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+  "piece_ids":["aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141","aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:217","aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:81","aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:210"],
+  "images":[
+    {"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-066/frames/00000.jpg","sha256":"4f14be7c8abeb96e64ffe4a40de456f9560384d6818459a75117a790e0c5d4d7"},
+    {"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:217","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-067/frames/00000.jpg","sha256":"993dfa8bbc07546b485d94db36f8d95ba7db6d9427365d6484589c13dbc4d309"},
+    {"piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:81","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-069/frames/00000.jpg","sha256":"8959c74d859a29a98be7cb6f9434cdf2fa06775e6df6f89341e1113ef3e66568"},
+    {"piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:210","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-070/frames/00000.jpg","sha256":"b7c2dfae0be98c7c2158fdaad6a9a2302620bdd7bf40d2ce8a0ef28c934cd641"}
+  ],
+  "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/COMPARISON.md","sha256":"911b2f7d660db7b0500a65d59796ec49fdaefbc567ab2f85826359f701175a85"}},
+  "semantic_judgment":"PASS for the group comparison. The wall recess and small rounds have distinct local footprints. Converging floor lines support the wall ordering in the interior views. The isolated tonal ring and broken effect have no comparable scene-depth cues.",
+  "remaining":"Source-level masks, measurements and evidence require separate approval. No physical distance or same-feature scale transition is established."
+}

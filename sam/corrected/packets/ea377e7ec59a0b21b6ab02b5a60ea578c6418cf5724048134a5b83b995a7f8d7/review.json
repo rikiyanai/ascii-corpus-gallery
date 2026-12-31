@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:9"],
+ "semantic_judgment":"PASS for representative fish head and flank passages and qualified individual face and circle queries. The corrected circle id1 selects the round o in the punctuation above the fish; the other tiny marks remain uncertain.",
+ "remaining":"This tonal fish is recorded as not the line-led style target; round and join placements are evidence only. The operator decision does not approve these masks, and this still establishes no scale transition or separate depth plane.",
+ "images":[{"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:9","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-056/frames/00000.jpg","sha256":"885a7c1b255050ff02df20c07ba5e488a7007d854e1d9f8e345c0e7235825f09"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/5d531085-9/canonical.json","sha256":"7fe3b29c2c109b15a2487a58bef35c2aaaca96b57b6c352a7a75a504598463d0"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/5d531085-9/mask-revision02/sam-corrections.json","sha256":"16b753d60e1af51c8c50efb286162ea409d85147b019594df5d4e16386b2d9e9"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/5d531085-9/size-labels.json","sha256":"9aee2247c80df81b2673c8fd90c0270538e0c6b38f9b8f1e48b4773d130f3a17"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/5d531085-9/source-evidence.json","sha256":"e94fe6329b0202f1d5bde337a4701bc61ea570347f8cf4ce4b4cb06fead4108f"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-31bd4d5b6fe68c6c/5d531085-9/canonical-boxed.png","sha256":"338a1156da0b14dcde75c10b3ca649472b3eed3447a71ca1d7ea62ab6a4f4753"}
+ }
+}

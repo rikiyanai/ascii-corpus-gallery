@@ -1,0 +1,12 @@
+{
+  "piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:160",
+  "directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-048",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"e421871bfc3739614c097d4dfa63eb499ad81f77a3612fad694abbec68b46d45","npz_sha256":"85e3a9a4ab45f8a9c238993ef2a7b4b60badf086c0d894400f7df471fb329fb7","overlay_sha256":"db33e6c0ec7b17a1d7f0ad3d71ff18da5544f4c8842d6c9e5d4c93b13cd0364f","instances":[
+    {"id":0,"disposition":"uncertain","context":["o3"],"note":"The small central turns can suggest a face, but overlap the surrounding façade."},
+    {"id":1,"disposition":"true_positive","context":["o2","p1"],"note":"The large lower round contains triangular eyes and a broken mouth."},
+    {"id":2,"disposition":"false_positive","context":["o1","p2"],"note":"The upper mask follows the church roof and cross. No independent facial features appear."},
+    {"id":3,"disposition":"uncertain","context":["o1"],"note":"The tiny lower-left marks suggest a face but their boundary is incomplete."}
+  ]}],
+  "empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13","q14","q15","q16","q17"],
+  "review_status":"pending_independent_review"
+}

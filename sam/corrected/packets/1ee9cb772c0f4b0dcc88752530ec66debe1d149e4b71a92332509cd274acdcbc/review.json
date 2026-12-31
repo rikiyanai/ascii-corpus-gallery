@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:2f0353dc8e23bde120d1c050746f937c:160"],
+ "semantic_judgment":"PASS for representative foreground pumpkin-like face and church passages, and individually qualified q03 face proposals. The large lower mask contains eyes and a mouth; the small central and incomplete bottom-left proposals remain uncertain and the roof proposal is false.",
+ "remaining":"The dense scene is sampled rather than exhaustively annotated. Private profile membership gives no written rationale or region-specific mask approval.",
+ "images":[{"piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:160","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-048/frames/00000.jpg","sha256":"ab0e07025c158829263154647e666b3bb9712a19cdffef4cb723168d745efea6"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-160/annotation.json","sha256":"88f465c23d34166ef1aec7f7614016999d8e66f37e239d631052f245e7989c12"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-160/sam-corrections.json","sha256":"c54dd427be06dd80eea3528afe6431623bbb7300bd04f0665d172757628231c7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-160/source-evidence.json","sha256":"014642337565966cb8f24ca2a27853d056eed2ba5bc3cb0f90a6bc7bfb92336d"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1c3475abe49106d4/2f0353dc-160/boxed.png","sha256":"d5d6e9844bba32244bc765d7362bf34feea97f11d5baf0d9a5bf839b315a927c"}
+ }
+}
