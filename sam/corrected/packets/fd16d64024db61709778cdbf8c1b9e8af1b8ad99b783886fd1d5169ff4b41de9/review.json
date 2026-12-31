@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:41"],
+ "semantic_judgment":"PASS for the sampled lobe and support junction and separately assessed q05 smoke and q06 cloud-like masks. Both q05 and all twelve q06 Boolean instances were inspected; the cloud-prompt lobes remain uncertain rather than independent atmospheric clouds.",
+ "remaining":"The smoke reading is an agent interpretation in the bridge scene, not operator approval. Other structures and lobes are not exhaustively annotated; repeated masks need not denote distinct physical clouds.",
+ "images":[{"piece_id":"aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:41","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-118/frames/00000.jpg","sha256":"0c19d38135a841037a9cc91b364e2952ae6f10e53427bafa62190f5610724747"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-41/canonical.json","sha256":"0cb64dcb06d6131614f9feb180ff3fb2240130bdc9e021c73bec472ab338630f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-41/sam-corrections.json","sha256":"d932705feadb4db1ee57cc926ecb01585a5d7d10d29a8d533d8748e703dd6f77"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-41/size-labels.json","sha256":"4f43827f11d2bd6765a8e44a8cb4f9b7f02b4134e89e88ffa5a7b1c970f7a439"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-41/source-evidence.json","sha256":"b9ed961eaaf7db40502f53fb082fc1fc8e0e2b4bb27d41dff0d601724dcbab0b"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-69f5df05fff25f62/ea2e1523-41/canonical-boxed.png","sha256":"9fd2ca1f75128bc7e34405e235ad646f5002931597c4cf8c404e36988cf1c898"}
+ }
+}

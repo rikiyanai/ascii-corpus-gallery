@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:e3c64501282f3a35c43931c1239fbe34:113"],
+ "semantic_judgment":"PASS for sampled central colon tone and surrounding diagonal and horizontal strokes. Revision03 replaces the empty span with actual stroke samples. q03 selects central marks without an established face; remaining saved queries in both runs have no instances.",
+ "remaining":"The wider subject and facial parts remain unresolved. The heuristic study is not operator approval; the image is not exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:e3c64501282f3a35c43931c1239fbe34:113","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-113/source.png","sha256":"069bf135a7f9a08376ffcd0ee74171d08e3f03cb249156bf91d73bf6339a2290"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e3c64501-113/revision03/annotation.json","sha256":"816280cdfb5c9cf231dd5e14dab6f85ded512ab563f0e4bcab1dab7394402e6f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e3c64501-113/revision02/sam-corrections.json","sha256":"e89f2d8e01f1564f6add8f4ac0b13c7730f08838eb6cbd5d95fa9d1b6cd9ef0c"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e3c64501-113/revision03/source-evidence.json","sha256":"487bc770e4eb539d8e46e4de17b537d1ada289bd6578806051afed56d76fae25"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-9cadeec6176c7fd2/e3c64501-113/revision03/boxed-full.png","sha256":"c317cd5708779b62a1b062adc794e21b08d7cd3d4df9eb93311a1ea6b7017780"}
+ }
+}

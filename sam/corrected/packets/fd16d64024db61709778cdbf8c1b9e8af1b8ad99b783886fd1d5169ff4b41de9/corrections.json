@@ -1,0 +1,17 @@
+{"piece_id":"aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:41","queue":"batch04/queue-118","status":"pending_independent_review","queries":[
+ {"q":"q05","prompt":"smoke","npz_sha256":"3664f345c5225cea5e8476432c26cf872b4c86a43a948d7b461f6c87babe894e","metadata_sha256":"ba9b8f2e46e9b6ceddc8ad8768becce511dd0d5999e226bedeae6ef35dc65bf0","instances":[{"ids":[0],"status":"valid","read":"The central stacked lobes overlap the bridge structure."},{"ids":[1],"status":"valid","read":"The upper left burst has rounded lobes rising beside the supports."}]},
+ {"q":"q06","prompt":"cloud","npz_sha256":"bd444d0aec34a607e4e2d98bfd01d5b544cdf29e58b190d2f66fdac4a041b89f","metadata_sha256":"7543bcb1624cf25a7a1c5014284052f4f13b59ffbdc5d79614e6cdce47240674","instances":[
+ {"ids":[0],"status":"uncertain","read":"The rightmost upper lobe is cloud-shaped within the smoke scene."},
+ {"ids":[1],"status":"uncertain","read":"The low right cluster has overlapping rounded turns beside the bridge."},
+ {"ids":[2],"status":"uncertain","read":"The central low lobe has a broad curved edge."},
+ {"ids":[3],"status":"uncertain","read":"The small left lobe turns around an open center."},
+ {"ids":[4],"status":"uncertain","read":"The far left vertical cluster is clipped by the image edge."},
+ {"ids":[5],"status":"uncertain","read":"The left lower cluster has several connected puffs."},
+ {"ids":[6],"status":"uncertain","read":"The upper left puff overlaps the bridge's left structure."},
+ {"ids":[7],"status":"uncertain","read":"The low central puff has a short curved return."},
+ {"ids":[8],"status":"uncertain","read":"The upper central lobe sits beside the support."},
+ {"ids":[9],"status":"uncertain","read":"The central rounded lobe sits below the upper puff."},
+ {"ids":[10],"status":"uncertain","read":"The lower right central lobe curves back toward the bridge."},
+ {"ids":[11],"status":"uncertain","read":"The central upper lobe overlaps the smoke selection."}
+ ]}
+],"other_queries":"All other saved queries returned no masks. The cloud-shaped lobes read as smoke in this scene, without a separate atmospheric cloud identity."}

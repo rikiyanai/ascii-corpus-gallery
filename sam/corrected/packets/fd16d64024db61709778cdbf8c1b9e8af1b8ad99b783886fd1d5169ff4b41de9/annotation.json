@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:ea2e1523c12ba9428fef4b24f095be79:41",
+ "whole_picture":{"caption":"A bridge and city structure are broken up by billowing smoke-like forms.","view":"Rounded lobes cross the bridge's straight supports.","negative_space":"Gaps between lobes reveal the structural lines."},
+ "objects":[{"oid":"o1","label":"bridge and smoke scene","part_of":null,"bbox_px":[8,8,748,458],"spans":[]},{"oid":"o2","label":"central smoke and support junction","part_of":"o1","bbox_px":[285,116,465,194],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":6,"col0":35,"col1":40,"text":"⌒:. ＼"},{"row":7,"col0":44,"col1":50,"text":"＼､丶'⌒ヽ"},{"row":9,"col0":29,"col1":36,"text":"≦,／|＼Ｙ⌒"}],"description":"The upper cap turns into a descending slant. A lower angular join and another cap separate the smoke from the straight structure.","skill_links":["sparse-line-rules.md#L35-L40 — trace the changing shift through cap and slant."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
