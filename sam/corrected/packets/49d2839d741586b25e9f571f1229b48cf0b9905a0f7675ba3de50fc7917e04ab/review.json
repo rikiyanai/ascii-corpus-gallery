@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:b685f3a6d5138cc70aced415d448b373:261"],
+ "semantic_judgment":"PASS for tentative central face-like field; original rows and span placement, boxed view, profile binding and all 68 empty arrays checked.",
+ "remaining":"Face reading remains tentative and selected marks do not establish individual eyes. Profile membership supplies no regional label or rationale and does not approve masks; no depth correspondence or runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:b685f3a6d5138cc70aced415d448b373:261","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch373/queue-36076/frames/00000.jpg","sha256":"79a0a2df27d098aa33e07afcfb68821cdb6731f0beeabeebfbfa24e161ee14cd"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a4d4451aceedfba7/b685f3a6-261/canonical.json","sha256":"691b39f0e95e40eb816a77e99bfe47c0368f8067f3134c3f4fe4e4b888b738d5"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a4d4451aceedfba7/b685f3a6-261/sam-corrections.json","sha256":"d8e7df0c32ff552ad64a0eef6b0ed31c571f3b94c1d63568f5be082e534c942f"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a4d4451aceedfba7/b685f3a6-261/size-labels.json","sha256":"7b1f2da05a9c2ac2d4e5ee11921429be70191fbcd9569296a4f43ee36ffa2608"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a4d4451aceedfba7/b685f3a6-261/source-evidence.json","sha256":"73299a4b6d9a51e661c0a59d9dfa08e6daca4aeaa4f30acb3de81ec6e052b868"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a4d4451aceedfba7/b685f3a6-261/canonical-boxed.png","sha256":"8e573e8f5970a8a3eee673c0fbe36fa0cbfd177f22030966b533331b8c42075d"}
+ }
+}

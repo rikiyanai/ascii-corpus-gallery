@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:hand-authored-targets-20261029/review"],
+ "semantic_judgment":"PASS only for visible document typography in reduced report screenshot; original report, fresh boxed view and 14 empty saved arrays inspected.",
+ "remaining":"This screenshot is not the artworks discussed by its prose. Reported mechanical findings do not establish new normal-speed or runtime acceptance.",
+ "images":[{"piece_id":"authored:hand-authored-targets-20261029/review","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-135/source.png","sha256":"c86a8bf50fbafaba7caf27b7e4c237a9fa6d2e3ca02fbb5ca17554295c470e6b"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/review/revision03/annotation.json","sha256":"a32eecfc2f8c4d6bcd7f78f26094d1bcd591a6aee72a31eea9ff885e4252eb7c"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/review/sam-corrections.json","sha256":"40743ca42fcb7e9afac317c69558b07d311b13688912dc3ffa4f451f42a88ba7"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/review/revision03/source-evidence.json","sha256":"9451841866a518100f215304babc3eee759a14537db6c6fc009846ceb85f1be0"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/review/revision03/boxed.png","sha256":"5f36142e8b451b9666af0a83f0211bd032a3a68641d4b78479edb8d2e69145eb"}
+ }
+}

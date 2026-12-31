@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:14"],
+ "semantic_judgment":"PASS for selected upper punctuation, slants and lower dense groups; source rows and spans, fresh view and both saved empty runs checked.",
+ "remaining":"Original operator whole-entry NO without note or rectangles; agent caption supplies no regional rationale. Physical identities and boundaries remain uncertain; representative passages do not establish runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:14","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch06/queue-198/source.png","sha256":"2b1809ce7242b8c4b61d40dbb328c46c4fd0278b03d010573fb1cfb3accf6fe2"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-14/revision02/annotation.json","sha256":"49d82896c09f895d5035821d4d59513cc7a90acb29f35ed585ba16c1a36e7a38"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-14/sam-corrections.json","sha256":"3628e679990fbe967b39325a62cb49c4d5813f254238521a05de11a6d5efb91e"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-14/revision02/source-evidence.json","sha256":"fe7a7d0b20316fabedb22cd112449a13cb384080d7f409a41e06a68267120867"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-1a54793d634b9650/3c33aa91-14/revision02/boxed.png","sha256":"79e8ca368b9486f671b228f24f6e3da78e90d6734fad56adc5f33eeaac916c6a"}
+ }
+}

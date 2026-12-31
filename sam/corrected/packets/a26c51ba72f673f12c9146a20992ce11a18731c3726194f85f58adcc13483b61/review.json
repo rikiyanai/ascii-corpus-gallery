@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:hand-authored-targets-20261029/y8"],
+ "semantic_judgment":"PASS only for recovery-placeholder status typography. The placeholder, boxed view and 14 empty placeholder-query arrays were inspected.",
+ "remaining":"No Y8 drawing is visible or accepted; its set remains excluded. Placeholder model results say nothing about the excluded artwork. This is not visual-art, bank, scene or runtime approval.",
+ "images":[{"piece_id":"authored:hand-authored-targets-20261029/y8","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-137/source.png","sha256":"176e996020c626f42d67243d33c61c329dcb2db043f806cdb1acb072b3039fbe"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/y8/revision03/annotation.json","sha256":"bc9d6c7dbf77db966f8402480dfa7fe4edba69ab4523311cf757578fd614b256"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/y8/sam-corrections.json","sha256":"934ada38050bf8df66ac6eef9c573808704fa7a99a5e185178144aebfc23c8f5"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/y8/revision03/source-evidence.json","sha256":"0a7cbdf13918b538c853cd2b22f1dab2c5cc99abd6845a976b48273760910d4b"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/y8/revision03/boxed.png","sha256":"d2322e9904634b387a57249bd36d8df7c5c0dfc4e74f6c68798f7e9fd0430028"}
+ }
+}

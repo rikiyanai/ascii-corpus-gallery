@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:b685f3a6d5138cc70aced415d448b373:261",
+ "whole_picture":{"caption":"A bowed figure is suggested by a broad curved outline and dense strips at either side.","view":"The curved upper contour descends into a slanted right field.","negative_space":"An open central area separates the short inner marks from the outer edge."},
+ "objects":[{"oid":"o1","label":"bowed figure","part_of":null,"bbox_px":[8,8,559,278],"spans":[]},{"oid":"o2","label":"central face-like field","part_of":"o1","bbox_px":[210,116,345,248],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":8,"col0":40,"col1":42,"text":"i}"},{"row":9,"col0":27,"col1":35,"text":"',::..__"},{"row":11,"col0":32,"col1":36,"text":"',ci"},{"row":12,"col0":32,"col1":36,"text":"};;i"}],"description":"Short hooked marks and a low turn surround open paper in the central field. The face reading remains tentative.","skill_links":["structural-line-selection.md#L41-L50 — the sparse internal marks help distinguish the central field.","rounded-constructions.md#L46-L49 — compare the broken turns and their open interiors."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

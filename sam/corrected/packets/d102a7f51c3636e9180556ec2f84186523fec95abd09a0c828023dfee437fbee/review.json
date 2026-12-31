@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["authored:hand-authored-targets-20261029/tonemapping"],
+ "semantic_judgment":"PASS for first-still boxes and round outlines plus seven q12 decisions; original frame pixel match, boxed view and individual Boolean masks inspected.",
+ "remaining":"One authored still is not operator acceptance or runtime output. Apparent size differences alone do not establish distance, animation or cross-source LOD correspondence.",
+ "images":[{"piece_id":"authored:hand-authored-targets-20261029/tonemapping","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-136/source.png","sha256":"3c9f586e1d11eac3b8773ee68f42975fa8ff00a95ed3a31f142a70152908a7e7"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/tonemapping/revision03/annotation.json","sha256":"05172941bee1e47e9b263b4198eb9d5c6b5e3b8b10de36b982379ffb8820c30f"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/tonemapping/sam-corrections.json","sha256":"dcb4cb15a08ea900dff6f51601cc9801af458cf8ea6975cdfd29c1843d0df1bd"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/tonemapping/revision03/source-evidence.json","sha256":"d5bf2194a007a1e97f31570e418350c95ea94d262d6dbb6bd8f0f16c3ad23bff"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-d00e6c361c688024/tonemapping/revision03/boxed.png","sha256":"6b0a62a87e0c4cdae3d05a0042f6dd49c14e70efdc0e8cbd59ffbb720080f9c5"}
+ }
+}

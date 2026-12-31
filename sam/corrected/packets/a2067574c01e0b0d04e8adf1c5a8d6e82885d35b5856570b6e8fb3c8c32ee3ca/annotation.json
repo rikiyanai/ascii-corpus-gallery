@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:2f0353dc8e23bde120d1c050746f937c:118",
+ "whole_picture":{"caption":"A veiled standing figure rises above the planted garden and its balustrade.","view":"The long mantle turns toward the rail below.","negative_space":"Pale gaps separate the figure from the surrounding foliage."},
+ "objects":[{"oid":"o1","label":"garden and standing figure","part_of":null,"bbox_px":[8,8,672,422],"spans":[]},{"oid":"o2","label":"veiled figure and mantle","part_of":"o1","bbox_px":[145,62,270,350],"spans":[]},{"oid":"o3","label":"garden balustrade","part_of":"o1","bbox_px":[8,370,672,422],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":9,"col0":39,"col1":48,"text":"（ ｀Ｔ.人ｿ_〉"},{"row":11,"col0":43,"col1":46,"text":"ﾘ /"},{"row":15,"col0":35,"col1":39,"text":".::/"}],"description":"The small upper turn sits above the long slanted mantle marks. Sparse colons stop near the edge of the figure.","skill_links":["sparse-line-rules.md#L35-L40 — the changing slant joins the shorter upper marks.","glyphs-materials-tone.md#L60-L65 — compare the adjacent ink positions and protected gap at the mantle."]},
+ {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":21,"col0":11,"col1":18,"text":"ニニニニニニニ"},{"row":22,"col0":17,"col1":25,"text":"|￣｀ヽγ´￣|"}],"description":"The horizontal rail meets a capped upright below the planting.","skill_links":["sparse-line-rules.md#L41-L45 — the capped upright joins the rail at a change of direction."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
