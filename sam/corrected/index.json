@@ -32361,6 +32361,167 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:53"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS scoped small pointed-eared figure and representative scalloped/diagonal field; both saved runs have empty masks.",
+      "remaining": "The rightmost repeated field extends beyond the o2 context box; the selection is representative. Species, physical depth and interpretation of every repeated mark remain unresolved. Operator no is whole-entry without regional rationale; no whole-picture acceptance.",
+      "links": {
+        "review": "packets/de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94/review.json",
+        "annotation": "packets/de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94/annotation.json",
+        "corrections": "packets/de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94/corrections.json",
+        "evidence": "packets/de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94/evidence.json",
+        "view": "packets/de7ea94c62ffb5e4a633cf9a975c537887e85ddf433696148b9607fe87dc9e94/view.png"
+      },
+      "source_commit": "ddc3d6695baa78230308dd7e355fb9a847e95a34",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "95a1c1a990d3fea5131eff8818957805533b96967698be675cad7a177fc78a72",
+        "corrections": "8a3df7be0c972ce213a4742432f14b829444cc71ed2af233c9117415040e1f8c",
+        "evidence": "c54fce618845e0cbecb8cd4fa6c06854951328380512b807256944caec627c2e",
+        "view": "a19c2edba61248eeaa56145260c3fc8676797a7f5d8d9c5b3b83a1144cced073"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:53",
+          "label": "R #53",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/1bbcc8955e1b5e1ecba07fab788b7649.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:87"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS scoped cropped dotted and rounded fields; the q00 mask is a broad crop rather than an isolated eye, and 66 other saved queries are empty.",
+      "remaining": "The context windows select local portions and meet their own edges; their dimensions are not whole-object boundaries. Physical identity and depth remain unresolved. Operator yes is whole-entry without regional rationale; no whole-picture acceptance.",
+      "links": {
+        "review": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/review.json",
+        "annotation": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/annotation.json",
+        "corrections": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/corrections.json",
+        "size_labels": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/size_labels.json",
+        "evidence": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/evidence.json",
+        "view": "packets/e62437a48fa912b8abf102f5f1725f9caec36e0d14335e79fdbef77def087512/view.png"
+      },
+      "source_commit": "9f85f3d5d3f5b25a3c80bf179ea4c2cf680816a6",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "523908ea6c9b5ac37122eae77787f9720fcdf6af91f534e70f46b7e28560c467",
+        "corrections": "e2f8132c29fdbe0e6b77d2d18b3c7d0a05a86c920e403b44bdfc3eebe72edbd6",
+        "size_labels": "0aa1ac1d6ef6201200cf6eaecf95dd17f211858dcd6481bb5512c8f2a83c85c4",
+        "evidence": "2edab0073133d2c9eea1dc32558f051a4355f038d11b848ea1f9a410588a8a67",
+        "view": "07bb890b71a4e424daf14e0df9b1a4a9181da00afaad073a7cde92e8a62fb86d"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:87",
+          "label": "神具・仏具・民芸品・像 #87",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/7790c87e04923d511516744f8787ad43.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.3277108371257782,
+                    0.46710526943206787,
+                    0.2072289139032364,
+                    0.28289473056793213
+                  ],
+                  "score": 0.20000000298023224,
+                  "model_id": 0,
+                  "empty_mask": true
+                },
+                {
+                  "xywh": [
+                    0.02409638650715351,
+                    0.02631578966975212,
+                    0.9204819202423096,
+                    0.8980263471603394
+                  ],
+                  "score": 0.45182010531425476,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.016867469996213913,
+                    0.032894738018512726,
+                    0.06265060603618622,
+                    0.10855263471603394
+                  ],
+                  "score": 0.20743033289909363,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch08/queue-436/source.png",
+              "overlay": "batch08/queue-436/q03-t0.15-overlay.png",
+              "metadata": "batch08/queue-436/q03-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.0891566276550293,
+                    0.5263158082962036,
+                    0.014457831159234047,
+                    0.019736841320991516
+                  ],
+                  "score": 0.39479905366897583,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.44337350130081177,
+                    0.6447368264198303,
+                    0.014457831159234047,
+                    0.019736841320991516
+                  ],
+                  "score": 0.48799994587898254,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch08/queue-436/source.png",
+              "overlay": "batch08/queue-436/q12-t0.15-overlay.png",
+              "metadata": "batch08/queue-436/q12-t0.15.json"
+            },
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.012048193253576756,
+                    0.03947368264198303,
+                    0.9542168974876404,
+                    0.9144737124443054
+                  ],
+                  "score": 0.22306525707244873,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch386/queue-36383/source.png",
+              "overlay": "batch386/queue-36383/q00-t0.15-overlay.png",
+              "metadata": "batch386/queue-36383/q00-t0.15.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
