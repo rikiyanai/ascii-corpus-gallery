@@ -1,0 +1,24 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_id": "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93",
+  "hashes": {
+    "annotation.json": "8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322",
+    "sam-corrections.json": "d647d0449ac40f57d8506b0826b92ba58f1effaa5a5237550a2f047cfa199a5d",
+    "boxed.html": "fcd1597523922a9fa055f385d58c69a8d0b42092669b73127575855b7bb18dc0"
+  },
+  "semantic_judgment": "PASS representative scene coverage and occurrence-specific comparisons. Previous three reference findings resolved: p10 cites protected gaps; p7 explicitly limits the stack analogy for offset hook; p11 identifies the different lobe idioms as comparison.",
+  "reference_check": "Reopened complete cited original skill files and checked all 34 links, with changed p7, p10 and p11 compared against exact cited lines and native drawing. No blanket connectivity or claimed artist method follows.",
+  "source_and_view": "Read all 28 original rows; all 69 spans are unchanged from r04 and match. Objects unchanged. Reopened source PNG and current hash-bound boxed screenshot. Major scene regions have representative coverage; boxes are contextual.",
+  "production": {
+    "annotation": "PASS unchanged verify_codex_authorship final line 1370 ordinal 1369",
+    "sam_corrections": "PASS unchanged verify_codex_authorship line 1389 ordinal 1388",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-38-01a2c5d9-da75-7640-8429-a0201f0193ba.jsonl",
+    "thread": "01a2c5d9-da75-7640-8429-a0201f0193ba",
+    "turn": "01a2c9a9-ba7a-7ae1-ab7b-a99f6e05f6ae"
+  },
+  "limitations": [
+    "Exact identities, petal boundaries, overlaps and some minor marks remain uncertain. Profile like supplies no written rationale or region; cited feature wording is agent interpretation.",
+    "No operator approval or canonical integration follows.",
+    "Upstream Shallot goal retrieval failed because local Git rejects --no-lazy-fetch; working copy read."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_id": "aahub-mlt:dcd1e5ea629209861c16c400953d0bae:13",
+  "annotation_sha256": "2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717",
+  "boxed_html_sha256": "bcaec2d77b4113bbfd0581101b8fc05d5961297612c994f6b587e67ccd218380",
+  "semantic_judgment": "PASS representative whole-picture coverage. Previous mask-omission overstatement is corrected: most roof details were missed while a small mask island overlaps the sixth.",
+  "mask": "Reopened native image and q07 overlay; decoded actual NPZ and checked dark-source intersection. Mask and source overlap at (576,288), (574,289), (575,289) in sixth diamond context. Revised wording accurately qualifies this.",
+  "comparison": "Compared JSON to revision02: only o1 description differs. All 23 spans, contextual boxes, labels, relations and occurrence-specific skill links are unchanged; every span matches original full 20-row source.",
+  "view": "Viewed full source, q07 overlay, object and passage box rasters and freshly rendered HTML bound to exact hash. Major sky, building, bands, train and rail regions are represented; boxes are context, not masks.",
+  "production": {
+    "status": "PASS unchanged verify_codex_authorship",
+    "final_match_line": 1299,
+    "ordinal": 1298,
+    "completed_filechange_lines": [
+      1294,
+      1299
+    ],
+    "thread": "01a2c5da-20da-7683-99f1-61a8038a81c6",
+    "turn": "01a2c9ac-3db3-74c0-a1d4-e106a488b895",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-56-01a2c5da-20da-7683-99f1-61a8038a81c6.jsonl"
+  },
+  "limitations": [
+    "Exact ownership of small facade and band marks, materials, roof identities and track mechanism remain uncertain.",
+    "No operator approval or canonical integration follows.",
+    "Upstream Shallot goal retrieval failed because local Git rejects --no-lazy-fetch; working-tree copy read."
+  ]
+}

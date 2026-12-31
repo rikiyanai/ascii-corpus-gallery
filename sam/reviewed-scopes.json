@@ -1,34 +1,32 @@
 {
-  "status": "Different-agent scoped semantic and native-production review passed; canonical integration not performed",
+  "status": "Latest different-agent reviewed representative annotations and scoped corrections; canonical integration not performed",
   "records": {
     "aahub-mlt:dcd1e5ea629209861c16c400953d0bae:13": [
       {
-        "scope": "Train course, roof diamonds, body and undercarriage; exact contextual rows and construction explanation",
-        "remaining": "City, sky, fields and bottom rail; no whole-piece acceptance",
+        "scope": "Reviewed representative whole-picture annotation: train, sky, building facades, patterned bands and lower rail-like course; exact glyph passages and occurrence-specific skill comparisons",
+        "remaining": "Small facade and band ownership, materials, roof identities and track mechanism remain uncertain. Original claim that every roof diamond was wholly omitted by SAM is superseded: most were missed, but the mask overlaps three dark pixels of the sixth. No operator approval or canonical integration.",
         "display_limit": null,
         "author": "/root/terra_sam_train_fish",
         "reviewer": "/root/terra_independent_refinement_review",
-        "annotation_sha256": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
+        "annotation_sha256": "2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717",
         "links": {
-          "annotation": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/annotation.json",
-          "boxed_view": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/boxed-view.html",
-          "review": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/review.json",
-          "handoff": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/HANDOFF.md",
-          "mask_review": "reviewed-scopes/64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62/supplement-mask.json"
+          "annotation": "reviewed-scopes/2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717/annotation.json",
+          "boxed_view": "reviewed-scopes/2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717/boxed-view.html",
+          "review": "reviewed-scopes/2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717/review.json",
+          "handoff": "reviewed-scopes/2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717/HANDOFF.md"
         },
         "hashes": {
-          "annotation": "64ec0a05734a032265b2ffd183b20257ef9457354b86634d026afa8ddacd7b62",
-          "boxed_view": "56bcc830b8d228f8dcae77751df0744bb15851b41e099c0acc07b0ffb5f7bbf5",
-          "review": "7b3514f1f3e6fbc3da39dff4b010bb09c7f8c7dad4b14735224e0243a4a00eb9",
-          "handoff": "7535352e55905f2112f86a2eb0c1e31a0670bada21ef29db829c8e5f109f5544",
-          "mask_review": "e4adde09d3f4c546912518942321c3663430a22c5f7260a73eab54d5407ca2dd"
+          "annotation": "2cf411b7383a8c1e298c753a94f0638df1669c9c50fdf6305eb7c2c51e7f4717",
+          "boxed_view": "bcaec2d77b4113bbfd0581101b8fc05d5961297612c994f6b587e67ccd218380",
+          "review": "5fe86e29a9111118b2b35293348d614aa14bda18601d3c8237be1a3b826134d3",
+          "handoff": "a5d9a87aef472055fa189983eef0592519c8b38fab8ee2e06a975257579b64e7"
         }
       }
     ],
     "aahub-mlt:0c9c032ed7bbbc5ca01dbc0a1b46843a:258": [
       {
         "scope": "Reject two false eye locations and one false nose location; bounded lower-right face/head and fringe context",
-        "remaining": "Individual eyes and other body unresolved; no exact raised-form anatomy, whole-piece acceptance or positive bank admission",
+        "remaining": "Individual eyes and other body unresolved; no exact raised-form anatomy, whole-piece acceptance or positive bank admission. Earlier sidecar remains in its original immutable export; this view does not claim a new correction-file production receipt.",
         "display_limit": "Viewer highlights selected glyph spans; face rectangle is not a whole-head segmentation enclosing every child fringe span",
         "author": "/root/luna_sam_faces",
         "reviewer": "/root/terra_independent_refinement_review",
@@ -37,15 +35,13 @@
           "annotation": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/annotation.json",
           "boxed_view": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/boxed.html",
           "review": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/review.json",
-          "handoff": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/HANDOFF.md",
-          "corrections": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/sam-corrections.json"
+          "handoff": "reviewed-scopes/fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c/HANDOFF.md"
         },
         "hashes": {
           "annotation": "fce82150763e4a59b30738814ce2a2f66d7f5130cdb93897d12d72ba9b98715c",
           "boxed_view": "5297313ccf52905b324f7ea6e5e1bd9e513d93841ddc3cda54b6a044c35114b1",
           "review": "b7a4395ae7040c001ae012d8771fc750dccdaa1cbe8ad7951fc8f6472b9a2b5b",
-          "handoff": "255133a7a9d85bdf8720d7c8ff44c3533b6875cc2faea904d79b9f4c09fae28f",
-          "corrections": "d18fb4f0f7b58414dcb78eec81457f3ed0f4f404f7c2e0a9c54e957bc44c40f7"
+          "handoff": "255133a7a9d85bdf8720d7c8ff44c3533b6875cc2faea904d79b9f4c09fae28f"
         }
       }
     ],
@@ -73,49 +69,47 @@
     ],
     "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93": [
       {
-        "scope": "Reject unsupported cloud at decorated supported motif; per-instance coarse/mixed dispositions for five flower proposals; exact contextual flower/ornament passages",
-        "remaining": "Support/foot rows19-20 not yet individually transcribed; figure, border, lower forms, other masks and precise blossom boundaries remain outstanding",
+        "scope": "Reviewed representative scene annotation: flower sprays, supported decorated form, figure, hanging forms, borders, lower form, accents and lettering; 69 exact spans and occurrence-specific skill comparisons",
+        "remaining": "Exact identities, petal boundaries, overlaps and some minor marks remain uncertain. Profile like supplies no written rationale or selected region. Boxes are contextual; no operator approval or canonical integration.",
         "display_limit": null,
         "author": "/root/luna_sam_faces",
         "reviewer": "/root/terra_independent_refinement_review",
-        "annotation_sha256": "213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5",
+        "annotation_sha256": "8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322",
         "links": {
-          "annotation": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/annotation.json",
-          "boxed_view": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/boxed.html",
-          "review": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/review.json",
-          "handoff": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/HANDOFF.md",
-          "corrections": "reviewed-scopes/213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5/sam-corrections.json"
+          "annotation": "reviewed-scopes/8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322/annotation.json",
+          "boxed_view": "reviewed-scopes/8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322/boxed.html",
+          "review": "reviewed-scopes/8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322/review.json",
+          "handoff": "reviewed-scopes/8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322/HANDOFF.md",
+          "corrections": "reviewed-scopes/8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322/sam-corrections.json"
         },
         "hashes": {
-          "annotation": "213333839c0db050a35ba1387f75a2505dbbc6c702d3a8a0f55b73ef25015bf5",
-          "boxed_view": "b07f3d7ff0552141c38de12c7a6554593df2eb975c87a0e85069ba68f560a61e",
-          "review": "fdaa1b4ada971e1acac523967ef6c8756a90920e5cb61b2f18a1027d0eef6f82",
-          "handoff": "139e9dea86d5256480eba9ee5ff50bb3c13e9656b00825db0eab49f1da734563",
-          "corrections": "2a4f29fd48bf3e2703fde7be1212648e316036aedfc7a2760960bf4875dd9f0a"
+          "annotation": "8cec0472408960df7d7aec02d1edb78a08e2943823df82c6b977731f76a84322",
+          "boxed_view": "fcd1597523922a9fa055f385d58c69a8d0b42092669b73127575855b7bb18dc0",
+          "review": "88fcdb3feb3bb041da58424173c66326b20c3c9d3b12996e60dff4167651b102",
+          "handoff": "4967106ddf2a8244b20a85b22029c9eaea26cbc65be1abeac58507f78d095b9a",
+          "corrections": "d647d0449ac40f57d8506b0826b92ba58f1effaa5a5237550a2f047cfa199a5d"
         }
       }
     ],
     "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:33": [
       {
-        "scope": "One upper-left cloud-like outline segment plus manual dispositions for all 16 q06 mask instances; raw-array counts, boxes and overlap checked",
-        "remaining": "Rest of scene lacks complete passage annotation; identities/boundaries and physical causes remain uncertain; not 16 independently established clouds",
+        "scope": "Reviewed representative whole-picture annotation: left and right lobed banks, dotted field and protected paper, both diagonal chains and crosses, lower courses; 34 exact spans and passage-specific skill comparisons",
+        "remaining": "Contextual boxes are not exclusive masks. Exact glyph ownership, individual cloud counts and physical causes remain unresolved. Earlier 16-mask audit remains at its original immutable hash; this revision does not re-author that sidecar. No operator approval or canonical integration.",
         "display_limit": null,
         "author": "/root/terra_sam_train_fish",
         "reviewer": "/root/terra_independent_refinement_review",
-        "annotation_sha256": "c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5",
+        "annotation_sha256": "d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87",
         "links": {
-          "annotation": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/annotation.json",
-          "boxed_view": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/boxed-view.html",
-          "review": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/review.json",
-          "handoff": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/HANDOFF.md",
-          "corrections": "reviewed-scopes/c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5/sam-corrections.json"
+          "annotation": "reviewed-scopes/d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87/annotation.json",
+          "boxed_view": "reviewed-scopes/d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87/boxed-view.html",
+          "review": "reviewed-scopes/d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87/review.json",
+          "handoff": "reviewed-scopes/d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87/HANDOFF.md"
         },
         "hashes": {
-          "annotation": "c685249e36524b733c6ee2b03f50cf4b9edcc9886ae76b207f51117932322ae5",
-          "boxed_view": "c95abeda5bd8b49e0b8e975a8cadc82fdff58ec901cccb625d1679af85159e58",
-          "review": "557d41138774083481f3890f0b53f8cf6a1c0346d38b0cd154d1f26b39401b6a",
-          "handoff": "9462b4cbf5a5a7d8df82cd71a25002cb8590803dd6d4117256a78676a90a7e40",
-          "corrections": "78148d0f0ae6ad4d45138162ff2d5f1ea61e5c2141e32bc35ff12f53cd889044"
+          "annotation": "d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87",
+          "boxed_view": "b737c53c8b027af32bc8eaf6116f9836cdd91092c5ffff41c6cd7fae6144647f",
+          "review": "8ce8473d11778bcb517bc080fc2327dacfcc5d188b6601f40481d8cc2d709086",
+          "handoff": "1ff507cd12c4b87aea4d60628894fdd84ae4aeded5909d100317b75592fa70ea"
         }
       }
     ]

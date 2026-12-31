@@ -1,0 +1,28 @@
+{
+  "reviewer": "/root/terra_independent_refinement_review",
+  "piece_id": "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:33",
+  "annotation_sha256": "d32f73306c5b507a0f35c75e45b76c98f174f3957c569011860acef70f151b87",
+  "boxed_html_sha256": "b737c53c8b027af32bc8eaf6116f9836cdd91092c5ffff41c6cd7fae6144647f",
+  "semantic_judgment": "PASS representative whole-picture visual coverage and passage-specific skill comparisons. P1–P8 each identify exact relevant original lines, distinguish source statements from the observed passage and avoid claiming artist process or an operator note.",
+  "reference_inspection": "Read full cited art-construction, rounded-constructions, vegetation-and-ground, glyphs-materials-tone and proportional-sjis originals and independently inspected cited line ranges. They support the stated comparisons concerning paper and joined lobes, field organization, accent spacing and contextual horizontal marks. No original human event is recorded for this piece.",
+  "comparison": "Objects and passages match revision03 exactly; only construction_guidance and occurrence_skill_links differ. All 34 spans were rechecked against mapped raw and decoded source, including the two numeric references in p3 row6.",
+  "view": "Viewed full source, fresh object/passage PNGs and freshly rendered hash-bound HTML. HTML accurately identifies decoded source and contextual boxes and directs to separate passage view. Major scene regions represented; precise ownership and individual cloud counts remain uncertain.",
+  "production": {
+    "status": "PASS unchanged verify_codex_authorship",
+    "source_image_call_line": 993,
+    "completed_filechange_lines": [
+      1011,
+      1024,
+      1048
+    ],
+    "final_match_line": 1048,
+    "ordinal": 1047,
+    "thread": "01a2c5da-20da-7683-99f1-61a8038a81c6",
+    "turn": "01a2c5fc-a613-7912-8909-d9319dc325ca",
+    "log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-56-01a2c5da-20da-7683-99f1-61a8038a81c6.jsonl"
+  },
+  "limitations": [
+    "Representative coverage is not exclusive pixel segmentation, exact glyph ownership, an object count, physical-cause proof or operator approval. No canonical integration is authorized by this review.",
+    "Upstream Shallot goal retrieval failed because local Git rejects --no-lazy-fetch; working-tree copy read."
+  ]
+}

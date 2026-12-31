@@ -1,0 +1,293 @@
+{
+  "schema": "aa.corpus_labelling.annotation.v1",
+  "piece_id": "aahub-mlt:5cb42e8a1adf7fc1d97b8f776debbff4:93",
+  "aliases": ["profile position 30", "aa[93]", "profile-circle-30"],
+  "locator": {
+    "collection": "aahub-mlt", "page": "5cb42e8a1adf7fc1d97b8f776debbff4", "index": 93,
+    "entry": "aa[93].value", "page_url": "https://aahub.org/mlt/5cb42e8a1adf7fc1d97b8f776debbff4",
+    "page_name": "花", "page_path": "汎用AA/動植物/植物/花",
+    "source_file": "collections/aahub-mlt/5c/5cb42e8a1adf7fc1d97b8f776debbff4.json.gz",
+    "source_file_sha256": "2136f01d0eac4ca072cb601e1700d392c8648fc86277a50be926a865f4574b0f"
+  },
+  "native": {
+    "text_sha256_of_value": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+    "rows": 28, "codepoints": 1544, "native_text": "available",
+    "entities": {"numeric_decoded": 0, "named_or_malformed_literal": 0}, "decoded_view": "identical_to_raw"
+  },
+  "native_sha256": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+  "text_sha256": "e42ff6f00267214a0d319963efa45243c187ed03e887fdb5aa08b2a1887f18a8",
+  "text_sha256_check": "rstrip_newline",
+  "media": {
+    "png": "media/5cb42e8a/0093.png", "png_sha256": "211201f46e3c3965401cac49f9db1dffa1c98e6bb4514f4b2807ccc046b3a000",
+    "txt": "media/5cb42e8a/0093.txt", "txt_sha256": "0de10d36bdf237e7e8f14a6b0c16338637c6d63b9d8f8b53de44036d894ebf67",
+    "rows_txt": "media/5cb42e8a/0093.rows.txt", "rows_txt_sha256": "73940d29bbb9721b82ee60bb13a4228f4d61ef4c62f2a696f6c3e951969a2c16",
+    "glyphs": "media/5cb42e8a/0093.glyphs.json", "glyphs_sha256": "1af1e0f14f902e5e23ac20a1f495ecc1fbf5d1989b7f0c85e1508c4e2a909840"
+  },
+  "render_recipe": {
+    "font": "collections/aahub/Saitamaar.ttf", "font_sha256": "592bf6be803ed76311841b95a10b20db3df0ec693a15f858757d47420b9b3a28",
+    "px": 16, "line_px": 18, "pad_px": 8, "advances": "PIL ImageFont.getlength per codepoint",
+    "y": "PAD + row*LINE + 1, anchor la", "ink": "#111 on white"
+  },
+  "native_size": {"rows": 28, "size_px": [547, 520]},
+  "provenance": {
+    "assertion_status": "visually_inspected_interpretation", "annotator": "Codex /root/luna_sam_faces",
+    "author_thread": "01a2c5d9-da75-7640-8429-a0201f0193ba",
+    "production_log": "/Users/rikihernandez/.codex/sessions/2026/12/30/rollout-2026-12-30T02-28-38-01a2c5d9-da75-7640-8429-a0201f0193ba.jsonl",
+    "date": "2026-12-30", "reviewer": null, "review_status": "pending_independent_review",
+    "prior_candidate_sha256": "d24add061a374433bcb6adcca6886bd897936fa00713c0fed390a4841ccf9ed2"
+  },
+  "whole_picture": {
+    "caption": "A patterned border frames two hanging sprays of open lobed blossoms, a round ornament on a narrow support, and a cartoon figure at right. Small hanging shapes and isolated marks occupy the open paper.",
+    "subjects": ["left and right blossom sprays", "supported patterned form", "cartoon figure", "hanging shapes", "repeating border"],
+    "view": {"projection": "stylized", "orientation": "Front-facing graphic arrangement. No calibrated camera or physical scale is established."},
+    "composition": "The flower groups occupy the upper left, the supported form sits below them and the figure fills the right. Two border bands bracket the scene with a gap near the right.",
+    "tone": "Open petal interiors contrast with punctuation inside the central patterned form and figure head band. The border uses short slash courses.",
+    "negative_space": "The gaps between petals, stems and the figure remain open. The head has a clear face area and the foot of the central form is separated from its lower neighbor.",
+    "lod": "One still. No motion, scale series or artist process is established."
+  },
+  "objects": [
+    {"oid": "o1", "label": "left overlapping blossom spray", "canonical": null, "part_of": null, "bbox_px": [18, 76, 120, 276], "spans": [], "description": "Staggered open lobes above a narrow stem and lower blossom. Exact count in the overlapping group is uncertain.", "uncertain": true},
+    {"oid": "o2", "label": "right hanging blossom spray", "canonical": null, "part_of": null, "bbox_px": [116, 76, 240, 261], "spans": [], "description": "Upper lobes gather around a narrow double upright that continues to a lower blossom.", "uncertain": true},
+    {"oid": "o3", "label": "patterned supported round form", "canonical": null, "part_of": null, "bbox_px": [140, 275, 243, 390], "spans": [], "description": "A rounded patterned top joins a narrow upright and broader foot. Vessel or ornament is plausible, exact identity unknown.", "uncertain": true},
+    {"oid": "o4", "label": "cartoon figure", "canonical": null, "part_of": null, "bbox_px": [298, 201, 481, 391], "spans": [], "description": "Large rounded head over a compact body with outward and lower projections. Species and precise limb ownership remain uncertain.", "uncertain": true},
+    {"oid": "o5", "label": "head and face", "canonical": null, "part_of": "o4", "bbox_px": [335, 202, 479, 308], "spans": [], "description": "A banded upper head with rounded side forms surrounds two horizontal eye-like marks, a triangular mark and a small mouth-like return.", "uncertain": true},
+    {"oid": "o6", "label": "left hanging tapered shape", "canonical": null, "part_of": null, "bbox_px": [302, 94, 354, 188], "spans": [], "description": "Shallow cap, paired V forms and a hooked lower stroke. Object identity uncertain.", "uncertain": true},
+    {"oid": "o7", "label": "right hanging tapered shape", "canonical": null, "part_of": null, "bbox_px": [486, 129, 538, 224], "spans": [], "description": "A second shallow cap and paired V forms with a lower hook, lower on the page than the left one.", "uncertain": true},
+    {"oid": "o8", "label": "upper repeated border", "canonical": null, "part_of": null, "bbox_px": [8, 8, 540, 63], "spans": [], "description": "Two stretches of repeated upright bays with slash interiors and a zigzag lower edge.", "uncertain": false},
+    {"oid": "o9", "label": "lower repeated border", "canonical": null, "part_of": null, "bbox_px": [8, 440, 540, 500], "spans": [], "description": "The lower bands repeat the upper pattern with a zigzag upper edge and a long horizontal finish.", "uncertain": false},
+    {"oid": "o10", "label": "small lower curved and angular form", "canonical": null, "part_of": null, "bbox_px": [211, 366, 315, 440], "spans": [], "description": "A round open return sits beside an angled cap and short parallel marks. Nearby ｺﾛﾝ is text. Exact object and relation to the supported form are uncertain.", "uncertain": true},
+    {"oid": "o11", "label": "small curved accents and adjoining turns", "canonical": null, "part_of": null, "bbox_px": [18, 165, 270, 390], "spans": [], "description": "Some small curves sit apart from the sprays; the marks below the lower blossom may be part of its edge or separate accents.", "uncertain": true},
+    {"oid": "o12", "label": "small text labels", "canonical": null, "part_of": null, "bbox_px": [281, 170, 445, 440], "spans": [], "description": "Short runs ﾋｯｸ and ｺﾛﾝ sit in open paper. Their intended relation to the figure or lower form is uncertain.", "uncertain": true}
+  ],
+  "passages": [
+    {
+      "pid": "p1", "depicts": ["o1"], "roles": [], "plan_functions": ["contour", "continuation", "negative_space"],
+      "spans": [
+        {"row": 4, "col0": 3, "col1": 11, "text": "(⌒'^)'/′"},
+        {"row": 5, "col0": 2, "col1": 15, "text": "(´　')' (⌒y'⌒)"},
+        {"row": 6, "col0": 2, "col1": 12, "text": "弋,ノて__ｿ､⌒)"},
+        {"row": 7, "col0": 3, "col1": 15, "text": ",ﾊ\u0060ｙ‐(,_,ﾉ｀´"},
+        {"row": 8, "col0": 2, "col1": 15, "text": "/´ゝv'､.,ﾉ､_,＞"},
+        {"row": 9, "col0": 2, "col1": 12, "text": "\u0060ぐ.,ﾉ､,,ﾉ\u0060"},
+        {"row": 10, "col0": 2, "col1": 7, "text": "《ｿ |!"},
+        {"row": 11, "col0": 2, "col1": 8, "text": "(＾ヾj|）"},
+        {"row": 12, "col0": 1, "col1": 10, "text": ".(´ノ（＾Y＾)"},
+        {"row": 13, "col0": 1, "col1": 8, "text": "くﾐ（⌒大⌒)"}
+      ],
+      "description": "Shallow caps turn into hooked returns across rows 4–9. The lower blossom spreads paired ⌒ caps around 大 below a Y-shaped turn. Paper separates the lobes and keeps the narrow stem visible. The cap/lobe idioms and base turns in the cited rows describe these changes. Overlap ownership is approximate.",
+      "skill_links": [
+        "proportional-sjis.md#L311-L312 — rows 4–6 use (⌒ and ⌒) caps; rows 7–9 turn through low underscores and hooks.",
+        "construction-examples.md#L38-L43 — the lower Y and paired caps in rows 12–13 suggest a shared center in context; a cap alone does not prove a junction.",
+        "art-construction.md#L68-L75 — paper between adjacent returns keeps overlapping lobes distinct."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p2", "depicts": ["o2"], "roles": [], "plan_functions": ["contour", "continuation", "negative_space"],
+      "spans": [
+        {"row": 4, "col0": 14, "col1": 28, "text": "＜⌒ヾ､{i⌒）_,.─-、"},
+        {"row": 5, "col0": 17, "col1": 30, "text": "冫‐(　｀y' ､_）¨´"},
+        {"row": 6, "col0": 14, "col1": 27, "text": "ゞ ''（,､ﾉ､_ﾉヾ》"},
+        {"row": 7, "col0": 18, "col1": 28, "text": "{_, ｲ　,)ヾ｀"},
+        {"row": 8, "col0": 21, "col1": 24, "text": "｀ｉ|"},
+        {"row": 9, "col0": 23, "col1": 30, "text": "||,（｀'）"},
+        {"row": 10, "col0": 18, "col1": 27, "text": "{ヾ( _｀ﾒ⌒)"},
+        {"row": 11, "col0": 18, "col1": 27, "text": "(冫(,_人_,）"},
+        {"row": 12, "col0": 18, "col1": 24, "text": "{ﾉ |ﾄ》"}
+      ],
+      "description": "The upper caps and inward hooks overlap across rows 4–7. The upright pair continues into the lower lobe turns, then separates below them. The cap and base idioms help describe the successive turns without making each a closed circle. The exact petal count is uncertain.",
+      "skill_links": [
+        "proportional-sjis.md#L311-L313 — the upper ⌒ caps and _, / ,_ returns alternate across rows 4–7 and 10–11.",
+        "proportional-sjis.md#L323-L326 — the ｉ| and || in rows 8–9 continue a narrow upright between the groups.",
+        "construction-examples.md#L38-L43 — the 人 with adjacent low strokes in row 11 suggests a meeting within the lobe group, conditional on the surrounding paper."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p3", "depicts": ["o3"], "roles": [], "plan_functions": ["contour", "bounded_tone", "continuation"],
+      "spans": [
+        {"row": 15, "col0": 17, "col1": 31, "text": "／◇:.:.:.:.:.ヽ."},
+        {"row": 16, "col0": 17, "col1": 35, "text": ",（:.:.△:.:.＊ :.: ）"},
+        {"row": 17, "col0": 12, "col1": 26, "text": "（.:.:ヾ､;.＿＿,;ノ"},
+        {"row": 18, "col0": 13, "col1": 21, "text": "ﾞｰ='＼ ||"},
+        {"row": 19, "col0": 20, "col1": 29, "text": ".)￣(　　＿＿_"},
+        {"row": 20, "col0": 19, "col1": 25, "text": "（＿＿）‐＼"}
+      ],
+      "description": "A sloping cap and curved return enclose diamond, triangle and star marks in a punctuation field. Row 17 closes low, paired uprights descend through row 18, and rows 19–20 broaden to a rounded foot. The rim and bounded field are a visual comparison, with no material established.",
+      "skill_links": [
+        "proportional-sjis.md#L313-L314 — the ／ and low ＿＿ courses cooperate with the curved sides of the top and foot.",
+        "proportional-sjis.md#L323-L326 — the adjacent || in row 18 connects the upper form to its support.",
+        "glyphs-materials-tone.md#L189-L206 — : and . in rows 15–17 occupy the patterned top around ◇ △ ＊, bounded by the outer returns.",
+        "proportional-sjis.md#L366-L370 — the contour and interruption bound this local field; no uniform fill is inferred."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p4", "depicts": ["o4", "o5"], "roles": [], "plan_functions": ["contour", "bounded_tone", "negative_space"],
+      "spans": [
+        {"row": 10, "col0": 43, "col1": 53, "text": "__　 _ ＿___"},
+        {"row": 11, "col0": 41, "col1": 44, "text": "/´／"},
+        {"row": 11, "col0": 64, "col1": 68, "text": "｀ヾ⌒ヽ"},
+        {"row": 12, "col0": 39, "col1": 55, "text": "∨::／´ ￣￣｀＼:::ヽ_ﾉ"},
+        {"row": 13, "col0": 28, "col1": 52, "text": "＿＿__|::;⊂)つ　 ⊂)つｉ::::::|"},
+        {"row": 14, "col0": 32, "col1": 53, "text": "＼　 ／!kxv　 ▼ 　vxxh:::/"},
+        {"row": 15, "col0": 40, "col1": 53, "text": "（⌒＼＼\u3000 ⊂つ \u3000 ﾉ／"}
+      ],
+      "description": "Shallow horizontal caps and the curved side return frame the upper band. Paired ⊂)つ marks sit under it, with ▼ between and a small rounded mouth-like mark below. Punctuation stays in the band and side patches. Open paper separates the features. Eye, nose and mouth are graphic readings.",
+      "skill_links": [
+        "proportional-sjis.md#L313-L314 — the sloping shoulders and shallow ￣￣ band frame the head above the paired eye-like returns.",
+        "construction-examples.md#L25-L29 — the head and body remain distinguishable, with open paper between the facial marks.",
+        "glyphs-materials-tone.md#L189-L206 — the : patches in rows 12–14 belong to the head band and sides, leaving the face interior open."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p5", "depicts": ["o4"], "roles": [], "plan_functions": ["contour", "continuation", "negative_space"],
+      "spans": [
+        {"row": 16, "col0": 45, "col1": 57, "text": "＼＿￣｀ー---‐'^＼"},
+        {"row": 17, "col0": 37, "col1": 50, "text": "/ \u3000 \u3000 \u3000 \u3000\u3000\u3000 ＼"},
+        {"row": 18, "col0": 34, "col1": 37, "text": "／⌒ヾ"},
+        {"row": 18, "col0": 45, "col1": 53, "text": "｛｀ヽ､__,）"},
+        {"row": 19, "col0": 32, "col1": 48, "text": "/\u3000 \u3000 ＿＿,. ─'\u3000\u3000 ｝"},
+        {"row": 20, "col0": 32, "col1": 48, "text": "｀ー‐'´　　（\u3000\u3000\u3000\u3000_ノ～４"},
+        {"row": 21, "col0": 44, "col1": 47, "text": "｀￣￣"}
+      ],
+      "description": "The sloping outer projection follows a long low course from the head. A separate rounded return at left and broad low curve at right enclose the lower body. The head edge and open gap separate the projections. Exact limb identification and contact remain uncertain.",
+      "skill_links": [
+        "construction-examples.md#L25-L29 — head/body/limb relationships remain legible in the broad outer turns and intervening paper.",
+        "proportional-sjis.md#L313-L314 — ／⌒ and the low ＿＿ courses in rows 18–20 describe the rounded lower projection.",
+        "glyphs-materials-tone.md#L74-L81 — the long slants in rows 16–17 change direction toward the rounded return."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p6", "depicts": ["o6"], "roles": [], "plan_functions": ["contour", "continuation"],
+      "spans": [
+        {"row": 4, "col0": 35, "col1": 38, "text": "＿＿＿"},
+        {"row": 5, "col0": 37, "col1": 42, "text": "ヽ_＿_/"},
+        {"row": 6, "col0": 35, "col1": 37, "text": "∨∨"},
+        {"row": 7, "col0": 43, "col1": 46, "text": "ﾞＴﾞ"},
+        {"row": 8, "col0": 41, "col1": 43, "text": "ﾉ７"},
+        {"row": 9, "col0": 44, "col1": 46, "text": "くノ"}
+      ],
+      "description": "A broad shallow cap narrows through paired V turns to a thin upright and hooked end. Paper between cap and hook keeps the shape open. Object identity remains unknown.",
+      "skill_links": [
+        "proportional-sjis.md#L313-L314 — the shallow ＿＿ and ヽ_＿_/ in rows 4–5 form a cap with changing shoulders.",
+        "proportional-sjis.md#L312-L312 — the lower ﾉ７ and くノ turn beneath the upright. The hook return resembles the lobe-base turn; the ７ is outside the cited idiom."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p7", "depicts": ["o7"], "roles": [], "plan_functions": ["contour", "continuation"],
+      "spans": [
+        {"row": 6, "col0": 50, "col1": 53, "text": "＿＿＿"},
+        {"row": 7, "col0": 64, "col1": 69, "text": "ヽ_＿_/"},
+        {"row": 8, "col0": 61, "col1": 63, "text": "∨∨"},
+        {"row": 9, "col0": 64, "col1": 67, "text": "ﾞＴﾞ"},
+        {"row": 10, "col0": 60, "col1": 62, "text": "ﾉ７"},
+        {"row": 11, "col0": 69, "col1": 71, "text": "くノ"}
+      ],
+      "description": "The second cap and V pair repeat the left form at a lower position. A short upright and hook continue beneath. The final くノ belongs to this contextual passage, separate from the head.",
+      "skill_links": [
+        "proportional-sjis.md#L313-L314 — rows 6–8 repeat the shallow cap and turning shoulders of the left shape.",
+        "proportional-sjis.md#L323-L326 — the upright in row 9 and lower offset ﾉ７ / くノ invite a comparison with vertical stacks. Their offset differs from the cited aligned stacks, so continuity is contextual.",
+        "art-construction.md#L66-L68 — paper between the right hook and the head protects their separation."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p8", "depicts": ["o8"], "roles": [], "plan_functions": ["contour", "continuation", "bounded_tone"],
+      "spans": [
+        {"row": 0, "col0": 0, "col1": 12, "text": "|//i//| 　i　 "},
+        {"row": 1, "col0": 0, "col1": 12, "text": "|//i//| 　i　 "},
+        {"row": 2, "col0": 0, "col1": 13, "text": "|／'＼|／'＼|／'＼|"}
+      ],
+      "description": "The first bays show slash pairs between uprights in two rows. The third row joins the slants into repeated shallow points. The band repeats across the top with a broad interruption near the right.",
+      "skill_links": [
+        "proportional-sjis.md#L268-L277 — narrow i and | sit within the repeated slash bays as strokes.",
+        "proportional-sjis.md#L323-L326 — matching uprights across rows 0–1 continue the bay sides.",
+        "glyphs-materials-tone.md#L79-L81 — the / and ＼ courses in row 2 turn at the bay corners."
+      ],
+      "uncertain": false
+    },
+    {
+      "pid": "p9", "depicts": ["o9"], "roles": [], "plan_functions": ["contour", "continuation", "bounded_tone"],
+      "spans": [
+        {"row": 24, "col0": 0, "col1": 12, "text": "|＼.／|＼.／|＼.／"},
+        {"row": 25, "col0": 0, "col1": 12, "text": "|//i//| 　i　 "},
+        {"row": 26, "col0": 0, "col1": 12, "text": "|//i//| 　i　 "},
+        {"row": 27, "col0": 0, "col1": 8, "text": "￣￣￣￣￣￣￣￣"}
+      ],
+      "description": "The lower zigzag starts the repeated bays. Two rows of slash pairs continue down to the horizontal rule. The gap near the right interrupts the upper rows. The dots in the zigzag sit between the diagonal turns.",
+      "skill_links": [
+        "glyphs-materials-tone.md#L76-L81 — the dots between ＼ and ／ in row 24 mark the shallow turn.",
+        "proportional-sjis.md#L333-L341 — i in rows 25–26 reads as a narrow stroke within the slash hatching.",
+        "proportional-sjis.md#L323-L326 — repeated upright positions continue to the long bottom rule."
+      ],
+      "uncertain": false
+    },
+    {
+      "pid": "p10", "depicts": ["o10"], "roles": [], "plan_functions": ["contour", "negative_space"],
+      "spans": [
+        {"row": 21, "col0": 23, "col1": 36, "text": ", -､ =≡） ) ）."},
+        {"row": 22, "col0": 19, "col1": 28, "text": "（　　 ￣０ '′"},
+        {"row": 23, "col0": 19, "col1": 29, "text": "\u0060＝'´￣ 　ｺﾛﾝ"}
+      ],
+      "description": "Short parallel marks and nested returns above a lower curved outline give the small form volume. The adjacent ｺﾛﾝ remains lettering. The paper gap prevents a firm attachment to the supported form. No movement follows from the text.",
+      "skill_links": [
+        "proportional-sjis.md#L315-L316 — the short dash and comma sequence in row 21 makes a shallow broken course.",
+        "art-construction.md#L66-L68 — the open spacing around （ and ￣０ in row 22 protects the gap between the lower curve and the supported form. It does not establish separate objects."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p11", "depicts": ["o11"], "roles": [], "plan_functions": ["contour", "negative_space"],
+      "spans": [
+        {"row": 9, "col0": 35, "col1": 38, "text": "（,､"},
+        {"row": 11, "col0": 11, "col1": 15, "text": "（,､)"},
+        {"row": 14, "col0": 2, "col1": 9, "text": "〃´(,､）｀"},
+        {"row": 15, "col0": 2, "col1": 4, "text": "ﾉ′"},
+        {"row": 19, "col0": 4, "col1": 8, "text": "_　'´"},
+        {"row": 20, "col0": 3, "col1": 7, "text": "（,.ﾉ"}
+      ],
+      "description": "Small parenthesis turns with comma-like interiors recur at separated positions. Rows 14–15 adjoin the lower blossom, and the short slant may continue its edge or belong to a nearby accent. Short slants above some marks and surrounding paper help distinguish the isolated ones. Loose petals are a possible reading with no certain motion or identity.",
+      "skill_links": [
+        "proportional-sjis.md#L311-L312 — the parenthesis and comma returns in rows 9 and 11 make small open lobes. Compare their convex turns with the cited caps and bases, whose sequences differ from these marks.",
+        "glyphs-materials-tone.md#L76-L81 — the short slant in rows 14–15 can enter the neighboring blossom edge. Compare the shallow slope and diagonal, with ownership unresolved.",
+        "art-construction.md#L68-L75 — the intervening paper distinguishes the more isolated marks without proving separate ownership."
+      ],
+      "uncertain": true
+    },
+    {
+      "pid": "p12", "depicts": ["o12"], "roles": [], "plan_functions": ["negative_space"],
+      "spans": [
+        {"row": 9, "col0": 55, "col1": 58, "text": "ﾋｯｸ"},
+        {"row": 23, "col0": 26, "col1": 29, "text": "ｺﾛﾝ"}
+      ],
+      "description": "The two short kana runs remain separate from the adjacent outlines. Their paper gaps keep lettering distinct from the drawn forms. The source gives no motion timing or explanation of these words.",
+      "skill_links": [
+        "proportional-sjis.md#L333-L341 — distinguish the legible kana runs from narrow glyphs used as strokes elsewhere.",
+        "art-construction.md#L68-L75 — the paper around the two runs keeps them separate from adjacent forms."
+      ],
+      "uncertain": true
+    }
+  ],
+  "relations": [{"a": "o5", "rel": "part_of", "b": "o4"}],
+  "temporal_candidates": [], "operator_links": [],
+  "original_evidence": {
+    "reconciliation": "collections/aahub-analyses/corpus-labelling/reconciliation.jsonl",
+    "human_decisions": null,
+    "operator_like": "Private My MLT circle profile position 30 membership, recorded by the morphology registry. No written rationale or region label.",
+    "agent_reference": "~/.agents/skills/ascii-art-authoring/references/aahub-reference-index.md#L131",
+    "agent_reference_text": "Overlapping petals, bowls, plate/vessel rims.",
+    "authority": "The reference wording and the present interpretation are agent readings. Membership supplies no specific rationale."
+  },
+  "uncertain": [
+    "Exact blossom count, species and overlap ownership are unresolved. The marks next to the lower blossom may be part of its edge.",
+    "The supported form and small lower form lack certain object and material identity.",
+    "Figure species, precise limb ownership and identity of the hanging shapes remain uncertain.",
+    "The selected spans illustrate cooperating passages. They do not cover every isolated accent or assign all ink.",
+    "No motion or new operator judgment is established."
+  ],
+  "review": {"status": "pending_independent_review", "reviewer": null}
+}
