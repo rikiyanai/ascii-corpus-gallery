@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:29",
+ "whole_picture":{"caption":"Two compact glyph groups, each continued on a lower row.","view":"The groups sit side by side.","negative_space":"A clear gap separates their short turns."},
+ "objects":[{"oid":"o1","label":"paired groups","part_of":null,"bbox_px":[45,8,160,44],"spans":[]},{"oid":"o2","label":"left group","part_of":"o1","bbox_px":[45,8,85,44],"spans":[]},{"oid":"o3","label":"right group","part_of":"o1","bbox_px":[100,8,160,44],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":4,"col1":8,"text":"ｔﾃぅ､"},{"row":1,"col0":6,"col1":8,"text":"辷ソ"}],"description":"The short upper strokes end in a small slant. The lower curved turns continue the group.","skill_links":["art-construction.md#L51-L57 — read the marks with their neighboring returns."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":10,"col1":15,"text":"イ元ﾃﾄ､"},{"row":1,"col0":11,"col1":16,"text":"ﾋｚ少 ´"}],"description":"The upper group has a pair of short turns. Smaller marks below carry the bend across the row break.","skill_links":["sparse-line-rules.md#L29-L43 — follow the turns into the lower row."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

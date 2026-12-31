@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45",
+ "whole_picture":{"caption":"Two dense upper glyph groups above matching lower turns.","view":"The groups sit side by side.","negative_space":"Clear paper separates their upper and lower marks."},
+ "objects":[{"oid":"o1","label":"paired groups","part_of":null,"bbox_px":[15,8,163,44],"spans":[]},{"oid":"o2","label":"left group","part_of":"o1","bbox_px":[15,8,82,44],"spans":[]},{"oid":"o3","label":"right group","part_of":"o1","bbox_px":[105,8,163,44],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":1,"col1":6,"text":"ｨぅて笊㍉"},{"row":1,"col0":2,"col1":5,"text":"乂rツ"}],"description":"A dense upper run contrasts with the short crossing and curved lower marks.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the density of adjacent marks."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":9,"col1":14,"text":"ｨ爪_笊ｱ"},{"row":1,"col0":10,"col1":13,"text":"乂rツ"}],"description":"The upper underscore separates two dense turns. The lower three marks repeat the left return.","skill_links":["art-construction.md#L51-L57 — read repeated marks with the adjoining row."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

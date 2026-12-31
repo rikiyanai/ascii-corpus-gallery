@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33"],
+ "semantic_judgment":"PASS for two short paired glyph constructions and their distinct lower returns. The two original rows and 14 saved zero-detection queries match the bounded annotation.",
+ "remaining":"The groups do not establish anatomy, scene depth or a same-object scale transition. A construction citation is not model-mask approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-080/frames/00000.jpg","sha256":"d01296673ffe45279be4ecd62ac5c7e3416f89376cb72d4be76fa7e1216035db"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-33/canonical.json","sha256":"346ca58416d02ce7216ceb00e843f7eb065abb1317ff65a6dd32966a822b11bc"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-33/sam-corrections.json","sha256":"da112122dae43f7bbf464b901090c3d5fe634269f8b9d0b515a831d9015cf077"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-33/size-labels.json","sha256":"319d755af133a72c3def3dcfe669b81caa25b4184af4725306b1258b54c9d1c5"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-33/source-evidence.json","sha256":"2c7221939d34866532f738452de6f3ef93b82b1e2ec43dde9aaad86950d411bf"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-33/canonical-boxed.png","sha256":"2fca5a192544866775d1d3869de3d3149c5660aa73ba70bff826918b74ddfdf6"}
+ }
+}

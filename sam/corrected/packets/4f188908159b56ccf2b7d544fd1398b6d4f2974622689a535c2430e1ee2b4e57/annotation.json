@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33",
+ "whole_picture":{"caption":"Two short glyph constructions with lower curved returns.","view":"The groups sit side by side across two rows.","negative_space":"The paper gap separates their repeated lower shapes."},
+ "objects":[{"oid":"o1","label":"paired groups","part_of":null,"bbox_px":[40,8,174,44],"spans":[]},{"oid":"o2","label":"left group","part_of":"o1","bbox_px":[40,8,90,44],"spans":[]},{"oid":"o3","label":"right group","part_of":"o1","bbox_px":[120,8,174,44],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":4,"col1":8,"text":"r示ミ、"},{"row":1,"col0":6,"col1":9,"text":"{辷ﾘ"}],"description":"The upper short run ends in a curved mark. The lower brace and slant make a separate return.","skill_links":["art-construction.md#L51-L57 — compare the neighboring rows as a construction."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":13,"col1":18,"text":"ィ示t:、"},{"row":1,"col0":13,"col1":16,"text":"{辷ﾂ"}],"description":"A second upper run sits over a brace and slanted return. Its final lower mark differs from the left group.","skill_links":["sparse-line-rules.md#L29-L43 — follow the bend across adjacent rows."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

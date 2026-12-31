@@ -1,0 +1,12 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:16","native_sha256":"561c0f5843e2257a8b512187be26a9eed5b51a073f8f39adff1b5a24d653dee8",
+  "whole_picture":{"caption":"A LUCKIES cigarette pack fills the right side. A cigarette slants across the front and a rounded LUCKY STRIKE label projects to the left.","view":"Frontal package with overlapping diagonal and label.","tone":"The inner emblem uses colon bands between angular marks.","negative_space":"Paper separates the outer label and the package edges.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"cigarette pack","uncertain":false,"bbox_px":[168,40,402,386],"spans":[{"row":1,"col0":15,"col1":29},{"row":3,"col0":16,"col1":47},{"row":18,"col0":24,"col1":31},{"row":20,"col0":17,"col1":43}],"description":"The rectangular border encloses MADE IN U.S.A and the lower ＬＵＣＫＩＥＳ label."},
+    {"oid":"o2","label":"diagonal cigarette","uncertain":false,"bbox_px":[155,98,286,341],"spans":[{"row":5,"col0":26,"col1":33},{"row":14,"col0":18,"col1":22},{"row":17,"col0":14,"col1":18}],"description":"The upper /⌒ヽ and lower （⌒ヽ/ turns cap the diagonal shaft."},
+    {"oid":"o3","label":"projecting brand label","uncertain":false,"bbox_px":[34,80,205,220],"spans":[{"row":6,"col0":3,"col1":22},{"row":7,"col0":3,"col1":20},{"row":9,"col0":0,"col1":23},{"row":11,"col0":0,"col1":24}],"description":"L U C K Y and S T R I K E sit between the curved edges and the toasted line."}
+  ],"passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":5,"col0":26,"col1":33},{"row":14,"col0":18,"col1":22},{"row":17,"col0":14,"col1":18}],"description":"The /⌒ヽ cap and （⌒ヽ/ return bound the diagonal shaft across the pack.","skill_links":["rounded-constructions.md#L37-L42 — compare the shaft ends.","glyphs-materials-tone.md#L74-L81 — compare the slanted edges."]},
+    {"pid":"p2","depicts":["o1","o3"],"spans":[{"row":3,"col0":16,"col1":47},{"row":6,"col0":3,"col1":22},{"row":7,"col0":3,"col1":20},{"row":11,"col0":0,"col1":24}],"description":"The label's spaced letters sit left of the straight MADE IN band. The lower curved return closes beneath the text.","skill_links":["art-construction.md#L66-L76 — separate the projecting label from the pack."]}
+  ],"uncertain":["The projecting label overlaps the cigarette edge."],"review":{"status":"pending_independent_review"}
+}

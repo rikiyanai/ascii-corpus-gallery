@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45"],
+ "semantic_judgment":"PASS for two dense upper glyph groups and repeated lower crossing turns, with small bounded footprints. Fourteen saved queries contain no detections; both original rows remain visible.",
+ "remaining":"No anatomy, scene depth or same-object scale transition is established. The construction-reference citation is not mask approval.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-081/frames/00000.jpg","sha256":"061cb85c13983111885024784d28c106e1a78dcbd5de252f928c3c0a643a441a"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-45/canonical.json","sha256":"e17a9b3f46971da04d6ad6ad9b10bb2c88e7ffaba9fb07a3256c6ccc55d77e9a"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-45/sam-corrections.json","sha256":"a7ed64b30c1ad16434574d823615c063d4aeac79afeb3ad48c7e1c8586d8b19e"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-45/size-labels.json","sha256":"7b65ea3275e6b4b2a4c4c9fb9dc7198e76c48433680bd058241ae5f6f6a16e73"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-45/source-evidence.json","sha256":"e76c439038abe621f085e2d64c6910b7f4863a6bd7657bf213d385c1d3923e67"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-00b8f0194ceb34eb/aa4a08aa-45/canonical-boxed.png","sha256":"a2285c05908154e824731272acb071bc38eb3c5494fc5f6fd5726b8be274b38e"}
+ }
+}

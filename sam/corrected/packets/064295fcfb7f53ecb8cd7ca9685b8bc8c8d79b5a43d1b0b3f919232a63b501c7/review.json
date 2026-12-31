@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331","aahub-mlt:69968608fb4cad099717e9c2df9a6583:2","aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110","aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61"],
+ "semantic_judgment":"PASS for the exact bound comparison of fish face and eye proposals, text-only source, uncertain text-face groups and supported round. Individual source identities, selected files and query evidence match the reviewed bytes.",
+ "remaining":"The fish is recorded as outside the line-led style target, and profile or study evidence does not approve masks. The compared forms do not establish physical distance or a same-feature scale series.",
+ "images":[
+  {"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-062/source.png","sha256":"8d0fc2865a35f51820099f33761e2a63e2b2d3f21d35f6b7d20a5958e0976ae0"},
+  {"piece_id":"aahub-mlt:69968608fb4cad099717e9c2df9a6583:2","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-063/source.png","sha256":"c0e5a666bfc21997af0fe9a9bc83416dc880055326f2140435c4584d70eb2f9d"},
+  {"piece_id":"aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-064/source.png","sha256":"f53f338af852d0005d89592fc45b72d3128e7e229d71baee1a74a978e83a10e1"},
+  {"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-065/source.png","sha256":"48b3decd11ddf2ed4f4c2e173c09c5045324f729506a8b1cf674860fc6d9e8e0"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/COMPARISON-revision02.md","sha256":"86169615b466e1b8d8e5e5d029caae2c0184c15ebd0d2d487af95e9e09a296e9"}}
+}

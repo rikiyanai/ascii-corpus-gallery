@@ -11671,6 +11671,562 @@
           ]
         }
       ]
+    },
+    {
+      "id": "26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:16"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative diagonal cigarette, pack and projecting label passages. Both saved query sets contain 14 and 9 empty results, while the drawn forms remain visible.",
+      "remaining": "The projecting label overlaps the cigarette edge. The cloud-scan study candidate is not a human decision or approval; the selected passages sample the drawing.",
+      "links": {
+        "review": "packets/26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae/review.json",
+        "annotation": "packets/26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae/annotation.json",
+        "corrections": "packets/26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae/corrections.json",
+        "evidence": "packets/26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae/evidence.json",
+        "view": "packets/26a7aeffde05d827c59f75a63116d3cf91a7ad6be1857e8a6f548739ca0e07ae/view.png"
+      },
+      "source_commit": "a02091601e4cbb14e1180e44f62187396c0be07a",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "c4e7d3194a2f22d9314f8f4623ce02ceb793f2eae6a6d55adb9d590fce51a399",
+        "corrections": "785cc182b8734d75b6982cc76011cfc0952bfc4f4ac3293d7865501bf38fadbd",
+        "evidence": "13a61a4885754f930e8107a00bcc00c8e672f67305e56122c03e7b6c36033ad8",
+        "view": "b35630816464667bc73475fa838b557d5ab888bba84df16739473c1b28f986a3"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:16",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/小道具/娯楽系/煙草",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/dd3bb4a347833e2d327dd3bf4938aa81.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "064295fcfb7f53ecb8cd7ca9685b8bc8c8d79b5a43d1b0b3f919232a63b501c7",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331",
+        "aahub-mlt:69968608fb4cad099717e9c2df9a6583:2",
+        "aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110",
+        "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the exact bound comparison of fish face and eye proposals, text-only source, uncertain text-face groups and supported round. Individual source identities, selected files and query evidence match the reviewed bytes.",
+      "remaining": "The fish is recorded as outside the line-led style target, and profile or study evidence does not approve masks. The compared forms do not establish physical distance or a same-feature scale series.",
+      "links": {
+        "review": "packets/064295fcfb7f53ecb8cd7ca9685b8bc8c8d79b5a43d1b0b3f919232a63b501c7/review.json",
+        "group_report": "packets/064295fcfb7f53ecb8cd7ca9685b8bc8c8d79b5a43d1b0b3f919232a63b501c7/group_report.md"
+      },
+      "source_commit": "57b1b702c039873dd1e1e1d08a1f00e16a1dfc26",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "86169615b466e1b8d8e5e5d029caae2c0184c15ebd0d2d487af95e9e09a296e9"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331",
+          "label": "aa[331]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/97bd69d04103c26dd5ea2d4fa509b5cd.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.06395348906517029,
+                    0.16470588743686676,
+                    0.6104651093482971,
+                    0.7735294103622437
+                  ],
+                  "score": 0.23353295028209686,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-062/source.png",
+              "overlay": "batch04/queue-062/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-062/q03-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.29651162028312683,
+                    0.3441176414489746,
+                    0.025193799287080765,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8518518805503845,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5,
+                    0.3441176414489746,
+                    0.025193799287080765,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8518518805503845,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-062/source.png",
+              "overlay": "batch04/queue-062/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-062/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:69968608fb4cad099717e9c2df9a6583:2",
+          "label": "AA004 by_class text 2ch 2ch/元ネタ有り/ゆっくり/風神録/ゆっくり：鍵山雛",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0d8086eb4083a1b634d8d7a95c925436.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110",
+          "label": "AA004 by_class tone_dominant 2ch 2ch/ショボーン派生/審議中",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/bc74736ab681a3a7a0883fe03dc98eb1.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5079681277275085,
+                    0.7370689511299133,
+                    0.08366534113883972,
+                    0.05603448301553726
+                  ],
+                  "score": 0.2908587157726288,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.587649405002594,
+                    0.37068966031074524,
+                    0.05179283022880554,
+                    0.03448275849223137
+                  ],
+                  "score": 0.20496894419193268,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.18924303352832794,
+                    0.5215517282485962,
+                    0.05378486216068268,
+                    0.03879310190677643
+                  ],
+                  "score": 0.20496894419193268,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-064/source.png",
+              "overlay": "batch04/queue-064/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-064/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61",
+          "label": "profile position 36",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5230698ccb4719db4bf2b70bf44dff60.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.25671643018722534,
+                    0.6771844625473022,
+                    0.05074626952409744,
+                    0.08009708672761917
+                  ],
+                  "score": 0.19623233377933502,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-065/source.png",
+              "overlay": "batch04/queue-065/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-065/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb93c7cf93115abd9c059350a5da16a256dd270e07c0f78c9d1a1cd44ba4a120",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:239",
+        "aahub-mlt:924e989c8b76bdd799482f2df2cba191:186",
+        "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:13",
+        "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:16"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the exact bound comparison of face queries across the text-border effect, figure with grid, and two package drawings. The revised report correctly counts sixteen nonempty circle masks in source 186 and separates visible forms from silent results.",
+      "remaining": "The four citations are heuristic candidates, not mask approvals. Their separate footprints do not establish a same-feature scale transition or scene distance.",
+      "links": {
+        "review": "packets/bb93c7cf93115abd9c059350a5da16a256dd270e07c0f78c9d1a1cd44ba4a120/review.json",
+        "group_report": "packets/bb93c7cf93115abd9c059350a5da16a256dd270e07c0f78c9d1a1cd44ba4a120/group_report.md"
+      },
+      "source_commit": "f0fab94517f762c8a13cabca367cf92f041e2174",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "e7b75b78fee3a345e6dbd06da5cdbd85640f0b4e200df535d2e0e7f0408dc29b"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:239",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/エフェクト/エフェクト",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/8a76bbc0b55baa7024b3fc1d8cd5b6de.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:924e989c8b76bdd799482f2df2cba191:186",
+          "label": "AA004 by_class dense_filled 2ch 2ch/ショボーン派生/ショボーン",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/6eef2bd7f65585656ea45a4f181c1dbe.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.08780487626791,
+                    0.5153061151504517,
+                    0.1170731708407402,
+                    0.16326530277729034
+                  ],
+                  "score": 0.3062330484390259,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-072/source.png",
+              "overlay": "batch04/queue-072/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-072/q03-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.2536585330963135,
+                    0.7806122303009033,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.24634146690368652,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5585365891456604,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2512195110321045,
+                    0.6887754797935486,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3243902325630188,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 4,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.40243902802467346,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7770034670829773,
+                  "model_id": 5,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2487804889678955,
+                    0.5969387888908386,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 6,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5975610017776489,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 7,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.714634120464325,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 8,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.48048779368400574,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 9,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6756097674369812,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 10,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6365853548049927,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 11,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6829268336296082,
+                    0.7806122303009033,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7730495929718018,
+                  "model_id": 12,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.4414634108543396,
+                    0.13775509595870972,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7697842121124268,
+                  "model_id": 13,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.29024389386177063,
+                    0.6887754797935486,
+                    0.03414634242653847,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7697842121124268,
+                  "model_id": 14,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.2926829159259796,
+                    0.7806122303009033,
+                    0.031707316637039185,
+                    0.06632652878761292
+                  ],
+                  "score": 0.7697842121124268,
+                  "model_id": 15,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-072/source.png",
+              "overlay": "batch04/queue-072/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-072/q12-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:13",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/小道具/娯楽系/煙草",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/bffb16649725f771b7ae8cc476c1bb53.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:a3d73b4915c673e26474c9d3013d00b3:16",
+          "label": "AA004 cloud_scan.top cloud-lobe scan  汎用AA/小道具/娯楽系/煙草",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/dd3bb4a347833e2d327dd3bf4938aa81.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:29"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two small paired glyph groups across two rows and bounded footprint observations. Fourteen saved queries return no detections; both groups are visible in the source.",
+      "remaining": "No anatomy, scene depth or same-object scale transition is established. The construction-reference citation is not model-mask approval, and silence does not establish absence.",
+      "links": {
+        "review": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/review.json",
+        "annotation": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/annotation.json",
+        "corrections": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/corrections.json",
+        "size_labels": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/size_labels.json",
+        "evidence": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/evidence.json",
+        "view": "packets/18304e88fc2bf1e1ea89b78f98c0bad2963a5b5b484b09cd70f3ac092a212544/view.png"
+      },
+      "source_commit": "5ab7910e75a82dee9ad5215980eeb91d62baf863",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "33d5a13b5b88ae8aa5c021558e97cf70751c53f387e9be5442cd25446a2bf662",
+        "corrections": "cc319517ff547e0dfd84279113578b9e96a45e470558b9d07152c44134ee6cb7",
+        "size_labels": "252078c3cca66d086573c8ee9add2ebb73942e66203645ea870a49915d48e213",
+        "evidence": "b22d61012f4a4fa12cd3a740dad61a6990cc0ae018becfee27c15a4210def225",
+        "view": "cd2aa09c90ea37362479bef953718fd22ecc9f887fe092aab0cab5ee2fe551a7"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:29",
+          "label": "aa[29]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/b52714690d00405d64b0de19a2b8600d.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two short paired glyph constructions and their distinct lower returns. The two original rows and 14 saved zero-detection queries match the bounded annotation.",
+      "remaining": "The groups do not establish anatomy, scene depth or a same-object scale transition. A construction citation is not model-mask approval.",
+      "links": {
+        "review": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/review.json",
+        "annotation": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/annotation.json",
+        "corrections": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/corrections.json",
+        "size_labels": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/size_labels.json",
+        "evidence": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/evidence.json",
+        "view": "packets/4f188908159b56ccf2b7d544fd1398b6d4f2974622689a535c2430e1ee2b4e57/view.png"
+      },
+      "source_commit": "5b879607da0a11b806f4f7528ad13a04f95b5395",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "346ca58416d02ce7216ceb00e843f7eb065abb1317ff65a6dd32966a822b11bc",
+        "corrections": "da112122dae43f7bbf464b901090c3d5fe634269f8b9d0b515a831d9015cf077",
+        "size_labels": "319d755af133a72c3def3dcfe669b81caa25b4184af4725306b1258b54c9d1c5",
+        "evidence": "2c7221939d34866532f738452de6f3ef93b82b1e2ec43dde9aaad86950d411bf",
+        "view": "2fca5a192544866775d1d3869de3d3149c5660aa73ba70bff826918b74ddfdf6"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:33",
+          "label": "aa[33]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/c46911a8babe48889f9cfd38c7e0f1f0.png",
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for two dense upper glyph groups and repeated lower crossing turns, with small bounded footprints. Fourteen saved queries contain no detections; both original rows remain visible.",
+      "remaining": "No anatomy, scene depth or same-object scale transition is established. The construction-reference citation is not mask approval.",
+      "links": {
+        "review": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/review.json",
+        "annotation": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/annotation.json",
+        "corrections": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/corrections.json",
+        "size_labels": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/size_labels.json",
+        "evidence": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/evidence.json",
+        "view": "packets/977568f53e310a59115f3e32da01ce15537a99ded3fba66eebf5d74a6bd5fcb6/view.png"
+      },
+      "source_commit": "abb6b52220cee7d4df25d570fb54f9c93207b2f9",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "e17a9b3f46971da04d6ad6ad9b10bb2c88e7ffaba9fb07a3256c6ccc55d77e9a",
+        "corrections": "a7ed64b30c1ad16434574d823615c063d4aeac79afeb3ad48c7e1c8586d8b19e",
+        "size_labels": "7b65ea3275e6b4b2a4c4c9fb9dc7198e76c48433680bd058241ae5f6f6a16e73",
+        "evidence": "e76c439038abe621f085e2d64c6910b7f4863a6bd7657bf213d385c1d3923e67",
+        "view": "a2285c05908154e824731272acb071bc38eb3c5494fc5f6fd5726b8be274b38e"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:45",
+          "label": "aa[45]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5fd9cd24f5865fb37e41fd99eb073d6b.png",
+          "results": []
+        }
+      ]
     }
   ]
 }
