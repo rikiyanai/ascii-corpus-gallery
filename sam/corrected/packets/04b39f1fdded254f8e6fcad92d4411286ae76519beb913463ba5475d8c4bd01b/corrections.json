@@ -1,0 +1,5 @@
+{
+  "piece_id":"aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-064",
+  "queries":[{"query":"q03","prompt":"face","metadata_sha256":"348996b22c42a78c94310e35676eea8ba9142c7b8a3ecc8e981ee418c193dc6b","npz_sha256":"a6a7f10b960814e8875fd2124c8c7fc453a9a2c12a85d00128d0f5c1a71f616f","instances":[{"id":0,"disposition":"uncertain","context":["o2","p1"],"note":"The lower ω group resembles a text face without a head boundary."},{"id":1,"disposition":"uncertain","context":["o3","p1"],"note":"The upper group has paired dots around ω."},{"id":2,"disposition":"uncertain","context":["o4","p1"],"note":"The image-left group repeats the dot and ω marks."}]}],
+  "empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q12","q13"],"review_status":"pending_independent_review"
+}

@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:69968608fb4cad099717e9c2df9a6583:2"],
+ "semantic_judgment":"PASS for the heading and seven-line prose entry. The entry discusses a figure in words but contains no drawn figure; the two saved query sets contain 14 and 8 empty results respectively.",
+ "remaining":"Query silence alone does not prove absence. The reference-index study candidate is not an operator decision, and the described character drawing is not present in this entry.",
+ "images":[{"piece_id":"aahub-mlt:69968608fb4cad099717e9c2df9a6583:2","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch363/queue-35808/source.png","sha256":"c0e5a666bfc21997af0fe9a9bc83416dc880055326f2140435c4584d70eb2f9d"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/69968608-2/annotation.json","sha256":"805828d8d7f7fdb23148af56656d113fffb7f818c2ff72bbf972868f15d28aad"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/69968608-2/sam-corrections.json","sha256":"0462ca417fd018ee39455cd6de68705c0694a6bb159729404a39dddf5cecd1e3"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/69968608-2/boxed.png","sha256":"4be2cfeadd796e7426ffd7d3321d0266be7fc06f6a10d2a883cb4128fdbb6d99"}
+ }
+}

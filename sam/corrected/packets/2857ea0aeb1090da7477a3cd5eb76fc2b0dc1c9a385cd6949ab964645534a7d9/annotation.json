@@ -1,0 +1,15 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331","native_sha256":"65cca2d48bc0b7aa2c71228b19b57e88ebe232c00ada00f55b70848f7d56e6b0",
+  "whole_picture":{"caption":"A round puffer fish fills the area below a Japanese caption. Two dark eyes sit above a narrow projecting mouth. Dotted body fields turn down into small fins and a trailing lower outline.","view":"The fish faces toward the viewer, with its body extending down and right.","tone":"Colon and dot bands fill the body within the outer turns.","negative_space":"Paper separates the caption, eye marks and projecting mouth from the body field.","lod":"One still; no scale series."},
+  "objects":[
+    {"oid":"o1","label":"puffer fish","uncertain":false,"bbox_px":[17,48,362,329],"spans":[{"row":2,"col0":12,"col1":19},{"row":5,"col0":5,"col1":57},{"row":7,"col0":3,"col1":57},{"row":11,"col0":3,"col1":54},{"row":17,"col0":9,"col1":55}],"description":"The rounded upper body turns into the lower slants and a long dotted field."},
+    {"oid":"o2","label":"paired dark eyes","uncertain":false,"bbox_px":[153,117,272,131],"size":{"width_px":119,"height_px":14,"image_fraction":0.0095,"interpretation":"Combined eye bounds in the 516 by 341 image."},"spans":[{"row":6,"col0":29,"col1":30},{"row":6,"col0":49,"col1":50}],"description":"Two separate ● marks sit across the upper body."},
+    {"oid":"o3","label":"projecting mouth","uncertain":true,"bbox_px":[173,140,277,197],"spans":[{"row":7,"col0":35,"col1":50},{"row":8,"col0":34,"col1":50}],"description":"Opposed slants and a short horizontal run project from the face field."},
+    {"oid":"o4","label":"caption","uncertain":false,"bbox_px":[8,8,510,25],"spans":[{"row":0,"col0":0,"col1":39}],"description":"The Japanese caption sits above the fish."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2","o3"],"spans":[{"row":6,"col0":29,"col1":30},{"row":6,"col0":49,"col1":50},{"row":7,"col0":35,"col1":50},{"row":8,"col0":34,"col1":50}],"description":"The two ● marks sit above the opposed ＞─‐＜ turns. The mouth projects between the dotted fields, with paper around the short run.","skill_links":["glyphs-materials-tone.md#L59-L65 — compare the eye marks and neighboring turns.","portrait-reference-approvals.md#L51-L57 — facial marks require surrounding form; these belong to a fish."]},
+    {"pid":"p2","depicts":["o1","o4"],"spans":[{"row":0,"col0":0,"col1":39},{"row":5,"col0":5,"col1":57},{"row":11,"col0":3,"col1":54},{"row":17,"col0":9,"col1":55}],"description":"The caption remains separate. Colon bands thin at the round edge and continue down the body beside the short slants.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare the bounded colon fields.","art-construction.md#L66-L76 — keep caption and body separate."]}
+  ],
+  "source_evidence":"Reconciliation line 4603 records the operator's limitation that the tonal fish is outside the line-led style target. It supplies no approval of these masks.","uncertain":["The mask covers much of the fish, so its face boundary is incomplete."],"review":{"status":"pending_independent_review"}
+}

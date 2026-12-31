@@ -1,0 +1,10 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:69968608fb4cad099717e9c2df9a6583:2","native_sha256":"8e8aebe23101bed338dccfc656456fb20028ac2c05807b630b772a91805053c4",
+  "whole_picture":{"caption":"A Japanese heading and seven lines of prose describe a character and the origin of a text drawing. There is no figure drawn in this entry.","view":"Left-aligned text on a flat field.","tone":"Uniform dark characters on paper.","negative_space":"A blank row separates the heading from the paragraph.","lod":"One text image; no scale series."},
+  "objects":[
+    {"oid":"o1","label":"heading","uncertain":false,"bbox_px":[8,8,542,25],"spans":[{"row":0,"col0":0,"col1":36}],"description":"The square marker and title precede the bracketed reading."},
+    {"oid":"o2","label":"prose paragraph","uncertain":false,"bbox_px":[8,45,687,164],"spans":[{"row":2,"col0":0,"col1":22},{"row":3,"col0":0,"col1":50},{"row":5,"col0":0,"col1":53},{"row":8,"col0":0,"col1":24}],"description":"The lines describe a human-shaped frame and eyes in words. They do not depict those features."}
+  ],
+  "passages":[{"pid":"p1","depicts":["o1","o2"],"spans":[{"row":0,"col0":0,"col1":36},{"row":2,"col0":0,"col1":22},{"row":5,"col0":0,"col1":53},{"row":8,"col0":0,"col1":24}],"description":"The ■ heading and bracketed reading stand above the paragraph. Row 1 is blank. The prose mentions 人型 and 目 while maintaining ordinary text spacing.","skill_links":["art-construction.md#L66-L76 — the blank row separates the heading from the text block.","glyphs-materials-tone.md#L59-L65 — compare adjacent rows of marks and paper."]}],
+  "source_evidence":"Reconciliation line 5215 identifies a reference-index study candidate. It supplies no operator decision or region labels. The prose's descriptions do not establish a drawn body.","uncertain":["The text discusses a character drawing, but that drawing is absent from this entry."],"review":{"status":"pending_independent_review"}
+}

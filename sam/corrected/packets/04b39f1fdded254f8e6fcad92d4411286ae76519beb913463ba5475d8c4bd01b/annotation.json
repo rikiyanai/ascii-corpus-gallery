@@ -1,0 +1,15 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110","native_sha256":"ce7743c17552499f6f3cfbf0e918111d913ad342cadda793e4e1779a5e2d7756",
+  "whole_picture":{"caption":"A Japanese heading sits above scattered horizontal bands of dots and colons. Small ω-shaped text groups interrupt the bands at different positions.","view":"Flat field with separated text clusters.","tone":"Fine dots and colons form intermittent horizontal strips.","negative_space":"Wide gaps separate the strips and leave the small groups exposed.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"dotted and colon bands","uncertain":false,"bbox_px":[8,32,493,224],"spans":[{"row":1,"col0":2,"col1":65},{"row":3,"col0":7,"col1":82},{"row":8,"col0":0,"col1":90}],"description":"Long broken rows of punctuation form the surrounding field."},
+    {"oid":"o2","label":"lower face-like text group","uncertain":true,"bbox_px":[255,171,298,185],"spans":[{"row":9,"col0":79,"col1":84}],"description":"A small ω group and adjacent dots suggest a text face."},
+    {"oid":"o3","label":"upper face-like text group","uncertain":true,"bbox_px":[295,86,322,95],"spans":[{"row":4,"col0":52,"col1":58}],"description":"A short ・ω・｀ group sits between bands."},
+    {"oid":"o4","label":"image-left face-like text group","uncertain":true,"bbox_px":[95,121,123,131],"spans":[{"row":6,"col0":18,"col1":24}],"description":"An ω and adjacent marks form a second short group on the left."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2","o3","o4"],"spans":[{"row":9,"col0":79,"col1":84},{"row":4,"col0":52,"col1":58},{"row":6,"col0":18,"col1":24}],"description":"The ω marks sit among small dots and a rising accent. Each group is a text expression with no surrounding head contour.","skill_links":["glyphs-materials-tone.md#L59-L65 — compare the local marks with adjacent rows.","art-construction.md#L66-L76 — retain the paper gaps between the groups."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":1,"col0":2,"col1":65},{"row":3,"col0":7,"col1":82},{"row":8,"col0":0,"col1":90}],"description":"The dotted strips change to colons and stop before open intervals.","skill_links":["glyphs-materials-tone.md#L189-L207 — distinguish bounded punctuation fields from the open paper."]}
+  ],
+  "source_evidence":"Reconciliation line 5681 identifies a reference-index study candidate. It supplies no operator decision or approval of these face-like marks.","uncertain":["The small text groups suggest expressions. Their identities are unresolved."],"review":{"status":"pending_independent_review"}
+}

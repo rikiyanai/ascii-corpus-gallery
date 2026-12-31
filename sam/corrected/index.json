@@ -10530,6 +10530,194 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "04b39f1fdded254f8e6fcad92d4411286ae76519beb913463ba5475d8c4bd01b",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative dotted bands and three small face-like text groups. The three decoded face masks cover separate ω groups; their expression and identity remain uncertain without a head contour.",
+      "remaining": "The selected groups are representative; other similar marks remain. A reference-index study candidate is not an operator decision or mask approval.",
+      "links": {
+        "review": "packets/04b39f1fdded254f8e6fcad92d4411286ae76519beb913463ba5475d8c4bd01b/review.json",
+        "annotation": "packets/04b39f1fdded254f8e6fcad92d4411286ae76519beb913463ba5475d8c4bd01b/annotation.json",
+        "corrections": "packets/04b39f1fdded254f8e6fcad92d4411286ae76519beb913463ba5475d8c4bd01b/corrections.json",
+        "view": "packets/04b39f1fdded254f8e6fcad92d4411286ae76519beb913463ba5475d8c4bd01b/view.png"
+      },
+      "source_commit": "b667d214d7b380d9b9fe707ac91dfb400dc859a9",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "5664f29ec2bc94729774882e4c89ebee157ea7efd934b916e99eeda3f20e5bc0",
+        "corrections": "139e5665a4820fd6e46c7e39a031f79646066ade66db11ef31dc75a31a33363d",
+        "view": "99ec47f019040da1d260846d4074a84c4ba2b0bef2eac32174798c1a9edaf788"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:7df345966f4e9e39ee2d830a113a8f1e:110",
+          "label": "AA004 by_class tone_dominant 2ch 2ch/ショボーン派生/審議中",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/bc74736ab681a3a7a0883fe03dc98eb1.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.5079681277275085,
+                    0.7370689511299133,
+                    0.08366534113883972,
+                    0.05603448301553726
+                  ],
+                  "score": 0.2908587157726288,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.587649405002594,
+                    0.37068966031074524,
+                    0.05179283022880554,
+                    0.03448275849223137
+                  ],
+                  "score": 0.20496894419193268,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.18924303352832794,
+                    0.5215517282485962,
+                    0.05378486216068268,
+                    0.03879310190677643
+                  ],
+                  "score": 0.20496894419193268,
+                  "model_id": 2,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-064/source.png",
+              "overlay": "batch04/queue-064/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-064/q03-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2857ea0aeb1090da7477a3cd5eb76fc2b0dc1c9a385cd6949ab964645534a7d9",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative puffer fish eye, projecting mouth and tonal body passages. The two circle proposals cover distinct dark eye marks; the broad face proposal includes much of the fish and does not isolate a face boundary.",
+      "remaining": "The tonal fish is recorded as outside the line-led style target, with round and join placements usable only as placement evidence; that recorded limitation does not approve the masks. No scale sequence is established.",
+      "links": {
+        "review": "packets/2857ea0aeb1090da7477a3cd5eb76fc2b0dc1c9a385cd6949ab964645534a7d9/review.json",
+        "annotation": "packets/2857ea0aeb1090da7477a3cd5eb76fc2b0dc1c9a385cd6949ab964645534a7d9/annotation.json",
+        "corrections": "packets/2857ea0aeb1090da7477a3cd5eb76fc2b0dc1c9a385cd6949ab964645534a7d9/corrections.json",
+        "view": "packets/2857ea0aeb1090da7477a3cd5eb76fc2b0dc1c9a385cd6949ab964645534a7d9/view.png"
+      },
+      "source_commit": "3f4fd96d66497847aaef0d76628d6af73e136100",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "12c1be09a652833892ec80f85bb761b4cc35ff920e041d0c41b6035e51c6ff80",
+        "corrections": "5a0815f439d0c25d5a28103e8fc06ec424678f0a6cb4d407f2010ff23150e5db",
+        "view": "ad8cab227a74d92f369aea84788004c339870a5ff7ba6602fc614d8fe3e54613"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331",
+          "label": "aa[331]",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/97bd69d04103c26dd5ea2d4fa509b5cd.png",
+          "results": [
+            {
+              "prompt": "face",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.06395348906517029,
+                    0.16470588743686676,
+                    0.6104651093482971,
+                    0.7735294103622437
+                  ],
+                  "score": 0.23353295028209686,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-062/source.png",
+              "overlay": "batch04/queue-062/q03-t0.15-overlay.png",
+              "metadata": "batch04/queue-062/q03-t0.15.json"
+            },
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.29651162028312683,
+                    0.3441176414489746,
+                    0.025193799287080765,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8518518805503845,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5,
+                    0.3441176414489746,
+                    0.025193799287080765,
+                    0.038235295563936234
+                  ],
+                  "score": 0.8518518805503845,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-062/source.png",
+              "overlay": "batch04/queue-062/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-062/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e19573ac27b7b912c625c300d625314ae0cf2f7a3a856637861a2c6eed4852bb",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:69968608fb4cad099717e9c2df9a6583:2"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for the heading and seven-line prose entry. The entry discusses a figure in words but contains no drawn figure; the two saved query sets contain 14 and 8 empty results respectively.",
+      "remaining": "Query silence alone does not prove absence. The reference-index study candidate is not an operator decision, and the described character drawing is not present in this entry.",
+      "links": {
+        "review": "packets/e19573ac27b7b912c625c300d625314ae0cf2f7a3a856637861a2c6eed4852bb/review.json",
+        "annotation": "packets/e19573ac27b7b912c625c300d625314ae0cf2f7a3a856637861a2c6eed4852bb/annotation.json",
+        "corrections": "packets/e19573ac27b7b912c625c300d625314ae0cf2f7a3a856637861a2c6eed4852bb/corrections.json",
+        "view": "packets/e19573ac27b7b912c625c300d625314ae0cf2f7a3a856637861a2c6eed4852bb/view.png"
+      },
+      "source_commit": "fdb77c4fd8993a7c9480fb41b94aa2cb1ea06856",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "805828d8d7f7fdb23148af56656d113fffb7f818c2ff72bbf972868f15d28aad",
+        "corrections": "0462ca417fd018ee39455cd6de68705c0694a6bb159729404a39dddf5cecd1e3",
+        "view": "4be2cfeadd796e7426ffd7d3321d0266be7fc06f6a10d2a883cb4128fdbb6d99"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:69968608fb4cad099717e9c2df9a6583:2",
+          "label": "AA004 by_class text 2ch 2ch/元ネタ有り/ゆっくり/風神録/ゆっくり：鍵山雛",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/0d8086eb4083a1b634d8d7a95c925436.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

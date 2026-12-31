@@ -1,0 +1,7 @@
+{
+  "piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331","directory":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-062",
+  "queries":[
+    {"query":"q03","prompt":"face","metadata_sha256":"cd4feb7a68ef53faaef4078db1c72ffbb3fe1fdc9ae519e4fa9adebb4d23c4a6","npz_sha256":"8901ee79db27ef5cb64f9143b661230e6f18e8d0f45240f04bcfabc410c5e668","instances":[{"id":0,"disposition":"uncertain","context":["o1","o2","o3","p1"],"note":"The broad mask includes the fish's eyes and projecting mouth along with much of its body. The face boundary is not isolated."}]},
+    {"query":"q12","prompt":"circle","metadata_sha256":"a0b2959024f5f81b0133ff76d78e182ba882f963db4b75e358bd244c6dc00850","npz_sha256":"9c31400526a24414debc7bbd57985d5f7e80e0331630ad6f72c3294f984a0168","instances":[{"id":0,"disposition":"true_positive","context":["o2","p1"],"note":"The image-left ● is the left dark eye."},{"id":1,"disposition":"true_positive","context":["o2","p1"],"note":"The image-right ● is the separate right dark eye."}]}
+  ],"empty_queries":["q00","q01","q02","q04","q05","q06","q07","q08","q09","q10","q11","q13"],"review_status":"pending_independent_review"
+}

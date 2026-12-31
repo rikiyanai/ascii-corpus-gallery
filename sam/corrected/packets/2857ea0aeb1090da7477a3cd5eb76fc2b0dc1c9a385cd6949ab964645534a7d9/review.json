@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331"],
+ "semantic_judgment":"PASS for representative puffer fish eye, projecting mouth and tonal body passages. The two circle proposals cover distinct dark eye marks; the broad face proposal includes much of the fish and does not isolate a face boundary.",
+ "remaining":"The tonal fish is recorded as outside the line-led style target, with round and join placements usable only as placement evidence; that recorded limitation does not approve the masks. No scale sequence is established.",
+ "images":[{"piece_id":"aahub-mlt:5d531085e8f74f9f5496ff3326f46f38:331","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-062/source.png","sha256":"8d0fc2865a35f51820099f33761e2a63e2b2d3f21d35f6b7d20a5958e0976ae0"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/5d531085-331/annotation.json","sha256":"12c1be09a652833892ec80f85bb761b4cc35ff920e041d0c41b6035e51c6ff80"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/5d531085-331/sam-corrections.json","sha256":"5a0815f439d0c25d5a28103e8fc06ec424678f0a6cb4d407f2010ff23150e5db"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/5d531085-331/boxed.png","sha256":"ad8cab227a74d92f369aea84788004c339870a5ff7ba6602fc614d8fe3e54613"}
+ }
+}
