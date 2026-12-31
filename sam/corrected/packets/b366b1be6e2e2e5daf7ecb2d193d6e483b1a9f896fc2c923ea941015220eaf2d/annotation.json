@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:108",
+ "whole_picture":{"caption":"A broad furry animal head has small eyes and an open muzzle.","view":"The tufts change direction down both sides of the head.","negative_space":"The central face remains mostly open around the eyes and nose."},
+ "objects":[{"oid":"o1","label":"animal head","part_of":null,"bbox_px":[8,8,427,296],"spans":[]},{"oid":"o2","label":"face and surrounding ruff","part_of":"o1","bbox_px":[33,16,426,295],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":9,"col0":11,"col1":17,"text":"ー=fぴゞ´"},{"row":9,"col0":22,"col1":28,"text":"｀fぴゞ=ー"},{"row":14,"col0":20,"col1":26,"text":"＼乂＿_乂／"}],"description":"The opposed short eye runs sit above the broad lower mouth turn. White space separates them from the ruff.","skill_links":["rounded-constructions.md#L48-L49 — the eye and mouth marks have separate roles within the turning fur.","structural-line-selection.md#L41-L50 — the paired eyes and lower mouth carry the face across open paper."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:145",
+ "whole_picture":{"caption":"An animal-like figure bends across the page in long broken outlines.","view":"A broad curved body leads toward narrow diagonal limbs at upper right.","negative_space":"Wide open paper separates the long limb edges."},
+ "objects":[{"oid":"o1","label":"animal-like pose","part_of":null,"bbox_px":[8,8,531,566],"spans":[]},{"oid":"o2","label":"broad body contour","part_of":"o1","bbox_px":[58,190,340,435],"spans":[]},{"oid":"o3","label":"upper right limb contour","part_of":"o1","bbox_px":[370,130,532,326],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":12,"col0":30,"col1":34,"text":"´￣｀ヽ"},{"row":13,"col0":24,"col1":25,"text":"／"},{"row":16,"col0":21,"col1":22,"text":"/"}],"description":"The short upper cap and separated leftward slants suggest the body's broad turn. The intervening space stays open.","skill_links":["rounded-constructions.md#L46-L46 — separated flank turns carry a long envelope.","sparse-line-rules.md#L35-L40 — the slanted fragments change shift across the turn."]},
+ {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":7,"col0":49,"col1":54,"text":"＼r'⌒)"},{"row":9,"col0":44,"col1":58,"text":"ハ____________／"}],"description":"A curved end sits above a long horizontal run that ends in a rising slash.","skill_links":["sparse-line-rules.md#L35-L45 — the straight run and slash meet at a change of direction."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

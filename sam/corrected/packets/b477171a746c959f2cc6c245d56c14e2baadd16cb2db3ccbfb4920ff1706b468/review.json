@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:f452585ab8d54d61a7f6701f85934209:95"],
+ "semantic_judgment":"PASS for sampled tufted head, eye hooks and bounded tone. The q02 and q03 masks provide coarse composite body and face contexts, while four q12 instances distinguish eye marks from tiny unrelated or ambiguous fragments.",
+ "remaining":"Dog-head and body reading is supported by an agent caption and visual context, not an operator region label. Private profile membership does not approve masks; other figure details are not exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:95","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-124/frames/00000.jpg","sha256":"65c833f4d08bd273d68f8ea41ec3cd679d59351e7165ea38b4b648fe64ad464f"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-95/canonical.json","sha256":"b833d478a036cb0d43238a130150acb9482ade90479f19c5e3a9c2dec531214b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-95/sam-corrections.json","sha256":"33cf64b00d31b9d71dfc1314b37e1c17a9c6b45408c0b813513d2c9714b07ef3"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-95/size-labels.json","sha256":"fbf195205058c19f33ad39df0ea19793a7844de3e38e786841b6ad67588c654a"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-95/source-evidence.json","sha256":"eab2f4bfebb674c3871aada0f7ff61d2e58e127f4cef74a125cfb63689d9622e"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-95/canonical-boxed.png","sha256":"d090fc437c0b5753153d7a7cd8e545dff473d7f2fa2f1f322a01f9e41eec7dc5"}
+ }
+}

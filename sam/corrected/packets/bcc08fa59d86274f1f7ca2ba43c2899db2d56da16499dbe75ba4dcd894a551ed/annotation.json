@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1",
+ "piece_id":"aahub-mlt:f3983b8012cde80d6c7219f390569b84:315",
+ "whole_picture":{"caption":"A round cartoon figure has two dark eyes and a short smile.","view":"Short broken edge marks lead around the broad body to little feet.","negative_space":"The large body interior stays white around the small facial marks."},
+ "objects":[{"oid":"o1","label":"round cartoon figure","part_of":null,"bbox_px":[8,8,413,368],"spans":[]},{"oid":"o2","label":"eyes and smile","part_of":"o1","bbox_px":[150,75,245,134],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":4,"col0":18,"col1":24,"text":"●　　　　●"},{"row":6,"col0":20,"col1":29,"text":"｀ ‐---‐ ´"}],"description":"The two dark marks sit apart on the same row. The short low dash run and its end marks suggest a smile, with paper between eyes and mouth.","skill_links":["structural-line-selection.md#L41-L50 — the separated eye marks and low smile carry identity within an otherwise open field.","rounded-constructions.md#L46-L49 — the large broken envelope and tiny interior features have different jobs."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

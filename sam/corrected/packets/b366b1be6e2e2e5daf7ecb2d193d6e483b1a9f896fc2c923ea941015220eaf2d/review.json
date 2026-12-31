@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:f452585ab8d54d61a7f6701f85934209:108"],
+ "semantic_judgment":"PASS for sampled paired eye runs and lower mouth turn inside the animal head. The q02 selection is an animal head rather than a visible person; q03 is a useful coarse face selection. Other saved queries contain no detections.",
+ "remaining":"Profile membership and agent captions supply no operator region or mask approval. The ruff is not exhaustively annotated; scene depth and same-object scale transition remain undetermined.",
+ "images":[{"piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:108","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-125/frames/00000.jpg","sha256":"9b89c15bbe7028462adc601c4fb25e6639628defd9c95beb40ff907b64e87062"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-108/canonical.json","sha256":"0fbb31bbd8036f34d56b654c02f8804f18dac45d78fd5d9c8d0015a22c9e5099"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-108/sam-corrections.json","sha256":"c3d464d7018d3a2d989d035c0db9c7545e7511351c2e989932cc6d5bc6fc287a"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-108/size-labels.json","sha256":"0b683391fa92054a3f81663b46ed8ce2b2924453dc1e93a8a1fd537830b76250"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-108/source-evidence.json","sha256":"16b6bd84e3d597cfe8fc8f408b9a7e9ba1dbccde38873de4e190e2626a93e886"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-108/canonical-boxed.png","sha256":"f0173291402e31ded795ef2c24abbcb6f6b419d34dcdc8e5cd83c15b7eb5e0d2"}
+ }
+}

@@ -1,0 +1,4 @@
+{"piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:108","queue":"batch05/queue-125","status":"pending_independent_review","queries":[
+ {"q":"q02","prompt":"person","npz_sha256":"305a8235db127fd805337f25430a6e548d0d543ee7cd494435225580df44df77","metadata_sha256":"402d1251b6a077782c61eefae81e7587831d913c1a958424fcc6577689476f4b","instances":[{"ids":[0],"status":"false","read":"The broad selected field is a tufted animal head, with no person body visible."}]},
+ {"q":"q03","prompt":"face","npz_sha256":"c8a8f28ac94334f14fccc164a8af94b201b66eb74881028c81e27169dea47298","metadata_sha256":"2eac11c630a6d2996d2c87b3ad210934557749a6e7d30434ee89b2429bef123f","instances":[{"ids":[0],"status":"valid","read":"The selected animal face contains paired eye runs and a lower open mouth."}]}],
+ "other_queries":"The other 12 saved queries returned no masks. This does not establish absence."}

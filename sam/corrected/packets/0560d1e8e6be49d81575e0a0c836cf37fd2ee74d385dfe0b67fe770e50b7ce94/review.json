@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:f452585ab8d54d61a7f6701f85934209:145"],
+ "semantic_judgment":"PASS for sampled broad body contour and upper diagonal limb-like contour. Individual q00–q04 Boolean instances were checked against the source, including the empty q03 id2; human hand, finger, person and arm identities remain rejected or uncertain as described.",
+ "remaining":"Animal pose is an agent interpretation; exact limb anatomy and facial details remain uncertain. Profile membership is not operator region or mask approval, and the drawing is not exhaustively annotated.",
+ "images":[{"piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:145","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch05/queue-126/frames/00000.jpg","sha256":"1c808cfea9774ea25675904678c210691b924dbfdd46fafac8d3fc44ef64a071"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-145/canonical.json","sha256":"632b8bc3585f6ef046320d4e6e05f163b202c8df31e8662224e8ce31750074f2"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-145/sam-corrections.json","sha256":"936444c0debf2c966c4e87f7f9ca4dabee9dbd54d0a04c0c79c748a5c0570dfd"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-145/size-labels.json","sha256":"17c2d760c7ec120275d2d32909487e27f5cd945d404a02c2b9da1327fd490afb"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-145/source-evidence.json","sha256":"4b894a3bb58a108825d12c0068ce9ebd59c5883f0cc37f3717f6f4ba6e7cef93"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-16859958129e5517/f452585a-145/canonical-boxed.png","sha256":"6307c8d3c60c04069b8415f92e6b3f463f952f676064f24fc16b3d921e05bffb"}
+ }
+}

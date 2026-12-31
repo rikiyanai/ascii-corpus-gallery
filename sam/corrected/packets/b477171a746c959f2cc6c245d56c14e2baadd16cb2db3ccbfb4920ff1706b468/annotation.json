@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:f452585ab8d54d61a7f6701f85934209:95",
+ "whole_picture":{"caption":"A dog-headed figure stands above two floor bands beneath speed marks and lettering.","view":"The broad tufted head meets a bow and a long outlined body.","negative_space":"The body is largely open paper beneath the dotted head."},
+ "objects":[{"oid":"o1","label":"composite figure","part_of":null,"bbox_px":[8,64,394,550],"spans":[]},{"oid":"o2","label":"tufted head","part_of":"o1","bbox_px":[48,63,312,365],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":5,"col0":4,"col1":6,"text":",ﾐ"},{"row":5,"col0":7,"col1":20,"text":": : : : : : :"},{"row":11,"col0":46,"col1":50,"text":"γ oヽ"},{"row":12,"col0":24,"col1":28,"text":"γ oヽ"},{"row":12,"col0":33,"col1":37,"text":"ゝ .ノ"},{"row":13,"col0":25,"col1":29,"text":"乂 .ノ"}],"description":"The repeated colons stop at the tufted edge. Two small hooked eye groups contain a round mark with paper around it.","skill_links":["rounded-constructions.md#L48-L49 — the eye marks sit inside hooks while the head edge turns through fur marks.","glyphs-materials-tone.md#L30-L50 — the colon field is bounded by the head edge."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
