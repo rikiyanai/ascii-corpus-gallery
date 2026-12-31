@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:433"],
+ "semantic_judgment":"PASS for paired upper glyph groups, repeated lower curved turns and separated low accents. The revised passage omits the previously unselected apostrophe claim; both saved query sets are silent.",
+ "remaining":"No physical subject or scale sequence is established. The construction-reference selection does not approve masks.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:433","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-097/source.png","sha256":"f44ca2c1415545eca7dbcfc8fdf6f7e6d991f90063932fcd5f74bb9e3f1b1b75"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-433/revision03/annotation.json","sha256":"eb3247b8db676360748659e42e768d81a005f7455dfcb805bad53026aa17ee9b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-433/sam-corrections.json","sha256":"88e4c90dc17da334bef01351ec6dd69b190522d2023fa5268000083cd2512c17"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-433/revision03/source-evidence.json","sha256":"f7594d83bbc62cf3d997009f303d67ed81ad57f2565f501f23435fbad90c0e09"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-433/revision03/boxed-full.png","sha256":"8bc15cfc4dd74a1651a81db6e8676054aff444f3a1d231ecc297ba9f755bfaad"}
+ }
+}

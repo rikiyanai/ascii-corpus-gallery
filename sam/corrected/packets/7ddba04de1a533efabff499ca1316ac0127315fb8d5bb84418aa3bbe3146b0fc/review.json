@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"group", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:323","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:324","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:325","aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326"],
+ "semantic_judgment":"PASS for the exact bound comparison of short glyph runs, including the mostly-background 324 face mask and one-pixel 325 circle proposal. All listed source, selection, model-plan and positive-query hashes match.",
+ "remaining":"No physical body, scene depth or same-feature scale transition is established. Construction-reference selections do not approve model masks.",
+ "images":[
+  {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:323","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-090/source.png","sha256":"5e5f1976621d02c9d84d6a430e67cfc38ad4066c3814b395d45a6a9023485609"},
+  {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:324","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-091/source.png","sha256":"3b3ee2a07d5558403cf69c89c2b30ff06a6f6e3012379a5e1224a96d7a2928dd"},
+  {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:325","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-092/source.png","sha256":"156d04f7391a316e3d1ec58d97bddedbcc3153ed0014e7ea951bba8e761e01ce"},
+  {"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:326","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-093/source.png","sha256":"5ca2cc08934fd25fca5283c4c9d9e359e39deb019d1774034601cfc9568cabe9"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-a7dc0cd0d415aa89/COMPARISON-revision02.md","sha256":"857470bf7bfe7c1aa3d28a6b4c412c464bd97e7b5200eaf89e2fc575f934187a"}}
+}

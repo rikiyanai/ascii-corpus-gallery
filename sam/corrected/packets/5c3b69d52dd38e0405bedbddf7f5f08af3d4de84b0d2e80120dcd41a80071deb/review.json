@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:432"],
+ "semantic_judgment":"PASS for the two upper glyph groups and slash band, separated by a blank row from lower turns. Both saved query sets contain 14 and 8 empty results; the original five rows support the description.",
+ "remaining":"The groups have no established physical subject or scale sequence. The construction-reference selection does not approve model masks.",
+ "images":[{"piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:432","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-096/source.png","sha256":"779cb8e741d84e013303d490fbb5faeb592447b733327a138cf0cadb4aa52c45"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-432/revision02/annotation.json","sha256":"8349636ea42de7a0f6e1d080954be45ad537c35f25983e587c774c8f53f95fc7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-432/sam-corrections.json","sha256":"3e4e738be3b602633e30aff7b6f79bf54672bff71e89624e6a8d46e85540f3a3"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-432/revision02/source-evidence.json","sha256":"683386682224420ddade45ce1633878fdeba0d04aea5e21d2a9f78f013cbcae5"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-393e2b59b93d98c2/aa4a08aa-432/revision02/boxed.png","sha256":"92911d540f3beafa7fc6a86cc85b13cf14068428cdf7e389d30ef3a009fefa95"}
+ }
+}
