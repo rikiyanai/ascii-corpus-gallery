@@ -1,0 +1,7 @@
+{"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141","queue":"batch04/queue-066","status":"pending_independent_review","queries":[
+ {"q":"q12","prompt":"circle","npz_sha256":"345d126996208e27e79df42e2f77f8198435052f2c3858b0ca7682599e0d27ad","metadata_sha256":"43c7b2608d8b8d133cfe0e4b55f4478f56d8e34d7168eb328c94369af8566901","instances":[
+  {"ids":[0],"status":"valid","read":"The large rounded recess at right has a curved boundary and colon tone inside. The lower return meets the floor."},
+  {"ids":[1],"status":"valid","read":"A small open round sits low among the wall and floor marks."},
+  {"ids":[2,3],"status":"valid","read":"Two small round glyphs sit between the wall uprights at different heights."},
+  {"ids":[4],"status":"false_positive","read":"A tiny isolated mark beside a wall line has no complete round contour."}
+ ]}],"other_queries":"All other saved queries returned no masks. This does not establish absence."}

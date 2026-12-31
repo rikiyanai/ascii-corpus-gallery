@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141"],
+ "semantic_judgment":"PASS for representative small wall rounds and large tonal recess, with a revised selected lower-rim turn. Four decoded circle proposals cover the large recess and three small rounds; the fifth tiny non-round mark is false.",
+ "remaining":"The low small round's depth is undetermined; scene depth and footprint are separate observations, not a same-object scale series. Profile membership provides no mask approval or written rationale.",
+ "images":[{"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-066/frames/00000.jpg","sha256":"4f14be7c8abeb96e64ffe4a40de456f9560384d6818459a75117a790e0c5d4d7"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-141/revision02/canonical.json","sha256":"580abf4cb26e16644ac784cac97aaa316dc28f3a2d630484ac55e14b3672b5bb"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-141/sam-corrections.json","sha256":"293728cb0d4917c8274b65ac5aa5e6633bb69ee86cf06240a755ae5e81b5744c"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-141/size-labels.json","sha256":"097274486e342f5b44585cb2cabad3fd166f96b45b32f186a4c1ee8dcaed373e"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-141/revision02/source-evidence.json","sha256":"b3db9283f1ef48416d8a38be883fa45bf94259f1577ef1bd101bb620e2443dc7"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-ee73e3b6bcb9b815/8510df5d-141/revision02/canonical-boxed.png","sha256":"fd98a458fd282794f6c2425a0634b43e8b3a6c8bbb9790cb6e22dbf4955dff39"}
+ }
+}

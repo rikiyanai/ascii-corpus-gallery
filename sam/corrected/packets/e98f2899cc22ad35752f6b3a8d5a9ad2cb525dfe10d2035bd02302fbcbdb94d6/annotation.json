@@ -1,0 +1,16 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:81",
+ "whole_picture":{"caption":"A circular tonal ring around a broad clear center.","view":"The ring is seen frontally.","negative_space":"The center is mostly paper, with broken tonal rows crossing its upper and lower ends."},
+ "objects":[
+  {"oid":"o1","label":"tonal ring","part_of":null,"bbox_px":[20,8,325,303],"spans":[]},
+  {"oid":"o2","label":"upper rim","part_of":"o1","bbox_px":[55,8,265,82],"spans":[]},
+  {"oid":"o3","label":"left rim","part_of":"o1","bbox_px":[28,80,105,241],"spans":[]},
+  {"oid":"o4","label":"lower rim","part_of":"o1","bbox_px":[65,247,265,304],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":8,"col1":22,"text":" 　 .....:;:;:;"},{"row":3,"col0":5,"col1":20,"text":":;:;:;:;:;:;:.:"}],"description":"Short dot and colon runs spread outward below the top row. The changing lengths turn the tonal cap toward the sides.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the repeated marks within the rim."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":7,"col0":3,"col1":13,"text":":;:;:;:;.:"}],"description":"The left rim uses short repeated marks. The open interior separates it from the opposite rim.","skill_links":["glyphs-materials-tone.md#L56-L65 — compare bounded tone and protected paper."]},
+  {"pid":"p3","depicts":["o4"],"roles":[],"spans":[{"row":15,"col0":8,"col1":22,"text":" 　 .....:;:;:;"}],"description":"The bottom row narrows to a short run. Its dots and colons continue the rim tone.","skill_links":["rounded-constructions.md#L34-L51 — compare the broad turn with the short end run."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"},{"a":"o4","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

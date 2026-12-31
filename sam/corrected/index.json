@@ -10718,6 +10718,194 @@
           "results": []
         }
       ]
+    },
+    {
+      "id": "0498e5273e351bf94b4af939c853d5f1273126f957cd7f27fe3f24bbfc71ab25",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61"
+      ],
+      "author": "/root/luna_bodypart_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative ruined street and round-topped supported form. Revised row17 span selects the actual narrow support; the q12 Boolean mask covers the rounded top but not most of the support.",
+      "remaining": "The supported object's physical identity remains uncertain and the street is sampled rather than exhaustively annotated. Private profile membership supplies no written rationale or mask approval.",
+      "links": {
+        "review": "packets/0498e5273e351bf94b4af939c853d5f1273126f957cd7f27fe3f24bbfc71ab25/review.json",
+        "annotation": "packets/0498e5273e351bf94b4af939c853d5f1273126f957cd7f27fe3f24bbfc71ab25/annotation.json",
+        "corrections": "packets/0498e5273e351bf94b4af939c853d5f1273126f957cd7f27fe3f24bbfc71ab25/corrections.json",
+        "view": "packets/0498e5273e351bf94b4af939c853d5f1273126f957cd7f27fe3f24bbfc71ab25/view.png"
+      },
+      "source_commit": "5ecd9511a8ecac2c41bf8bc86158feb623371ce5",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "aae4e4c58dfb5b14afdba408fe63b240cafe98f4e907d31ae7e4875217793400",
+        "corrections": "ff095f0fe76c871dfbb837f65e00983004217ab209d992408f7b9f6ef4409762",
+        "view": "879bf6fa4549bf9308056fbd8e1800614be129ebaf83dc9386bff6e63f513159"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61",
+          "label": "profile position 36",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/5230698ccb4719db4bf2b70bf44dff60.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.25671643018722534,
+                    0.6771844625473022,
+                    0.05074626952409744,
+                    0.08009708672761917
+                  ],
+                  "score": 0.19623233377933502,
+                  "model_id": 0,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-065/source.png",
+              "overlay": "batch04/queue-065/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-065/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative small wall rounds and large tonal recess, with a revised selected lower-rim turn. Four decoded circle proposals cover the large recess and three small rounds; the fifth tiny non-round mark is false.",
+      "remaining": "The low small round's depth is undetermined; scene depth and footprint are separate observations, not a same-object scale series. Profile membership provides no mask approval or written rationale.",
+      "links": {
+        "review": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/review.json",
+        "annotation": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/annotation.json",
+        "corrections": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/corrections.json",
+        "size_labels": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/size_labels.json",
+        "evidence": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/evidence.json",
+        "view": "packets/79cdb3a1ee0d4dc76e900e05cd767cb7920ed2b9a11e0393f8269ecc241f38b6/view.png"
+      },
+      "source_commit": "14a8e7725d7da90f3cfce74453e8c268708802c5",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "580abf4cb26e16644ac784cac97aaa316dc28f3a2d630484ac55e14b3672b5bb",
+        "corrections": "293728cb0d4917c8274b65ac5aa5e6633bb69ee86cf06240a755ae5e81b5744c",
+        "size_labels": "097274486e342f5b44585cb2cabad3fd166f96b45b32f186a4c1ee8dcaed373e",
+        "evidence": "b3db9283f1ef48416d8a38be883fa45bf94259f1577ef1bd101bb620e2443dc7",
+        "view": "fd98a458fd282794f6c2425a0634b43e8b3a6c8bbb9790cb6e22dbf4955dff39"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141",
+          "label": "profile position 40",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/b6975b2d3d4b72ad515a2496a5f56e55.png",
+          "results": [
+            {
+              "prompt": "circle",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.7815533876419067,
+                    0.39095744490623474,
+                    0.18446601927280426,
+                    0.4069148898124695
+                  ],
+                  "score": 0.23582090437412262,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.28883495926856995,
+                    0.646276593208313,
+                    0.019417475908994675,
+                    0.03723404183983803
+                  ],
+                  "score": 0.6908212304115295,
+                  "model_id": 1,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.3507281541824341,
+                    0.31382977962493896,
+                    0.016990290954709053,
+                    0.03191489353775978
+                  ],
+                  "score": 0.6800000071525574,
+                  "model_id": 2,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.37014564871788025,
+                    0.4547872245311737,
+                    0.019417475908994675,
+                    0.03723404183983803
+                  ],
+                  "score": 0.6831682920455933,
+                  "model_id": 3,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.5024271607398987,
+                    0.4521276354789734,
+                    0.004854368977248669,
+                    0.010638297535479069
+                  ],
+                  "score": 0.17352701723575592,
+                  "model_id": 4,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch04/queue-066/source.png",
+              "overlay": "batch04/queue-066/q12-t0.15-overlay.png",
+              "metadata": "batch04/queue-066/q12-t0.15.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6",
+      "kind": "source",
+      "piece_ids": [
+        "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:81"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/terra_independent_refinement_review",
+      "semantic_judgment": "PASS for representative upper, left and lower portions of the tonal ring, with bounded footprint and undetermined depth judgments. Fourteen saved queries return no IDs; the native tonal ring remains visible.",
+      "remaining": "The ring's physical cause and a same-object scale transition are not established. The tone-dominant study class is an unvalidated candidate rather than human approval; selected spans sample the rim.",
+      "links": {
+        "review": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/review.json",
+        "annotation": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/annotation.json",
+        "corrections": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/corrections.json",
+        "size_labels": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/size_labels.json",
+        "evidence": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/evidence.json",
+        "view": "packets/e98f2899cc22ad35752f6b3a8d5a9ad2cb525dfe10d2035bd02302fbcbdb94d6/view.png"
+      },
+      "source_commit": "1514c87cecde904ffbf36b6f140e36be802a2f93",
+      "supersedes": [],
+      "hashes": {
+        "annotation": "a417a510e9e17bcc86db56f7fea52c2d0cc39e022ff91846a93e9ad0cd10aa62",
+        "corrections": "500a9c6d75e787a34e51d63007dda04cc1d4d4c854a93030c995ad3aa231e1cf",
+        "size_labels": "c8f8dc766bdeaf2cf12d4fcc906b4debf4fe2dcf6242e69f6a33a2e9501aea2f",
+        "evidence": "c6f2807ed598bf0b57bfefdcc6a70420f8e49acea417b9104d2e66886d5e02fa",
+        "view": "6110978d8162690efab11e7b60f8043a089675cf3d6d1a261fc6a48024a7590c"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:85cb726da5e416e44ceb4fbbf32c8c89:81",
+          "label": "AA004 by_class tone_dominant generic 汎用AA/エフェクト/エフェクト",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/68329a8efcc0f1200ee565405360c9e4.png",
+          "results": []
+        }
+      ]
     }
   ]
 }

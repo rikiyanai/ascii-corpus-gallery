@@ -1,0 +1,14 @@
+{
+  "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61","native_sha256":"f1d8678484c65b94a07858bd28ee4a1c0121bd00c8ca4448f5e1e20c02f48b6a",
+  "whole_picture":{"caption":"A ruined street is bordered by broken buildings. A tall tower stands at the right, and a small round-topped form rises on a post in the foreground.","view":"Overlapping frontal and side walls flank the open street.","tone":"Dotted fields and horizontal masonry bands break at the windows.","negative_space":"Open spaces separate the buildings and widen toward the foreground.","lod":"One still without a scale series."},
+  "objects":[
+    {"oid":"o1","label":"ruined street","uncertain":false,"bbox_px":[8,60,657,404],"spans":[{"row":3,"col0":0,"col1":18},{"row":7,"col0":0,"col1":64},{"row":12,"col0":0,"col1":70},{"row":19,"col0":12,"col1":70}],"description":"Broken roof lines, window rectangles and banded walls surround the street."},
+    {"oid":"o2","label":"round top on a slender post","uncertain":true,"bbox_px":[172,279,207,363],"spans":[{"row":15,"col0":24,"col1":27},{"row":17,"col0":30,"col1":36}],"description":"A round top sits over narrow upright strokes. Its exact function is unclear."}
+  ],
+  "passages":[
+    {"pid":"p1","depicts":["o2"],"spans":[{"row":15,"col0":24,"col1":27},{"row":17,"col0":30,"col1":36}],"description":"γ⌒ヽ turns over the upper part of the round mark. The nearby | strokes below may support it. The mask selects the top and excludes most of the post.","skill_links":["rounded-constructions.md#L37-L42 — compare the cap with the return.","art-construction.md#L66-L76 — retain the gap beside the post."]},
+    {"pid":"p2","depicts":["o1"],"spans":[{"row":3,"col0":0,"col1":18},{"row":7,"col0":0,"col1":64},{"row":12,"col0":0,"col1":70},{"row":19,"col0":12,"col1":70}],"description":"The walls alternate upright frames with horizontal bands. Broken dotted strips stop at the open street.","skill_links":["glyphs-materials-tone.md#L189-L207 — compare the bounded wall fields."]}
+  ],
+  "source_evidence":"Reconciliation line 5683 records private My MLT circle profile position 36 as operator_like. Membership supplies no region label or written rationale and does not approve the mask.",
+  "uncertain":["The round top could be a tree crown or another supported object. The drawing does not settle its function."],"review":{"status":"pending_independent_review"}
+}

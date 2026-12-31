@@ -1,0 +1,14 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:141",
+ "whole_picture":{"caption":"A ruined laboratory interior with a large rounded recess on the right and smaller round marks among the walls.","view":"The floor lines angle toward the rear wall.","negative_space":"Open strips separate the wall panels while dotted tone fills much of the floor."},
+ "objects":[
+  {"oid":"o1","label":"laboratory ruins","part_of":null,"bbox_px":[8,42,810,370],"spans":[]},
+  {"oid":"o2","label":"large right rounded recess","part_of":"o1","bbox_px":[640,140,802,315],"spans":[]},
+  {"oid":"o3","label":"small wall rounds","part_of":"o1","bbox_px":[235,112,325,261],"spans":[]}
+ ],
+ "passages":[
+  {"pid":"p1","depicts":["o3"],"roles":[],"spans":[{"row":6,"col0":52,"col1":53,"text":"〇"},{"row":9,"col0":67,"col1":68,"text":"◯"},{"row":13,"col0":48,"col1":49,"text":"◯"}],"description":"Three separated round glyphs mark different positions on the wall. Their surrounding uprights and floor marks distinguish the placements.","skill_links":["rounded-constructions.md#L34-L51 — compare a whole round with a constructed turn."]},
+  {"pid":"p2","depicts":["o2"],"roles":[],"spans":[{"row":12,"col0":155,"col1":175,"text":"::::::::::::::::::::"},{"row":8,"col0":139,"col1":159,"text":"．' ´::::::::::::::::"},{"row":16,"col0":188,"col1":195,"text":"=彡: : :"}],"description":"Repeated colons fill the large right recess. The lower slant and short turns interrupt the tonal run near the rim.","skill_links":["glyphs-materials-tone.md#L62-L65 — compare the bounded tonal field with its edge."]}
+ ],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

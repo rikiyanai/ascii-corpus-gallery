@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_bodypart_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61"],
+ "semantic_judgment":"PASS for representative ruined street and round-topped supported form. Revised row17 span selects the actual narrow support; the q12 Boolean mask covers the rounded top but not most of the support.",
+ "remaining":"The supported object's physical identity remains uncertain and the street is sampled rather than exhaustively annotated. Private profile membership supplies no written rationale or mask approval.",
+ "images":[{"piece_id":"aahub-mlt:8510df5d530fcc44cb6b6fac937b4c27:61","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-065/source.png","sha256":"48b3decd11ddf2ed4f4c2e173c09c5045324f729506a8b1cf674860fc6d9e8e0"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/8510df5d-61/revision02/annotation.json","sha256":"aae4e4c58dfb5b14afdba408fe63b240cafe98f4e907d31ae7e4875217793400"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/8510df5d-61/sam-corrections.json","sha256":"ff095f0fe76c871dfbb837f65e00983004217ab209d992408f7b9f6ef4409762"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-27ae82b98bd2d9e9/8510df5d-61/revision02/boxed.png","sha256":"879bf6fa4549bf9308056fbd8e1800614be129ebaf83dc9386bff6e63f513159"}
+ }
+}
