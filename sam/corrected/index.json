@@ -25254,6 +25254,177 @@
           ]
         }
       ]
+    },
+    {
+      "id": "7634c87058acc1f0ac2b686ab0011aa3dd0b59c8e01b0160cd54c3015f92cbd2",
+      "kind": "group",
+      "piece_ids": [
+        "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:57",
+        "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:58",
+        "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:59",
+        "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:60"
+      ],
+      "author": "/root/luna_lod_groups",
+      "reviewer": "/root/luna_bodypart_groups",
+      "semantic_judgment": "PASS for bounded tablet and array comparison. The opposed marks lack eye and ear surrounds. The larger arrays repeat framed windows with similar local articulation.",
+      "remaining": "Frontal layout does not establish physical depth or a same-object scale sequence. Empty queries do not establish absence.",
+      "links": {
+        "review": "packets/7634c87058acc1f0ac2b686ab0011aa3dd0b59c8e01b0160cd54c3015f92cbd2/review.json",
+        "group_report": "packets/7634c87058acc1f0ac2b686ab0011aa3dd0b59c8e01b0160cd54c3015f92cbd2/group_report.md"
+      },
+      "source_commit": "1e7dd7f2a7087e3e5d045055dee03d879faa1fed",
+      "supersedes": [],
+      "hashes": {
+        "group_report": "be518757d0a844111544a49da1032ffc2692ba644ec6dd92473124f83260f328"
+      },
+      "sources": [
+        {
+          "id": "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:57",
+          "label": "神具・仏具・民芸品・像 #57",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/98f933724c7191b5c599fe6ccdd6159f.png",
+          "results": [
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.751091718673706,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.2300751954317093,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6812227368354797,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.22188450396060944,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch385/queue-36360/source.png",
+              "overlay": "batch385/queue-36360/q00-t0.15-overlay.png",
+              "metadata": "batch385/queue-36360/q00-t0.15.json"
+            },
+            {
+              "prompt": "ear",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.6812227368354797,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.22775264084339142,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.751091718673706,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.2300751954317093,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch385/queue-36360/source.png",
+              "overlay": "batch385/queue-36360/q03-t0.15-overlay.png",
+              "metadata": "batch385/queue-36360/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:58",
+          "label": "神具・仏具・民芸品・像 #58",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/e9aa06dcd1954b61874c39ac835296ee.png",
+          "results": [
+            {
+              "prompt": "eye",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.751091718673706,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.21230769157409668,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.6812227368354797,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.20124804973602295,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch385/queue-36361/source.png",
+              "overlay": "batch385/queue-36361/q00-t0.15-overlay.png",
+              "metadata": "batch385/queue-36361/q00-t0.15.json"
+            },
+            {
+              "prompt": "ear",
+              "boxes": [
+                {
+                  "xywh": [
+                    0.6812227368354797,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.21832060813903809,
+                  "model_id": 0,
+                  "empty_mask": false
+                },
+                {
+                  "xywh": [
+                    0.751091718673706,
+                    0.05140186846256256,
+                    0.043668121099472046,
+                    0.05140186846256256
+                  ],
+                  "score": 0.22306525707244873,
+                  "model_id": 1,
+                  "empty_mask": false
+                }
+              ],
+              "source": "batch385/queue-36361/source.png",
+              "overlay": "batch385/queue-36361/q03-t0.15-overlay.png",
+              "metadata": "batch385/queue-36361/q03-t0.15.json"
+            }
+          ]
+        },
+        {
+          "id": "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:59",
+          "label": "神具・仏具・民芸品・像 #59",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/dc9aee839d4fe75f513fce56862091db.png",
+          "results": []
+        },
+        {
+          "id": "aahub-mlt:61c3c2f5b2de9783de0981411fba022c:60",
+          "label": "神具・仏具・民芸品・像 #60",
+          "image": "https://rikiworld.com/ascii-corpus-gallery/docs/corpus-labelling-review-20261207/browse/previews/75650ef751931d8d191c34bc437e04b7.png",
+          "results": []
+        }
+      ]
     }
   ]
 }
