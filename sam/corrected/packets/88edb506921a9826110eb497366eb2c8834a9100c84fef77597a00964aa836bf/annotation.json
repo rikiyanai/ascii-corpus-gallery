@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:ddd5a07a469de526bc78d56073e70b03:115",
+ "whole_picture":{"caption":"Two large stylized eyes sit side by side.","view":"Their inner and outer curves turn toward one another.","negative_space":"The broad gap between the eyes keeps their rims separate."},
+ "objects":[{"oid":"o1","label":"paired eyes","part_of":null,"bbox_px":[78,24,641,164],"spans":[]},{"oid":"o2","label":"left eye","part_of":"o1","bbox_px":[78,24,307,164],"spans":[]},{"oid":"o3","label":"right eye","part_of":"o1","bbox_px":[424,27,641,164],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":3,"col0":20,"col1":34,"text":".,ｨ::::::::::ヽ"},{"row":4,"col0":21,"col1":40,"text":"i:::::::::::::::::i"},{"row":5,"col0":20,"col1":33,"text":"ヾ:::::::::::ノ"}],"description":"The colon band widens between turning end marks and narrows into the lower return. Clear paper separates the iris from the outer rim.","skill_links":["sparse-line-rules.md#L35-L40 — compare the shifted bands and end turns across the three rows."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":3,"col0":71,"col1":85,"text":",ｨ:::::::::::ヽ"},{"row":4,"col0":77,"col1":96,"text":"ｉ:::::::::::::::::ｉ"},{"row":5,"col0":71,"col1":84,"text":"ヾ:::::::::::ノ"}],"description":"The right iris repeats the widening colon band and curved ends, with its own slightly different cap.","skill_links":["glyphs-materials-tone.md#L32-L39 — compare the bounded tone and the edges around it."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

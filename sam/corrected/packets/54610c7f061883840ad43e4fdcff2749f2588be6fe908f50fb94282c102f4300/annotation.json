@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:aa4a08aa52d30eb30ac42f64f068c157:434",
+ "whole_picture":{"caption":"Two compact face-like glyph groups sit above a slanted divider and a looser lower turn.","view":"The upper groups are side by side.","negative_space":"The divider separates the lower marks from the paired upper groups."},
+ "objects":[{"oid":"o1","label":"paired upper groups and divider","part_of":null,"bbox_px":[8,8,152,80],"spans":[]},{"oid":"o2","label":"left face-like group","part_of":"o1","bbox_px":[8,8,48,62],"spans":[]},{"oid":"o3","label":"right face-like group","part_of":"o1","bbox_px":[80,8,150,62],"spans":[]}],
+ "passages":[
+  {"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":0,"col0":0,"col1":4,"text":"x‐ミi"},{"row":1,"col0":0,"col1":5,"text":"{{　 心"},{"row":2,"col0":0,"col1":4,"text":"　　Vﾘ"}],"description":"The upper short strokes sit above braces and 心. The V and halfwidth turn below close the group.","skill_links":["sparse-line-rules.md#L35-L40 — compare the upper strokes and lower turn across rows."]},
+  {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":0,"col0":8,"col1":12,"text":"厶イ⌒ヾ"},{"row":1,"col0":7,"col1":12,"text":"〃 r'ﾊ"},{"row":2,"col0":9,"col1":11,"text":"Vｿ"}],"description":"A curved cap and short inner marks lead to a V turn. The gap above the slash divider keeps the group distinct.","skill_links":["structural-line-selection.md#L41-L50 — the short interior marks and gaps support the face-like reading."]}
+ ],"relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

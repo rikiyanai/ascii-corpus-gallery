@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1", "kind":"source", "author":"/root/luna_lod_groups", "reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:c191f6f16d351e711a8f378034302d27:20"],
+ "semantic_judgment":"PASS for the upper cutout cluster and qualified face-mask disposition. Raw numeric-entity spans decode to the displayed block glyphs. The q03 mask selects the upper cutout area; thirteen other saved queries have no detections. Revision02 fixes the exact metadata hash.",
+ "remaining":"The cutouts suggest a face but do not establish a complete face boundary. The heuristic inventory is not operator approval; depth and same-object scale transition are undetermined.",
+ "images":[{"piece_id":"aahub-mlt:c191f6f16d351e711a8f378034302d27:20","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch04/queue-101/frames/00000.jpg","sha256":"eb9657003276c368c63a5181ad3c1be83667a520f9520610c8e73353db04ba42"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/c191f6f1-20/canonical.json","sha256":"ab826b4722e66be014726eb1f020d668b8994d472b9340cc4e114042687562f3"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/c191f6f1-20/revision02/sam-corrections.json","sha256":"3188f351df29ebae972a58af75162f7c13369170e395a6e85ed7c84898f4d2e5"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/c191f6f1-20/size-labels.json","sha256":"aad195e7edb58b977e5e7197425ebf45f288e04e67085560e165826d40213e50"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/c191f6f1-20/source-evidence.json","sha256":"de38eb95e6b2b325895b7add613be20a8ad049c63fca223fcf4cd223e9e147d4"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-861f3d29c8835ac8/c191f6f1-20/canonical-boxed.png","sha256":"24b996c14c7b508c14b313df9aab83cc746091fdc5ebe088fc0ac99358bdbaa2"}
+ }
+}

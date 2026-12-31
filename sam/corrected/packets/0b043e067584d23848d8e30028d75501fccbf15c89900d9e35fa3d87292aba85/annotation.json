@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:c191f6f16d351e711a8f378034302d27:20",
+ "whole_picture":{"caption":"A dense block silhouette fills the right side, with small pale cutouts near the top.","view":"The upper edge rises in steps from left to right.","negative_space":"Thin rails remain in the pale area to the left."},
+ "objects":[{"oid":"o1","label":"block silhouette","part_of":null,"bbox_px":[8,8,316,404],"spans":[]},{"oid":"o2","label":"upper cutout cluster","part_of":"o1","bbox_px":[165,25,290,160],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":5,"col0":88,"col1":102,"text":"&#9612;&#9616;"},{"row":6,"col0":94,"col1":122,"text":"&#9700;&#8198;&#8198;&#9701;"},{"row":7,"col0":102,"col1":123,"text":"&#9616;&#9608;&#9612;"}],"description":"The numeric character references decode to block edges and opposing cutouts. The narrow space between the angled blocks interrupts the solid field.","skill_links":["structural-line-selection.md#L41-L50 — the cutouts distinguish internal edges from the silhouette.","glyphs-materials-tone.md#L32-L39 — compare the boundary and the solid tone."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}
