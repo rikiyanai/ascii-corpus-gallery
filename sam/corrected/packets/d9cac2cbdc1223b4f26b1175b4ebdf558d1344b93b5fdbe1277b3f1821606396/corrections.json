@@ -1,0 +1,6 @@
+{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:341","queue":"batch409/queue-36928","status":"pending_independent_review","queries":[
+{"q":"q00","prompt":"eye","metadata_sha256":"09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0","npz_sha256":"a56f9b3bfc0193f4d4dcb52b5d18db4c5c76cf7030869880cdb577cd95a101d8","instances":[]},
+{"q":"q01","prompt":"nose","metadata_sha256":"2e6810966db81615a5ace61c293a0a024bb239ba649c610add5822047742678c","npz_sha256":"90a8757fb54fb387599a2c6f4316816fcba33ff52d99c65d2f9ad4cfad658211","instances":[{"id":0,"status":"false","note":"Central flattened pad without nose structure."},{"id":1,"status":"false","note":"Short left pad, a closed flat turn."}]},
+{"q":"q03","prompt":"ear","metadata_sha256":"09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0","npz_sha256":"a56f9b3bfc0193f4d4dcb52b5d18db4c5c76cf7030869880cdb577cd95a101d8","instances":[]},
+{"q":"q12","prompt":"eyebrow","metadata_sha256":"2232a84def82f8d8be6dc6cbcbcdcfd434506f0d50a62d46a37156e5d551c910","npz_sha256":"776f1869f31c19727a989d0ee18da24aa43d080f20e1ab266c522e3a5b88a111","instances":[{"id":0,"status":"false","note":"Short left pad outline, with a horizontal interior."}]}
+],"other_queries":"The remaining 62 saved queries have empty arrays and no location."}

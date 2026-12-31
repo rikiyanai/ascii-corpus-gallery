@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:341"],
+ "semantic_judgment":"PASS for the scoped flattened pads, descending slants, saved individual mask dispositions and bounded footprint windows.",
+ "remaining":"Upper and lower windows are clipped portions of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:341","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch409/queue-36928/frames/00000.jpg","sha256":"fece33321a7732f464f529372096eb0c00c91931128c8320c1e9234bcc19ac63"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-757d0dc25fc72cc2/7a9ec108-341/canonical.json","sha256":"fad2f24a5d575bca5557898b341fe2edfb5d362a79c1021cb765f46b76a8445d"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-757d0dc25fc72cc2/7a9ec108-341/sam-corrections.json","sha256":"3b54776e744216ea3ec3b029400877053efa423916d0b047e45587d97c3e341e"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-757d0dc25fc72cc2/7a9ec108-341/size-labels.json","sha256":"18b49f8e4975505a204cc75a58b81e28529afc5efab618630975207416e80d22"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-757d0dc25fc72cc2/7a9ec108-341/source-evidence.json","sha256":"3451436be62355240ab631df22a2aa2dfd281d0d4cc6d1b5f367ea13cebb63b4"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-757d0dc25fc72cc2/7a9ec108-341/boxed-fad2f24a5d57.png","sha256":"5f059c97f3c24e38a0a34e1ff492030afd8f428c60c9a01867cc86e3ff6eac1d"}
+ }
+}

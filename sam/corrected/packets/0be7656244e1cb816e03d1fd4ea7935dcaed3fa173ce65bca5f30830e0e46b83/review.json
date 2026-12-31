@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:303","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:305","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:307","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:308"],
+ "semantic_judgment":"PASS for scoped comparison. The leaf veins, striped folded form, flower spike and open flower retain distinct local detail. Revised windows exclude isolated dots. Selected files and named query pairs match the sources, and all measured ink bounds match the native PNGs.",
+ "remaining":"The screen windows provide no physical depth order or shared-feature scale transition.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:303","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36904/frames/00000.jpg","sha256":"1595b7cbd8a029b52ec27763c3a42303c97249565f4b511ff549f6ff20323024"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:305","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36905/frames/00000.jpg","sha256":"58013d2f26ac6e4fccbb6ff03ea207d4efe75ec30d315ac844bb32aec1f77756"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:307","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36906/frames/00000.jpg","sha256":"289f197ac70c4988014268d51e21de1274007fb66b09e89028ad5c9f45ca66c4"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:308","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36907/frames/00000.jpg","sha256":"a4986bdabd9eeca3a3a3d52313b036f940b6acdb8d0bffddbe69c9298363d3a0"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-d664e785addbe2b1/COMPARISON-r03.md","sha256":"31c1b8b847386a3509e34690ded9fbd2cb466d03cc9d18103fbeab8e20dffbf4"}}
+}

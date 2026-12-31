@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:293","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:294","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:295","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:296"],
+ "semantic_judgment":"PASS for scoped comparison. The four images show distinct arrangements of open clusters, a vessel, radial lobes and narrow leaf bands. Selected query pairs, source files and measured windows match the report. The revised right-cluster span and corrected batch408 provenance are bound.",
+ "remaining":"Screen footprints do not establish physical depth or a shared feature changing scale.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:293","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36896/frames/00000.jpg","sha256":"d065ac682768d3f552d32cf3701ccb31259c3576e85b9924a7530ffa49459fcc"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:294","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36897/frames/00000.jpg","sha256":"adfeaa6a8dbade76d936bd19e0b8f67ddf5c1e3f97778c390d96b756b3a8cc68"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:295","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36898/frames/00000.jpg","sha256":"466cb046a7ddf160adef799414c0a9100ae5cb8fc3af052f5c997833979a09f3"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:296","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36899/frames/00000.jpg","sha256":"428b32890203260e4977df73227522430af45e0d99acc286c564544d2b46ede1"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-6e26f50a6c02c588/COMPARISON-r04.md","sha256":"c9548c923ffd6c225cdea8bd2c26660c80f751ebeda0e64a5b87441b3087fe88"}}
+}

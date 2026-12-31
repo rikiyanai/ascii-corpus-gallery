@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:317"],
+ "semantic_judgment":"PASS for the scoped interlocking angular field, selected upper-left and lower-left strokes and saved empty-query audit.",
+ "remaining":"The spans sample the left of the repeated field and do not individually annotate every mark. The bare whole-entry operator no supplies no rationale or region verdict; no whole-corpus acceptance is implied.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:317","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch408/queue-36912/source.png","sha256":"aad04b6935fb2d2da98da40adfe5105ef49bc0ee956a45c918d693a2f742237e"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-c93de4adff5c05ec/7a9ec108-317/annotation.json","sha256":"7502cc5726a0f148948459e3de148b51f86d96dbc80ac0bb169b3e5a640a76bb"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-c93de4adff5c05ec/7a9ec108-317/sam-corrections.json","sha256":"861ca1c135c483b45d4d20de845528e1f3478089834f78f35cde820833524727"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-c93de4adff5c05ec/7a9ec108-317/source-evidence.json","sha256":"8ca0b7e4f09a0dc06e8567aab4937fef2a06b4df5dd96c80143684b72cb71096"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-c93de4adff5c05ec/7a9ec108-317/boxed.png","sha256":"35dea552b3aef42b3815b9e2bd70c747bda2340ef38fc3a34492f38b4c7b0275"}
+ }
+}
