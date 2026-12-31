@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30",
+ "whole_picture":{"caption":"A large hatched headland rises from a broad sea field.","view":"The cliff's curved top slopes down toward the water.","negative_space":"Open bands separate the horizontal water marks from the dense cliff."},
+ "objects":[{"oid":"o1","label":"cliff and sea","part_of":null,"bbox_px":[8,8,671,386],"spans":[]},{"oid":"o2","label":"selected cliff mass","part_of":"o1","bbox_px":[270,26,672,272],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":1,"col0":42,"col1":44,"text":"￣￣"},{"row":2,"col0":31,"col1":38,"text":"／//////"},{"row":6,"col0":29,"col1":37,"text":"//洲洲洲/洲洲"}],"description":"A short level cap meets repeated slashes. Dense 洲 clusters interrupt the slant field within the cliff.","skill_links":["sparse-line-rules.md#L35-L40 — the repeated slash carries the slope.","art-construction.md#L51-L57 — the dense clusters contribute material within the structural boundary."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

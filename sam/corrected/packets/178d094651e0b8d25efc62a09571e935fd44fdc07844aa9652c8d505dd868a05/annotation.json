@@ -1,0 +1,8 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:32",
+ "whole_picture":{"caption":"Two dark headlands frame a pale central cove.","view":"The banks slope inward above the broken water bands.","negative_space":"The central opening remains light between the dense sides."},
+ "objects":[{"oid":"o1","label":"cove and headlands","part_of":null,"bbox_px":[8,8,824,584],"spans":[]},{"oid":"o2","label":"selected left headland","part_of":"o1","bbox_px":[8,215,315,445],"spans":[]},{"oid":"o3","label":"right headland","part_of":"o1","bbox_px":[515,270,824,445],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":13,"col0":12,"col1":19,"text":"⌒＾7爻爻Xx"},{"row":14,"col0":0,"col1":7,"text":"爻爻爻爻XXx"},{"row":16,"col0":0,"col1":12,"text":"狄淡狄淡狄爻ﾐ爻ﾐ爻ﾐ爻"},{"row":22,"col0":12,"col1":17,"text":"￣＼/￣＼"}],"description":"The capped upper marks lead into dense alternating glyphs. The low angular run breaks toward the cove.","skill_links":["art-construction.md#L51-L57 — the clustered marks support the bank's material reading.","structural-line-selection.md#L41-L46 — the low turn marks the bank against open paper."]},
+ {"pid":"p2","depicts":["o3"],"roles":[],"spans":[{"row":18,"col0":81,"col1":88,"text":"爻ﾐ爻ﾐ爻此此"},{"row":20,"col0":83,"col1":89,"text":"爻ﾐ爻此此批"}],"description":"The opposite bank repeats the dense alternating marks with a change to 此. The central gap separates the two banks.","skill_links":["art-construction.md#L51-L57 — the changed cluster carries material within the bank."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"},{"a":"o3","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

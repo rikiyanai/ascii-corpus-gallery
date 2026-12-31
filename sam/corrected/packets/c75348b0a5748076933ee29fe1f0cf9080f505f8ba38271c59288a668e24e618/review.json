@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27"],
+ "semantic_judgment":"PASS for selected pointed plant-field passages; exact source rows, spans, boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Both original operator events are SKIP without notes or rectangles; agent caption is not approval. Water and other shore details remain outside selected passages. No cross-source correspondence or runtime acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36152/frames/00000.jpg","sha256":"fc1399250ae5fda91055ad78a4332b471f46087c119521342b68b35600266b3c"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-27/canonical.json","sha256":"9fe8467cb694582b68f904aeb1b94d0779fae7a7af0efcaa559bbffbdd6444e7"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-27/sam-corrections.json","sha256":"d766a9eeab2458d869e18d7c4d1da0a45fa86b69c38733122b163bcecbc539f0"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-27/size-labels.json","sha256":"492b4ee4758050f8bcb6f232dddc0db5b96f35e97226ab76a90398b525df5b8b"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-27/source-evidence.json","sha256":"a66cbd55c2a00703667c1b01efac864990bad0717b6a3d961d39409bc9417fdf"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-27/canonical-boxed.png","sha256":"e8b6ccd1f5dcb5e645efbf2e6c53d9097ec37e5630a7bdf29faf726a983803c8"}
+ }
+}

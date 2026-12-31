@@ -1,0 +1,7 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:27",
+ "whole_picture":{"caption":"A shore rises into a dense bank of spiky plants.","view":"Radial leaf strokes spread across the right foreground.","negative_space":"Open bands of water remain to the left of the sloping bank."},
+ "objects":[{"oid":"o1","label":"shore and plants","part_of":null,"bbox_px":[8,8,780,440],"spans":[]},{"oid":"o2","label":"selected plant field","part_of":"o1","bbox_px":[270,194,782,440],"spans":[]}],
+ "passages":[{"pid":"p1","depicts":["o2"],"roles":[],"spans":[{"row":11,"col0":79,"col1":85,"text":"|∨|　/〉"},{"row":16,"col0":57,"col1":61,"text":"Ｙア⌒ヽ"},{"row":18,"col0":48,"col1":52,"text":"／|／ノ"}],"description":"Slants and uprights meet in short hubs. The repeated turns suggest pointed leaves with open wedges between them.","skill_links":["sparse-line-rules.md#L35-L45 — slant and upright joins carry the pointed turns.","structural-line-selection.md#L41-L50 — the hubs and gaps distinguish the plant field."]}],
+ "relations":[{"a":"o2","rel":"part_of","b":"o1"}],"review":{"status":"pending_independent_review"}
+}

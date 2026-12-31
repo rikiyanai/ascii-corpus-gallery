@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30"],
+ "semantic_judgment":"PASS for selected cliff mass passages. Raw spans, decoded entity mapping, corrected boxed view and all 66 empty saved arrays checked.",
+ "remaining":"Original operator whole-entry NO, without note or rectangles; agent caption is not regional approval. Sea and other forms are outside the selected passages; no runtime or cross-source correspondence claim.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:30","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch377/queue-36153/frames/00000.jpg","sha256":"bc579f9e977ea9cda75e6c63c57e8664a0f5f396c3fd86457dbe2ce1fd5e0dda"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-30/canonical-revision02.json","sha256":"e140b2d63aa48bd96ede1255643738977ad237ccf19b4a0f209bc1d72515e241"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-30/sam-corrections.json","sha256":"bcd6ac499463ba2c189fdafeddbc364f7996ec7fdf0465a81e400551a98649ee"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-30/size-labels.json","sha256":"3190945b0202b7a329f4fa29e56f796645c3bc7d537c1a1d16731cf0852f8ced"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-30/source-evidence-revision02.json","sha256":"c4f87159f967ed3bfaa5496dfc858f1551eca3fdb191b55d2bfd0a96f231dd83"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-99bb78aa9a1b5593/3c33aa91-30/canonical-revision02-boxed-v03.png","sha256":"54bf7f48416084371340a9bed7f2c10866a7440a0e98ccb7a37cc058575005b5"}
+ }
+}
