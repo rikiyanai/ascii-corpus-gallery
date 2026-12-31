@@ -1,0 +1,43 @@
+# Water bands and curling marks
+
+Compare q00 eye in batch380. Each saved array is empty. The rounded turns in the water do not establish eyes. Silence does not establish absence.
+
+144 has a close upper field, diagonal lower marks and a curled foreground cluster. 145 has a similar banded field and slants with a prominent lower-left curl cluster whose identity remains uncertain. 146 carries a broad curling wave over broken lower marks. 147 places a round sky field behind several wave crests. The band beside the sun is adjacent to its curved boundary. The cluster, wave turns and sun have different roles. Their relative depth and a same-feature change of scale are unestablished. Whole-entry operator no decisions give no regional labels.
+
+The model is facebook/sam3.1 commit a922b94a49a24e442a452361d1cc661bd969d2f4 at threshold 0.15. Each queue block gives model JPEG, q00 metadata and NPZ SHA-256. Each source block gives selected annotation, original correction and selected evidence SHA-256.
+
+## batch380/queue-36243
+ac3fd88c53d92655973680f30223650ed1f85f4cebab99eea08dcaf01c2dbc24
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+4bddbb8e363deb0dd9f24bbe718b07de581f5b60367c63d57da75a1f19cf8e8d
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:144
+revision02/annotation.json 7dd610a6bc955a05f363c238e79f830a36b5f384a9429e4da93869170e95042e
+sam-corrections.json 150dc23944fcd3192a4f5b7c5ef33ad6175f1cb6bf25e8f9a0d43510ca88efad
+revision03/source-evidence.json 18ea540718befae2d9a571b48a80bd8882d76ba5df4259f585aaaa016ba5270b
+
+## batch380/queue-36244
+0f92aa45b595678ec449033917125e6b34201a69ab683d170d9828b94f9f7a71
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+4bddbb8e363deb0dd9f24bbe718b07de581f5b60367c63d57da75a1f19cf8e8d
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:145
+revision03/annotation.json 6eb496f41a34955a01fdd779996b448d381013f688d4f95d852bd5d6bb636ee5
+sam-corrections.json 441346b78777ab36a025b4c0f27eba89695ed951e5a4ac0a1169597901420d94
+revision04/source-evidence.json 3addc8d93bf4ac4f5dcd3474d988b871365c2d2b9dd2f836850890cb099e2509
+
+## batch380/queue-36245
+8d1d464b5b85a590d4ec2a23868a537c31655f28e1e7194a181b26bcddcf3cdf
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+a5cc46c99f5f0a10a27018da518fb2be39d69d0c979784d0c1e1e2349a1d8e65
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:146
+revision02/annotation.json 4dae8e0fb16b843f17633c0868330a10f3927f11bede7b8bac7fa024f21fe1bb
+sam-corrections.json 8bd66b66e0696ee71c9f63f7b03042ddba5520934dcced741d3bb02d04d192b4
+revision03/source-evidence.json f919712d1796ea322fd586529ab157563fb2e948b051d838f4ed9422895c1d6e
+
+## batch380/queue-36246
+9f6927b8cb203ae6adaaf95427cf6b88cfb413e78ea528b36a00abc2e45e12f0
+09d7d582019aeb463edeb33f67e10907d379239ded0a34a52303ae71e7ab0ea0
+ef975ad70f67c4edbd0d25b2fd2485327fb1acbc0ea227bb40c8c63558149ba0
+### aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:147
+revision03/annotation.json c73f429cfdf02de7d8f3d03d5c832944d69593144398f68ddda2d4ea27e8cafe
+sam-corrections.json bad1dee693195915d005261e31c89cd02b557a249bc289f3945a4da144cd9662
+revision04/source-evidence.json 63867fe72e7465a1bdd5591cf2505f8d3a43a36a607b2eb4098154946ad6fcca

@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:129"],
+ "semantic_judgment":"PASS for sampled open arc, stepped band and dotted foreground. The q59 mask follows the arc; its physical interpretation remains uncertain.",
+ "remaining":"Representative passages only; operator no is a whole-entry verdict without reason or regions. No full-picture acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:129","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36229/source.png","sha256":"e5316431f67b53d17e286f53ba1f9f617549a49ecb2d5184511b46716d98e71d"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-129/revision02/annotation.json","sha256":"50517b7e37a9a57f03af3adef2c13b9a5b8d23c0a28ae6a71dc7887f55bb6238"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-129/revision03/sam-corrections.json","sha256":"a46899d24f6bbe2680d9834e7e48bece553ae572ec39af0f17e5c3c2c4a027a1"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-129/revision02/source-evidence.json","sha256":"aa66fd16f11e728842db023d2e2c185d1309ab4418ea4f90b3f94c7e925a3ae3"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-129/revision02/boxed.png","sha256":"7e604ececac48cf3cae0212ffc98b8c35f5c7614ec0d76f1c42ad9a0cbf75a0f"}
+ }
+}

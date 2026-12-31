@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:126"],
+ "semantic_judgment":"PASS for sampled stepped mass, lower boundary and detached water marks; all 66 saved arrays are empty.",
+ "remaining":"Individual buildings remain uncertain; representative passages only. Operator no applies to whole entry without recorded reason or regions; no whole-picture acceptance.",
+ "images":[{"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:126","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36227/source.png","sha256":"45d3bc26c9220399c64af542011524578cc450ff46d3c9450925f99a633e516f"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-126/revision03/annotation.json","sha256":"47abca90a9623c2218ae56ca28f256846789155638eb91d8a159ba90f1648d93"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-126/sam-corrections.json","sha256":"7fc056f846c5edada8006302c65f2c07d2c2eff9924af534ffdffea43741a353"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-126/revision03/source-evidence.json","sha256":"91941bf2de1fad171835858458f0154d35560ce57344589194621ac610d2e856"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-ae122f9a1316b040/3c33aa91-126/revision03/boxed.png","sha256":"ed11618d1dfc7f1a2c873d52b30d1ce870983cb804db6cf59fd858f9ebc638d2"}
+ }
+}

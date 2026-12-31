@@ -1,0 +1,12 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_bodypart_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:144","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:145","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:146","aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:147"],
+ "semantic_judgment":"PASS for comparison of the four water scenes and their empty q00 eye results; group binds the selected reviewed artifacts and actual query hashes.",
+ "remaining":"Still images do not establish physical depth, a same-feature scale transition, operator regional approval or whole-picture acceptance.",
+ "images":[
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:144","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36243/frames/00000.jpg","sha256":"ac3fd88c53d92655973680f30223650ed1f85f4cebab99eea08dcaf01c2dbc24"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:145","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36244/frames/00000.jpg","sha256":"0f92aa45b595678ec449033917125e6b34201a69ab683d170d9828b94f9f7a71"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:146","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36245/frames/00000.jpg","sha256":"8d1d464b5b85a590d4ec2a23868a537c31655f28e1e7194a181b26bcddcf3cdf"},
+  {"piece_id":"aahub-mlt:3c33aa91ad5a95d68ec09a85919643be:147","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch380/queue-36246/frames/00000.jpg","sha256":"9f6927b8cb203ae6adaaf95427cf6b88cfb413e78ea528b36a00abc2e45e12f0"}],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-bodypart-groups/batch-712a1b65adeacf50/COMPARISON-r03.md","sha256":"206861ff2df1bc92403925b9897e40d6d9ebeb339fe8646f0d6481b951a93ae0"}}
+}
