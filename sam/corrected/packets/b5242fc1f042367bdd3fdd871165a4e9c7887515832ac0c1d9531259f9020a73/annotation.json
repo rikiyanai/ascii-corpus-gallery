@@ -1,0 +1,5 @@
+{"schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:281","native_sha256":"481a3d3c2b8cf7d35ad1ac675f384185791ca791064b0e719086687d13455005",
+"whole_picture":{"caption":"Broad angular folds surround a rounded center, with dotted bands along the sides.","view":"Several pointed outer turns frame the open inner folds.","negative_space":"The narrow dotted strips leave the larger enclosed areas open."},
+"objects":[{"oid":"o1","label":"folded bloom-like form","part_of":null,"bbox_px":[17,8,316,278],"spans":[]}],
+"passages":[{"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":9,"col1":17,"text":"＿__／(￣￣＼"}],"description":"A low level run rises into an arched cap and falls at the right.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the cap and falling endpoint."]},
+{"pid":"p2","depicts":["o1"],"roles":[],"spans":[{"row":1,"col0":3,"col1":10,"text":"V:::ｰ-ミ"}],"description":"A pointed start bounds a short dotted strip beside a curved turn.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the edge and bounded ink coverage."]}]}

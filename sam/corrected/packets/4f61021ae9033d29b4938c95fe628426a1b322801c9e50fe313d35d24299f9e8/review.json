@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:277","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:278","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:279","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:280"],
+ "semantic_judgment":"PASS for scoped local comparison. The compact head and stem at 279 differ from the broad diagonal and dotted strips at 280. The two windows at 280 are partial measurements of one drawing.",
+ "remaining":"The measured footprints and band counts do not establish a shared-feature scale transition or physical depth order.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:277","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36880/frames/00000.jpg","sha256":"8645c0b2f7499a0d7b820ebcb067b0cda35ecf25d6dcdbd04c520500cdc73824"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:278","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36881/frames/00000.jpg","sha256":"2eb60a65ad8ce7a971269b72cbb47838529370ef1a51c3b6531baf67425c57a9"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:279","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36882/frames/00000.jpg","sha256":"1310e70701418af8510cd81d4a9465f528c5a8d5b75d1c07965cd7bc9907bd1a"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:280","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36883/frames/00000.jpg","sha256":"70b478bbd14da58baefa4b9be08dae5323b36943a61e04e50cc3045f97be9863"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b590d4192cfb2ea3/COMPARISON.md","sha256":"785136ac6ed1b0d5dd569ac7b210f0306c80aeda423b14f45259556e664176f7"}}
+}

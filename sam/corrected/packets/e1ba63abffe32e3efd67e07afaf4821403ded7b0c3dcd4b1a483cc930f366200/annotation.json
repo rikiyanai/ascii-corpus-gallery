@@ -1,0 +1,9 @@
+{
+ "schema":"aa.corpus_labelling.annotation.v1","piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:249",
+ "native_sha256":"7c03a7d82cd9bf573e4963433223f81fae763c4d25142cad241e16dbb0ac5164",
+ "whole_picture":{"caption":"A small rounded cluster has a squared left side and a curved upper cap.","view":"A central angular mark sits between short side curves and a dotted lower return.","negative_space":"Open gaps separate the enclosing curves, with a broad blank left margin."},
+ "objects":[{"oid":"o1","label":"rounded cluster","part_of":null,"bbox_px":[0,0,213,88],"spans":[]}],
+ "passages":[
+ {"pid":"p1","depicts":["o1"],"roles":[],"spans":[{"row":0,"col0":12,"col1":16,"text":"┌く⌒ヽ"}],"description":"A squared start turns into a shallow cap and slant.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the cap and endpoint ink."]},
+ {"pid":"p2","depicts":["o1"],"roles":[],"spans":[{"row":2,"col0":12,"col1":18,"text":"乂^ｰ乂_ノ"}],"description":"The central run alternates crossings and short level marks.","skill_links":["glyphs-materials-tone.md#L60-L65 — compare the connections and gaps in the run."]}
+ ]}

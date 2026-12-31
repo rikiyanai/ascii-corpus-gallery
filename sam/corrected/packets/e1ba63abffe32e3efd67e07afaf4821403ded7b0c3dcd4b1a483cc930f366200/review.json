@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:249"],
+ "semantic_judgment":"PASS for the scoped rounded cluster, selected cap and central turns, revised individual mask dispositions and bounded footprint windows.",
+ "remaining":"The small windows are clipped portions of one drawing, not distinct objects or depth transitions. The operator's bare no supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:249","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch406/queue-36852/frames/00000.jpg","sha256":"457d5ca4e9b3cbea98b5649c200558de2a53196621ab5ea37154e281f9fc94ee"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/7a9ec108-249/canonical.json","sha256":"375d00f8075a483ce5f10f134b57999d77f5a9ed210b65885e1b573977614d6b"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/7a9ec108-249/sam-corrections-r04.json","sha256":"54db7af85984fa24ff3a838282268a6c2433a26d4584df87e230015c5bad59d9"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/7a9ec108-249/size-labels.json","sha256":"4c8ebd9d0808d58c32c22b6789e35f9de3b5c54b908374057b04cfe430d5d826"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/7a9ec108-249/source-evidence.json","sha256":"9a087ae05907ab4e6e359e2d8ce3bfa50f0fbf35dbb888aae1c28ec34f43a22d"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-bcb6e3094e72b228/7a9ec108-249/boxed-375d00f8075a.png","sha256":"0c00539a30d51653815d28cd82d0cf2e8e2d7920615a0e8c7d412b90d343d43e"}
+ }
+}

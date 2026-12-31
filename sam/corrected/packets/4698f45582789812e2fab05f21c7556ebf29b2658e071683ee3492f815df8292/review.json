@@ -1,0 +1,13 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"group","author":"/root/luna_lod_groups","reviewer":"/root/luna_bodypart_groups",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:281","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:282","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:283","aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:284"],
+ "semantic_judgment":"PASS for scoped comparison. The full drawings and partial windows retain different amounts of the angular and dotted runs. Revised 282 measurements preserve the four-band windows as portions of one drawing.",
+ "remaining":"The screen windows establish no shared-feature scale transition or physical depth order.",
+ "images":[
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:281","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36884/frames/00000.jpg","sha256":"819592ea6b6036e0444feaaf9095b2e915afd32dfc037b2b198b27edbf0bf514"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:282","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36885/frames/00000.jpg","sha256":"d4e32801e35e3d9124c762d5b52b337c3c2fed303b16b82fa3dc43f3e72a89a4"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:283","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36886/frames/00000.jpg","sha256":"da67ff498df53463fa9912d400d55118f3c6d510ef71012e18e1761c2ad2d861"},
+ {"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:284","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch407/queue-36887/frames/00000.jpg","sha256":"bbbac9c4a41a40456a57bb85bc8287cfc9c0d5f49c3180c0fa58e7fe40b2b6c7"}
+ ],
+ "files":{"group_report":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a62d4889b2913121/COMPARISON.md","sha256":"552cd6b88b47cf98795b07ec9c88880eccfb83f24337d03836b707cb91eb2349"}}
+}
