@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:443", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:444", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:445", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:446"],
+  "semantic_judgment": "PASS for scoped group comparison. The compact middle line, branched clusters and open lobes retain distinct local articulation. The branch comparison is clearest in 444 and 445. Selected hashes and native windows match.",
+  "remaining": "The catalog size-series reading does not establish exact correspondence across all three drawings. Local screen footprints establish no physical depth order. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:443", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37008/frames/00000.jpg", "sha256": "d1dde1dc3119f847ac059be99569450c0cad335675e3ebf504379b4125efe1dd"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:444", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37009/frames/00000.jpg", "sha256": "62b4abc804479d57f1c8dc740e919d2da67aefd1528a4e5b5c07b532979c28b3"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:445", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37010/frames/00000.jpg", "sha256": "18d3ac2b1cef7ed17b0f028647f182a27e69e89f14ee9cf2eba8619bab5834d9"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:446", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37011/frames/00000.jpg", "sha256": "fc46d051c6cab727f3faade8731a7c86fe2076c09caea46cec019942e644a4c6"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-0a568b127da9ac08/COMPARISON.md", "sha256": "172d7ae5138ca0cede547ae356e011753b7b5fd3bc65382cbaf599e782137ab4"}}
+}

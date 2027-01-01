@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:447", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:448", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:449", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:451"],
+  "semantic_judgment": "PASS for scoped group comparison. The broad lobes, narrow column, open angular frame and compact stack retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local screen footprints establish no physical depth order or shared-feature scale transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:447", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37012/frames/00000.jpg", "sha256": "7f1f4ed6beba84d50c8557d85e04e869e67a2fe65e210dce94534c3b7731f6a2"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:448", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37013/frames/00000.jpg", "sha256": "c79b1f8c6dd30ded6ed0be10a991f59c032a4c2491a28c34ab950c17b90cfa1f"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:449", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37014/frames/00000.jpg", "sha256": "f05c54db09a94f63aeb10e6c126faceac7f5c4e9cb1103ae4522c35b9d89d99a"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:451", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37015/frames/00000.jpg", "sha256": "298410742c0209b65c029adf83fc7c75971408d23cdef94ca4296b747c333dae"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-a06dadb030923410/COMPARISON.md", "sha256": "9dc6d0437fdad4658085bdf6b9697d85cd07107f2d0b7b45cb9b523d688d39ec"}}
+}

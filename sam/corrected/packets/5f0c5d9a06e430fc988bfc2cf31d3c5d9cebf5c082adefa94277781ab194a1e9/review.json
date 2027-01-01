@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:452", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:454", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:455", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:456"],
+  "semantic_judgment": "PASS for scoped group comparison. Exact raw row comparisons confirm the recurring chevrons and changed round-band and body marks. Selected hashes and measured native windows match.",
+  "remaining": "Corresponding text uses the same native font size and establishes no shared-feature scale transition or physical depth order. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:452", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch413/queue-37016/frames/00000.jpg", "sha256": "87a3b485df18b432e5d27a6cc8f24badeab3eb0b22a2e95b4c1af738cfa792a1"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:454", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch413/queue-37017/frames/00000.jpg", "sha256": "bb8d172adb0721c68fe83f242a7ebc3175bfb0525ff3c3eb4d9b8e2c77a3146f"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:455", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch413/queue-37018/frames/00000.jpg", "sha256": "94809cd5f029b6db95be77b685350ef92982cfaf47c4046b47fc3ee4a8f91733"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:456", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch413/queue-37019/frames/00000.jpg", "sha256": "a08aa5b62ecd547a9bbefe89f1f9a2ea933d11f0a8cd0f557bb228f6e37d57e4"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-f2ec41ac194df9b7/COMPARISON.md", "sha256": "1841aadbbe714aa0ffce6c3c5d351161055bde1fda878c68c81411fab6af9854"}}
+}
