@@ -1,0 +1,14 @@
+{
+ "schema":"aa.sam.review_ready.v1","kind":"source","author":"/root/luna_lod_groups","reviewer":"/root/terra_independent_refinement_review",
+ "piece_ids":["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:431"],
+ "semantic_judgment":"PASS for the scoped bottle and plant, two text fields with borders, separate lower form, individual mask dispositions and bounded footprint windows. Revised p2 samples the lower field and border.",
+ "remaining":"Upper and lower windows are portions of the same drawing, not distinct objects or depth transitions. The operator's bare whole-entry yes supplies no rationale or region verdict; spans are representative.",
+ "images":[{"piece_id":"aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:431","path":"docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36996/frames/00000.jpg","sha256":"50eb148f97c9632620586169ed31a6ed47a626f1c60d970aa300aaa1cbd8f15f"}],
+ "files":{
+  "annotation":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/7a9ec108-431/canonical-r03.json","sha256":"17b70056682fb99e8cc1b5465bd473c0c91e0d5588acdb666480e88c1fdb04cc"},
+  "corrections":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/7a9ec108-431/sam-corrections.json","sha256":"d2767614de1ebabd0af730b8ba69b748e56b8b17a0ddfc76c98a281eb1927e74"},
+  "size_labels":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/7a9ec108-431/size-labels.json","sha256":"6bcc4d5adef59320d56d1a20967961eb62830da4952699a10a24124f1ead74c0"},
+  "evidence":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/7a9ec108-431/source-evidence-r03.json","sha256":"f3c03f48d712fa757be2d5bf54989e337904c38eee4046ccf37e8da29d374902"},
+  "view":{"path":"collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/7a9ec108-431/boxed-17b70056682f.png","sha256":"6304eb2317b45dad16768abc0bf39a39c10783aa1b75de638973f3058ba563f3"}
+ }
+}

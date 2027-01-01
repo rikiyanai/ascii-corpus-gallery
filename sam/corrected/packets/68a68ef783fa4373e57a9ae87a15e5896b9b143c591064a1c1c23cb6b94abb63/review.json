@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:439", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:440", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:441", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:442"],
+  "semantic_judgment": "PASS for scoped group comparison. The dotted flower heads, hatched plume, bracket column and curled stalk retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local screen footprints establish no physical depth order or shared-feature scale transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:439", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37004/frames/00000.jpg", "sha256": "5690b0b93bd0233adcc3634adad1b93c37016f81af8f1f5e76127929fe7972a6"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:440", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37005/frames/00000.jpg", "sha256": "ca4117f0f2eabd297f23ac07166d00905c94e9987f553df405e96153c6c342d4"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:441", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37006/frames/00000.jpg", "sha256": "94ddaf2b473e88d0c040692e0d4cf069dd09a1e21fa2aca1084d0b54a393f77d"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:442", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37007/frames/00000.jpg", "sha256": "ef9553a7bd6971052c29291bc51fe5f834c25b115b0633a42013658a65d34aa3"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b9ff4efa9412e870/COMPARISON.md", "sha256": "4b6d45c7a70f3fe5aaa2f7ab958a45c1ee22e5cb63283341e24091dc720f3c04"}}
+}

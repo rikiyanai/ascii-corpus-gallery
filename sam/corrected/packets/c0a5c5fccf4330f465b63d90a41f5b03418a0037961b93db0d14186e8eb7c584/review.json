@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:431", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:432", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:433", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:434"],
+  "semantic_judgment": "PASS for scoped group comparison. The bottle and panel, paired heads, large punctuated head and narrow hooked cluster retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "Local screen footprints establish no physical depth order or shared-feature scale transition. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:431", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36996/frames/00000.jpg", "sha256": "50eb148f97c9632620586169ed31a6ed47a626f1c60d970aa300aaa1cbd8f15f"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:432", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36997/frames/00000.jpg", "sha256": "9b62a936e986b9f007ec3a587c5cca718692d668beae73ac2426519197666afb"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:433", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36998/frames/00000.jpg", "sha256": "57893b885f128f5183005ce2f9105921421f39aa6697cd7703ace7e4d0b41398"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:434", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-36999/frames/00000.jpg", "sha256": "c7a6f296e520fc2a39ef96c8a3efaa1d52ec89fa91e2905bc7881f6aa9ea2c9c"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-b8248ea7bb7c403c/COMPARISON.md", "sha256": "38a80ceb535dfa5c3fe7cb7ffa593fa0f4fb13e1778cae581c8fed3ac280b962"}}
+}

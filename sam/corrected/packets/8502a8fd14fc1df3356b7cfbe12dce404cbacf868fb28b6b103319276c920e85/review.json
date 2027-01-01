@@ -1,0 +1,16 @@
+{
+  "schema": "aa.sam.review_ready.v1",
+  "kind": "group",
+  "author": "/root/luna_lod_groups",
+  "reviewer": "/root/luna_bodypart_groups",
+  "piece_ids": ["aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:435", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:436", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:437", "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:438"],
+  "semantic_judgment": "PASS for scoped group comparison. The branching plant, compact blossom and overlapping or separated lobe clusters retain distinct local articulation. Selected file and query hashes and measured native windows match.",
+  "remaining": "The overlap in 437 supplies local contour order. Screen footprints establish no shared-feature scale transition or independent scene depth elsewhere. Source-level reviews remain independent.",
+  "images": [
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:435", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37000/frames/00000.jpg", "sha256": "aac6ec2bd9d74e73f31294dc85db79811a1a248b3f0139c8d974451bd694193b"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:436", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37001/frames/00000.jpg", "sha256": "ff2d62edd6ab1cc87e631c6882bf6607dde3d6c565d9e831edcf83b8b3bc57dd"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:437", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37002/frames/00000.jpg", "sha256": "028a9c94dd4a3691c6afddce388c82c8b63050dc44cf68724f750b6b31f957f2"},
+    {"piece_id": "aahub-mlt:7a9ec10846347e9f3860befc2d7b0ffc:438", "path": "docs/corpus-labelling-review-20261207/sam31-20261216/batch412/queue-37003/frames/00000.jpg", "sha256": "2749a87e312472859e1dba2bd7ca06741a4d5e8610b097bb1463cddba0f7777f"}
+  ],
+  "files": {"group_report": {"path": "collections/aahub-analyses/corpus-labelling/continuation-20261231-sam-refinement/luna-lod-groups/batch-40cb6c5b7b6d35ba/COMPARISON.md", "sha256": "1b4b887990b0a68a54039e3631fc2838863389328bb34b3cd90dc04ffd400931"}}
+}
